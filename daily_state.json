@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795923038.2970235,
+  "last_post_ts": 1795924863.0085995,
   "recent_posts": [
-    {
-      "source_title": "Toşkentda firibgarlarning aqlli hisoblagiçlar bilan boğliq yangi nayrangi paydo böldi",
-      "headline": "Firibgarlar aqlli hisoblagichlar bilan yangi nayrangni ishga solmoqda",
-      "image": "https://storage.kun.uz/source/1/b-O4lZmOgp49qie9PA-0FMPXqcfF1apj.webp",
-      "ts": 1795752059.2853968
-    },
     {
       "source_title": "Ўзбекистон ҳукумати аҳоли даромадларини ошириш учун 2027 йилда фавқулодда ҳолатда ишлашни кўзда тутмоқда",
       "headline": "2027‑yil – aholi daromadlarini oshirish uchun favqulodda ish yiliga e'lon qilindi",
@@ -240,11 +234,17 @@
       "headline": "Du­rang – normal natija",
       "image": "https://www.gazeta.uz/media/img/2026/11/8nah192s7bs759SZsrn17958913255210_211950_og.webp?r=1795891895",
       "ts": 1795921249.475182
+    },
+    {
+      "source_title": "Mirzo Uluğbek tumanida uçta “koll-markaz” faoliyatiga çek qöyildi",
+      "headline": "Mirzo Ulug'bek tumanida uchta “koll‑markaz” faoliyati to'xtatildi",
+      "image": "https://storage.kun.uz/source/1/0PuQfzmC4-92rs1djHrARhntTOSkeXs1.jpg",
+      "ts": 1795924861.0050857
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795923038.2950776,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 2
+    "count": 3
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795941047.8409982,
+  "last_post_ts": 1795942861.579252,
   "recent_posts": [
-    {
-      "source_title": "Maldiv orollariga 2–9-dekabr reysi böyiça maxsus takliflar: mehmonxonalarga çegirmalar va bolalar bepul uçadi",
-      "headline": "Maldiv orollariga maxsus taklif! 🌴✈️",
-      "image": "https://storage.kun.uz/source/1/W54W8Tbe4e85hEf4-tvw-YhYZExsmGlM.jpg",
-      "ts": 1795770053.038667
-    },
     {
       "source_title": "“Karimov Gdlyanni topshirishni so‘rab Armanistonga murojaat qilgan” — sobiq amaldor",
       "headline": "Karimovga xotiralar: Bahodir Umrzoqovning sobiq amaldorlik yillari 📚",
@@ -240,11 +234,17 @@
       "headline": "Olmaotadagi yong'inda halok bo'lgan ikki o'zbekistonlik jasadi vatanga olib keldi 🚑🕊️",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/e9f4dae38d986974911a749465465b47231cf39de402d31697a6dc722c4868a5.webp",
       "ts": 1795941045.8378832
+    },
+    {
+      "source_title": "Машинада «Ғишткўприк» постидан 5 дақиқада ўтиш? Бу — энди ҳақиқат. Пост очилишидан репортаж",
+      "headline": "G'ishtko'prik» ko'prigi 5 daqiqada o'tadi – endi haqiqat!",
+      "image": "https://www.gazeta.uz/media/img/2026/11/iabsqtcfgmpl0GlnNLu17959322000379_211926_og.webp?r=1795941383",
+      "ts": 1795942859.5762289
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795939248.5008655,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 9
+    "count": 10
   }
 }

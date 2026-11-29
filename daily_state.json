@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795930239.3770297,
+  "last_post_ts": 1795932055.140183,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда Россиянинг «Курчатов институти» филиали ташкил этилади",
-      "headline": "Toshkentda “Kurchatov instituti” filialining ochilishi 🇺🇿🔬",
-      "image": "https://www.gazeta.uz/media/img/2026/11/8amncsj5nks41WO9Fcn17957585876872_211820_og.webp?r=1795758685",
-      "ts": 1795759255.4088151
-    },
     {
       "source_title": "O‘zbekistonda dam olish kunlari qanday ob-havo bo‘lishi ma’lum qilindi",
       "headline": "Dam olish kunlari ob-havo prognozi",
@@ -240,11 +234,17 @@
       "headline": "Uy‑joy reklamasiga yangi cheklov joriy etilishi mumkin",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/7faf916b19cc5272420f41516500354d7b6c34de4f3ff317e434cc1b5a12c522.webp",
       "ts": 1795930237.3726654
+    },
+    {
+      "source_title": "FVV tabiiy ofatlar xavfi haqida aholini masjidlar orqali ogohlantirishni yo‘lga qo‘ymoqda",
+      "headline": "FVV tabiiy ofatlar xavfi haqida ogohlantirishni yo'lga qo'ymoqda 🕌",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/5be0e5c0736f24c2ec5e31f0d1ed6ff974ea2466f5daab7f857e63f912181a1f.webp",
+      "ts": 1795932053.13621
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795928277.0285125,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 5
+    "count": 6
   }
 }

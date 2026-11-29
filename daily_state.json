@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795919454.2655566,
+  "last_post_ts": 1795921251.4788253,
   "recent_posts": [
-    {
-      "source_title": "Buxoroga Xitoydan 25 ta yangi avtobus olib kelindi",
-      "headline": "Buxoroga Xitoydan 25 ta yangi Zhongtong avtobus keldi 🚍",
-      "image": "https://gocdn.daryo.uz/large/2026/11/26/a7e9d31f906716132a432397cb28dfa332efabfa363cca4ac6cc120e2a90feaf.webp",
-      "ts": 1795748451.007665
-    },
     {
       "source_title": "Toşkentda firibgarlarning aqlli hisoblagiçlar bilan boğliq yangi nayrangi paydo böldi",
       "headline": "Firibgarlar aqlli hisoblagichlar bilan yangi nayrangni ishga solmoqda",
@@ -240,11 +234,17 @@
       "headline": "Foydalanishga topshirilmagan uylarga noqonuniy ko'chib kirish jinoiy javobgarlikni keltiradi",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/4511b2241d9ebe9565993b514d1f2f68286e5257e9a90ee03e3a85abdf3fa1f1.webp",
       "ts": 1795919452.2612264
+    },
+    {
+      "source_title": "«Дуранг — нормал натижа». Синдаров ва Гукеш тўртинчи марта дуранг ўйнади",
+      "headline": "Du­rang – normal natija",
+      "image": "https://www.gazeta.uz/media/img/2026/11/8nah192s7bs759SZsrn17958913255210_211950_og.webp?r=1795891895",
+      "ts": 1795921249.475182
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795917644.8060198,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 1
+    "count": 2
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795885246.8043306,
+  "last_post_ts": 1795919454.2655566,
   "recent_posts": [
-    {
-      "source_title": "Gukeş - Sindarov: uçinçi partiya ham durang bilan yakunlandi, hisob - 1,5:1,5",
-      "headline": "Javohir Sindarov va Gukeş Dommaraju o'rtasida uchinchi partiya durang bilan yakunlandi ♟️",
-      "image": "https://storage.kun.uz/source/1/aOVABmRx4QQBxnJz0Gi3-I89Gp7IetWA.jpg",
-      "ts": 1795746643.6704736
-    },
     {
       "source_title": "Buxoroga Xitoydan 25 ta yangi avtobus olib kelindi",
       "headline": "Buxoroga Xitoydan 25 ta yangi Zhongtong avtobus keldi 🚍",
@@ -240,11 +234,17 @@
       "headline": "Tuman to'rlaridan filtrlargacha: qurg'oqchil hududlarda suv bilan ta'minlashga yordam beradigan yetti texnologiya 🌱💧",
       "image": "https://gocdn.daryo.uz/large/2026/11/28/d9a0f11f4160eb6378947f2200b556c3050409fec0adbebbf15066e02f62def8.webp",
       "ts": 1795883445.74524
+    },
+    {
+      "source_title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
+      "headline": "Foydalanishga topshirilmagan uylarga noqonuniy ko'chib kirish jinoiy javobgarlikni keltiradi",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/4511b2241d9ebe9565993b514d1f2f68286e5257e9a90ee03e3a85abdf3fa1f1.webp",
+      "ts": 1795919452.2612264
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795917644.8060198,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-11-28",
-    "count": 20
+    "day": "2026-11-29",
+    "count": 1
   }
 }

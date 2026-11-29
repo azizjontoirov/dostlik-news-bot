@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795935650.1206157,
+  "last_post_ts": 1795937471.339033,
   "recent_posts": [
-    {
-      "source_title": "Toshkentdagi yangi xalqaro aeroport yonida 5 mlrd dollarlik Aerocity loyihasi amalga oshiriladi",
-      "headline": "Toshkentda 5 mlrd dollarlik “Aerocity” loyihasi boshlanadi ✈️🏙️",
-      "image": "https://gocdn.daryo.uz/large/2026/11/27/b2f72c4926ce7efb39a87674c8cfbbf33a70014e817164c9885aa327d3c52b44.webp",
-      "ts": 1795764644.835403
-    },
     {
       "source_title": "«Агар биринчи кундан ерусти метросини қурмаганимизда, ҳозир Тошкентда коллапс бўлар эди» — Шавкат Мирзиёев",
       "headline": "Toshkent metrosi haqida Shavkat Mirziyoyevning ogohlantirishi",
@@ -240,11 +234,17 @@
       "headline": "Bostanliqda bir martalik plastik paket va idishlardan foydalanishni cheklash taklifi",
       "image": "https://www.gazeta.uz/media/img/2026/05/908l916jvk2i5SAMNuj17790172367077_211958_og.webp?r=1795933934",
       "ts": 1795935648.116417
+    },
+    {
+      "source_title": "Oʻzbekistonda attraksionlar xavfsizligi ustidan nazorat kuchaytiriladi",
+      "headline": "Attraksionlar xavfsizligi nazorati kuchaytiriladi 🚀",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/0a8405252db6c580810816e7ed0300cdfe6d276658932c134ed6e265e4e57a81.webp",
+      "ts": 1795937469.3345253
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795933844.4889853,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 7
+    "count": 8
   }
 }

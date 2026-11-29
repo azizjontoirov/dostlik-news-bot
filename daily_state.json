@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795951844.607606,
+  "last_post_ts": 1795953652.3670864,
   "recent_posts": [
-    {
-      "source_title": "Саида Мирзиёева Сирдарёга ташриф буюриб, раҳбарларни огоҳлантирди",
-      "headline": "Saida Mirziyoyeva Sirdayoga tashrif buyurdi 🚗💼",
-      "image": "https://www.gazeta.uz/media/img/2026/11/m7gg07nfrmnoaWkST7a17957780625029_211889_og.webp?r=1795779680",
-      "ts": 1795780854.1631498
-    },
     {
       "source_title": "BYD Finance Oʻzbekistonda 0 foizli maxsus moliyalashtirish dasturini boshlaydi",
       "headline": "BYD Finance O'zbekistonda 0% maxsus moliyalashtirish dasturini boshladi 🚗💰",
@@ -240,11 +234,17 @@
       "headline": "Lokomotiv “Surxon”ni 0:2 hisobida mag'lub etdi ⚽️🏆",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/8549bae9f2c692d168e054ec90e6904c9561a5c15d6612062555e2b08292c80b.webp",
       "ts": 1795951842.6035736
+    },
+    {
+      "source_title": "Toshkentda bir oilani sharmanda qilmaslik evaziga 40 ming dollar olgan er-xotin ushlandi",
+      "headline": "Toshkentda 40 ming dollar extorsiyasi – er-xotin ushlanib, jinoyat ishi qo'zg'atildi",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/3e25012220dfeaa8857d533f3d220ec12ed668f78bdef5807b21714de08f5894.webp",
+      "ts": 1795953650.362822
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795950051.0889492,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 13
+    "count": 14
   }
 }

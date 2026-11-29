@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1795926643.780062,
+  "last_post_ts": 1795928277.0313275,
   "recent_posts": [
     {
       "source_title": "Toşkent - Astraxan poyezd qatnovini boşlaş sanasi maʼlum qilindi",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1795923038.2950776,
+    "last_ad_ts": 1795928277.0285125,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 141,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 139,
+      "ad_water": 140,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -267,13 +267,14 @@
     "day": "2026-11-29",
     "today": {
       "ad_flour": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_water": 1
     },
     "last_shown": {
       "ad_flour": 1795917644.806018,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1795885246.79908,
+      "ad_water": 1795928277.02851,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

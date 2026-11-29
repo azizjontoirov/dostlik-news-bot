@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1795959051.533003,
+  "last_post_ts": 1795960737.1857018,
   "recent_posts": [
     {
       "source_title": "Ohangaronda Lacetti urib yuborgan piyoda vafot etdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1795955433.0552976,
+    "last_ad_ts": 1795960737.1818428,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 143,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 14
+      "ad_jcb": 15
     },
     "permanent_index": 2,
     "day": "2026-11-29",
     "today": {
       "ad_flour": 3,
-      "ad_jcb": 2,
+      "ad_jcb": 3,
       "ad_water": 3
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1795939248.500863
+      "ad_jcb": 1795960737.1818404
     },
     "morning_ad_date": "2026-11-29"
   },

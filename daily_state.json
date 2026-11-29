@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1795937471.339033,
+  "last_post_ts": 1795939248.5033185,
   "recent_posts": [
     {
       "source_title": "«Агар биринчи кундан ерусти метросини қурмаганимизда, ҳозир Тошкентда коллапс бўлар эди» — Шавкат Мирзиёев",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1795933844.4889853,
+    "last_ad_ts": 1795939248.5008655,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 142,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 13
+      "ad_jcb": 14
     },
     "permanent_index": 2,
     "day": "2026-11-29",
     "today": {
       "ad_flour": 2,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_water": 1
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1795923038.2950754
+      "ad_jcb": 1795939248.500863
     },
     "morning_ad_date": "2026-11-29"
   },

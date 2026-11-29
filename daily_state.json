@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795928277.0313275,
+  "last_post_ts": 1795930239.3770297,
   "recent_posts": [
-    {
-      "source_title": "Toşkent - Astraxan poyezd qatnovini boşlaş sanasi maʼlum qilindi",
-      "headline": "Tashkent – Astrakhan poyezd qatnovi boshlanishi ma'lum qilindi",
-      "image": "https://storage.kun.uz/source/1/Bq9ESsKjf-6AIPSXKSOqlhTuoZCnxmk6.webp",
-      "ts": 1795757438.990819
-    },
     {
       "source_title": "Тошкентда Россиянинг «Курчатов институти» филиали ташкил этилади",
       "headline": "Toshkentda “Kurchatov instituti” filialining ochilishi 🇺🇿🔬",
@@ -240,11 +234,17 @@
       "headline": "Andijonda 19 ta tup daraxt qo'pirilishi – 1,5 mlrd so'm zarar 🚨",
       "image": "https://www.gazeta.uz/media/img/2026/11/ftp8gmigqhu859JS4rJ17959263772908_211954_og.webp?r=1795926616",
       "ts": 1795926641.7749343
+    },
+    {
+      "source_title": "Oʻzbekistonda uy-joylar reklamasiga cheklov joriy etilishi mumkin",
+      "headline": "Uy‑joy reklamasiga yangi cheklov joriy etilishi mumkin",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/7faf916b19cc5272420f41516500354d7b6c34de4f3ff317e434cc1b5a12c522.webp",
+      "ts": 1795930237.3726654
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795928277.0285125,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 4
+    "count": 5
   }
 }

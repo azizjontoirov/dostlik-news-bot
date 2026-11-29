@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795966240.9467669,
+  "last_post_ts": 1795968049.8903883,
   "recent_posts": [
-    {
-      "source_title": "Harbiy atamalarning 30 ta özbekça muqobili tasdiqlandi",
-      "headline": "Harbiy atamalarning 30 ta o'zbekcha muqobili tasdiqlandi 🇺🇿",
-      "image": "https://storage.kun.uz/source/1/AMRcoUVyrsN6XS7qR5RqIDYgwCWXnYKR.webp",
-      "ts": 1795795268.5051653
-    },
     {
       "source_title": "Jizzaxda 100 mln so‘mlik suv qarzdorligini yo‘q qilib berishni va’da qilgan mutaxassis ushlandi",
       "headline": "Jizzaxda suv qarzdorligini yo'q qilish va'da qilgan mutaxassis ushlangani 🚨",
@@ -240,11 +234,17 @@
       "headline": "Turkiya Superligasida Shomurodov 81 daqiqada o'ynadi, “Bashakshehir” yirik g'alaba qozondi",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/dcca936a1b0f83b33e8c31aba64b3cdec329e946f1e2a8d03d28205b310f8aaa.webp",
       "ts": 1795964455.5742116
+    },
+    {
+      "source_title": "Abduvohid Ne’matov faoliyatini “Sparta” klubida davom ettirishi mumkin",
+      "headline": "Abduvohid Ne'matov “Sparta” klubida o'ynashi mumkin!",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/82a90a4c7ac60a1863a50a59e74de53ec8081e5d6c18a8141d18cca9036a4d64.webp",
+      "ts": 1795968047.8869665
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795966240.943847,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 18
+    "count": 19
   }
 }

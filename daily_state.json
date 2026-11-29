@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795968049.8903883,
+  "last_post_ts": 1795969856.1509426,
   "recent_posts": [
-    {
-      "source_title": "Jizzaxda 100 mln so‘mlik suv qarzdorligini yo‘q qilib berishni va’da qilgan mutaxassis ushlandi",
-      "headline": "Jizzaxda suv qarzdorligini yo'q qilish va'da qilgan mutaxassis ushlangani 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/11/27/504abd40fd61c890b92978dd65c019728c6855e2e69a116d4092bcac6eede2ef.webp",
-      "ts": 1795797045.7935479
-    },
     {
       "source_title": "Озуқа танқислиги ва гўшт нархлари. Ўзбекистон гўшт етиштиришни 400 минг тоннага қандай оширмоқчи?",
       "headline": "Ozuqa tanqisligi va go'sht narxlari",
@@ -240,11 +234,17 @@
       "headline": "Abduvohid Ne'matov “Sparta” klubida o'ynashi mumkin!",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/82a90a4c7ac60a1863a50a59e74de53ec8081e5d6c18a8141d18cca9036a4d64.webp",
       "ts": 1795968047.8869665
+    },
+    {
+      "source_title": "Namanganda 3 kilo gashish sotishga uringan shaxs qo‘lga olindi",
+      "headline": "Namanganda 3 kg gashish sotishga uringan shaxs qo'lga olindi 🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/ba298482c409d9dcbe7fd3ea4a374c90d8d35b6e7510f7a12976d3e63e019aff.webp",
+      "ts": 1795969854.1475837
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795966240.943847,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 19
+    "count": 20
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795955433.0568862,
+  "last_post_ts": 1795957254.0497541,
   "recent_posts": [
-    {
-      "source_title": "BYD Finance Oʻzbekistonda 0 foizli maxsus moliyalashtirish dasturini boshlaydi",
-      "headline": "BYD Finance O'zbekistonda 0% maxsus moliyalashtirish dasturini boshladi 🚗💰",
-      "image": "https://gocdn.daryo.uz/large/2026/11/27/681cecf7f2d90c663cc314a692d729bdb8dd4559a44878d42fa7630b9da0a803.webp",
-      "ts": 1795784460.049763
-    },
     {
       "source_title": "Senat xorijlik fuqarolarni taqdirlash uchun ikkita yangi orden ta’sis etilishini ma’qulladi",
       "headline": "Senat xorijlik fuqarolarni taqdirlash uchun ikki yangi orden ta'sis etilishini ma'qulladi 🏅🌍",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 40 ming dollar extorsiyasi – er-xotin ushlanib, jinoyat ishi qo'zg'atildi",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/3e25012220dfeaa8857d533f3d220ec12ed668f78bdef5807b21714de08f5894.webp",
       "ts": 1795953650.362822
+    },
+    {
+      "source_title": "Andijonda 100 mln so‘mlik pirotexnika vositalari musodara qilindi",
+      "headline": "Andijonda 100 mln so'mlik pirotexnika vositalari musodara qilindi 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/11/29/b68b97670b4f6b43cc18ee1e8ae738cb384bbef54f08b1f85e677ecbb1fa1354.webp",
+      "ts": 1795957252.044803
     }
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1795955433.0552976,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-29",
-    "count": 14
+    "count": 15
   }
 }

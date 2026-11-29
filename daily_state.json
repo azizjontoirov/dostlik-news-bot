@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1795932055.140183,
+  "last_post_ts": 1795933844.4911122,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda dam olish kunlari qanday ob-havo bo‘lishi ma’lum qilindi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-11-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1795928277.0285125,
+    "last_ad_ts": 1795933844.4889853,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 141,
+      "ad_flour": 142,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 140,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-11-29",
     "today": {
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_jcb": 1,
       "ad_water": 1
     },
     "last_shown": {
-      "ad_flour": 1795917644.806018,
+      "ad_flour": 1795933844.4889834,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1795928277.02851,

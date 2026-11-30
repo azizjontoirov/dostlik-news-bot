@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796020235.779192,
+  "last_post_ts": 1796022067.8805277,
   "recent_posts": [
-    {
-      "source_title": "Google Pay Octobank mijozlari uchun Visa va Mastercard kartalari bilan foydalanish imkoniyatiga ega bo‘ldi",
-      "headline": "Google Pay endi Octobank kartalari bilan! 📱💳",
-      "image": "https://gocdn.daryo.uz/large/2026/11/28/7b7ea8834f901cd141258e820f81ea29f13dd42eafa25fbab54d87e4a2a1e01f.webp",
-      "ts": 1795849255.1458812
-    },
     {
       "source_title": "DXX generali Gʻayratulla Yoziyev 15 yilga qamaldi",
       "headline": "DXX generali G'ayratulla Yoziyev 15 yilga qamaldi",
@@ -240,11 +234,17 @@
       "headline": "Turon yölbarsi» loyihasida Hollywood yulduzi! 🎬✨",
       "image": "https://storage.kun.uz/source/1/RUSpRVe4uux4fhyZcwIZP1QAnZ11VVlw.jpg",
       "ts": 1796018463.0124276
+    },
+    {
+      "source_title": "O‘zbekistondagi ayrim dorixonalar narxni oshirish orqali 2,1 mlrd soʻm olgani aniqlandi",
+      "headline": "Dorixonalarda narx oshirishga qarshi ogohlantirish!",
+      "image": "https://gocdn.daryo.uz/large/2026/11/30/1477b54b8e01b26483c03a5fa4626df7324c290d58b195751822f6cc6f49a9b0.webp",
+      "ts": 1796022065.8768177
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796020235.7772024,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-30",
-    "count": 6
+    "count": 7
   }
 }

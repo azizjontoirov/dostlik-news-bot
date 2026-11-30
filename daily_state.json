@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796031038.3590715,
+  "last_post_ts": 1796032854.9181929,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonning Mozori Sharifdagi konsulxonasi 1-dekabrdan Bosh konsulxonaga aylantiriladi",
-      "headline": "Mozori‑Sharif konsulxonasi bosh konsulxonaga aylandi 🏢🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/11/28/8787786dca3be68a77416bda61a0acd281d2c55aadb655c5413d354e3dc91587.webp",
-      "ts": 1795860060.7050073
-    },
     {
       "source_title": "Mubaşşir Ahmad işi kassatsiya tartibida köriladi",
       "headline": "Mubaşşir Ahmad ishi kassatsiya tartibida ko'rib chiqiladi",
@@ -240,11 +234,17 @@
       "headline": "Qishning dastlabki haftasida sovuq va nam ob-havo kutilmoqda 🌨️❄️",
       "image": "https://gocdn.daryo.uz/large/2026/11/30/5910978c33443bcc1246af0aa16e15d7632bf2a8554ba8afbd3737ad02e588cb.webp",
       "ts": 1796029253.0472553
+    },
+    {
+      "source_title": "«Истиқболли ҳамкорларимиздан бири». Гватемаланинг Ўзбекистондаги янги элчиси ишонч ёрлиқларини топширди",
+      "headline": "Истиқболли ҳамкорlarimizdan biri 🤝",
+      "image": "https://www.gazeta.uz/media/img/2026/11/hece9o3dtl9e6dB72Be17960317808186_212018_og.webp?r=1796031941",
+      "ts": 1796032852.909064
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796031038.3569078,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-30",
-    "count": 10
+    "count": 11
   }
 }

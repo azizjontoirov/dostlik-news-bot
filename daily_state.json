@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796007427.3663368,
+  "last_post_ts": 1796009449.5705526,
   "recent_posts": [
     {
       "source_title": "Toşkentda 122 nafar xorijlik iştirokidagi firibgarlik tarmoği foş etildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796004045.9983988,
+    "last_ad_ts": 1796009449.568486,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 144,
@@ -261,12 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 16
+      "ad_jcb": 17
     },
     "permanent_index": 2,
     "day": "2026-11-30",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1795971648.3014119,
@@ -281,7 +282,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1795966240.9438446
+      "ad_jcb": 1796009449.5684826
     },
     "morning_ad_date": "2026-11-30"
   },

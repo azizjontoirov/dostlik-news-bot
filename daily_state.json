@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796056248.653037,
+  "last_post_ts": 1796058047.9823332,
   "recent_posts": [
     {
       "source_title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796052641.9720974,
+    "last_ad_ts": 1796058047.980302,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 147,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 145,
+      "ad_water": 146,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -266,7 +266,7 @@
     "permanent_index": 2,
     "day": "2026-11-30",
     "today": {
-      "ad_water": 3,
+      "ad_water": 4,
       "ad_jcb": 4,
       "ad_flour": 3
     },
@@ -274,7 +274,7 @@
       "ad_flour": 1796041842.4437168,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796036449.6338487,
+      "ad_water": 1796058047.9802997,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

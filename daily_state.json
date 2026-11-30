@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796040057.212512,
+  "last_post_ts": 1796041842.44581,
   "recent_posts": [
     {
       "source_title": "NRG-BI va Kapitalbank koʻchmas mulk xaridi uchun yangi moliyaviy mahsulot — Biznes Aktivni taqdim etdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796036449.6338508,
+    "last_ad_ts": 1796041842.4437191,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 146,
+      "ad_flour": 147,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 145,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 3,
       "ad_jcb": 2,
-      "ad_flour": 2
+      "ad_flour": 3
     },
     "last_shown": {
-      "ad_flour": 1796031038.3569055,
+      "ad_flour": 1796041842.4437168,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796036449.6338487,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796009449.5705526,
+  "last_post_ts": 1796011251.39781,
   "recent_posts": [
-    {
-      "source_title": "Toşkentda 122 nafar xorijlik iştirokidagi firibgarlik tarmoği foş etildi",
-      "headline": "Toshkentda xorijlik ishtirokidagi firibgarlik tarmog'i fosh etildi ⚠️",
-      "image": "https://storage.kun.uz/source/1/mt_p5yLQAxp5onM2jpp-PhvUTzIuQVD2.webp",
-      "ts": 1795838450.4825373
-    },
     {
       "source_title": "Toşkentda 9 ta avtobus yönalişiga yangi bekatlar qöşildi",
       "headline": "Tashkentda 9 ta avtobus yo'nalishiga yangi bekatlar qo'shildi",
@@ -240,11 +234,17 @@
       "headline": "Somsa sotuvchisiga solingan 2,06 mln so'm jarima – Soliq qo'mitasi va Toshkent sudlari izohi",
       "image": "https://www.gazeta.uz/media/img/2026/11/256kok4bmdik42JYC0017959748037579_211972_og.webp?r=1795977106",
       "ts": 1796007425.3620265
+    },
+    {
+      "source_title": "Özbekiston va Tojikiston yuk taşuvçilar uçun ayrim yiğimlarni bekor qilmoqda",
+      "headline": "Yuk tashuvchilar uchun yangi imtiyoz!",
+      "image": "https://storage.kun.uz/source/1/JsQWxBSQDdgWnbbUsAkR9XtxT90YXJ2s.jpg",
+      "ts": 1796011249.3935068
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796009449.568486,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-30",
-    "count": 2
+    "count": 3
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796005846.8540668,
+  "last_post_ts": 1796007427.3663368,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonlik bokschilarning Jahon kubogidagi raqiblari ma’lum bo‘ldi",
-      "headline": "O'zbekistonlik bokschilarning Jahon kubogidagi raqiblari ma'lum bo'ldi 🥊",
-      "image": "https://gocdn.daryo.uz/large/2026/11/27/e5cbc501c31a4c8c649c2607561f01c5b215429cfe598a46f42e24a252e59588.webp",
-      "ts": 1795834852.1646957
-    },
     {
       "source_title": "Toşkentda 122 nafar xorijlik iştirokidagi firibgarlik tarmoği foş etildi",
       "headline": "Toshkentda xorijlik ishtirokidagi firibgarlik tarmog'i fosh etildi ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Ilk g'alaba: Javohir Sindarov hisobda oldinga chiqdi 🏆",
       "image": "https://www.gazeta.uz/media/img/2026/11/pnlj6k0nqn8b6HgE4I817959766007619_211977_og.webp?r=1795977955",
       "ts": 1796005844.8493493
+    },
+    {
+      "source_title": "«Гап 26 дона сомсада эмас». Солиқ қўмитаси ва Тошкент шаҳри судлари сомса сотувчисига солинган жаримага изоҳ берди",
+      "headline": "Somsa sotuvchisiga solingan 2,06 mln so'm jarima – Soliq qo'mitasi va Toshkent sudlari izohi",
+      "image": "https://www.gazeta.uz/media/img/2026/11/256kok4bmdik42JYC0017959748037579_211972_og.webp?r=1795977106",
+      "ts": 1796007425.3620265
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796004045.9983988,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-30",
-    "count": 1
+    "count": 2
   }
 }

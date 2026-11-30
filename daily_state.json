@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796023845.0073664,
+  "last_post_ts": 1796025647.4720864,
   "recent_posts": [
     {
       "source_title": "Ўзбекистоннинг Мозори-Шарифдаги консулхонаси бош консулхона этиб қайта ташкил этилади",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796020235.7772024,
+    "last_ad_ts": 1796025647.4691193,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 145,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 17
+      "ad_jcb": 18
     },
     "permanent_index": 2,
     "day": "2026-11-30",
     "today": {
       "ad_water": 2,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_flour": 1
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796009449.5684826
+      "ad_jcb": 1796025647.469117
     },
     "morning_ad_date": "2026-11-30"
   },

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796038249.2784624,
+  "last_post_ts": 1796040057.212512,
   "recent_posts": [
-    {
-      "source_title": "Sindorov Kasparovning tarixiy xatosini takrorlash xavfidan ogohlantirildi",
-      "headline": "Sindorovning tarixiy xatosini takrorlamaslik kerak!",
-      "image": "https://gocdn.daryo.uz/large/2026/11/28/ee4fe8c2d5ee4f6a32689dca7cd3635c2f12127bda7aeeea4bedd427959dcfdc.webp",
-      "ts": 1795867256.479109
-    },
     {
       "source_title": "NRG-BI va Kapitalbank koʻchmas mulk xaridi uchun yangi moliyaviy mahsulot — Biznes Aktivni taqdim etdi",
       "headline": "NRG‑BI va Kapitalbank yangi “Biznes Aktiv” kredit mahsuloti 🚀",
@@ -240,11 +234,17 @@
       "headline": "Narxlar oshmoqda, Qaytim bilan birinchi xariddan 100 % keshbek! 💸🛍️",
       "image": "https://gocdn.daryo.uz/large/2026/11/30/3fcd2078716bc4becd638bde4f3a4cf71dba15535adf2fec3d88a3a774399c08.webp",
       "ts": 1796038247.272998
+    },
+    {
+      "source_title": "O‘zbekistonda dekabr oyida qanday ob-havo kutilmoqda?",
+      "headline": "Dekabr oyida ob-havo qanday bo'ladi? 🌨️❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/11/30/d4babd40d3bdfd5dbb058f4694c86728e10fc8043b210663f98569873f2c70de.webp",
+      "ts": 1796040055.208191
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796036449.6338508,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-11-30",
-    "count": 13
+    "count": 14
   }
 }

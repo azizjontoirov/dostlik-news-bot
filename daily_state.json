@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1795971648.3038847,
+  "last_post_ts": 1796005846.8540668,
   "recent_posts": [
-    {
-      "source_title": "Озуқа танқислиги ва гўшт нархлари. Ўзбекистон гўшт етиштиришни 400 минг тоннага қандай оширмоқчи?",
-      "headline": "Ozuqa tanqisligi va go'sht narxlari",
-      "image": "https://www.gazeta.uz/media/img/2025/04/WDmpcM17435795456574_211911_og.webp?r=1795819882",
-      "ts": 1795833067.026637
-    },
     {
       "source_title": "O‘zbekistonlik bokschilarning Jahon kubogidagi raqiblari ma’lum bo‘ldi",
       "headline": "O'zbekistonlik bokschilarning Jahon kubogidagi raqiblari ma'lum bo'ldi 🥊",
@@ -240,11 +234,17 @@
       "headline": "Namanganda 3 kg gashish sotishga uringan shaxs qo'lga olindi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/11/29/ba298482c409d9dcbe7fd3ea4a374c90d8d35b6e7510f7a12976d3e63e019aff.webp",
       "ts": 1795969854.1475837
+    },
+    {
+      "source_title": "Илк ғалаба: Жавоҳир Синдаров шахмат тожи учун матчда ҳисобда олдинга чиқиб олди",
+      "headline": "Ilk g'alaba: Javohir Sindarov hisobda oldinga chiqdi 🏆",
+      "image": "https://www.gazeta.uz/media/img/2026/11/pnlj6k0nqn8b6HgE4I817959766007619_211977_og.webp?r=1795977955",
+      "ts": 1796005844.8493493
     }
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796004045.9983988,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-11-29",
-    "count": 20
+    "day": "2026-11-30",
+    "count": 1
   }
 }

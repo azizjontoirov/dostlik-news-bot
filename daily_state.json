@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796013043.5193589,
+  "last_post_ts": 1796014846.4549134,
   "recent_posts": [
     {
       "source_title": "Özbekiston Suvayş kanali hududida öz sanoat zonasini oçişi mumkin",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796009449.568486,
+    "last_ad_ts": 1796014846.450664,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 144,
+      "ad_flour": 145,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 143,
@@ -267,10 +267,11 @@
     "day": "2026-11-30",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1795971648.3014119,
+      "ad_flour": 1796014846.4506617,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796004045.9983962,

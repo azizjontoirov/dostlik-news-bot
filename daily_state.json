@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796018465.0156884,
+  "last_post_ts": 1796020235.779192,
   "recent_posts": [
     {
       "source_title": "Google Pay Octobank mijozlari uchun Visa va Mastercard kartalari bilan foydalanish imkoniyatiga ega bo‘ldi",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796014846.450664,
+    "last_ad_ts": 1796020235.7772024,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 145,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 143,
+      "ad_water": 144,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -266,7 +266,7 @@
     "permanent_index": 2,
     "day": "2026-11-30",
     "today": {
-      "ad_water": 1,
+      "ad_water": 2,
       "ad_jcb": 1,
       "ad_flour": 1
     },
@@ -274,7 +274,7 @@
       "ad_flour": 1796014846.4506617,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796004045.9983962,
+      "ad_water": 1796020235.7772005,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796029255.05182,
+  "last_post_ts": 1796031038.3590715,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonning Mozori Sharifdagi konsulxonasi 1-dekabrdan Bosh konsulxonaga aylantiriladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-11-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796025647.4691193,
+    "last_ad_ts": 1796031038.3569078,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 145,
+      "ad_flour": 146,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 144,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1796014846.4506617,
+      "ad_flour": 1796031038.3569055,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796020235.7772005,

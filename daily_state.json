@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796104852.9182549,
+  "last_post_ts": 1796106654.3350692,
   "recent_posts": [
     {
       "source_title": "Бўстонлиқда бир марталик пластик пакет ва идишлардан фойдаланишни чеклаш таклиф қилинди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796101248.216382,
+    "last_ad_ts": 1796106654.3329906,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 148,
+      "ad_flour": 149,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 147,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-01",
     "today": {
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_jcb": 1,
       "ad_water": 1
     },
     "last_shown": {
-      "ad_flour": 1796090461.5203817,
+      "ad_flour": 1796106654.3329885,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796101248.2163796,

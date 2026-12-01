@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796108455.8710945,
+  "last_post_ts": 1796110248.7444844,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda attraksionlar xavfsizligi ustidan nazorat kuchaytiriladi",
-      "headline": "Attraksionlar xavfsizligi nazorati kuchaytiriladi 🚀",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/0a8405252db6c580810816e7ed0300cdfe6d276658932c134ed6e265e4e57a81.webp",
-      "ts": 1795937469.3345253
-    },
     {
       "source_title": "Olmaotadagi yong‘inda halok bo‘lgan ikki o‘zbekistonlik jasadi vatanga olib kelindi",
       "headline": "Olmaotadagi yong'inda halok bo'lgan ikki o'zbekistonlik jasadi vatanga olib keldi 🚑🕊️",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet ogohlantiradi: 2‑5 dekabrda qor yog'ishi mumkin ❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/fd9df9acfefb5e0557564b743bddac5915c004ddca15b042da3237df2b114c46.webp",
       "ts": 1796108453.866079
+    },
+    {
+      "source_title": "«Агар бу сўнгги тур бўлмаса, ҳисобнинг катта аҳамияти йўқ». Синдаров — Гукеш билан баҳсдаги стратегия ҳақида",
+      "headline": "Sinadarov‑Gukesh bahsi: strategiya sirlarini ochdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/ut197sshbqlt3jw6fpB17960675951891_212076_og.webp?r=1796110049",
+      "ts": 1796110246.7392054
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796106654.3329906,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 7
+    "count": 8
   }
 }

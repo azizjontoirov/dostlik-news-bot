@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796119264.442785,
+  "last_post_ts": 1796121049.051783,
   "recent_posts": [
-    {
-      "source_title": "Jarima uchun YHXBga so‘kib murojaat yozgan ikki haydovchi 5 sutkaga qamaldi",
-      "headline": "Jarima uchun YHXBga so'kib murojaat qilgan ikki haydovchi 5 sutkaga qamaldi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/ae2e52d782195a0f6d8d48339f27b11ba1652f2638584d559036d26f3ea3724f.webp",
-      "ts": 1795948241.7592006
-    },
     {
       "source_title": "Superliga. “Lokomotiv” “Surxon”ni mag‘lub etdi",
       "headline": "Lokomotiv “Surxon”ni 0:2 hisobida mag'lub etdi ⚽️🏆",
@@ -240,11 +234,17 @@
       "headline": "Sun'iy intellekt davrida biznes xavfsizligi 🤖🔐",
       "image": "https://storage.kun.uz/source/1/SdhYpoBnnFFVeL7kA2z9gFJyQJUOO4nM.jpg",
       "ts": 1796119262.4395516
+    },
+    {
+      "source_title": "Toshkentdagi bogʻchada bolaga zoʻravonlik qilingani yuzasidan sud-tibbiy ekspertizasi tayinlandi",
+      "headline": "Toshkentdagi bog'chada bolaga zo'ravonlik – sud‑tibbiy ekspertiza tayinlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/78332a0ab0a96e2f9552ce81756bc8bedc4594c7ebdc96bf223b1a7985e6df1d.webp",
+      "ts": 1796121047.0472481
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796117438.96184,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796112055.583497,
+  "last_post_ts": 1796113845.7781618,
   "recent_posts": [
-    {
-      "source_title": "Olmaotadagi yong‘inda halok bo‘lgan ikki o‘zbekistonlik jasadi vatanga olib kelindi",
-      "headline": "Olmaotadagi yong'inda halok bo'lgan ikki o'zbekistonlik jasadi vatanga olib keldi 🚑🕊️",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/e9f4dae38d986974911a749465465b47231cf39de402d31697a6dc722c4868a5.webp",
-      "ts": 1795941045.8378832
-    },
     {
       "source_title": "Машинада «Ғишткўприк» постидан 5 дақиқада ўтиш? Бу — энди ҳақиқат. Пост очилишидан репортаж",
       "headline": "G'ishtko'prik» ko'prigi 5 daqiqada o'tadi – endi haqiqat!",
@@ -240,11 +234,17 @@
       "headline": "Sinadarov‑Gukesh bahsi: strategiya sirlarini ochdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/ut197sshbqlt3jw6fpB17960675951891_212076_og.webp?r=1796110049",
       "ts": 1796110246.7392054
+    },
+    {
+      "source_title": "«Бу ғалаба Улуғбек ва Беруний руҳларини шод қилишга бағишланган». Президент Синдаровнинг олтинчи партиядаги ютуғи ҳақида",
+      "headline": "Jahon shaxmat chempioni Sinadarovning oltinchi g'alabasi!",
+      "image": "https://www.gazeta.uz/media/img/2026/12/j8lcphvnlepqafVNL3h17961132788230_212126_og.webp?r=1796113427",
+      "ts": 1796113843.773297
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796112055.5814815,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 8
+    "count": 9
   }
 }

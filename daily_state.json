@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796130054.555937,
+  "last_post_ts": 1796131847.9812703,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda bir skuterda uch kishi bo‘lib harakatlangan yigitlar javobgarlikka tortildi",
-      "headline": "Skuterda uch kishi birgalikda harakat qilganlik uchun javobgarlikka tortildi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/4d1bd8a891b3fd4fc601597b0b32258f4253f3e70a1b102dd39533aa80dd4607.webp",
-      "ts": 1795959049.528532
-    },
     {
       "source_title": "World Boxing. O‘zbekistonlik 5 nafar bokschi yarimfinalga chiqdi",
       "headline": "O'zbekistonlik bokschilar yarimfinalga chiqdi! 🥊",
@@ -240,11 +234,17 @@
       "headline": "TBC Bankda BYD avtomobillariga maxsus kredit taklifi 🚗💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/42c0e90b19e418a8133366f823eacbe583353d5963116b868cd70eb71454c325.webp",
       "ts": 1796130052.5524654
+    },
+    {
+      "source_title": "«Ўқув материаллари кам, аммо кундалик ҳаётнинг ўзи энг яхши устоз». Қорақалпоқ тилини ўрганаётган япониялик қизлар ҳикояси",
+      "headline": "O'quv materiallari kam, ammo kundalik hayotning o'zi eng yaxshi ustoz” – Karakalpak tilini o'rganayotgan yaponiyalik qizlar hikoyasi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/dpgmpgd210fv4pMeZkG17961163715701_212131_og.webp?r=1796131602",
+      "ts": 1796131845.9767458
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796128241.222463,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 15
+    "count": 16
   }
 }

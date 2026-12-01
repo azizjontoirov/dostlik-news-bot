@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796140865.6780374,
+  "last_post_ts": 1796142649.1049147,
   "recent_posts": [
-    {
-      "source_title": "Namanganda 3 kilo gashish sotishga uringan shaxs qo‘lga olindi",
-      "headline": "Namanganda 3 kg gashish sotishga uringan shaxs qo'lga olindi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/ba298482c409d9dcbe7fd3ea4a374c90d8d35b6e7510f7a12976d3e63e019aff.webp",
-      "ts": 1795969854.1475837
-    },
     {
       "source_title": "Илк ғалаба: Жавоҳир Синдаров шахмат тожи учун матчда ҳисобда олдинга чиқиб олди",
       "headline": "Ilk g'alaba: Javohir Sindarov hisobda oldinga chiqdi 🏆",
@@ -240,11 +234,17 @@
       "headline": "Yangi yo'llar – kelajak uchun mustahkam poydevor!",
       "image": "https://www.gazeta.uz/media/img/2026/12/onvc7v2ip9ot6f0Tsgf17961269261534_212173_og.webp?r=1796140495",
       "ts": 1796140863.673937
+    },
+    {
+      "source_title": "XVJ O‘zbekiston iqtisodiyoti 2026-yilda 8 foiz o‘sishini prognoz qildi",
+      "headline": "XVJ: O'zbekiston iqtisodiyoti 2026-yilda 8% o'sadi 📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/ad8f2588e396bb8d0f11817446bcdb4c0c4fcc74e5cf43c974f5d0c22f7eb7f0.webp",
+      "ts": 1796142647.072701
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796139039.3908541,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 19
+    "count": 20
   }
 }

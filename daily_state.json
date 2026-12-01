@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796101248.2231135,
+  "last_post_ts": 1796103046.5178273,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda uy-joylar reklamasiga cheklov joriy etilishi mumkin",
-      "headline": "Uy‑joy reklamasiga yangi cheklov joriy etilishi mumkin",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/7faf916b19cc5272420f41516500354d7b6c34de4f3ff317e434cc1b5a12c522.webp",
-      "ts": 1795930237.3726654
-    },
     {
       "source_title": "FVV tabiiy ofatlar xavfi haqida aholini masjidlar orqali ogohlantirishni yo‘lga qo‘ymoqda",
       "headline": "FVV tabiiy ofatlar xavfi haqida ogohlantirishni yo'lga qo'ymoqda 🕌",
@@ -240,11 +234,17 @@
       "headline": "EU O'zbekistondan keladigan mis quvurlarga anti‑demping bojlarini joriy etdi 🛢️",
       "image": "https://www.gazeta.uz/media/img/2026/11/v5801hgvri8d2TSMfpT17956922804083_211772_og.webp?r=1796099116",
       "ts": 1796099449.9327052
+    },
+    {
+      "source_title": "“O‘zgidromet” 3 kun sel xavfi borligidan ogohlantirdi",
+      "headline": "O'zgidromet” 3 kun sel xavfi haqida ogohlantirdi ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/172b8c4ca930e3c1b7ad812c3c6103f1a278ef2ef4897c0286b6b9dd029c7842.webp",
+      "ts": 1796103044.5130627
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796101248.216382,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 4
+    "count": 5
   }
 }

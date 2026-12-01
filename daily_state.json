@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796092245.9093287,
+  "last_post_ts": 1796094056.37189,
   "recent_posts": [
-    {
-      "source_title": "«Дуранг — нормал натижа». Синдаров ва Гукеш тўртинчи марта дуранг ўйнади",
-      "headline": "Du­rang – normal natija",
-      "image": "https://www.gazeta.uz/media/img/2026/11/8nah192s7bs759SZsrn17958913255210_211950_og.webp?r=1795891895",
-      "ts": 1795921249.475182
-    },
     {
       "source_title": "Mirzo Uluğbek tumanida uçta “koll-markaz” faoliyatiga çek qöyildi",
       "headline": "Mirzo Ulug'bek tumanida uchta “koll‑markaz” faoliyati to'xtatildi",
@@ -240,11 +234,17 @@
       "headline": "Bo'ston tumani hokimligida bahila sotilishi tekshiruvi boshlandi",
       "image": "https://www.gazeta.uz/media/img/2026/11/jlf038oijsud2j4CBLE17960583573061_212078_og.webp?r=1796081022",
       "ts": 1796092243.9051852
+    },
+    {
+      "source_title": "Toshkentdagi Abdulla Qodiriy bog‘ining 11 gektardan ortiq hududi obodonlashtirilmoqda",
+      "headline": "Toshkentda Abdulla Qodiriy bog'ining obodonlashtirilishi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/43c711db06c322dd7296b808639d539afc858c0604671a4b892d0fd723c517e6.webp",
+      "ts": 1796094054.3677168
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796090461.5203843,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 1
+    "count": 2
   }
 }

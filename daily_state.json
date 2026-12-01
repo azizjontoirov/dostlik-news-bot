@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796142649.1049147,
+  "last_post_ts": 1796144447.2232301,
   "recent_posts": [
     {
       "source_title": "Илк ғалаба: Жавоҳир Синдаров шахмат тожи учун матчда ҳисобда олдинга чиқиб олди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796139039.3908541,
+    "last_ad_ts": 1796144447.217453,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 150,
+      "ad_flour": 151,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 149,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-01",
     "today": {
-      "ad_flour": 3,
+      "ad_flour": 4,
       "ad_jcb": 4,
       "ad_water": 3
     },
     "last_shown": {
-      "ad_flour": 1796122852.4285698,
+      "ad_flour": 1796144447.2174513,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796128241.2224605,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796058047.9823332,
+  "last_post_ts": 1796092245.9093287,
   "recent_posts": [
-    {
-      "source_title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
-      "headline": "Foydalanishga topshirilmagan uylarga noqonuniy ko'chib kirish jinoiy javobgarlikni keltiradi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/4511b2241d9ebe9565993b514d1f2f68286e5257e9a90ee03e3a85abdf3fa1f1.webp",
-      "ts": 1795919452.2612264
-    },
     {
       "source_title": "«Дуранг — нормал натижа». Синдаров ва Гукеш тўртинчи марта дуранг ўйнади",
       "headline": "Du­rang – normal natija",
@@ -240,11 +234,17 @@
       "headline": "Farg'onada extorsiya holati – 35 000 $ talab qilgan ikki shaxs ushlandi",
       "image": "https://gocdn.daryo.uz/large/2026/11/30/ab2411352e6e3d1b730ead5de713935ee778f3530286d8d5a94ec741d89e4a38.webp",
       "ts": 1796056246.6486428
+    },
+    {
+      "source_title": "Бўстон туманида ҳокимликка келувчиларга бахила сотилгани юзасидан текширув бошланди",
+      "headline": "Bo'ston tumani hokimligida bahila sotilishi tekshiruvi boshlandi",
+      "image": "https://www.gazeta.uz/media/img/2026/11/jlf038oijsud2j4CBLE17960583573061_212078_og.webp?r=1796081022",
+      "ts": 1796092243.9051852
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796090461.5203843,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-11-30",
-    "count": 20
+    "day": "2026-12-01",
+    "count": 1
   }
 }

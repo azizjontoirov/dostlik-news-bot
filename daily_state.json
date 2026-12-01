@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796139039.3936064,
+  "last_post_ts": 1796140865.6780374,
   "recent_posts": [
-    {
-      "source_title": "Abduvohid Ne’matov faoliyatini “Sparta” klubida davom ettirishi mumkin",
-      "headline": "Abduvohid Ne'matov “Sparta” klubida o'ynashi mumkin!",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/82a90a4c7ac60a1863a50a59e74de53ec8081e5d6c18a8141d18cca9036a4d64.webp",
-      "ts": 1795968047.8869665
-    },
     {
       "source_title": "Namanganda 3 kilo gashish sotishga uringan shaxs qo‘lga olindi",
       "headline": "Namanganda 3 kg gashish sotishga uringan shaxs qo'lga olindi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Boks bo'yicha Jahon Kubogida O'zbekistonlik finalchilar aniqlandi 🥊✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/449928aeb40658528f6cc1c2ccb8a0b457571e254809466b250a364ca50d42b3.webp",
       "ts": 1796137259.4939513
+    },
+    {
+      "source_title": "«Бизга узоқ йил хизмат қиладиган сифатли йўллар керак». Президент қурилиш стандартларини ўзгартиришни топширди",
+      "headline": "Yangi yo'llar – kelajak uchun mustahkam poydevor!",
+      "image": "https://www.gazeta.uz/media/img/2026/12/onvc7v2ip9ot6f0Tsgf17961269261534_212173_og.webp?r=1796140495",
+      "ts": 1796140863.673937
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796139039.3908541,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 18
+    "count": 19
   }
 }

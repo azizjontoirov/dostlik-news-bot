@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796137261.498475,
+  "last_post_ts": 1796139039.3936064,
   "recent_posts": [
     {
       "source_title": "Abduvohid Ne’matov faoliyatini “Sparta” klubida davom ettirishi mumkin",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796133651.062289,
+    "last_ad_ts": 1796139039.3908541,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 150,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 23
+      "ad_jcb": 24
     },
     "permanent_index": 2,
     "day": "2026-12-01",
     "today": {
       "ad_flour": 3,
-      "ad_jcb": 3,
+      "ad_jcb": 4,
       "ad_water": 3
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796133651.0622869
+      "ad_jcb": 1796139039.3908513
     },
     "morning_ad_date": "2026-12-01"
   },

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796135446.327344,
+  "last_post_ts": 1796137261.498475,
   "recent_posts": [
-    {
-      "source_title": "Turkiya Superligasi. Shomurodov 81 daqiqa o‘ynagan bahsda “Bashakshehir” yirik hisobda g‘alaba qozondi",
-      "headline": "Turkiya Superligasida Shomurodov 81 daqiqada o'ynadi, “Bashakshehir” yirik g'alaba qozondi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/dcca936a1b0f83b33e8c31aba64b3cdec329e946f1e2a8d03d28205b310f8aaa.webp",
-      "ts": 1795964455.5742116
-    },
     {
       "source_title": "Abduvohid Ne’matov faoliyatini “Sparta” klubida davom ettirishi mumkin",
       "headline": "Abduvohid Ne'matov “Sparta” klubida o'ynashi mumkin!",
@@ -240,11 +234,17 @@
       "headline": "Elektr poezdida 120 daqiqaga metro yoki avtobusga bir marta bepul o'tish! 🎉",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/b60cfbe49c72a5559c6176806ac83ffb819be6a84d4cd23fac440e53f5e02395.webp",
       "ts": 1796135444.323335
+    },
+    {
+      "source_title": "Boks bo‘yicha Jahon Kubogida barcha finalchilar aniq bo‘ldi",
+      "headline": "Boks bo'yicha Jahon Kubogida O'zbekistonlik finalchilar aniqlandi 🥊✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/449928aeb40658528f6cc1c2ccb8a0b457571e254809466b250a364ca50d42b3.webp",
+      "ts": 1796137259.4939513
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796133651.062289,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 17
+    "count": 18
   }
 }

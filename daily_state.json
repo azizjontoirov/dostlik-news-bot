@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796117438.9644682,
+  "last_post_ts": 1796119264.442785,
   "recent_posts": [
-    {
-      "source_title": "Qaysi kasalliklarda antibiotik ichish tavsiya etilmaydi?",
-      "headline": "Antibiotiklarni qachon qabul qilish mumkin?",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/8a5134d023a365a2194955b5e3985bf35825b2c70a804eaf79f1ecfbb8971282.webp",
-      "ts": 1795946453.6663961
-    },
     {
       "source_title": "Jarima uchun YHXBga so‘kib murojaat yozgan ikki haydovchi 5 sutkaga qamaldi",
       "headline": "Jarima uchun YHXBga so'kib murojaat qilgan ikki haydovchi 5 sutkaga qamaldi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda havoni ifloslantirgan 50 obyektga chora ko'rilmoqda 🌿🚓",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/ea3795095bb20436e087ee710f9f498df0b9b47ccefbe2a58123825b1b3f69e6.webp",
       "ts": 1796115657.3652046
+    },
+    {
+      "source_title": "Sunʼiy intellekt davrida biznes xavfsizligi",
+      "headline": "Sun'iy intellekt davrida biznes xavfsizligi 🤖🔐",
+      "image": "https://storage.kun.uz/source/1/SdhYpoBnnFFVeL7kA2z9gFJyQJUOO4nM.jpg",
+      "ts": 1796119262.4395516
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796117438.96184,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 10
+    "count": 11
   }
 }

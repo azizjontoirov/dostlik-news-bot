@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796113845.7781618,
+  "last_post_ts": 1796115659.3685637,
   "recent_posts": [
-    {
-      "source_title": "Машинада «Ғишткўприк» постидан 5 дақиқада ўтиш? Бу — энди ҳақиқат. Пост очилишидан репортаж",
-      "headline": "G'ishtko'prik» ko'prigi 5 daqiqada o'tadi – endi haqiqat!",
-      "image": "https://www.gazeta.uz/media/img/2026/11/iabsqtcfgmpl0GlnNLu17959322000379_211926_og.webp?r=1795941383",
-      "ts": 1795942859.5762289
-    },
     {
       "source_title": "Qaysi kasalliklarda antibiotik ichish tavsiya etilmaydi?",
       "headline": "Antibiotiklarni qachon qabul qilish mumkin?",
@@ -240,11 +234,17 @@
       "headline": "Jahon shaxmat chempioni Sinadarovning oltinchi g'alabasi!",
       "image": "https://www.gazeta.uz/media/img/2026/12/j8lcphvnlepqafVNL3h17961132788230_212126_og.webp?r=1796113427",
       "ts": 1796113843.773297
+    },
+    {
+      "source_title": "Toshkent shahri va viloyatida havoni ifloslantirgan 50 obyektga chora koʻrildi",
+      "headline": "Toshkentda havoni ifloslantirgan 50 obyektga chora ko'rilmoqda 🌿🚓",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/ea3795095bb20436e087ee710f9f498df0b9b47ccefbe2a58123825b1b3f69e6.webp",
+      "ts": 1796115657.3652046
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796112055.5814815,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 9
+    "count": 10
   }
 }

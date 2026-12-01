@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796095845.8002563,
+  "last_post_ts": 1796097655.4174662,
   "recent_posts": [
-    {
-      "source_title": "Mirzo Uluğbek tumanida uçta “koll-markaz” faoliyatiga çek qöyildi",
-      "headline": "Mirzo Ulug'bek tumanida uchta “koll‑markaz” faoliyati to'xtatildi",
-      "image": "https://storage.kun.uz/source/1/0PuQfzmC4-92rs1djHrARhntTOSkeXs1.jpg",
-      "ts": 1795924861.0050857
-    },
     {
       "source_title": "Андижонда 19 туп дарахт қўпорилиши оқибатида табиатга 1,5 млрд сўмдан ортиқ зарар етди",
       "headline": "Andijonda 19 ta tup daraxt qo'pirilishi – 1,5 mlrd so'm zarar 🚨",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda Abdulla Qodiriy bog'ining obodonlashtirilishi",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/43c711db06c322dd7296b808639d539afc858c0604671a4b892d0fd723c517e6.webp",
       "ts": 1796094054.3677168
+    },
+    {
+      "source_title": "Prezident administratsiyasida yangi tayinlovlar amalga oşirildi",
+      "headline": "Prezident administratsiyasida yangi tayinlovlar amalga oshirildi 🏛️✨",
+      "image": "https://storage.kun.uz/source/1/7Wht_7InxsTK0jgDlJ3XX2BW_P8QT98k.jpg",
+      "ts": 1796097653.4132473
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796095845.798228,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 2
+    "count": 3
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796133651.06415,
+  "last_post_ts": 1796135446.327344,
   "recent_posts": [
-    {
-      "source_title": "World Boxing. O‘zbekistonlik 5 nafar bokschi yarimfinalga chiqdi",
-      "headline": "O'zbekistonlik bokschilar yarimfinalga chiqdi! 🥊",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/59456447e5da5de46ade3f7f937def14d4e6083f41020e83523edcaf2fd8845a.webp",
-      "ts": 1795962644.682484
-    },
     {
       "source_title": "Turkiya Superligasi. Shomurodov 81 daqiqa o‘ynagan bahsda “Bashakshehir” yirik hisobda g‘alaba qozondi",
       "headline": "Turkiya Superligasida Shomurodov 81 daqiqada o'ynadi, “Bashakshehir” yirik g'alaba qozondi",
@@ -240,11 +234,17 @@
       "headline": "O'quv materiallari kam, ammo kundalik hayotning o'zi eng yaxshi ustoz” – Karakalpak tilini o'rganayotgan yaponiyalik qizlar hikoyasi",
       "image": "https://www.gazeta.uz/media/img/2026/12/dpgmpgd210fv4pMeZkG17961163715701_212131_og.webp?r=1796131602",
       "ts": 1796131845.9767458
+    },
+    {
+      "source_title": "O‘zbekistonda “elektrichka”dan metro yoki avtobusga bir marta bepul o‘tish imkoniyati joriy etildi",
+      "headline": "Elektr poezdida 120 daqiqaga metro yoki avtobusga bir marta bepul o'tish! 🎉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/b60cfbe49c72a5559c6176806ac83ffb819be6a84d4cd23fac440e53f5e02395.webp",
+      "ts": 1796135444.323335
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796133651.062289,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 16
+    "count": 17
   }
 }

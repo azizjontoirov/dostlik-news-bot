@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796124660.1164224,
+  "last_post_ts": 1796126464.5488698,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda bir oilani sharmanda qilmaslik evaziga 40 ming dollar olgan er-xotin ushlandi",
-      "headline": "Toshkentda 40 ming dollar extorsiyasi – er-xotin ushlanib, jinoyat ishi qo'zg'atildi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/29/3e25012220dfeaa8857d533f3d220ec12ed668f78bdef5807b21714de08f5894.webp",
-      "ts": 1795953650.362822
-    },
     {
       "source_title": "Andijonda 100 mln so‘mlik pirotexnika vositalari musodara qilindi",
       "headline": "Andijonda 100 mln so'mlik pirotexnika vositalari musodara qilindi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Ipoteka bank OTP Group “Ipoteka Omad Haftaligi” aksiyasi 🎉💳",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/5d72f160874365779c75cac75c4be135e482ecb51d97cdb528d206e41b4c1fc6.webp",
       "ts": 1796124658.1133642
+    },
+    {
+      "source_title": "Шавкат Мирзиёев Янги Тошкентда қурилаётган футбол стадионини бориб кўрди",
+      "headline": "Shavkat Mirziyoyev yangi Toshkent stadionini ko'rib chiqdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/0il4fdpk27ch62yo2nt17961255957795_212158_og.webp?r=1796125988",
+      "ts": 1796126462.5458484
     }
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796122852.4285724,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-01",
-    "count": 13
+    "count": 14
   }
 }

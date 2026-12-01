@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796121049.051783,
+  "last_post_ts": 1796122852.4308534,
   "recent_posts": [
     {
       "source_title": "Superliga. “Lokomotiv” “Surxon”ni mag‘lub etdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796117438.96184,
+    "last_ad_ts": 1796122852.4285724,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 149,
+      "ad_flour": 150,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 148,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-01",
     "today": {
-      "ad_flour": 2,
+      "ad_flour": 3,
       "ad_jcb": 2,
       "ad_water": 2
     },
     "last_shown": {
-      "ad_flour": 1796106654.3329885,
+      "ad_flour": 1796122852.4285698,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796117438.9618375,

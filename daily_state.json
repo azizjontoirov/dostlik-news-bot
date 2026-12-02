@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796212858.8694193,
+  "last_post_ts": 1796214640.5594358,
   "recent_posts": [
     {
       "source_title": "Мадҳия ва компьютерга кириш учун тест. Бош прокурор — прокуратура ходимларининг иш куни қандай бошланиши ҳақида",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796209249.6169848,
+    "last_ad_ts": 1796214640.5568955,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 153,
+      "ad_flour": 154,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 152,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 3,
       "ad_jcb": 2,
-      "ad_flour": 2
+      "ad_flour": 3
     },
     "last_shown": {
-      "ad_flour": 1796203842.8570547,
+      "ad_flour": 1796214640.5568936,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796209249.6169825,

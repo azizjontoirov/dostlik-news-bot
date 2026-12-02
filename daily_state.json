@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796202055.0314894,
+  "last_post_ts": 1796203842.8595526,
   "recent_posts": [
     {
       "source_title": "«Истиқболли ҳамкорларимиздан бири». Гватемаланинг Ўзбекистондаги янги элчиси ишонч ёрлиқларини топширди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796198448.993851,
+    "last_ad_ts": 1796203842.857057,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 152,
+      "ad_flour": 153,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 151,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1796187646.2166064,
+      "ad_flour": 1796203842.8570547,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796193037.9836605,

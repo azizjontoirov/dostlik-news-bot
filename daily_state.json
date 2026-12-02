@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796178649.9880347,
+  "last_post_ts": 1796180459.5026093,
   "recent_posts": [
-    {
-      "source_title": "«Гап 26 дона сомсада эмас». Солиқ қўмитаси ва Тошкент шаҳри судлари сомса сотувчисига солинган жаримага изоҳ берди",
-      "headline": "Somsa sotuvchisiga solingan 2,06 mln so'm jarima – Soliq qo'mitasi va Toshkent sudlari izohi",
-      "image": "https://www.gazeta.uz/media/img/2026/11/256kok4bmdik42JYC0017959748037579_211972_og.webp?r=1795977106",
-      "ts": 1796007425.3620265
-    },
     {
       "source_title": "Özbekiston va Tojikiston yuk taşuvçilar uçun ayrim yiğimlarni bekor qilmoqda",
       "headline": "Yuk tashuvchilar uchun yangi imtiyoz!",
@@ -240,11 +234,17 @@
       "headline": "Saida Mirziyoyeva Putin bilan uchradi 🤝🇺🇿🇷🇺",
       "image": "https://storage.kun.uz/source/1/Feu_ykinbbpw-CoIT1-d7_ZImVAJCYJE.jpg",
       "ts": 1796178647.9836743
+    },
+    {
+      "source_title": "Sindorov ikkita g‘alaba orqali qancha mablag‘ ishlab oldi?",
+      "headline": "Sindorovning ikki g'alabasi – 1,45 million dollar! 🏆💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/01/36be80e630be6b71f83c7704b3aaa2b3a17b84d80451c02ba63afb835e9e6dd5.webp",
+      "ts": 1796180457.497449
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796176846.8229895,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 1
+    "count": 2
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796193037.9855433,
+  "last_post_ts": 1796194860.59448,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistondagi ayrim dorixonalar narxni oshirish orqali 2,1 mlrd soʻm olgani aniqlandi",
-      "headline": "Dorixonalarda narx oshirishga qarshi ogohlantirish!",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/1477b54b8e01b26483c03a5fa4626df7324c290d58b195751822f6cc6f49a9b0.webp",
-      "ts": 1796022065.8768177
-    },
     {
       "source_title": "Ўзбекистон учта давлатдан 470 млн долларлик активларни қайтарди — бош прокурор",
       "headline": "O'zbekiston 470 mln dollarlik aktivlarni qaytardi",
@@ -240,11 +234,17 @@
       "headline": "Özbekiston importi eksportdan 15,4 mlrd dollarga o'shdi 📈💰",
       "image": "https://storage.kun.uz/source/1/m_IAxlPrYaUpGmWszPN_U6BPzhKN7yqG.webp",
       "ts": 1796191253.0836947
+    },
+    {
+      "source_title": "Toshkentda “Fuqarolik jamiyati haftaligi” start oldi",
+      "headline": "Toshkentda “Fuqarolik jamiyati haftaligi” start oldi 🎉🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/02/fe8bf2e25bd83c2cc1d455aec067e98e9f2aa76b05244f15c4c652873110efe9.webp",
+      "ts": 1796194858.5897264
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796193037.9836628,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 6
+    "count": 7
   }
 }

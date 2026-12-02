@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796209249.6188831,
+  "last_post_ts": 1796211043.84426,
   "recent_posts": [
-    {
-      "source_title": "Narxlar oshmoqda, Qaytim esa birinchi xariddan 100% qaytaradi: 31-dekabrgacha yangi foydalanuvchilarga 100 000 so‘mgacha keshbek",
-      "headline": "Narxlar oshmoqda, Qaytim bilan birinchi xariddan 100 % keshbek! 💸🛍️",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/3fcd2078716bc4becd638bde4f3a4cf71dba15535adf2fec3d88a3a774399c08.webp",
-      "ts": 1796038247.272998
-    },
     {
       "source_title": "O‘zbekistonda dekabr oyida qanday ob-havo kutilmoqda?",
       "headline": "Dekabr oyida ob-havo qanday bo'ladi? 🌨️❄️",
@@ -240,11 +234,17 @@
       "headline": "Aлisher Navoi nomidagi Adabiyot muzeyi yangi hayotga qadam qo'yayapti 📚✨",
       "image": "https://www.gazeta.uz/media/img/2026/07/6955kcokugsp60x5A2f17833412368696_212258_og.webp?r=1796207275",
       "ts": 1796207442.9816513
+    },
+    {
+      "source_title": "Президент ҳар йили 10 та устувор соҳа бўйича 500 тадан миллий атама тайёрлашни таклиф қилди",
+      "headline": "Prezident har yili 10 ta ustuvor soha bo'yicha 500 tadan milliy atama tayyorlashni taklif qildi 🗂️✨",
+      "image": "https://www.gazeta.uz/media/img/2026/12/7jeann3vud7e0YwMoao17962096451919_212268_og.webp?r=1796210919",
+      "ts": 1796211041.8413327
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796209249.6169848,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796205657.0538669,
+  "last_post_ts": 1796207444.9850974,
   "recent_posts": [
-    {
-      "source_title": "1 декабрдан Ўзбекистонда нималар ўзгаради?",
-      "headline": "1-dekabrdan O'zbekistonda muhim qonunchilik o'zgarishlari! 📜✨",
-      "image": "https://www.gazeta.uz/media/img/2021/11/pCVTAb16378181536160_b.jpg",
-      "ts": 1796034642.9520001
-    },
     {
       "source_title": "Narxlar oshmoqda, Qaytim esa birinchi xariddan 100% qaytaradi: 31-dekabrgacha yangi foydalanuvchilarga 100 000 so‘mgacha keshbek",
       "headline": "Narxlar oshmoqda, Qaytim bilan birinchi xariddan 100 % keshbek! 💸🛍️",
@@ -240,11 +234,17 @@
       "headline": "Ziyoli ona» ordeni ta'sis etildi",
       "image": "https://storage.kun.uz/source/1/JwRngRHAhm71RQaceUg9rw-XpwQ3bIrh.jpg",
       "ts": 1796205655.050445
+    },
+    {
+      "source_title": "Алишер Навоий номидаги Адабиёт музейи биноси Ўзбек тили ва ёзуви тарихи музейига айлантирилади",
+      "headline": "Aлisher Navoi nomidagi Adabiyot muzeyi yangi hayotga qadam qo'yayapti 📚✨",
+      "image": "https://www.gazeta.uz/media/img/2026/07/6955kcokugsp60x5A2f17833412368696_212258_og.webp?r=1796207275",
+      "ts": 1796207442.9816513
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796203842.857057,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 11
+    "count": 12
   }
 }

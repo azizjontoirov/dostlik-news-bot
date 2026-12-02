@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796144447.2232301,
+  "last_post_ts": 1796178649.9880347,
   "recent_posts": [
-    {
-      "source_title": "Илк ғалаба: Жавоҳир Синдаров шахмат тожи учун матчда ҳисобда олдинга чиқиб олди",
-      "headline": "Ilk g'alaba: Javohir Sindarov hisobda oldinga chiqdi 🏆",
-      "image": "https://www.gazeta.uz/media/img/2026/11/pnlj6k0nqn8b6HgE4I817959766007619_211977_og.webp?r=1795977955",
-      "ts": 1796005844.8493493
-    },
     {
       "source_title": "«Гап 26 дона сомсада эмас». Солиқ қўмитаси ва Тошкент шаҳри судлари сомса сотувчисига солинган жаримага изоҳ берди",
       "headline": "Somsa sotuvchisiga solingan 2,06 mln so'm jarima – Soliq qo'mitasi va Toshkent sudlari izohi",
@@ -240,11 +234,17 @@
       "headline": "XVJ: O'zbekiston iqtisodiyoti 2026-yilda 8% o'sadi 📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/01/ad8f2588e396bb8d0f11817446bcdb4c0c4fcc74e5cf43c974f5d0c22f7eb7f0.webp",
       "ts": 1796142647.072701
+    },
+    {
+      "source_title": "Saida Mirziyoyeva Putin bilan uçraşdi",
+      "headline": "Saida Mirziyoyeva Putin bilan uchradi 🤝🇺🇿🇷🇺",
+      "image": "https://storage.kun.uz/source/1/Feu_ykinbbpw-CoIT1-d7_ZImVAJCYJE.jpg",
+      "ts": 1796178647.9836743
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796176846.8229895,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-01",
-    "count": 20
+    "day": "2026-12-02",
+    "count": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796207444.9850974,
+  "last_post_ts": 1796209249.6188831,
   "recent_posts": [
     {
       "source_title": "Narxlar oshmoqda, Qaytim esa birinchi xariddan 100% qaytaradi: 31-dekabrgacha yangi foydalanuvchilarga 100 000 so‘mgacha keshbek",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796203842.857057,
+    "last_ad_ts": 1796209249.6169848,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 153,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 151,
+      "ad_water": 152,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -266,7 +266,7 @@
     "permanent_index": 2,
     "day": "2026-12-02",
     "today": {
-      "ad_water": 2,
+      "ad_water": 3,
       "ad_jcb": 2,
       "ad_flour": 2
     },
@@ -274,7 +274,7 @@
       "ad_flour": 1796203842.8570547,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796193037.9836605,
+      "ad_water": 1796209249.6169825,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

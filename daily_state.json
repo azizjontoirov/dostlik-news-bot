@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796227259.3009837,
+  "last_post_ts": 1796229049.5384495,
   "recent_posts": [
-    {
-      "source_title": "Farg‘onada tovlamachilik yo‘li bilan 35 ming dollar talab qilgan ikki shaxs ushlandi",
-      "headline": "Farg'onada extorsiya holati – 35 000 $ talab qilgan ikki shaxs ushlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/ab2411352e6e3d1b730ead5de713935ee778f3530286d8d5a94ec741d89e4a38.webp",
-      "ts": 1796056246.6486428
-    },
     {
       "source_title": "Бўстон туманида ҳокимликка келувчиларга бахила сотилгани юзасидан текширув бошланди",
       "headline": "Bo'ston tumani hokimligida bahila sotilishi tekshiruvi boshlandi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda chet el fuqarolari ro'yxatdan o'tkazish tartibi belgilandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/c963582506a7de0389edeed8a677ff5cf6bc79d3e92882150a162256c36a6c62.webp",
       "ts": 1796227257.2790766
+    },
+    {
+      "source_title": "“Farzandlarimiz baxti uchun faqat ezgu niyat bildirish yetarli emas” — senatorlar prezidentning nabirasiga yozgan maktubi haqida",
+      "headline": "Farzandlarimiz baxti uchun faqat ezgu niyat yetarli emas 🌟✉️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/02/18b1f857b1a0b2005f98ac6ae7c4c5d620c1ee624c613f0fa6fa2650ddbcc526.webp",
+      "ts": 1796229047.530849
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796225437.079892,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 19
+    "count": 20
   }
 }

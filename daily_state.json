@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796189449.4145093,
+  "last_post_ts": 1796191255.0888515,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonning «Turon yölbarsi» loyihasi Hollivudga çiqmoqçi",
-      "headline": "Turon yölbarsi» loyihasida Hollywood yulduzi! 🎬✨",
-      "image": "https://storage.kun.uz/source/1/RUSpRVe4uux4fhyZcwIZP1QAnZ11VVlw.jpg",
-      "ts": 1796018463.0124276
-    },
     {
       "source_title": "O‘zbekistondagi ayrim dorixonalar narxni oshirish orqali 2,1 mlrd soʻm olgani aniqlandi",
       "headline": "Dorixonalarda narx oshirishga qarshi ogohlantirish!",
@@ -240,11 +234,17 @@
       "headline": "Фарғонада 1,5 ёшли фарзандини сотмоқчи бўлган эр‑хотин қамалди",
       "image": "https://www.gazeta.uz/media/img/2023/11/mV3tYi17007638485862_b.jpg",
       "ts": 1796189447.4100888
+    },
+    {
+      "source_title": "Özbekiston importi eksportdan 15,4 mlrd dollarga oşdi",
+      "headline": "Özbekiston importi eksportdan 15,4 mlrd dollarga o'shdi 📈💰",
+      "image": "https://storage.kun.uz/source/1/m_IAxlPrYaUpGmWszPN_U6BPzhKN7yqG.webp",
+      "ts": 1796191253.0836947
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796187646.2166085,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 5
+    "count": 6
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796216460.5370884,
+  "last_post_ts": 1796218251.221691,
   "recent_posts": [
-    {
-      "source_title": "Qirğiziston va Özbekiston çegarani demarkatsiya qiliş işlarini davom ettirmoqda",
-      "headline": "Qirg'iziston‑O'zbekiston chegarasini demarkatsiya qilish ishlari davom etmoqda 🛤️",
-      "image": "https://storage.kun.uz/source/1/tGqcEiH1m_-AvPKAZkFuxYAy169ETDQf.webp",
-      "ts": 1796045448.9537544
-    },
     {
       "source_title": "O‘zbekistonda aholining kredit qarzlari 251 trln so‘mga yetdi",
       "headline": "Aholining kredit qarzlari 251 trln so'mga yetdi",
@@ -240,11 +234,17 @@
       "headline": "2026‑yilning eng yaxshi 10 va eng yomon 5 seriali e'lon qilindi 🎬📊",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/119ccc5982114e1a25d786c7c9f1ad5ae94765e6bb0bbbc429dab00ab7a6ac30.webp",
       "ts": 1796216458.5333457
+    },
+    {
+      "source_title": "Telegram’da yangiliklar lentasi paydo bo‘ladi",
+      "headline": "Telegram'da yangiliklar lentasi ishga tushdi 📢🗞️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/02/b23a0f85d4dd74ec169f8ca9460644ba9c82f603e57bc42507cd5d0a563f873d.webp",
+      "ts": 1796218249.216655
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796214640.5568955,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 15
+    "count": 16
   }
 }

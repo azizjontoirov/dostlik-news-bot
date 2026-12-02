@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796180459.5026093,
+  "last_post_ts": 1796182246.3921432,
   "recent_posts": [
     {
       "source_title": "Özbekiston va Tojikiston yuk taşuvçilar uçun ayrim yiğimlarni bekor qilmoqda",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796176846.8229895,
+    "last_ad_ts": 1796182246.3899903,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 151,
@@ -261,12 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 24
+      "ad_jcb": 25
     },
     "permanent_index": 2,
     "day": "2026-12-02",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1796144447.2174513,
@@ -281,7 +282,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796139039.3908513
+      "ad_jcb": 1796182246.3899884
     },
     "morning_ad_date": "2026-12-02"
   },

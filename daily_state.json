@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796220050.9019878,
+  "last_post_ts": 1796221849.252844,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda aholining kredit qarzlari 251 trln so‘mga yetdi",
-      "headline": "Aholining kredit qarzlari 251 trln so'mga yetdi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/107aa0de8590baa41d04c04b7f87d4407954db881315a3a35e3e5113ca072569.webp",
-      "ts": 1796049052.5640922
-    },
     {
       "source_title": "Bo‘ston tumani hokimligida fuqarolarga baxila sotilayotgani yuzasidan xizmat tekshiruvi tayinlandi",
       "headline": "Bo'ston tumani hokimligida baxila sotilishi tekshiruvi tayinlandi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Telegram'da yangiliklar lentasi ishga tushdi 📢🗞️",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/b23a0f85d4dd74ec169f8ca9460644ba9c82f603e57bc42507cd5d0a563f873d.webp",
       "ts": 1796218249.216655
+    },
+    {
+      "source_title": "Kundalik xaridlardan jahon miqyosidagi sayohatlargacha: HUMO o‘zining kеng ko‘lamli “HUMO bilan qishki poyga” nomli aksiyasini boshladi",
+      "headline": "HUMO bilan qishki poyga 🏁❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/02/d0d35f9542e84cabbe08f55a73db5d7c8787e60e442b0a3c984b3ee3ee3f6df1.webp",
+      "ts": 1796221847.248191
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796220050.8996809,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 16
+    "count": 17
   }
 }

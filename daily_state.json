@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796198448.996419,
+  "last_post_ts": 1796200245.7915056,
   "recent_posts": [
-    {
-      "source_title": "Diplom illyuziyasi: oliy maʼlumotning özi yaxşi pul topiş va karera uçun yetarlimi?",
-      "headline": "Diplom illyuziyasi: Ma'lumot pul topish va kareraga yetarlimi? 🎓💰",
-      "image": "https://storage.kun.uz/source/1/UqhMYF3gXDYREFCQ9bYVlEvJprHcD6Lp.webp",
-      "ts": 1796027451.8679962
-    },
     {
       "source_title": "Qishning dastlabki haftasida qanday ob-havo bo‘lishi ma’lum qilindi",
       "headline": "Qishning dastlabki haftasida sovuq va nam ob-havo kutilmoqda 🌨️❄️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda energiya resurslari ishlab chiqarishi qanday o'zgardi?",
       "image": "https://www.gazeta.uz/media/img/2025/02/Nal6oP17387374395320_b.jpg",
       "ts": 1796196646.4051101
+    },
+    {
+      "source_title": "Нима ўқиймиз? Ўзбек тили мутахассиси Саида Рашидова тавсия қилади",
+      "headline": "Nima o'qiymiz? Saida Rashidova tavsiyasi",
+      "image": "https://www.gazeta.uz/media/img/2026/11/pjnsia8cru9g81CR0ZJ17959669409017_211969_og.webp?r=1796200102",
+      "ts": 1796200243.788112
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796198448.993851,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 8
+    "count": 9
   }
 }

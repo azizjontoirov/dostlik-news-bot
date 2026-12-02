@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796194860.59448,
+  "last_post_ts": 1796196648.408518,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон учта давлатдан 470 млн долларлик активларни қайтарди — бош прокурор",
-      "headline": "O'zbekiston 470 mln dollarlik aktivlarni qaytardi",
-      "image": "https://www.gazeta.uz/media/img/2026/04/s3iqh377t8673KmoYgE17769274960583_212000_og.webp?r=1796022304",
-      "ts": 1796023843.0027425
-    },
     {
       "source_title": "Diplom illyuziyasi: oliy maʼlumotning özi yaxşi pul topiş va karera uçun yetarlimi?",
       "headline": "Diplom illyuziyasi: Ma'lumot pul topish va kareraga yetarlimi? 🎓💰",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda “Fuqarolik jamiyati haftaligi” start oldi 🎉🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/fe8bf2e25bd83c2cc1d455aec067e98e9f2aa76b05244f15c4c652873110efe9.webp",
       "ts": 1796194858.5897264
+    },
+    {
+      "source_title": "Газ, нефть, кўмир ва электр энергияси: Ўзбекистонда энергия ресурсларини ишлаб чиқариш қандай ўзгарди?",
+      "headline": "O'zbekistonda energiya resurslari ishlab chiqarishi qanday o'zgardi?",
+      "image": "https://www.gazeta.uz/media/img/2025/02/Nal6oP17387374395320_b.jpg",
+      "ts": 1796196646.4051101
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796193037.9836628,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 7
+    "count": 8
   }
 }

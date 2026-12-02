@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796225437.1790366,
+  "last_post_ts": 1796227259.3009837,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonliklar banklarga qaytarmayotgan kreditlar keskin koʻpaydi",
-      "headline": "Banklarda muammoli kreditlar keskin oshdi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/377907b959d355cd31c82ad5ed3b22785e443688efe9a160d9a1088ccfa989bf.webp",
-      "ts": 1796054460.9139495
-    },
     {
       "source_title": "Farg‘onada tovlamachilik yo‘li bilan 35 ming dollar talab qilgan ikki shaxs ushlandi",
       "headline": "Farg'onada extorsiya holati – 35 000 $ talab qilgan ikki shaxs ushlandi",
@@ -240,11 +234,17 @@
       "headline": "Prokuratura xodimlari ish kunini test bilan boshlaydi",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/84e6e091da64ecbb2c787ab512ec6d459a18da9216e230ede820e4804f0340fd.webp",
       "ts": 1796223656.779877
+    },
+    {
+      "source_title": "O‘zbekistonda chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarni turgan joyi bo‘yicha ro‘yxatdan o‘tkazish tartibi belgilandi",
+      "headline": "O'zbekistonda chet el fuqarolari ro'yxatdan o'tkazish tartibi belgilandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/02/c963582506a7de0389edeed8a677ff5cf6bc79d3e92882150a162256c36a6c62.webp",
+      "ts": 1796227257.2790766
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796225437.079892,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 18
+    "count": 19
   }
 }

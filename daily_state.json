@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796191255.0888515,
+  "last_post_ts": 1796193037.9855433,
   "recent_posts": [
     {
       "source_title": "O‘zbekistondagi ayrim dorixonalar narxni oshirish orqali 2,1 mlrd soʻm olgani aniqlandi",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796187646.2166085,
+    "last_ad_ts": 1796193037.9836628,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 152,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 150,
+      "ad_water": 151,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -266,7 +266,7 @@
     "permanent_index": 2,
     "day": "2026-12-02",
     "today": {
-      "ad_water": 1,
+      "ad_water": 2,
       "ad_jcb": 1,
       "ad_flour": 1
     },
@@ -274,7 +274,7 @@
       "ad_flour": 1796187646.2166064,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796176846.8229876,
+      "ad_water": 1796193037.9836605,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

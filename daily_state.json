@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796203842.8595526,
+  "last_post_ts": 1796205657.0538669,
   "recent_posts": [
-    {
-      "source_title": "«Истиқболли ҳамкорларимиздан бири». Гватемаланинг Ўзбекистондаги янги элчиси ишонч ёрлиқларини топширди",
-      "headline": "Истиқболли ҳамкорlarimizdan biri 🤝",
-      "image": "https://www.gazeta.uz/media/img/2026/11/hece9o3dtl9e6dB72Be17960317808186_212018_og.webp?r=1796031941",
-      "ts": 1796032852.909064
-    },
     {
       "source_title": "1 декабрдан Ўзбекистонда нималар ўзгаради?",
       "headline": "1-dekabrdan O'zbekistonda muhim qonunchilik o'zgarishlari! 📜✨",
@@ -240,11 +234,17 @@
       "headline": "Xivada yangi elektrobus yo'nalishi ishga tushirildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/e7ae98955edd7d1e0882d52d358b7268b0e7f105d7c70ec1a0ddc7444138729a.webp",
       "ts": 1796202053.0268948
+    },
+    {
+      "source_title": "Özbekistonda «Ziyoli ona» ordeni taʼsis etiladi",
+      "headline": "Ziyoli ona» ordeni ta'sis etildi",
+      "image": "https://storage.kun.uz/source/1/JwRngRHAhm71RQaceUg9rw-XpwQ3bIrh.jpg",
+      "ts": 1796205655.050445
     }
   ],
   "morning_sent_date": "2026-12-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796203842.857057,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-02",
-    "count": 10
+    "count": 11
   }
 }

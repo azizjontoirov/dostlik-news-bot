@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796288456.5082495,
+  "last_post_ts": 1796290240.190922,
   "recent_posts": [
     {
       "source_title": "Sunʼiy intellekt davrida biznes xavfsizligi",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796284855.8567226,
+    "last_ad_ts": 1796290240.1882045,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 156,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 154,
+      "ad_water": 155,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -268,13 +268,13 @@
     "today": {
       "ad_flour": 2,
       "ad_jcb": 2,
-      "ad_water": 1
+      "ad_water": 2
     },
     "last_shown": {
       "ad_flour": 1796279443.1324701,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796274048.9720943,
+      "ad_water": 1796290240.1882014,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

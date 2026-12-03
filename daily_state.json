@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796230862.0746017,
+  "last_post_ts": 1796265047.5584881,
   "recent_posts": [
-    {
-      "source_title": "Бўстон туманида ҳокимликка келувчиларга бахила сотилгани юзасидан текширув бошланди",
-      "headline": "Bo'ston tumani hokimligida bahila sotilishi tekshiruvi boshlandi",
-      "image": "https://www.gazeta.uz/media/img/2026/11/jlf038oijsud2j4CBLE17960583573061_212078_og.webp?r=1796081022",
-      "ts": 1796092243.9051852
-    },
     {
       "source_title": "Toshkentdagi Abdulla Qodiriy bog‘ining 11 gektardan ortiq hududi obodonlashtirilmoqda",
       "headline": "Toshkentda Abdulla Qodiriy bog'ining obodonlashtirilishi",
@@ -240,11 +234,17 @@
       "headline": "Farzandlarimiz baxti uchun faqat ezgu niyat yetarli emas 🌟✉️",
       "image": "https://gocdn.daryo.uz/large/2026/12/02/18b1f857b1a0b2005f98ac6ae7c4c5d620c1ee624c613f0fa6fa2650ddbcc526.webp",
       "ts": 1796229047.530849
+    },
+    {
+      "source_title": "«Инсон руҳияти муҳандиси» ва «тафаккур меъмори». Президент — Зиёлилар кенгаши ҳақида",
+      "headline": "Inson ruhiyati muhandisi” va “tafakkur me'mori” – Ziyolilar kengashi yangilandi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/tdqqfr6iq8slezZQgAs17962380461751_212301_og.webp?r=1796251309",
+      "ts": 1796265045.5544403
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796263247.1845834,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-02",
-    "count": 20
+    "day": "2026-12-03",
+    "count": 1
   }
 }

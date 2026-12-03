@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796308252.1528482,
+  "last_post_ts": 1796310067.0509255,
   "recent_posts": [
-    {
-      "source_title": "Boks bo‘yicha Jahon Kubogida barcha finalchilar aniq bo‘ldi",
-      "headline": "Boks bo'yicha Jahon Kubogida O'zbekistonlik finalchilar aniqlandi 🥊✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/449928aeb40658528f6cc1c2ccb8a0b457571e254809466b250a364ca50d42b3.webp",
-      "ts": 1796137259.4939513
-    },
     {
       "source_title": "«Бизга узоқ йил хизмат қиладиган сифатли йўллар керак». Президент қурилиш стандартларини ўзгартиришни топширди",
       "headline": "Yangi yo'llar – kelajak uchun mustahkam poydevor!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston raqamli texnologiyalarga 20 mlrd dollar investitsiya jalb qilishni rejalashtirmoqda",
       "image": "https://www.gazeta.uz/media/img/2026/12/h48rohm63uvfbW1PGtw17963057577235_212376_og.webp?r=1796308014",
       "ts": 1796308250.1482277
+    },
+    {
+      "source_title": "O‘zbekistonda kompaniyasini chekka va olis tumanlarda joylashtirgan IT Park rezidentlari barcha soliqlardan ozod etiladi",
+      "headline": "IT Park rezidentlari chekka tumanlarda soliqlardan ozod! 🚀💼",
+      "image": "https://gocdn.daryo.uz/large/2026/10/10/c9022a1240beb6dc0e59026c2b4bbdc5e05d103fb66ac6cb437ec8fb877d66e5.webp",
+      "ts": 1796310065.0475585
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796306451.1269157,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 17
+    "count": 18
   }
 }

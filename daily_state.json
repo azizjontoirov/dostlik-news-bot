@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796306451.1297107,
+  "last_post_ts": 1796308252.1528482,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda “elektrichka”dan metro yoki avtobusga bir marta bepul o‘tish imkoniyati joriy etildi",
-      "headline": "Elektr poezdida 120 daqiqaga metro yoki avtobusga bir marta bepul o'tish! 🎉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/b60cfbe49c72a5559c6176806ac83ffb819be6a84d4cd23fac440e53f5e02395.webp",
-      "ts": 1796135444.323335
-    },
     {
       "source_title": "Boks bo‘yicha Jahon Kubogida barcha finalchilar aniq bo‘ldi",
       "headline": "Boks bo'yicha Jahon Kubogida O'zbekistonlik finalchilar aniqlandi 🥊✨",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston Superligasida yangi chempion!",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/14b1df83dd8e738ae005903092340a8746fa626924d3b76fb464ba5e067488cd.webp",
       "ts": 1796304651.5077717
+    },
+    {
+      "source_title": "Ўзбекистон рақамли технологияларга 20 млрд доллар инвестиция жалб қилишни режалаштирмоқда. Нукус яқинида дата-парк ташкил этилади",
+      "headline": "O'zbekiston raqamli texnologiyalarga 20 mlrd dollar investitsiya jalb qilishni rejalashtirmoqda",
+      "image": "https://www.gazeta.uz/media/img/2026/12/h48rohm63uvfbW1PGtw17963057577235_212376_og.webp?r=1796308014",
+      "ts": 1796308250.1482277
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796306451.1269157,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 16
+    "count": 17
   }
 }

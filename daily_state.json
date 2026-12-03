@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796275854.2166529,
+  "last_post_ts": 1796277659.7907183,
   "recent_posts": [
-    {
-      "source_title": "Хориждан қайтганларнинг ОИВга тест топшириши мажбурий эмас — Республика ОИТС маркази",
-      "headline": "Xorijdan qaytganlar OIV testini ixtiyoriy topshiradi",
-      "image": "https://www.gazeta.uz/media/img/2020/07/jHlAz015943949238500_b.jpg",
-      "ts": 1796104850.9143918
-    },
     {
       "source_title": "Oʻzbekistonda haftaning ikkinchi yarmida qor yog‘ishi mumkin",
       "headline": "O'zgidromet ogohlantiradi: 2‑5 dekabrda qor yog'ishi mumkin ❄️",
@@ -240,11 +234,17 @@
       "headline": "Tashkentda 4-dekabr kuni transport cheklanishi",
       "image": "https://www.gazeta.uz/media/img/2026/12/424vnjfepd12ejNmuqN17962753329609_212312_og.webp?r=1796275378",
       "ts": 1796275852.2134356
+    },
+    {
+      "source_title": "Özbekistonliklar Norvegiyada işlaş imkoniyatiga ega bölişi mumkin",
+      "headline": "O'zbekistonliklar Norvegiyada ishlash imkoniyati! 🌍",
+      "image": "https://storage.kun.uz/source/1/SP6-dpQsgQkzIxdzo_YZWc11lNpiDWGj.webp",
+      "ts": 1796277657.7859137
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796274048.9720964,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 5
+    "count": 6
   }
 }

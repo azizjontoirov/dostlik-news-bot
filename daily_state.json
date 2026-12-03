@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796310067.0509255,
+  "last_post_ts": 1796311843.1140962,
   "recent_posts": [
     {
       "source_title": "«Бизга узоқ йил хизмат қиладиган сифатли йўллар керак». Президент қурилиш стандартларини ўзгартиришни топширди",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796306451.1269157,
+    "last_ad_ts": 1796311843.1120222,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 157,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 31
+      "ad_jcb": 32
     },
     "permanent_index": 2,
     "day": "2026-12-03",
     "today": {
       "ad_flour": 3,
-      "ad_jcb": 3,
+      "ad_jcb": 4,
       "ad_water": 3
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796306451.126913
+      "ad_jcb": 1796311843.11202
     },
     "morning_ad_date": "2026-12-03"
   },

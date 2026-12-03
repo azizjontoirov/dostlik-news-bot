@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796297450.114506,
+  "last_post_ts": 1796299258.9399753,
   "recent_posts": [
-    {
-      "source_title": "Шавкат Мирзиёев Янги Тошкентда қурилаётган футбол стадионини бориб кўрди",
-      "headline": "Shavkat Mirziyoyev yangi Toshkent stadionini ko'rib chiqdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/0il4fdpk27ch62yo2nt17961255957795_212158_og.webp?r=1796125988",
-      "ts": 1796126462.5458484
-    },
     {
       "source_title": "TBC Bank Uzbekistan va BYD kompaniyasi Yuan Up DM-i hamda Chazor Luxe UzPride avtolarini 30% boshlang‘ich to‘lov bilan yillik 0% stavkada xarid qilish bo‘yicha cheklangan muddatli taklifni ishga tushirmoqda",
       "headline": "TBC Bankda BYD avtomobillariga maxsus kredit taklifi 🚗💰",
@@ -240,11 +234,17 @@
       "headline": "OKMKga yangi sanoat suvi nasos stansiyasi ochildi 🚰",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/31d1e75ca0d3e18a7667d623ab1bc939c4bbb80bea9043d99bae4d4c33baee8d.webp",
       "ts": 1796297448.1114826
+    },
+    {
+      "source_title": "O‘zbekistonda uchuvchilikka o‘qiyotgan kursantlar kamida 15 yil harbiy xizmat o‘tashi majburiy bo‘lishi mumkin",
+      "headline": "Harbiy uchuvchilarni 15 yil xizmatga majbur qilish rejalashtirilmoqda",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/4ed07237fefb428db076f54a5efc5888f834d16af9cd69c438d5a8858e7dd5ad.webp",
+      "ts": 1796299256.9196398
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796295656.0522325,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 13
+    "count": 14
   }
 }

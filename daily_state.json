@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796279443.1354287,
+  "last_post_ts": 1796281260.1942449,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda haftaning ikkinchi yarmida qor yog‘ishi mumkin",
-      "headline": "O'zgidromet ogohlantiradi: 2‑5 dekabrda qor yog'ishi mumkin ❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/fd9df9acfefb5e0557564b743bddac5915c004ddca15b042da3237df2b114c46.webp",
-      "ts": 1796108453.866079
-    },
     {
       "source_title": "«Агар бу сўнгги тур бўлмаса, ҳисобнинг катта аҳамияти йўқ». Синдаров — Гукеш билан баҳсдаги стратегия ҳақида",
       "headline": "Sinadarov‑Gukesh bahsi: strategiya sirlarini ochdi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonliklar Norvegiyada ishlash imkoniyati! 🌍",
       "image": "https://storage.kun.uz/source/1/SP6-dpQsgQkzIxdzo_YZWc11lNpiDWGj.webp",
       "ts": 1796277657.7859137
+    },
+    {
+      "source_title": "Tinimsiz 10 yil: OSON yubileyini nishonlamoqda",
+      "headline": "Tinimsiz 10 yil: OSON yubileyini nishonlamoqda 🎉💳",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/0f9d8ca24fa5ff6621f4789654a18f32933d45b2139b9a5a2733b27fc06f5b9e.webp",
+      "ts": 1796281258.189363
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796279443.132473,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 6
+    "count": 7
   }
 }

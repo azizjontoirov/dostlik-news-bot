@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796290240.190922,
+  "last_post_ts": 1796292062.7938223,
   "recent_posts": [
-    {
-      "source_title": "Sunʼiy intellekt davrida biznes xavfsizligi",
-      "headline": "Sun'iy intellekt davrida biznes xavfsizligi 🤖🔐",
-      "image": "https://storage.kun.uz/source/1/SdhYpoBnnFFVeL7kA2z9gFJyQJUOO4nM.jpg",
-      "ts": 1796119262.4395516
-    },
     {
       "source_title": "Toshkentdagi bogʻchada bolaga zoʻravonlik qilingani yuzasidan sud-tibbiy ekspertizasi tayinlandi",
       "headline": "Toshkentdagi bog'chada bolaga zo'ravonlik – sud‑tibbiy ekspertiza tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda jismoniy shaxslarga tansoqchilik va “Virtual‑SOS” xizmatlari joriy etildi 🚨📡",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/6329fbe4bf288afe288e31070ce318dc2a31fa10a85d988cf7e05d04a4e3e167.webp",
       "ts": 1796288454.5033853
+    },
+    {
+      "source_title": "“O‘zbekneftgaz” “Bunyodkor”ning Rivaldo oldidagi qarzini yopishga va’da berdi — manba",
+      "headline": "Bunyodkor” Rivaldo qarzini yopishga va'da berdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/7260171a04f733f015b1ce32fb816230668de0ca89c02e0e4cea63952dd57d70.webp",
+      "ts": 1796292060.7743998
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796290240.1882045,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 10
+    "count": 11
   }
 }

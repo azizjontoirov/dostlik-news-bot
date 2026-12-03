@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796265047.5584881,
+  "last_post_ts": 1796266855.117157,
   "recent_posts": [
-    {
-      "source_title": "Toshkentdagi Abdulla Qodiriy bog‘ining 11 gektardan ortiq hududi obodonlashtirilmoqda",
-      "headline": "Toshkentda Abdulla Qodiriy bog'ining obodonlashtirilishi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/43c711db06c322dd7296b808639d539afc858c0604671a4b892d0fd723c517e6.webp",
-      "ts": 1796094054.3677168
-    },
     {
       "source_title": "Prezident administratsiyasida yangi tayinlovlar amalga oşirildi",
       "headline": "Prezident administratsiyasida yangi tayinlovlar amalga oshirildi 🏛️✨",
@@ -240,11 +234,17 @@
       "headline": "Inson ruhiyati muhandisi” va “tafakkur me'mori” – Ziyolilar kengashi yangilandi",
       "image": "https://www.gazeta.uz/media/img/2026/12/tdqqfr6iq8slezZQgAs17962380461751_212301_og.webp?r=1796251309",
       "ts": 1796265045.5544403
+    },
+    {
+      "source_title": "Синдаров шахмат тожи учун баҳснинг еттинчи партиясида Гукеш билан дуранг ўйнади",
+      "headline": "Sinadarov Gukesh bilan duzlik o'ynadi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/ulobtmcvfqv84i1zNaA17962373864031_212299_og.webp?r=1796248869",
+      "ts": 1796266853.1141925
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796263247.1845834,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 1
+    "count": 2
   }
 }

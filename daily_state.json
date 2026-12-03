@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796268637.571512,
+  "last_post_ts": 1796270456.7096732,
   "recent_posts": [
-    {
-      "source_title": "Prezident administratsiyasida yangi tayinlovlar amalga oşirildi",
-      "headline": "Prezident administratsiyasida yangi tayinlovlar amalga oshirildi 🏛️✨",
-      "image": "https://storage.kun.uz/source/1/7Wht_7InxsTK0jgDlJ3XX2BW_P8QT98k.jpg",
-      "ts": 1796097653.4132473
-    },
     {
       "source_title": "ЕИ Ўзбекистондан келтириладиган мис қувурларга дастлабки антидемпинг божларини жорий этди. Тафсилотлар",
       "headline": "EU O'zbekistondan keladigan mis quvurlarga anti‑demping bojlarini joriy etdi 🛢️",
@@ -240,11 +234,17 @@
       "headline": "Sinadarov Gukesh bilan duzlik o'ynadi",
       "image": "https://www.gazeta.uz/media/img/2026/12/ulobtmcvfqv84i1zNaA17962373864031_212299_og.webp?r=1796248869",
       "ts": 1796266853.1141925
+    },
+    {
+      "source_title": "O‘zbekistonda dekabrda necha kun qo‘shimcha dam olinadi?",
+      "headline": "Dekabr oyida qo'shimcha dam kunlari! 🎉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/96ec345855c0766fc79f1b7f8f97c09c08cc67ef2f554abc1c878f22aa4c50c6.webp",
+      "ts": 1796270454.705387
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796268637.5692263,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 2
+    "count": 3
   }
 }

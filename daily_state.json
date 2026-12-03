@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796311843.1140962,
+  "last_post_ts": 1796313669.4125576,
   "recent_posts": [
-    {
-      "source_title": "«Бизга узоқ йил хизмат қиладиган сифатли йўллар керак». Президент қурилиш стандартларини ўзгартиришни топширди",
-      "headline": "Yangi yo'llar – kelajak uchun mustahkam poydevor!",
-      "image": "https://www.gazeta.uz/media/img/2026/12/onvc7v2ip9ot6f0Tsgf17961269261534_212173_og.webp?r=1796140495",
-      "ts": 1796140863.673937
-    },
     {
       "source_title": "XVJ O‘zbekiston iqtisodiyoti 2026-yilda 8 foiz o‘sishini prognoz qildi",
       "headline": "XVJ: O'zbekiston iqtisodiyoti 2026-yilda 8% o'sadi 📈",
@@ -240,11 +234,17 @@
       "headline": "IT Park rezidentlari chekka tumanlarda soliqlardan ozod! 🚀💼",
       "image": "https://gocdn.daryo.uz/large/2026/10/10/c9022a1240beb6dc0e59026c2b4bbdc5e05d103fb66ac6cb437ec8fb877d66e5.webp",
       "ts": 1796310065.0475585
+    },
+    {
+      "source_title": "Saida Mirziyoyeva Bolşoy teatrida «Oqquş köli» baletini tomoşa qildi",
+      "headline": "Saida Mirziyoyeva Bol'shoy teatrida “Oqqush ko'li” baletini tomosha qildi 🎭✨",
+      "image": "https://storage.kun.uz/source/1/5wI8eyXx2VRGpwh-YlHYtpV5r3ib3fRz.jpg",
+      "ts": 1796313667.4095392
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796311843.1120222,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 18
+    "count": 19
   }
 }

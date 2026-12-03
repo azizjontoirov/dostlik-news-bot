@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796313669.4125576,
+  "last_post_ts": 1796315450.9262838,
   "recent_posts": [
-    {
-      "source_title": "XVJ O‘zbekiston iqtisodiyoti 2026-yilda 8 foiz o‘sishini prognoz qildi",
-      "headline": "XVJ: O'zbekiston iqtisodiyoti 2026-yilda 8% o'sadi 📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/ad8f2588e396bb8d0f11817446bcdb4c0c4fcc74e5cf43c974f5d0c22f7eb7f0.webp",
-      "ts": 1796142647.072701
-    },
     {
       "source_title": "Saida Mirziyoyeva Putin bilan uçraşdi",
       "headline": "Saida Mirziyoyeva Putin bilan uchradi 🤝🇺🇿🇷🇺",
@@ -240,11 +234,17 @@
       "headline": "Saida Mirziyoyeva Bol'shoy teatrida “Oqqush ko'li” baletini tomosha qildi 🎭✨",
       "image": "https://storage.kun.uz/source/1/5wI8eyXx2VRGpwh-YlHYtpV5r3ib3fRz.jpg",
       "ts": 1796313667.4095392
+    },
+    {
+      "source_title": "Англиянинг «Фулҳэм» клуби иштирокида Янги Тошкентда футбол академияси очиш режалаштирилмоқда",
+      "headline": "Yangi Toshkentda “Fullham” futbol akademiyasi! 🌍",
+      "image": "https://www.gazeta.uz/media/img/2026/12/svrqq3lolbs29lfNVvT17963078581814_212386_og.webp?r=1796314322",
+      "ts": 1796315448.922751
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796311843.1120222,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 19
+    "count": 20
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796293852.1384566,
+  "last_post_ts": 1796295656.056347,
   "recent_posts": [
     {
       "source_title": "Ipoteka bank OTP Group UZCARD egalari uchun 240 mln so‘mlik sovrin jamg‘armasini taqdim etadi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796290240.1882045,
+    "last_ad_ts": 1796295656.0522325,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 156,
+      "ad_flour": 157,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 155,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-03",
     "today": {
-      "ad_flour": 2,
+      "ad_flour": 3,
       "ad_jcb": 2,
       "ad_water": 2
     },
     "last_shown": {
-      "ad_flour": 1796279443.1324701,
+      "ad_flour": 1796295656.0522304,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796290240.1882014,

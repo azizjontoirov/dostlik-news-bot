@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796315450.9262838,
+  "last_post_ts": 1796317255.347133,
   "recent_posts": [
     {
       "source_title": "Saida Mirziyoyeva Putin bilan uçraşdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796311843.1120222,
+    "last_ad_ts": 1796317255.3277714,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 157,
+      "ad_flour": 158,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 156,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-03",
     "today": {
-      "ad_flour": 3,
+      "ad_flour": 4,
       "ad_jcb": 4,
       "ad_water": 3
     },
     "last_shown": {
-      "ad_flour": 1796295656.0522304,
+      "ad_flour": 1796317255.327769,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796301041.300355,

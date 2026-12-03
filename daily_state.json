@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796270456.7096732,
+  "last_post_ts": 1796272258.0526702,
   "recent_posts": [
-    {
-      "source_title": "ЕИ Ўзбекистондан келтириладиган мис қувурларга дастлабки антидемпинг божларини жорий этди. Тафсилотлар",
-      "headline": "EU O'zbekistondan keladigan mis quvurlarga anti‑demping bojlarini joriy etdi 🛢️",
-      "image": "https://www.gazeta.uz/media/img/2026/11/v5801hgvri8d2TSMfpT17956922804083_211772_og.webp?r=1796099116",
-      "ts": 1796099449.9327052
-    },
     {
       "source_title": "“O‘zgidromet” 3 kun sel xavfi borligidan ogohlantirdi",
       "headline": "O'zgidromet” 3 kun sel xavfi haqida ogohlantirdi ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Dekabr oyida qo'shimcha dam kunlari! 🎉",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/96ec345855c0766fc79f1b7f8f97c09c08cc67ef2f554abc1c878f22aa4c50c6.webp",
       "ts": 1796270454.705387
+    },
+    {
+      "source_title": "Andijonda buvi va nabira oʻlimiga sababchi bo‘lgan Malibu haydovchisi 8 yilga qamaldi",
+      "headline": "Andijonda Malibu haydovchisining 8 yillik jazosi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/d51a20f43d81a894c311dd38940eae5ea179dcd7b7fc642c0b865eb5fb804812.webp",
+      "ts": 1796272256.049339
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796268637.5692263,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 3
+    "count": 4
   }
 }

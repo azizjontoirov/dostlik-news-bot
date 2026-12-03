@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796286649.8004813,
+  "last_post_ts": 1796288456.5082495,
   "recent_posts": [
-    {
-      "source_title": "Toshkent shahri va viloyatida havoni ifloslantirgan 50 obyektga chora koʻrildi",
-      "headline": "Toshkentda havoni ifloslantirgan 50 obyektga chora ko'rilmoqda 🌿🚓",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/ea3795095bb20436e087ee710f9f498df0b9b47ccefbe2a58123825b1b3f69e6.webp",
-      "ts": 1796115657.3652046
-    },
     {
       "source_title": "Sunʼiy intellekt davrida biznes xavfsizligi",
       "headline": "Sun'iy intellekt davrida biznes xavfsizligi 🤖🔐",
@@ -240,11 +234,17 @@
       "headline": "Abduqodirdan ko'p narsa o'rganaman” – Gexi ⚽️🗣️",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/8fef8b8ec30ab0b57b450dc3ef93130127e851408fcbea9465ba8f2e2d1d8933.webp",
       "ts": 1796286647.7970603
+    },
+    {
+      "source_title": "O‘zbekistonda jismoniy shaxslarga tansoqchilik va “Virtual-SOS” xizmatlari ko‘rsatiladi",
+      "headline": "O'zbekistonda jismoniy shaxslarga tansoqchilik va “Virtual‑SOS” xizmatlari joriy etildi 🚨📡",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/6329fbe4bf288afe288e31070ce318dc2a31fa10a85d988cf7e05d04a4e3e167.webp",
+      "ts": 1796288454.5033853
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796284855.8567226,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 9
+    "count": 10
   }
 }

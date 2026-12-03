@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796283047.825456,
+  "last_post_ts": 1796284855.8592563,
   "recent_posts": [
     {
       "source_title": "«Бу ғалаба Улуғбек ва Беруний руҳларини шод қилишга бағишланган». Президент Синдаровнинг олтинчи партиядаги ютуғи ҳақида",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796279443.132473,
+    "last_ad_ts": 1796284855.8567226,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 156,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 29
+      "ad_jcb": 30
     },
     "permanent_index": 2,
     "day": "2026-12-03",
     "today": {
       "ad_flour": 2,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_water": 1
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796268637.5692234
+      "ad_jcb": 1796284855.8567204
     },
     "morning_ad_date": "2026-12-03"
   },

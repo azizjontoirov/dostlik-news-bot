@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796274048.9749608,
+  "last_post_ts": 1796275854.2166529,
   "recent_posts": [
-    {
-      "source_title": "“O‘zgidromet” 3 kun sel xavfi borligidan ogohlantirdi",
-      "headline": "O'zgidromet” 3 kun sel xavfi haqida ogohlantirdi ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/172b8c4ca930e3c1b7ad812c3c6103f1a278ef2ef4897c0286b6b9dd029c7842.webp",
-      "ts": 1796103044.5130627
-    },
     {
       "source_title": "Хориждан қайтганларнинг ОИВга тест топшириши мажбурий эмас — Республика ОИТС маркази",
       "headline": "Xorijdan qaytganlar OIV testini ixtiyoriy topshiradi",
@@ -240,11 +234,17 @@
       "headline": "Andijonda Malibu haydovchisining 8 yillik jazosi",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/d51a20f43d81a894c311dd38940eae5ea179dcd7b7fc642c0b865eb5fb804812.webp",
       "ts": 1796272256.049339
+    },
+    {
+      "source_title": "Тошкентнинг 13 та кўчасида 4 декабрь куни транспорт ҳаракати вақти-вақти билан чекланади",
+      "headline": "Tashkentda 4-dekabr kuni transport cheklanishi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/424vnjfepd12ejNmuqN17962753329609_212312_og.webp?r=1796275378",
+      "ts": 1796275852.2134356
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796274048.9720964,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 4
+    "count": 5
   }
 }

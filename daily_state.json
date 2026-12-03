@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796284855.8592563,
+  "last_post_ts": 1796286649.8004813,
   "recent_posts": [
-    {
-      "source_title": "«Бу ғалаба Улуғбек ва Беруний руҳларини шод қилишга бағишланган». Президент Синдаровнинг олтинчи партиядаги ютуғи ҳақида",
-      "headline": "Jahon shaxmat chempioni Sinadarovning oltinchi g'alabasi!",
-      "image": "https://www.gazeta.uz/media/img/2026/12/j8lcphvnlepqafVNL3h17961132788230_212126_og.webp?r=1796113427",
-      "ts": 1796113843.773297
-    },
     {
       "source_title": "Toshkent shahri va viloyatida havoni ifloslantirgan 50 obyektga chora koʻrildi",
       "headline": "Toshkentda havoni ifloslantirgan 50 obyektga chora ko'rilmoqda 🌿🚓",
@@ -240,11 +234,17 @@
       "headline": "Toshkent hokimligi binosiga 6,6 mlrd so'm mukammal ta'mirlash uchun ajratildi 🏢🔧",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/bb96386cb5acb774d6d8bcd78fb6c375ac635bc6fd68f504f97e60a440a44579.webp",
       "ts": 1796283045.8203897
+    },
+    {
+      "source_title": "“Abduqodirdan ko‘p narsa o‘rganaman” — Gexi",
+      "headline": "Abduqodirdan ko'p narsa o'rganaman” – Gexi ⚽️🗣️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/8fef8b8ec30ab0b57b450dc3ef93130127e851408fcbea9465ba8f2e2d1d8933.webp",
+      "ts": 1796286647.7970603
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796284855.8567226,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 8
+    "count": 9
   }
 }

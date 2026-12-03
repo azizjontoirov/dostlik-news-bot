@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796281260.1942449,
+  "last_post_ts": 1796283047.825456,
   "recent_posts": [
-    {
-      "source_title": "«Агар бу сўнгги тур бўлмаса, ҳисобнинг катта аҳамияти йўқ». Синдаров — Гукеш билан баҳсдаги стратегия ҳақида",
-      "headline": "Sinadarov‑Gukesh bahsi: strategiya sirlarini ochdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/ut197sshbqlt3jw6fpB17960675951891_212076_og.webp?r=1796110049",
-      "ts": 1796110246.7392054
-    },
     {
       "source_title": "«Бу ғалаба Улуғбек ва Беруний руҳларини шод қилишга бағишланган». Президент Синдаровнинг олтинчи партиядаги ютуғи ҳақида",
       "headline": "Jahon shaxmat chempioni Sinadarovning oltinchi g'alabasi!",
@@ -240,11 +234,17 @@
       "headline": "Tinimsiz 10 yil: OSON yubileyini nishonlamoqda 🎉💳",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/0f9d8ca24fa5ff6621f4789654a18f32933d45b2139b9a5a2733b27fc06f5b9e.webp",
       "ts": 1796281258.189363
+    },
+    {
+      "source_title": "Toshkent shahar hokimligi binosini mukammal ta’mirlashga 6,6 mlrd so‘m ajratiladi",
+      "headline": "Toshkent hokimligi binosiga 6,6 mlrd so'm mukammal ta'mirlash uchun ajratildi 🏢🔧",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/bb96386cb5acb774d6d8bcd78fb6c375ac635bc6fd68f504f97e60a440a44579.webp",
+      "ts": 1796283045.8203897
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796279443.132473,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796302862.7021608,
+  "last_post_ts": 1796304653.5114357,
   "recent_posts": [
-    {
-      "source_title": "«Ўқув материаллари кам, аммо кундалик ҳаётнинг ўзи энг яхши устоз». Қорақалпоқ тилини ўрганаётган япониялик қизлар ҳикояси",
-      "headline": "O'quv materiallari kam, ammo kundalik hayotning o'zi eng yaxshi ustoz” – Karakalpak tilini o'rganayotgan yaponiyalik qizlar hikoyasi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/dpgmpgd210fv4pMeZkG17961163715701_212131_og.webp?r=1796131602",
-      "ts": 1796131845.9767458
-    },
     {
       "source_title": "O‘zbekistonda “elektrichka”dan metro yoki avtobusga bir marta bepul o‘tish imkoniyati joriy etildi",
       "headline": "Elektr poezdida 120 daqiqaga metro yoki avtobusga bir marta bepul o'tish! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Sindorov tojga intilmoqda! 🌟",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/0c3535c796892c41787a3bd39c1ec028c1e0727675fbb9c93c0fab20c0328d5c.webp",
       "ts": 1796302860.699253
+    },
+    {
+      "source_title": "O‘zbekiston Superligasida mavsum yakunlandi: “Neftchi” — chempion, “Paxtakor” va “Navbahor” sovrindorlar qatorida",
+      "headline": "O'zbekiston Superligasida yangi chempion!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/14b1df83dd8e738ae005903092340a8746fa626924d3b76fb464ba5e067488cd.webp",
+      "ts": 1796304651.5077717
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796301041.300358,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 15
+    "count": 16
   }
 }

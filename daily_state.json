@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796301041.302246,
+  "last_post_ts": 1796302862.7021608,
   "recent_posts": [
-    {
-      "source_title": "TBC Bank Uzbekistan va BYD kompaniyasi Yuan Up DM-i hamda Chazor Luxe UzPride avtolarini 30% boshlang‘ich to‘lov bilan yillik 0% stavkada xarid qilish bo‘yicha cheklangan muddatli taklifni ishga tushirmoqda",
-      "headline": "TBC Bankda BYD avtomobillariga maxsus kredit taklifi 🚗💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/42c0e90b19e418a8133366f823eacbe583353d5963116b868cd70eb71454c325.webp",
-      "ts": 1796130052.5524654
-    },
     {
       "source_title": "«Ўқув материаллари кам, аммо кундалик ҳаётнинг ўзи энг яхши устоз». Қорақалпоқ тилини ўрганаётган япониялик қизлар ҳикояси",
       "headline": "O'quv materiallari kam, ammo kundalik hayotning o'zi eng yaxshi ustoz” – Karakalpak tilini o'rganayotgan yaponiyalik qizlar hikoyasi",
@@ -240,11 +234,17 @@
       "headline": "Harbiy uchuvchilarni 15 yil xizmatga majbur qilish rejalashtirilmoqda",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/4ed07237fefb428db076f54a5efc5888f834d16af9cd69c438d5a8858e7dd5ad.webp",
       "ts": 1796299256.9196398
+    },
+    {
+      "source_title": "Sindorov tojni tortib oladimi? Siyosatga qorishib ketgan 150 yillik tarix va Qosimjonovdan ilhomlangan avlod",
+      "headline": "Sindorov tojga intilmoqda! 🌟",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/0c3535c796892c41787a3bd39c1ec028c1e0727675fbb9c93c0fab20c0328d5c.webp",
+      "ts": 1796302860.699253
     }
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796301041.300358,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-03",
-    "count": 14
+    "count": 15
   }
 }

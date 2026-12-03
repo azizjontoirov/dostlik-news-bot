@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796277659.7907183,
+  "last_post_ts": 1796279443.1354287,
   "recent_posts": [
     {
       "source_title": "Oʻzbekistonda haftaning ikkinchi yarmida qor yog‘ishi mumkin",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-03",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796274048.9720964,
+    "last_ad_ts": 1796279443.132473,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 155,
+      "ad_flour": 156,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 154,
@@ -266,12 +266,12 @@
     "permanent_index": 2,
     "day": "2026-12-03",
     "today": {
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_jcb": 1,
       "ad_water": 1
     },
     "last_shown": {
-      "ad_flour": 1796263247.184581,
+      "ad_flour": 1796279443.1324701,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796274048.9720943,

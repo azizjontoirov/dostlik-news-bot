@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796376646.530886,
+  "last_post_ts": 1796378453.2200089,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda «Ziyoli ona» ordeni taʼsis etiladi",
-      "headline": "Ziyoli ona» ordeni ta'sis etildi",
-      "image": "https://storage.kun.uz/source/1/JwRngRHAhm71RQaceUg9rw-XpwQ3bIrh.jpg",
-      "ts": 1796205655.050445
-    },
     {
       "source_title": "Алишер Навоий номидаги Адабиёт музейи биноси Ўзбек тили ва ёзуви тарихи музейига айлантирилади",
       "headline": "Aлisher Navoi nomidagi Adabiyot muzeyi yangi hayotga qadam qo'yayapti 📚✨",
@@ -240,11 +234,17 @@
       "headline": "Pensionerlar uchun mol‑mulk soliği imtiyozining maydoni 200 m² gacha kengaytirildi 🏡",
       "image": "https://www.gazeta.uz/media/img/2017/11/NFoY5P15110015600511_b.jpg",
       "ts": 1796374851.9202244
+    },
+    {
+      "source_title": "Butun dunyoni zabt etgan va tomoshabinlarni hayratda qoldiradigan Xitoyning syansya janridagi 5 ta ajoyib seriali",
+      "headline": "Xitoyning syansya janridagi 5 ajoyib seriali 🌟📺",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/e0da5cc5e15086937db2ba7bf1eb86b2d37bc4d58027b6e865a2ad2c29d0ddc6.webp",
+      "ts": 1796378451.215809
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796376646.5284796,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 10
+    "count": 11
   }
 }

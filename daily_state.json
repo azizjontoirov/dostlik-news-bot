@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796358643.7768104,
+  "last_post_ts": 1796360449.6640143,
   "recent_posts": [
     {
       "source_title": "Фарғонада 1,5 ёшли фарзандини 35 минг долларга сотмоқчи бўлган эр-хотин 6 ва 5 йилга қамалди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796355047.7960324,
+    "last_ad_ts": 1796360449.662225,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 158,
+      "ad_flour": 159,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 157,
@@ -267,10 +267,11 @@
     "day": "2026-12-04",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1796317255.327769,
+      "ad_flour": 1796360449.6622226,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796349649.5342174,

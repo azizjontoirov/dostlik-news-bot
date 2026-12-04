@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796369453.058373,
+  "last_post_ts": 1796371248.4869773,
   "recent_posts": [
     {
       "source_title": "Нима ўқиймиз? Ўзбек тили мутахассиси Саида Рашидова тавсия қилади",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796365852.0443711,
+    "last_ad_ts": 1796371248.4854636,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 159,
@@ -261,13 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 33
+      "ad_jcb": 34
     },
     "permanent_index": 2,
     "day": "2026-12-04",
     "today": {
       "ad_water": 2,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_flour": 1
     },
     "last_shown": {
@@ -283,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796355047.79603
+      "ad_jcb": 1796371248.4854627
     },
     "morning_ad_date": "2026-12-04"
   },

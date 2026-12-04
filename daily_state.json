@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796382050.1982913,
+  "last_post_ts": 1796383857.7496696,
   "recent_posts": [
-    {
-      "source_title": "Президент ҳар йили 10 та устувор соҳа бўйича 500 тадан миллий атама тайёрлашни таклиф қилди",
-      "headline": "Prezident har yili 10 ta ustuvor soha bo'yicha 500 tadan milliy atama tayyorlashni taklif qildi 🗂️✨",
-      "image": "https://www.gazeta.uz/media/img/2026/12/7jeann3vud7e0YwMoao17962096451919_212268_og.webp?r=1796210919",
-      "ts": 1796211041.8413327
-    },
     {
       "source_title": "Анъанавий кигиздўзлик ва каштачилик ЮНЕСКО номоддий маданий мерос рўйхатига киритилди",
       "headline": "Анъанавий kигиздўзлик ва каштачилик UNESCO ro'yxatiga kiritildi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Metan‑zapravkalar faoliyatiga vaqtincha cheklovlar kiritildi 🚧",
       "image": "https://storage.kun.uz/source/1/dXH7vPrP0mKK4Bww81VLjPtkVA1VpEHG.jpg",
       "ts": 1796380252.0525627
+    },
+    {
+      "source_title": "Саида Мирзиёева «Янги Ўзбекистон» партияси раиси этиб сайланди",
+      "headline": "Saida Mirziyoyeva Yangi O'zbekiston partiyasi raisi etib saylandi 🎉🗳️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/9r047biv515vaKW2uJf17961248274733_212483_og.webp?r=1796383827",
+      "ts": 1796383855.7453086
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796382050.1942046,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796374853.9234896,
+  "last_post_ts": 1796376646.530886,
   "recent_posts": [
     {
       "source_title": "Özbekistonda «Ziyoli ona» ordeni taʼsis etiladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796371248.4854636,
+    "last_ad_ts": 1796376646.5284796,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 159,
+      "ad_flour": 160,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 158,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1796360449.6622226,
+      "ad_flour": 1796376646.5284767,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796365852.0443676,

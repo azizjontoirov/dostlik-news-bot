@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796360449.6640143,
+  "last_post_ts": 1796362252.5421243,
   "recent_posts": [
-    {
-      "source_title": "Фарғонада 1,5 ёшли фарзандини 35 минг долларга сотмоқчи бўлган эр-хотин 6 ва 5 йилга қамалди",
-      "headline": "Фарғонада 1,5 ёшли фарзандини сотмоқчи бўлган эр‑хотин қамалди",
-      "image": "https://www.gazeta.uz/media/img/2023/11/mV3tYi17007638485862_b.jpg",
-      "ts": 1796189447.4100888
-    },
     {
       "source_title": "Özbekiston importi eksportdan 15,4 mlrd dollarga oşdi",
       "headline": "Özbekiston importi eksportdan 15,4 mlrd dollarga o'shdi 📈💰",
@@ -240,11 +234,17 @@
       "headline": "Maqsadimiz – 2030 yilga borib yashab qolish ko'rsatkichini 85%ga yetkazish 🏥👶",
       "image": "https://www.gazeta.uz/media/img/2026/11/qoqb2p0cmiu85yaUlBO17948256815209_212320_og.webp?r=1796358553",
       "ts": 1796358641.7542784
+    },
+    {
+      "source_title": "“Partiyalarni bu tarzda boy bermasligim kerak”. Gukesh va Sindorov — Jahon chempionatining 8-partiyasi haqida",
+      "headline": "Partiyalarni bu tarzda boy bermasligim kerak",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/612edfe25b7ab6a90208933bda193b4103cce0bad549066348a9662bf596ecd9.webp",
+      "ts": 1796362250.537501
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796360449.662225,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 4
+    "count": 5
   }
 }

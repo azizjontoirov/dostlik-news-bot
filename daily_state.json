@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796389262.7643683,
+  "last_post_ts": 1796391051.7183692,
   "recent_posts": [
-    {
-      "source_title": "Telegram’da yangiliklar lentasi paydo bo‘ladi",
-      "headline": "Telegram'da yangiliklar lentasi ishga tushdi 📢🗞️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/b23a0f85d4dd74ec169f8ca9460644ba9c82f603e57bc42507cd5d0a563f873d.webp",
-      "ts": 1796218249.216655
-    },
     {
       "source_title": "Kundalik xaridlardan jahon miqyosidagi sayohatlargacha: HUMO o‘zining kеng ko‘lamli “HUMO bilan qishki poyga” nomli aksiyasini boshladi",
       "headline": "HUMO bilan qishki poyga 🏁❄️",
@@ -240,11 +234,17 @@
       "headline": "Dollar kursi uchinchi kun ketma‑ket ko'tarildi",
       "image": "https://gocdn.daryo.uz/large/2026/10/02/d810368c8715476926b9ac6effac81f448b6d7841c62946e4f232a7004806d69.webp",
       "ts": 1796389260.761065
+    },
+    {
+      "source_title": "Xalqaro ijodkorlarning 3 kunlik taşrifi yakunlandi: asosiy tafsilotlar",
+      "headline": "Xalqaro ijodkorlar To'shkentda 3 kunlik tashrifni yakunladi 🎬🌟",
+      "image": "https://storage.kun.uz/source/1/lacZu_bkO7GWWoQ6ChoyEHkKKZOZA9tA.png",
+      "ts": 1796391049.7006161
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796387455.3853483,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 15
+    "count": 16
   }
 }

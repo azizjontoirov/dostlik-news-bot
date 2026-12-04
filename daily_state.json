@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796351448.3295083,
+  "last_post_ts": 1796353260.4013093,
   "recent_posts": [
-    {
-      "source_title": "Sindorov ikkita g‘alaba orqali qancha mablag‘ ishlab oldi?",
-      "headline": "Sindorovning ikki g'alabasi – 1,45 million dollar! 🏆💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/01/36be80e630be6b71f83c7704b3aaa2b3a17b84d80451c02ba63afb835e9e6dd5.webp",
-      "ts": 1796180457.497449
-    },
     {
       "source_title": "«Kobalt» yukxonasidan qariyb 10 kg gaşiş topildi",
       "headline": "Kobalt yukxonasidan 10 kg giyohvandlik moddasi musodara qilindi",
@@ -240,11 +234,17 @@
       "headline": "25 kg Pregabalin “maishiy kimyo” ostida aniqlandi",
       "image": "https://www.gazeta.uz/media/img/2026/12/7mab711fh24bc0ozWac17963061228988_212394_og.webp?r=1796322860",
       "ts": 1796351446.3261778
+    },
+    {
+      "source_title": "Фото: Тошкентда бош арчани Янги йил байрамига тайёрлаш қандай кечмоқда?",
+      "headline": "Toshkentda yangi yil archasi qurilmoqda! 🎉",
+      "image": "https://www.gazeta.uz/media/img/2026/12/t1c1rsdo9jlq1cehmuM17963041168230_212399_og.webp?r=1796352233",
+      "ts": 1796353258.3966575
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796349649.5342197,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 1
+    "count": 2
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796400057.714916,
+  "last_post_ts": 1796401849.8744056,
   "recent_posts": [
-    {
-      "source_title": "“Farzandlarimiz baxti uchun faqat ezgu niyat bildirish yetarli emas” — senatorlar prezidentning nabirasiga yozgan maktubi haqida",
-      "headline": "Farzandlarimiz baxti uchun faqat ezgu niyat yetarli emas 🌟✉️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/18b1f857b1a0b2005f98ac6ae7c4c5d620c1ee624c613f0fa6fa2650ddbcc526.webp",
-      "ts": 1796229047.530849
-    },
     {
       "source_title": "«Инсон руҳияти муҳандиси» ва «тафаккур меъмори». Президент — Зиёлилар кенгаши ҳақида",
       "headline": "Inson ruhiyati muhandisi” va “tafakkur me'mori” – Ziyolilar kengashi yangilandi",
@@ -240,11 +234,17 @@
       "headline": "Bugun zimmamga ulkan mas'uliyat yuklandi 🚀🗳️",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/68febf33bce1dca5b25299d91294e1a5a3470b9ba7cce95bdf706e2db8e76098.webp",
       "ts": 1796400055.7106748
+    },
+    {
+      "source_title": "Prezident Jahon banki rahbariyatini qabul qildi",
+      "headline": "Prezident Jahon banki rahbariyatini qabul qildi 🌍🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/48a6fc7b8f4cf57104258603bdf5dc0a9af0c3953d49f90a471c10dc37614e62.webp",
+      "ts": 1796401847.8032289
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796398241.3654094,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 19
+    "count": 20
   }
 }

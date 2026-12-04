@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796356861.0684047,
+  "last_post_ts": 1796358643.7768104,
   "recent_posts": [
-    {
-      "source_title": "26 ta somsani musodara qilishdan to yoymachilarga kuch ishlatishgacha — soliqchilar bilan bog‘liq mojarolar",
-      "headline": "Soliqchilar bilan mojarolar: 26 ta somsani musodara qilishdan tortib yoymachilarga kuch ishlatishgacha",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/581186b234f7d7dd434368753607c2c1434d7f01a92a6e3efd8f695763a7f0ff.webp",
-      "ts": 1796185841.822833
-    },
     {
       "source_title": "Фарғонада 1,5 ёшли фарзандини 35 минг долларга сотмоқчи бўлган эр-хотин 6 ва 5 йилга қамалди",
       "headline": "Фарғонада 1,5 ёшли фарзандини сотмоқчи бўлган эр‑хотин қамалди",
@@ -240,11 +234,17 @@
       "headline": "Botir Qudratxo'jaev O'zbekiston regbi federatsiyasi raisi bo'ldi 🏉",
       "image": "https://www.gazeta.uz/media/img/2026/12/u9bvef6raifgbnHcUQb17963565935304_212403_og.webp?r=1796356844",
       "ts": 1796356859.0648887
+    },
+    {
+      "source_title": "«Мақсадимиз — 2030 йилга бориб яшаб қолиш кўрсаткичини 85 фоизга етказиш». Шифокорлар ҳаддан ташқари кам вазнли чақалоқлар ҳаётини қандай сақлаб қолмоқда?",
+      "headline": "Maqsadimiz – 2030 yilga borib yashab qolish ko'rsatkichini 85%ga yetkazish 🏥👶",
+      "image": "https://www.gazeta.uz/media/img/2026/11/qoqb2p0cmiu85yaUlBO17948256815209_212320_og.webp?r=1796358553",
+      "ts": 1796358641.7542784
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796355047.7960324,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 3
+    "count": 4
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796371248.4869773,
+  "last_post_ts": 1796373051.5908582,
   "recent_posts": [
-    {
-      "source_title": "Нима ўқиймиз? Ўзбек тили мутахассиси Саида Рашидова тавсия қилади",
-      "headline": "Nima o'qiymiz? Saida Rashidova tavsiyasi",
-      "image": "https://www.gazeta.uz/media/img/2026/11/pjnsia8cru9g81CR0ZJ17959669409017_211969_og.webp?r=1796200102",
-      "ts": 1796200243.788112
-    },
     {
       "source_title": "Xivada yangi elektrobus yo‘nalishi ishga tushirildi",
       "headline": "Xivada yangi elektrobus yo'nalishi ishga tushirildi",
@@ -240,11 +234,17 @@
       "headline": "Kechasi -10 darajagacha pasayishi mumkin 🌡️❄️",
       "image": "https://www.gazeta.uz/media/img/2026/01/7essbumooknk91iLFOn17691106872645_212410_og.webp?r=1796368829",
       "ts": 1796369451.0534403
+    },
+    {
+      "source_title": "Toshkentda sovuq havo sabab gaz zapravkalar ishiga vaqtinchalik cheklovlar kiritilishi mumkin",
+      "headline": "Toshkentda gaz zapravkalariga vaqtinchalik cheklovlar kiritilishi mumkin ❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/fb785588c2ce3355f93f681aa899f00ba288d9ac67f1ceb62e18a13e31e31596.webp",
+      "ts": 1796373049.586233
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796371248.4854636,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 8
+    "count": 9
   }
 }

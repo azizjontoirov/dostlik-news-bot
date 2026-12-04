@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796387455.3873315,
+  "last_post_ts": 1796389262.7643683,
   "recent_posts": [
-    {
-      "source_title": "2026-yilning eng yaxshi 10 ta va eng yomon 5 ta seriali e’lon qilindi (treyler)",
-      "headline": "2026‑yilning eng yaxshi 10 va eng yomon 5 seriali e'lon qilindi 🎬📊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/119ccc5982114e1a25d786c7c9f1ad5ae94765e6bb0bbbc429dab00ab7a6ac30.webp",
-      "ts": 1796216458.5333457
-    },
     {
       "source_title": "Telegram’da yangiliklar lentasi paydo bo‘ladi",
       "headline": "Telegram'da yangiliklar lentasi ishga tushdi 📢🗞️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda ob-havo sababli avtobus kechikishi mumkin 🚍",
       "image": "https://www.gazeta.uz/media/img/2025/02/mKVEO017407233338880_212488_og.webp?r=1796385508",
       "ts": 1796385660.9323244
+    },
+    {
+      "source_title": "O‘zbekistonda dollar kursi ketma-ket uchinchi kun ko‘tarildi",
+      "headline": "Dollar kursi uchinchi kun ketma‑ket ko'tarildi",
+      "image": "https://gocdn.daryo.uz/large/2026/10/02/d810368c8715476926b9ac6effac81f448b6d7841c62946e4f232a7004806d69.webp",
+      "ts": 1796389260.761065
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796387455.3853483,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 14
+    "count": 15
   }
 }

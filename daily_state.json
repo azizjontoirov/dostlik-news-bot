@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796362252.5421243,
+  "last_post_ts": 1796364058.7677822,
   "recent_posts": [
-    {
-      "source_title": "Özbekiston importi eksportdan 15,4 mlrd dollarga oşdi",
-      "headline": "Özbekiston importi eksportdan 15,4 mlrd dollarga o'shdi 📈💰",
-      "image": "https://storage.kun.uz/source/1/m_IAxlPrYaUpGmWszPN_U6BPzhKN7yqG.webp",
-      "ts": 1796191253.0836947
-    },
     {
       "source_title": "Toshkentda “Fuqarolik jamiyati haftaligi” start oldi",
       "headline": "Toshkentda “Fuqarolik jamiyati haftaligi” start oldi 🎉🤝",
@@ -240,11 +234,17 @@
       "headline": "Partiyalarni bu tarzda boy bermasligim kerak",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/612edfe25b7ab6a90208933bda193b4103cce0bad549066348a9662bf596ecd9.webp",
       "ts": 1796362250.537501
+    },
+    {
+      "source_title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
+      "headline": "Ijtimoiy himoya sohasida o'rnak ko'rsatuvchi to'rt nafar fuqaroga medallar va ordenlar taqdirlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/1b38e022bf4782ebf7a2468e9c2b19dac4a65b0998c77313580444f54301475a.webp",
+      "ts": 1796364056.762974
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796360449.662225,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 5
+    "count": 6
   }
 }

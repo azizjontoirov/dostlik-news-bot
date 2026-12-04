@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796317255.347133,
+  "last_post_ts": 1796351448.3295083,
   "recent_posts": [
-    {
-      "source_title": "Saida Mirziyoyeva Putin bilan uçraşdi",
-      "headline": "Saida Mirziyoyeva Putin bilan uchradi 🤝🇺🇿🇷🇺",
-      "image": "https://storage.kun.uz/source/1/Feu_ykinbbpw-CoIT1-d7_ZImVAJCYJE.jpg",
-      "ts": 1796178647.9836743
-    },
     {
       "source_title": "Sindorov ikkita g‘alaba orqali qancha mablag‘ ishlab oldi?",
       "headline": "Sindorovning ikki g'alabasi – 1,45 million dollar! 🏆💰",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkentda “Fullham” futbol akademiyasi! 🌍",
       "image": "https://www.gazeta.uz/media/img/2026/12/svrqq3lolbs29lfNVvT17963078581814_212386_og.webp?r=1796314322",
       "ts": 1796315448.922751
+    },
+    {
+      "source_title": "Ўзбекистонга олиб кирилаётган маиший кимё воситалари орасида 25 кг прегабалин яширилгани аниқланди",
+      "headline": "25 kg Pregabalin “maishiy kimyo” ostida aniqlandi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/7mab711fh24bc0ozWac17963061228988_212394_og.webp?r=1796322860",
+      "ts": 1796351446.3261778
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796349649.5342197,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-03",
-    "count": 20
+    "day": "2026-12-04",
+    "count": 1
   }
 }

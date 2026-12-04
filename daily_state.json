@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796385662.9369314,
+  "last_post_ts": 1796387455.3873315,
   "recent_posts": [
     {
       "source_title": "2026-yilning eng yaxshi 10 ta va eng yomon 5 ta seriali e’lon qilindi (treyler)",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796382050.1942046,
+    "last_ad_ts": 1796387455.3853483,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 160,
+      "ad_flour": 161,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 159,
@@ -268,10 +268,10 @@
     "today": {
       "ad_water": 3,
       "ad_jcb": 2,
-      "ad_flour": 2
+      "ad_flour": 3
     },
     "last_shown": {
-      "ad_flour": 1796376646.5284767,
+      "ad_flour": 1796387455.385346,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796382050.1942017,

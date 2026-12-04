@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796355047.798411,
+  "last_post_ts": 1796356861.0684047,
   "recent_posts": [
-    {
-      "source_title": "«Kobalt» yukxonasidan qariyb 10 kg gaşiş topildi",
-      "headline": "Kobalt yukxonasidan 10 kg giyohvandlik moddasi musodara qilindi",
-      "image": "https://storage.kun.uz/source/1/eeMtBlO6-bzCO0-3pmcn4tNe0ic1Ecct.webp",
-      "ts": 1796184055.2016146
-    },
     {
       "source_title": "26 ta somsani musodara qilishdan to yoymachilarga kuch ishlatishgacha — soliqchilar bilan bog‘liq mojarolar",
       "headline": "Soliqchilar bilan mojarolar: 26 ta somsani musodara qilishdan tortib yoymachilarga kuch ishlatishgacha",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda yangi yil archasi qurilmoqda! 🎉",
       "image": "https://www.gazeta.uz/media/img/2026/12/t1c1rsdo9jlq1cehmuM17963041168230_212399_og.webp?r=1796352233",
       "ts": 1796353258.3966575
+    },
+    {
+      "source_title": "Ботир Қудратхўжаев Ўзбекистон регби федерацияси раиси бўлди",
+      "headline": "Botir Qudratxo'jaev O'zbekiston regbi federatsiyasi raisi bo'ldi 🏉",
+      "image": "https://www.gazeta.uz/media/img/2026/12/u9bvef6raifgbnHcUQb17963565935304_212403_og.webp?r=1796356844",
+      "ts": 1796356859.0648887
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796355047.7960324,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 2
+    "count": 3
   }
 }

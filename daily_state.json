@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796378453.2200089,
+  "last_post_ts": 1796380254.0571926,
   "recent_posts": [
-    {
-      "source_title": "Алишер Навоий номидаги Адабиёт музейи биноси Ўзбек тили ва ёзуви тарихи музейига айлантирилади",
-      "headline": "Aлisher Navoi nomidagi Adabiyot muzeyi yangi hayotga qadam qo'yayapti 📚✨",
-      "image": "https://www.gazeta.uz/media/img/2026/07/6955kcokugsp60x5A2f17833412368696_212258_og.webp?r=1796207275",
-      "ts": 1796207442.9816513
-    },
     {
       "source_title": "Президент ҳар йили 10 та устувор соҳа бўйича 500 тадан миллий атама тайёрлашни таклиф қилди",
       "headline": "Prezident har yili 10 ta ustuvor soha bo'yicha 500 tadan milliy atama tayyorlashni taklif qildi 🗂️✨",
@@ -240,11 +234,17 @@
       "headline": "Xitoyning syansya janridagi 5 ajoyib seriali 🌟📺",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/e0da5cc5e15086937db2ba7bf1eb86b2d37bc4d58027b6e865a2ad2c29d0ddc6.webp",
       "ts": 1796378451.215809
+    },
+    {
+      "source_title": "Hududlarda metan-zapravkalar faoliyatiga vaqtinça çeklovlar kiritilmoqda",
+      "headline": "Metan‑zapravkalar faoliyatiga vaqtincha cheklovlar kiritildi 🚧",
+      "image": "https://storage.kun.uz/source/1/dXH7vPrP0mKK4Bww81VLjPtkVA1VpEHG.jpg",
+      "ts": 1796380252.0525627
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796376646.5284796,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796373051.5908582,
+  "last_post_ts": 1796374853.9234896,
   "recent_posts": [
-    {
-      "source_title": "Xivada yangi elektrobus yo‘nalishi ishga tushirildi",
-      "headline": "Xivada yangi elektrobus yo'nalishi ishga tushirildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/e7ae98955edd7d1e0882d52d358b7268b0e7f105d7c70ec1a0ddc7444138729a.webp",
-      "ts": 1796202053.0268948
-    },
     {
       "source_title": "Özbekistonda «Ziyoli ona» ordeni taʼsis etiladi",
       "headline": "Ziyoli ona» ordeni ta'sis etildi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda gaz zapravkalariga vaqtinchalik cheklovlar kiritilishi mumkin ❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/fb785588c2ce3355f93f681aa899f00ba288d9ac67f1ceb62e18a13e31e31596.webp",
       "ts": 1796373049.586233
+    },
+    {
+      "source_title": "Пенсионерларнинг мол-мулк солиғи бўйича имтиёз қўлланиладиган уй-жой майдонини 200 кв метргача ошириш таклиф этилмоқда",
+      "headline": "Pensionerlar uchun mol‑mulk soliği imtiyozining maydoni 200 m² gacha kengaytirildi 🏡",
+      "image": "https://www.gazeta.uz/media/img/2017/11/NFoY5P15110015600511_b.jpg",
+      "ts": 1796374851.9202244
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796371248.4854636,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 9
+    "count": 10
   }
 }

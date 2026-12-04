@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796398241.3688552,
+  "last_post_ts": 1796400057.714916,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarni turgan joyi bo‘yicha ro‘yxatdan o‘tkazish tartibi belgilandi",
-      "headline": "O'zbekistonda chet el fuqarolari ro'yxatdan o'tkazish tartibi belgilandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/02/c963582506a7de0389edeed8a677ff5cf6bc79d3e92882150a162256c36a6c62.webp",
-      "ts": 1796227257.2790766
-    },
     {
       "source_title": "“Farzandlarimiz baxti uchun faqat ezgu niyat bildirish yetarli emas” — senatorlar prezidentning nabirasiga yozgan maktubi haqida",
       "headline": "Farzandlarimiz baxti uchun faqat ezgu niyat yetarli emas 🌟✉️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston BMTning Falastin masalasini tinch yo'l bilan hal etish rezolyutsiyasini qo'llab‑quvvatladi",
       "image": "https://www.gazeta.uz/media/img/2024/05/bGw1iX17169018777192_b.jpg",
       "ts": 1796396456.7257283
+    },
+    {
+      "source_title": "“Bugun zimmamga ulkan mas’uliyat yuklandi” — Saida Mirziyoyeva",
+      "headline": "Bugun zimmamga ulkan mas'uliyat yuklandi 🚀🗳️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/68febf33bce1dca5b25299d91294e1a5a3470b9ba7cce95bdf706e2db8e76098.webp",
+      "ts": 1796400055.7106748
     }
   ],
   "morning_sent_date": "2026-12-04",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796398241.3654094,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-04",
-    "count": 18
+    "count": 19
   }
 }

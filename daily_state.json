@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796475659.3579702,
+  "last_post_ts": 1796477450.2341733,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston Superligasida mavsum yakunlandi: “Neftchi” — chempion, “Paxtakor” va “Navbahor” sovrindorlar qatorida",
-      "headline": "O'zbekiston Superligasida yangi chempion!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/14b1df83dd8e738ae005903092340a8746fa626924d3b76fb464ba5e067488cd.webp",
-      "ts": 1796304651.5077717
-    },
     {
       "source_title": "Ўзбекистон рақамли технологияларга 20 млрд доллар инвестиция жалб қилишни режалаштирмоқда. Нукус яқинида дата-парк ташкил этилади",
       "headline": "O'zbekiston raqamli texnologiyalarga 20 mlrd dollar investitsiya jalb qilishni rejalashtirmoqda",
@@ -240,11 +234,17 @@
       "headline": "Pokistondagi oltin koni hujumi: 1000 ga yaqin odam garovda ⚠️🛡️",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/8182760ed2af68cc0a5c44806de0f1735634b26ded8bb57ac986884f803bc951.webp",
       "ts": 1796475657.3532135
+    },
+    {
+      "source_title": "Toshkent viloyatida 24 ta korxona monitoring stansiyalarini o‘chirib qo‘ygani, 36 tasi esa umuman o‘rnatmagani aniqlandi",
+      "headline": "Toshkent viloyatida monitoring stansiyalarini o'chirib qo'ygan 24 ta korxona aniqlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/dbb36f7afbc9edc6175933640c0c80aa5ed19cc0f90921da8fdb0ddace2d05f1.webp",
+      "ts": 1796477448.2302117
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796473837.1362646,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 15
+    "count": 16
   }
 }

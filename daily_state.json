@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796462806.0928931,
+  "last_post_ts": 1796464853.004197,
   "recent_posts": [
-    {
-      "source_title": "“O‘zbekneftgaz” “Bunyodkor”ning Rivaldo oldidagi qarzini yopishga va’da berdi — manba",
-      "headline": "Bunyodkor” Rivaldo qarzini yopishga va'da berdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/7260171a04f733f015b1ce32fb816230668de0ca89c02e0e4cea63952dd57d70.webp",
-      "ts": 1796292060.7743998
-    },
     {
       "source_title": "Hisobvaraq-faktura va yukxat: tadbirkorlar qanday xatolarga yöl qöymoqda? - soliq maslahatçisidan tavsiyalar",
       "headline": "Hisobvaraq‑faktura va yukxat: xatolarni bartaraf eting! 📄",
@@ -240,11 +234,17 @@
       "headline": "Bu o'yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” ♟️🗣️",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/3fc535bab790abd83286773308ad37a38fba5ee25c8c24c18b480c3624c2ea86.webp",
       "ts": 1796461253.135555
+    },
+    {
+      "source_title": "Kredit shartlari sizni qoniqtirmayaptimi? Uni Octobank’da qulay shartlarda qayta moliyalashtiring",
+      "headline": "Octobank'da kreditni qayta moliyalashtiring – qulay shartlar! 💳✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/8d6652b4ba2de87fc4c19d912191c832777a5d0d7e84b778c8f47e7af6efdd75.webp",
+      "ts": 1796464850.999494
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796462806.0841758,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 10
+    "count": 11
   }
 }

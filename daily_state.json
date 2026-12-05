@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796482858.4213676,
+  "last_post_ts": 1796484640.4540796,
   "recent_posts": [
     {
       "source_title": "Saida Mirziyoyeva Bolşoy teatrida «Oqquş köli» baletini tomoşa qildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796479247.1680574,
+    "last_ad_ts": 1796484640.4510589,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 164,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 38,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "permanent_index": 2,
     "day": "2026-12-05",
@@ -270,7 +270,7 @@
       "ad_flour": 3,
       "ad_jcb": 2,
       "ad_water": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796468452.4200327,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796457646.093683,
-      "ad_alfa_plus": 1796479247.1680546
+      "ad_alfa_plus": 1796484640.451055
     },
     "morning_ad_date": "2026-12-05"
   },

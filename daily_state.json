@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796441436.4435995,
+  "last_post_ts": 1796443251.3163946,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda dekabrda necha kun qo‘shimcha dam olinadi?",
-      "headline": "Dekabr oyida qo'shimcha dam kunlari! 🎉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/96ec345855c0766fc79f1b7f8f97c09c08cc67ef2f554abc1c878f22aa4c50c6.webp",
-      "ts": 1796270454.705387
-    },
     {
       "source_title": "Andijonda buvi va nabira oʻlimiga sababchi bo‘lgan Malibu haydovchisi 8 yilga qamaldi",
       "headline": "Andijonda Malibu haydovchisining 8 yillik jazosi",
@@ -240,11 +234,17 @@
       "headline": "Namanganda ko'rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er‑xotin qamaldi 🛑",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/44d0a2c4b47fda2556a4d8f441b3a8c5966a229e6c332e7885ba6017874b1b48.webp",
       "ts": 1796439668.2636018
+    },
+    {
+      "source_title": "O‘zbekistonda to‘rt oyda firibgarlikda ishlatilgan qariyb 1,4 mingta bank kartasi haqida ma’lumot kelib tushdi",
+      "headline": "Bank kartalarida firibgarlik: 1 377 ta karta bloklandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/e2771170db07b435bff2f17d62cf233084d49d2bed6e0376cecc967dd49afeeb.webp",
+      "ts": 1796443249.312249
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796441436.4412253,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 2
+    "count": 3
   }
 }

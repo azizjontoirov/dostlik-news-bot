@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796479247.1702073,
+  "last_post_ts": 1796481049.0721798,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон рақамли технологияларга 20 млрд доллар инвестиция жалб қилишни режалаштирмоқда. Нукус яқинида дата-парк ташкил этилади",
-      "headline": "O'zbekiston raqamli texnologiyalarga 20 mlrd dollar investitsiya jalb qilishni rejalashtirmoqda",
-      "image": "https://www.gazeta.uz/media/img/2026/12/h48rohm63uvfbW1PGtw17963057577235_212376_og.webp?r=1796308014",
-      "ts": 1796308250.1482277
-    },
     {
       "source_title": "O‘zbekistonda kompaniyasini chekka va olis tumanlarda joylashtirgan IT Park rezidentlari barcha soliqlardan ozod etiladi",
       "headline": "IT Park rezidentlari chekka tumanlarda soliqlardan ozod! 🚀💼",
@@ -240,11 +234,17 @@
       "headline": "Toshkent viloyatida monitoring stansiyalarini o'chirib qo'ygan 24 ta korxona aniqlandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/dbb36f7afbc9edc6175933640c0c80aa5ed19cc0f90921da8fdb0ddace2d05f1.webp",
       "ts": 1796477448.2302117
+    },
+    {
+      "source_title": "“Fuqarolik jamiyati haftaligi” bölib ötdi",
+      "headline": "Fuqarolik jamiyati haftaligi 📢",
+      "image": "https://storage.kun.uz/source/1/KIn_BDKEJYfgXFB5h0eK-97rGQJ70Cbs.jpg",
+      "ts": 1796481047.0675766
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796479247.1680574,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 16
+    "count": 17
   }
 }

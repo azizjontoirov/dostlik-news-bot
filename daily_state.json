@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796443251.3163946,
+  "last_post_ts": 1796445044.949012,
   "recent_posts": [
-    {
-      "source_title": "Andijonda buvi va nabira oʻlimiga sababchi bo‘lgan Malibu haydovchisi 8 yilga qamaldi",
-      "headline": "Andijonda Malibu haydovchisining 8 yillik jazosi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/d51a20f43d81a894c311dd38940eae5ea179dcd7b7fc642c0b865eb5fb804812.webp",
-      "ts": 1796272256.049339
-    },
     {
       "source_title": "Тошкентнинг 13 та кўчасида 4 декабрь куни транспорт ҳаракати вақти-вақти билан чекланади",
       "headline": "Tashkentda 4-dekabr kuni transport cheklanishi",
@@ -240,11 +234,17 @@
       "headline": "Bank kartalarida firibgarlik: 1 377 ta karta bloklandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/e2771170db07b435bff2f17d62cf233084d49d2bed6e0376cecc967dd49afeeb.webp",
       "ts": 1796443249.312249
+    },
+    {
+      "source_title": "Toşkentda Çorsu maydoni ostida yonğin çiqdi",
+      "headline": "To'shkentda Çorsu maydonida yerosti kollektorida yong'in⚡️",
+      "image": "https://storage.kun.uz/source/1/uxed44rn0xwu4bDfFOcNUBktAq9V8yDu.jpg",
+      "ts": 1796445042.9443133
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796441436.4412253,
@@ -289,6 +289,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 3
+    "count": 4
   }
 }

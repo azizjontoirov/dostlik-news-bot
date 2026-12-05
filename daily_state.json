@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796459448.6974115,
+  "last_post_ts": 1796461255.1397448,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda jismoniy shaxslarga tansoqchilik va “Virtual-SOS” xizmatlari ko‘rsatiladi",
-      "headline": "O'zbekistonda jismoniy shaxslarga tansoqchilik va “Virtual‑SOS” xizmatlari joriy etildi 🚨📡",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/6329fbe4bf288afe288e31070ce318dc2a31fa10a85d988cf7e05d04a4e3e167.webp",
-      "ts": 1796288454.5033853
-    },
     {
       "source_title": "“O‘zbekneftgaz” “Bunyodkor”ning Rivaldo oldidagi qarzini yopishga va’da berdi — manba",
       "headline": "Bunyodkor” Rivaldo qarzini yopishga va'da berdi",
@@ -240,11 +234,17 @@
       "headline": "Prezident kutubxonani “axborot‑resurs markazi”, yotoqxonani “talabalar turar joyi” deb atashni tanqid qildi 📚🏠",
       "image": "https://storage.kun.uz/source/1/vqy21xtZGtRZpBQrCfMruvvhKi_HsLUE.webp",
       "ts": 1796459446.6932323
+    },
+    {
+      "source_title": "“Bu o‘yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” — Javohir Sindorov",
+      "headline": "Bu o'yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” ♟️🗣️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/3fc535bab790abd83286773308ad37a38fba5ee25c8c24c18b480c3624c2ea86.webp",
+      "ts": 1796461253.135555
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796457646.093686,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 9
+    "count": 10
   }
 }

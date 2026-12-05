@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796484640.4540796,
+  "last_post_ts": 1796486455.07975,
   "recent_posts": [
-    {
-      "source_title": "Saida Mirziyoyeva Bolşoy teatrida «Oqquş köli» baletini tomoşa qildi",
-      "headline": "Saida Mirziyoyeva Bol'shoy teatrida “Oqqush ko'li” baletini tomosha qildi 🎭✨",
-      "image": "https://storage.kun.uz/source/1/5wI8eyXx2VRGpwh-YlHYtpV5r3ib3fRz.jpg",
-      "ts": 1796313667.4095392
-    },
     {
       "source_title": "Англиянинг «Фулҳэм» клуби иштирокида Янги Тошкентда футбол академияси очиш режалаштирилмоқда",
       "headline": "Yangi Toshkentda “Fullham” futbol akademiyasi! 🌍",
@@ -240,11 +234,17 @@
       "headline": "Prezident qishloq xo'jaligi sohasini faxriy unvonlar bilan taqdirladi 🌾🏅",
       "image": "https://gocdn.daryo.uz/large/2026/10/20/c41d075a2ed0958329a8891916ef596c3dcfba768a3df46aa3f1a2cbc882e5eb.webp",
       "ts": 1796482856.4137077
+    },
+    {
+      "source_title": "Pensionerlar uchun mol-mulk solig‘i imtiyozini kengaytirish taklif qilindi",
+      "headline": "Pensionerlar uchun mol‑mulk solig'i imtiyozini kengaytirish taklifi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/5fabd1a87fbdfbcb1433e607beda10927729ae8ef15243dcb736491e722e66bd.webp",
+      "ts": 1796486453.074734
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796484640.4510589,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 18
+    "count": 19
   }
 }

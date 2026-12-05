@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796486455.07975,
+  "last_post_ts": 1796488244.3414276,
   "recent_posts": [
-    {
-      "source_title": "Англиянинг «Фулҳэм» клуби иштирокида Янги Тошкентда футбол академияси очиш режалаштирилмоқда",
-      "headline": "Yangi Toshkentda “Fullham” futbol akademiyasi! 🌍",
-      "image": "https://www.gazeta.uz/media/img/2026/12/svrqq3lolbs29lfNVvT17963078581814_212386_og.webp?r=1796314322",
-      "ts": 1796315448.922751
-    },
     {
       "source_title": "Ўзбекистонга олиб кирилаётган маиший кимё воситалари орасида 25 кг прегабалин яширилгани аниқланди",
       "headline": "25 kg Pregabalin “maishiy kimyo” ostida aniqlandi",
@@ -240,11 +234,17 @@
       "headline": "Pensionerlar uchun mol‑mulk solig'i imtiyozini kengaytirish taklifi",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/5fabd1a87fbdfbcb1433e607beda10927729ae8ef15243dcb736491e722e66bd.webp",
       "ts": 1796486453.074734
+    },
+    {
+      "source_title": "Jizzaxda 17 nafar fuqaroni umraga yuborgan firma rahbariga nisbatan jinoyat ishi qo‘zg‘atildi",
+      "headline": "Jizzaxda umra ziyorati firibgarligi – 17 nafar fuqaroni o'g'irlagan firma rahbari haqida jinoyat ishi qo'zg'atildi 🌐⚖️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/eb9c279693ae008aa412c6eaffee60fd9e8f0792ab66912ff283e423a1c35bf7.webp",
+      "ts": 1796488242.337387
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796484640.4510589,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 19
+    "count": 20
   }
 }

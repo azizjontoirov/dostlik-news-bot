@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796481049.0721798,
+  "last_post_ts": 1796482858.4213676,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda kompaniyasini chekka va olis tumanlarda joylashtirgan IT Park rezidentlari barcha soliqlardan ozod etiladi",
-      "headline": "IT Park rezidentlari chekka tumanlarda soliqlardan ozod! 🚀💼",
-      "image": "https://gocdn.daryo.uz/large/2026/10/10/c9022a1240beb6dc0e59026c2b4bbdc5e05d103fb66ac6cb437ec8fb877d66e5.webp",
-      "ts": 1796310065.0475585
-    },
     {
       "source_title": "Saida Mirziyoyeva Bolşoy teatrida «Oqquş köli» baletini tomoşa qildi",
       "headline": "Saida Mirziyoyeva Bol'shoy teatrida “Oqqush ko'li” baletini tomosha qildi 🎭✨",
@@ -240,11 +234,17 @@
       "headline": "Fuqarolik jamiyati haftaligi 📢",
       "image": "https://storage.kun.uz/source/1/KIn_BDKEJYfgXFB5h0eK-97rGQJ70Cbs.jpg",
       "ts": 1796481047.0675766
+    },
+    {
+      "source_title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
+      "headline": "Prezident qishloq xo'jaligi sohasini faxriy unvonlar bilan taqdirladi 🌾🏅",
+      "image": "https://gocdn.daryo.uz/large/2026/10/20/c41d075a2ed0958329a8891916ef596c3dcfba768a3df46aa3f1a2cbc882e5eb.webp",
+      "ts": 1796482856.4137077
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796479247.1680574,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 17
+    "count": 18
   }
 }

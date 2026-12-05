@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796448649.8065803,
+  "last_post_ts": 1796450462.5961545,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonliklar Norvegiyada işlaş imkoniyatiga ega bölişi mumkin",
-      "headline": "O'zbekistonliklar Norvegiyada ishlash imkoniyati! 🌍",
-      "image": "https://storage.kun.uz/source/1/SP6-dpQsgQkzIxdzo_YZWc11lNpiDWGj.webp",
-      "ts": 1796277657.7859137
-    },
     {
       "source_title": "Tinimsiz 10 yil: OSON yubileyini nishonlamoqda",
       "headline": "Tinimsiz 10 yil: OSON yubileyini nishonlamoqda 🎉💳",
@@ -240,11 +234,17 @@
       "headline": "Yo'shilar uchun Germaniyada ishlash va o'qish imkoniyatlari kengaydi 🌍📚",
       "image": "https://storage.kun.uz/source/1/zcvMpvaE25XVDFrDJSuTltXB-d3_mE-V.webp",
       "ts": 1796448647.8020258
+    },
+    {
+      "source_title": "Nodirbek Abdusattorov ketma-ket ikkinçi bor Londonda çempion böldi",
+      "headline": "Nodirbek Abdusattorov London Chess Classicda ikkinchi marta g'olib!",
+      "image": "https://storage.kun.uz/source/1/BJZnAGC56IYLWPcvByigydO47CKkQZ8y.jpg",
+      "ts": 1796450460.5930188
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796446847.4217334,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 5
+    "count": 6
   }
 }

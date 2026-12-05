@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796464853.004197,
+  "last_post_ts": 1796466647.0517347,
   "recent_posts": [
-    {
-      "source_title": "Hisobvaraq-faktura va yukxat: tadbirkorlar qanday xatolarga yöl qöymoqda? - soliq maslahatçisidan tavsiyalar",
-      "headline": "Hisobvaraq‑faktura va yukxat: xatolarni bartaraf eting! 📄",
-      "image": "https://storage.kun.uz/source/1/qK7xgGL-xQE5oWzmbcOvSPl8owhF4P2g.jpg",
-      "ts": 1796293850.133
-    },
     {
       "source_title": "OKMKni sanoat suvi bilan taminlovchi yangi nasos stansiyasi ochildi",
       "headline": "OKMKga yangi sanoat suvi nasos stansiyasi ochildi 🚰",
@@ -240,11 +234,17 @@
       "headline": "Octobank'da kreditni qayta moliyalashtiring – qulay shartlar! 💳✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/8d6652b4ba2de87fc4c19d912191c832777a5d0d7e84b778c8f47e7af6efdd75.webp",
       "ts": 1796464850.999494
+    },
+    {
+      "source_title": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
+      "headline": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
+      "image": "https://storage.kun.uz/source/1/0KuRc46cSlYzKz29r3WZtQ2EKzYcmtWO.png",
+      "ts": 1796466645.046791
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796462806.0841758,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 11
+    "count": 12
   }
 }

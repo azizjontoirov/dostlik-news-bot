@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796454056.9397402,
+  "last_post_ts": 1796455849.1568146,
   "recent_posts": [
-    {
-      "source_title": "Toshkent shahar hokimligi binosini mukammal ta’mirlashga 6,6 mlrd so‘m ajratiladi",
-      "headline": "Toshkent hokimligi binosiga 6,6 mlrd so'm mukammal ta'mirlash uchun ajratildi 🏢🔧",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/bb96386cb5acb774d6d8bcd78fb6c375ac635bc6fd68f504f97e60a440a44579.webp",
-      "ts": 1796283045.8203897
-    },
     {
       "source_title": "“Abduqodirdan ko‘p narsa o‘rganaman” — Gexi",
       "headline": "Abduqodirdan ko'p narsa o'rganaman” – Gexi ⚽️🗣️",
@@ -240,11 +234,17 @@
       "headline": "Elektr‑gaz kompensatsiyasi onlayn ariza bilan! 📄",
       "image": "https://gocdn.daryo.uz/large/2026/10/09/386cee0d27e1401e750a4b4bde63acad33696d2e7e71bf30a539e019e546ac59.webp",
       "ts": 1796454054.9354234
+    },
+    {
+      "source_title": "O‘zbekistonda 10 oyda ijara shartnomalari bo‘yicha 1,2 trln so‘mdan ortiq soliq hisoblandi",
+      "headline": "O'zbekistonda ijara shartnomalari bo'yicha 1,2 trln so'mdan ortiq soliq hisoblandi 📊🏠",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/308b1f34d503b3a00475b67809ec362d0c3d7ab9ea6df5899c55d5fe55536f53.webp",
+      "ts": 1796455847.1512043
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796452236.4034293,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 7
+    "count": 8
   }
 }

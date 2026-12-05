@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796403659.297624,
+  "last_post_ts": 1796437861.1834345,
   "recent_posts": [
-    {
-      "source_title": "«Инсон руҳияти муҳандиси» ва «тафаккур меъмори». Президент — Зиёлилар кенгаши ҳақида",
-      "headline": "Inson ruhiyati muhandisi” va “tafakkur me'mori” – Ziyolilar kengashi yangilandi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/tdqqfr6iq8slezZQgAs17962380461751_212301_og.webp?r=1796251309",
-      "ts": 1796265045.5544403
-    },
     {
       "source_title": "Синдаров шахмат тожи учун баҳснинг еттинчи партиясида Гукеш билан дуранг ўйнади",
       "headline": "Sinadarov Gukesh bilan duzlik o'ynadi",
@@ -240,11 +234,17 @@
       "headline": "Prezident Jahon banki rahbariyatini qabul qildi 🌍🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/04/48a6fc7b8f4cf57104258603bdf5dc0a9af0c3953d49f90a471c10dc37614e62.webp",
       "ts": 1796401847.8032289
+    },
+    {
+      "source_title": "Hasanboy Dösmatov WBA Gold va IBA Pro çempionlik kamarlarini qölga kiritdi",
+      "headline": "Hasanboy Dösmatov WBA Gold va IBA Pro kamarlarini qo'lga kiritdi 🥊",
+      "image": "https://storage.kun.uz/source/1/w0VBP3pKdkGKuMszwC-31wd-EmrEcH6l.jpg",
+      "ts": 1796437859.1803927
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796436046.2316442,
@@ -287,7 +287,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-04",
-    "count": 20
+    "day": "2026-12-05",
+    "count": 1
   }
 }

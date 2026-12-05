@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796468452.4224775,
+  "last_post_ts": 1796470251.7734199,
   "recent_posts": [
-    {
-      "source_title": "OKMKni sanoat suvi bilan taminlovchi yangi nasos stansiyasi ochildi",
-      "headline": "OKMKga yangi sanoat suvi nasos stansiyasi ochildi 🚰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/31d1e75ca0d3e18a7667d623ab1bc939c4bbb80bea9043d99bae4d4c33baee8d.webp",
-      "ts": 1796297448.1114826
-    },
     {
       "source_title": "O‘zbekistonda uchuvchilikka o‘qiyotgan kursantlar kamida 15 yil harbiy xizmat o‘tashi majburiy bo‘lishi mumkin",
       "headline": "Harbiy uchuvchilarni 15 yil xizmatga majbur qilish rejalashtirilmoqda",
@@ -240,11 +234,17 @@
       "headline": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
       "image": "https://storage.kun.uz/source/1/0KuRc46cSlYzKz29r3WZtQ2EKzYcmtWO.png",
       "ts": 1796466645.046791
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21-oraliq anjumani ishtirokchilariga tabrik yo‘lladi",
+      "headline": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21‑oraliq anjumani ishtirokchilariga tabrik yo'lladi 🎉🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/d1e1ad7763da0a7e3a45b95c65a2ad4b619ece3a51abd4ba80eacbda0612cf6d.webp",
+      "ts": 1796470249.7696326
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796468452.4200358,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 12
+    "count": 13
   }
 }

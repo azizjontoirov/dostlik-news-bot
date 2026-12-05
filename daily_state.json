@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796445044.949012,
+  "last_post_ts": 1796446847.4239259,
   "recent_posts": [
     {
       "source_title": "Тошкентнинг 13 та кўчасида 4 декабрь куни транспорт ҳаракати вақти-вақти билан чекланади",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796441436.4412253,
+    "last_ad_ts": 1796446847.4217334,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 162,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 160,
+      "ad_water": 161,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -267,13 +267,14 @@
     "day": "2026-12-05",
     "today": {
       "ad_flour": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_water": 1
     },
     "last_shown": {
       "ad_flour": 1796436046.2316413,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796403659.2956533,
+      "ad_water": 1796446847.4217308,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

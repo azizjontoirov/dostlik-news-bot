@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796437861.1834345,
+  "last_post_ts": 1796439670.2666206,
   "recent_posts": [
-    {
-      "source_title": "Синдаров шахмат тожи учун баҳснинг еттинчи партиясида Гукеш билан дуранг ўйнади",
-      "headline": "Sinadarov Gukesh bilan duzlik o'ynadi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/ulobtmcvfqv84i1zNaA17962373864031_212299_og.webp?r=1796248869",
-      "ts": 1796266853.1141925
-    },
     {
       "source_title": "O‘zbekistonda dekabrda necha kun qo‘shimcha dam olinadi?",
       "headline": "Dekabr oyida qo'shimcha dam kunlari! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Hasanboy Dösmatov WBA Gold va IBA Pro kamarlarini qo'lga kiritdi 🥊",
       "image": "https://storage.kun.uz/source/1/w0VBP3pKdkGKuMszwC-31wd-EmrEcH6l.jpg",
       "ts": 1796437859.1803927
+    },
+    {
+      "source_title": "Namanganda ko‘rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er-xotin qamaldi",
+      "headline": "Namanganda ko'rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er‑xotin qamaldi 🛑",
+      "image": "https://gocdn.daryo.uz/large/2026/12/04/44d0a2c4b47fda2556a4d8f441b3a8c5966a229e6c332e7885ba6017874b1b48.webp",
+      "ts": 1796439668.2636018
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796436046.2316442,
@@ -288,6 +288,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 1
+    "count": 2
   }
 }

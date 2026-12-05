@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796446847.4239259,
+  "last_post_ts": 1796448649.8065803,
   "recent_posts": [
-    {
-      "source_title": "Тошкентнинг 13 та кўчасида 4 декабрь куни транспорт ҳаракати вақти-вақти билан чекланади",
-      "headline": "Tashkentda 4-dekabr kuni transport cheklanishi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/424vnjfepd12ejNmuqN17962753329609_212312_og.webp?r=1796275378",
-      "ts": 1796275852.2134356
-    },
     {
       "source_title": "Özbekistonliklar Norvegiyada işlaş imkoniyatiga ega bölişi mumkin",
       "headline": "O'zbekistonliklar Norvegiyada ishlash imkoniyati! 🌍",
@@ -240,11 +234,17 @@
       "headline": "To'shkentda Çorsu maydonida yerosti kollektorida yong'in⚡️",
       "image": "https://storage.kun.uz/source/1/uxed44rn0xwu4bDfFOcNUBktAq9V8yDu.jpg",
       "ts": 1796445042.9443133
+    },
+    {
+      "source_title": "Yoşlar uçun Germaniyada işlaş va öqiş imkoniyatlari kengayadi",
+      "headline": "Yo'shilar uchun Germaniyada ishlash va o'qish imkoniyatlari kengaydi 🌍📚",
+      "image": "https://storage.kun.uz/source/1/zcvMpvaE25XVDFrDJSuTltXB-d3_mE-V.webp",
+      "ts": 1796448647.8020258
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796446847.4217334,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 4
+    "count": 5
   }
 }

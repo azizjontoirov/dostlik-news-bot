@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796439670.2666206,
+  "last_post_ts": 1796441436.4435995,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda dekabrda necha kun qo‘shimcha dam olinadi?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796436046.2316442,
+    "last_ad_ts": 1796441436.4412253,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 162,
@@ -261,12 +261,13 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 36
+      "ad_jcb": 37
     },
     "permanent_index": 2,
     "day": "2026-12-05",
     "today": {
-      "ad_flour": 1
+      "ad_flour": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1796436046.2316413,
@@ -281,7 +282,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796398241.365407
+      "ad_jcb": 1796441436.4412231
     },
     "morning_ad_date": "2026-12-05"
   },

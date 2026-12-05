@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796473837.1382923,
+  "last_post_ts": 1796475659.3579702,
   "recent_posts": [
-    {
-      "source_title": "Sindorov tojni tortib oladimi? Siyosatga qorishib ketgan 150 yillik tarix va Qosimjonovdan ilhomlangan avlod",
-      "headline": "Sindorov tojga intilmoqda! 🌟",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/0c3535c796892c41787a3bd39c1ec028c1e0727675fbb9c93c0fab20c0328d5c.webp",
-      "ts": 1796302860.699253
-    },
     {
       "source_title": "O‘zbekiston Superligasida mavsum yakunlandi: “Neftchi” — chempion, “Paxtakor” va “Navbahor” sovrindorlar qatorida",
       "headline": "O'zbekiston Superligasida yangi chempion!",
@@ -240,11 +234,17 @@
       "headline": "Nasiya savdo bozorini tartibga soluvchi qonun qabul qilindi",
       "image": "https://storage.kun.uz/source/1/hLMpySni0O4Ce4SJEjKrXc8ltVRb6z-j.png",
       "ts": 1796472057.6595604
+    },
+    {
+      "source_title": "Pokistondagi oltin konida jangarilar 1000 ga yaqin odamni garovga oldi. Qurbonlar bor",
+      "headline": "Pokistondagi oltin koni hujumi: 1000 ga yaqin odam garovda ⚠️🛡️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/05/8182760ed2af68cc0a5c44806de0f1735634b26ded8bb57ac986884f803bc951.webp",
+      "ts": 1796475657.3532135
     }
   ],
   "morning_sent_date": "2026-12-05",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796473837.1362646,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-05",
-    "count": 14
+    "count": 15
   }
 }

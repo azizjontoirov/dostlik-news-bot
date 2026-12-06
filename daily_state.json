@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796567454.5256982,
+  "last_post_ts": 1796569255.732053,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон БМТнинг Фаластин масаласини тинч йўл билан ҳал этиш тўғрисидаги резолюциясини қўллаб-қувватлади",
-      "headline": "O'zbekiston BMTning Falastin masalasini tinch yo'l bilan hal etish rezolyutsiyasini qo'llab‑quvvatladi",
-      "image": "https://www.gazeta.uz/media/img/2024/05/bGw1iX17169018777192_b.jpg",
-      "ts": 1796396456.7257283
-    },
     {
       "source_title": "“Bugun zimmamga ulkan mas’uliyat yuklandi” — Saida Mirziyoyeva",
       "headline": "Bugun zimmamga ulkan mas'uliyat yuklandi 🚀🗳️",
@@ -240,11 +234,17 @@
       "headline": "Sariosiyoda noqonuniy ov natijasida 350 mln so'mdan ortiq zarar! 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/cbd648f51c21519033b17d64349c24c9a23831f63bcef3faf619bbbedbc405f1.webp",
       "ts": 1796567452.5215247
+    },
+    {
+      "source_title": "Barça tuman va şaharlar hokimlari barqaror rivojlaniş sohasida Britaniya tajribasini örganmoqda",
+      "headline": "Barça tuman va shahar hokimlari barqaror rivojlanish sohasida Britaniya tajribasini o'rganmoqda 🌍🤝",
+      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
+      "ts": 1796569253.7288024
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796565643.893934,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 17
+    "count": 18
   }
 }

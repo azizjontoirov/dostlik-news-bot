@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796554846.5531664,
+  "last_post_ts": 1796556644.896376,
   "recent_posts": [
-    {
-      "source_title": "Саида Мирзиёева «Янги Ўзбекистон» партияси раиси этиб сайланди",
-      "headline": "Saida Mirziyoyeva Yangi O'zbekiston partiyasi raisi etib saylandi 🎉🗳️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/9r047biv515vaKW2uJf17961248274733_212483_og.webp?r=1796383827",
-      "ts": 1796383855.7453086
-    },
     {
       "source_title": "Тошкентликлар ноқулай об-ҳаво сабабли автобуслар кечикиши мумкинлигидан огоҳлантирилди",
       "headline": "Toshkentda ob-havo sababli avtobus kechikishi mumkin 🚍",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda yillik inflyatsiya 7%gacha pasaydi 📉",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/e51c1ca16b1126cfe54dc886799fd257796925da8ad181e2b8ed4bc42476c6fe.webp",
       "ts": 1796553046.45581
+    },
+    {
+      "source_title": "Superliga o‘tish o‘yini: “Qo‘qon-1912” “Surxon”ni mag‘lub etib, elitadagi o‘rnini saqlab qoldi",
+      "headline": "Superliga o'tish o'yini: “Qo'qon‑1912” “Surxon”ni mag'lub etib, elitadagi o'rnini saqlab qoldi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/1ff11291fe4a16452a8b9b98cfbb33ad25528a81d7f6085deb9cdb92f37b1dff.webp",
+      "ts": 1796556642.8922231
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796554846.5508249,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796547657.8318393,
+  "last_post_ts": 1796549447.7339103,
   "recent_posts": [
     {
       "source_title": "Butun dunyoni zabt etgan va tomoshabinlarni hayratda qoldiradigan Xitoyning syansya janridagi 5 ta ajoyib seriali",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796543778.8739262,
+    "last_ad_ts": 1796549447.7316477,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 166,
+      "ad_flour": 167,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 165,
@@ -269,11 +269,11 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 1,
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796533250.8554626,
+      "ad_flour": 1796549447.731645,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796538634.6576433,

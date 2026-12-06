@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796569255.732053,
+  "last_post_ts": 1796571040.180997,
   "recent_posts": [
     {
       "source_title": "“Bugun zimmamga ulkan mas’uliyat yuklandi” — Saida Mirziyoyeva",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796565643.893934,
+    "last_ad_ts": 1796571040.1785095,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 168,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 40,
-      "ad_alfa_plus": 3
+      "ad_alfa_plus": 4
     },
     "permanent_index": 2,
     "day": "2026-12-06",
@@ -270,7 +270,7 @@
       "ad_water": 3,
       "ad_jcb": 2,
       "ad_flour": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796560237.6685872,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796565643.8939319,
-      "ad_alfa_plus": 1796543778.8739238
+      "ad_alfa_plus": 1796571040.1785069
     },
     "morning_ad_date": "2026-12-06"
   },

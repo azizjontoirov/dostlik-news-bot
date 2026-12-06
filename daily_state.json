@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796529653.1035142,
+  "last_post_ts": 1796531441.7771552,
   "recent_posts": [
-    {
-      "source_title": "«Мақсадимиз — 2030 йилга бориб яшаб қолиш кўрсаткичини 85 фоизга етказиш». Шифокорлар ҳаддан ташқари кам вазнли чақалоқлар ҳаётини қандай сақлаб қолмоқда?",
-      "headline": "Maqsadimiz – 2030 yilga borib yashab qolish ko'rsatkichini 85%ga yetkazish 🏥👶",
-      "image": "https://www.gazeta.uz/media/img/2026/11/qoqb2p0cmiu85yaUlBO17948256815209_212320_og.webp?r=1796358553",
-      "ts": 1796358641.7542784
-    },
     {
       "source_title": "“Partiyalarni bu tarzda boy bermasligim kerak”. Gukesh va Sindorov — Jahon chempionatining 8-partiyasi haqida",
       "headline": "Partiyalarni bu tarzda boy bermasligim kerak",
@@ -240,11 +234,17 @@
       "headline": "Sun'iy intellektda yangi sahna: Kotib AI startapi prezident bilan uchrashdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/f740e5106717072b5efce1c1ab4ee3e0f86bfbb31ce49224fd425d2e5ccaff9b.webp",
       "ts": 1796529651.0988052
+    },
+    {
+      "source_title": "Fargʻonada ayolni traktor gʻildiragi bosib qoldi",
+      "headline": "Traktor g'ildiragi ayolni bosib qoldi – Farg'ona",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/de566f9920b42380146b38e42e03be9a6b393b597b8cca1bc3d14253b60ccda0.webp",
+      "ts": 1796531439.7700875
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796527846.2284298,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 3
+    "count": 4
   }
 }

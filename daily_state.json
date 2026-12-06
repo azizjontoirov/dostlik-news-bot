@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796560237.6728864,
+  "last_post_ts": 1796562050.0186124,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda dollar kursi ketma-ket uchinchi kun ko‘tarildi",
-      "headline": "Dollar kursi uchinchi kun ketma‑ket ko'tarildi",
-      "image": "https://gocdn.daryo.uz/large/2026/10/02/d810368c8715476926b9ac6effac81f448b6d7841c62946e4f232a7004806d69.webp",
-      "ts": 1796389260.761065
-    },
     {
       "source_title": "Xalqaro ijodkorlarning 3 kunlik taşrifi yakunlandi: asosiy tafsilotlar",
       "headline": "Xalqaro ijodkorlar To'shkentda 3 kunlik tashrifni yakunladi 🎬🌟",
@@ -240,11 +234,17 @@
       "headline": "Vazningiz muammo emas: 40 yoshdan keyin tanangizni kuzatish uchun 5 muhim ko'rsatkich",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/3b4d3580c8aebd6cdb0666507a283a8ef1543088555b15cfdb86f18d10854ac5.webp",
       "ts": 1796558451.120105
+    },
+    {
+      "source_title": "Aholiga issiqlik ulaşadigan maskan – kömir omboridan reportaj",
+      "headline": "Aholiga issiqlik yetkazadigan maskan – kömir omboridan reportaj 🔥🚂",
+      "image": "https://storage.kun.uz/source/1/SA7TVuu-mfpAWprO11EeyBaGlvJkjB9q.jpg",
+      "ts": 1796562048.0143647
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796560237.668589,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 14
+    "count": 15
   }
 }

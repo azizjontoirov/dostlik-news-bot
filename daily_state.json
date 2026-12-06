@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796543778.8763206,
+  "last_post_ts": 1796545847.435087,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda sovuq havo sabab gaz zapravkalar ishiga vaqtinchalik cheklovlar kiritilishi mumkin",
-      "headline": "Toshkentda gaz zapravkalariga vaqtinchalik cheklovlar kiritilishi mumkin ❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/fb785588c2ce3355f93f681aa899f00ba288d9ac67f1ceb62e18a13e31e31596.webp",
-      "ts": 1796373049.586233
-    },
     {
       "source_title": "Пенсионерларнинг мол-мулк солиғи бўйича имтиёз қўлланиладиган уй-жой майдонини 200 кв метргача ошириш таклиф этилмоқда",
       "headline": "Pensionerlar uchun mol‑mulk soliği imtiyozining maydoni 200 m² gacha kengaytirildi 🏡",
@@ -240,11 +234,17 @@
       "headline": "Pensiya kartasiga 1% ustama qayta ko'rib chiqilishi mumkin 💳📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/952a1a1bc3ed286d06b86a68ce012a40445a11061308aeac4f5791d36991891b.webp",
       "ts": 1796542241.2711089
+    },
+    {
+      "source_title": "Dam olish kunlari uchun seriallar: qish oqshomlarida nima tomosha qilish mumkin?",
+      "headline": "Dam olish kunlari uchun serial tavsiyalari 📺✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/304c25272ef7167e120197e695afcb7a41b0987652a9a3da3ceb19fdceefdaf4.webp",
+      "ts": 1796545845.4305024
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796543778.8739262,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 8
+    "count": 9
   }
 }

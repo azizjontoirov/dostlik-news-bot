@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796533250.8580098,
+  "last_post_ts": 1796535054.8244784,
   "recent_posts": [
-    {
-      "source_title": "“Partiyalarni bu tarzda boy bermasligim kerak”. Gukesh va Sindorov — Jahon chempionatining 8-partiyasi haqida",
-      "headline": "Partiyalarni bu tarzda boy bermasligim kerak",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/612edfe25b7ab6a90208933bda193b4103cce0bad549066348a9662bf596ecd9.webp",
-      "ts": 1796362250.537501
-    },
     {
       "source_title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
       "headline": "Ijtimoiy himoya sohasida o'rnak ko'rsatuvchi to'rt nafar fuqaroga medallar va ordenlar taqdirlandi",
@@ -240,11 +234,17 @@
       "headline": "Traktor g'ildiragi ayolni bosib qoldi – Farg'ona",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/de566f9920b42380146b38e42e03be9a6b393b597b8cca1bc3d14253b60ccda0.webp",
       "ts": 1796531439.7700875
+    },
+    {
+      "source_title": "Хоразм, Қашқадарё ва Самарқандда ҳам метан заправкалар фаолиятига чекловлар киритилади",
+      "headline": "Metan zapravkalariga vaqtincha cheklovlar 🚧",
+      "image": "https://www.gazeta.uz/media/img/2025/03/AoXyvV17426999077064_212546_og.webp?r=1796534537",
+      "ts": 1796535052.8213036
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796533250.8554654,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 4
+    "count": 5
   }
 }

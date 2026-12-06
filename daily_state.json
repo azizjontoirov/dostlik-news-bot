@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796490047.330253,
+  "last_post_ts": 1796524247.0814023,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонга олиб кирилаётган маиший кимё воситалари орасида 25 кг прегабалин яширилгани аниқланди",
-      "headline": "25 kg Pregabalin “maishiy kimyo” ostida aniqlandi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/7mab711fh24bc0ozWac17963061228988_212394_og.webp?r=1796322860",
-      "ts": 1796351446.3261778
-    },
     {
       "source_title": "Фото: Тошкентда бош арчани Янги йил байрамига тайёрлаш қандай кечмоқда?",
       "headline": "Toshkentda yangi yil archasi qurilmoqda! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Jizzaxda umra ziyorati firibgarligi – 17 nafar fuqaroni o'g'irlagan firma rahbari haqida jinoyat ishi qo'zg'atildi 🌐⚖️",
       "image": "https://gocdn.daryo.uz/large/2026/12/05/eb9c279693ae008aa412c6eaffee60fd9e8f0792ab66912ff283e423a1c35bf7.webp",
       "ts": 1796488242.337387
+    },
+    {
+      "source_title": "“Oltin olma, duo ol. Harakatda barakat” – dunyoga maşhur bloger Toşkentga keldi",
+      "headline": "Oltin olma, duo ol! 🌟✈️",
+      "image": "https://storage.kun.uz/source/1/wB9V7K-9BuLXKMnWznvNOpER0lcUQ3ye.webp",
+      "ts": 1796524245.0768356
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796522445.2430062,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-05",
-    "count": 20
+    "day": "2026-12-06",
+    "count": 1
   }
 }

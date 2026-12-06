@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796524247.0814023,
+  "last_post_ts": 1796526056.2746165,
   "recent_posts": [
-    {
-      "source_title": "Фото: Тошкентда бош арчани Янги йил байрамига тайёрлаш қандай кечмоқда?",
-      "headline": "Toshkentda yangi yil archasi qurilmoqda! 🎉",
-      "image": "https://www.gazeta.uz/media/img/2026/12/t1c1rsdo9jlq1cehmuM17963041168230_212399_og.webp?r=1796352233",
-      "ts": 1796353258.3966575
-    },
     {
       "source_title": "Ботир Қудратхўжаев Ўзбекистон регби федерацияси раиси бўлди",
       "headline": "Botir Qudratxo'jaev O'zbekiston regbi federatsiyasi raisi bo'ldi 🏉",
@@ -240,11 +234,17 @@
       "headline": "Oltin olma, duo ol! 🌟✈️",
       "image": "https://storage.kun.uz/source/1/wB9V7K-9BuLXKMnWznvNOpER0lcUQ3ye.webp",
       "ts": 1796524245.0768356
+    },
+    {
+      "source_title": "Saida Mirziyoyeva Mehribon Aliyevaga minnatdorlik bildirdi",
+      "headline": "Saida Mirziyoyeva Aliyevaga minnatdorlik bildirdi 🙏🇺🇿",
+      "image": "https://storage.kun.uz/source/1/6ojSirV546ZRdNWTxic6GjR7I50G8lLg.jpg",
+      "ts": 1796526054.2643964
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796522445.2430062,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 1
+    "count": 2
   }
 }

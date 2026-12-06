@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796535054.8244784,
+  "last_post_ts": 1796536852.9254072,
   "recent_posts": [
-    {
-      "source_title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
-      "headline": "Ijtimoiy himoya sohasida o'rnak ko'rsatuvchi to'rt nafar fuqaroga medallar va ordenlar taqdirlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/1b38e022bf4782ebf7a2468e9c2b19dac4a65b0998c77313580444f54301475a.webp",
-      "ts": 1796364056.762974
-    },
     {
       "source_title": "Ўзбекистонда солиқ кешбэги фақат нақд пулдаги харидлар учун сақлаб қолиниши мумкин",
       "headline": "Soliq keshbeki faqat naqd pulda saqlanadi!",
@@ -240,11 +234,17 @@
       "headline": "Metan zapravkalariga vaqtincha cheklovlar 🚧",
       "image": "https://www.gazeta.uz/media/img/2025/03/AoXyvV17426999077064_212546_og.webp?r=1796534537",
       "ts": 1796535052.8213036
+    },
+    {
+      "source_title": "Қандли диабет. Касалликни қандай аниқлаш мумкин ва ташхис қўйилгандан кейин нима қилиш керак?",
+      "headline": "Qandli diabet: qanday aniqlash va keyingi qadamlar?",
+      "image": "https://www.gazeta.uz/media/img/2026/12/8e9s9rmhr8g63XqQrde17962143247504_212509_og.webp?r=1796397893",
+      "ts": 1796536850.9214034
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796533250.8554654,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 5
+    "count": 6
   }
 }

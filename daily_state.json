@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796562050.0186124,
+  "last_post_ts": 1796563846.0930223,
   "recent_posts": [
-    {
-      "source_title": "Xalqaro ijodkorlarning 3 kunlik taşrifi yakunlandi: asosiy tafsilotlar",
-      "headline": "Xalqaro ijodkorlar To'shkentda 3 kunlik tashrifni yakunladi 🎬🌟",
-      "image": "https://storage.kun.uz/source/1/lacZu_bkO7GWWoQ6ChoyEHkKKZOZA9tA.png",
-      "ts": 1796391049.7006161
-    },
     {
       "source_title": "Гулрухсор Хатамова «Янги Ўзбекистон» партияси бош котиби этиб сайланди",
       "headline": "Gulruhso'r Xatamova “Yangi O'zbekiston” partiyasining bosh kotibi etib saylandi",
@@ -240,11 +234,17 @@
       "headline": "Aholiga issiqlik yetkazadigan maskan – kömir omboridan reportaj 🔥🚂",
       "image": "https://storage.kun.uz/source/1/SA7TVuu-mfpAWprO11EeyBaGlvJkjB9q.jpg",
       "ts": 1796562048.0143647
+    },
+    {
+      "source_title": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi",
+      "headline": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi 📞🤝",
+      "image": "https://storage.kun.uz/source/1/dySRtoEdGDV_0vDi_ienReSs9gww-Itm.jpg",
+      "ts": 1796563844.0895846
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796560237.668589,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 15
+    "count": 16
   }
 }

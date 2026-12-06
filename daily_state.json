@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796549447.7339103,
+  "last_post_ts": 1796551255.7593088,
   "recent_posts": [
-    {
-      "source_title": "Butun dunyoni zabt etgan va tomoshabinlarni hayratda qoldiradigan Xitoyning syansya janridagi 5 ta ajoyib seriali",
-      "headline": "Xitoyning syansya janridagi 5 ajoyib seriali 🌟📺",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/e0da5cc5e15086937db2ba7bf1eb86b2d37bc4d58027b6e865a2ad2c29d0ddc6.webp",
-      "ts": 1796378451.215809
-    },
     {
       "source_title": "Hududlarda metan-zapravkalar faoliyatiga vaqtinça çeklovlar kiritilmoqda",
       "headline": "Metan‑zapravkalar faoliyatiga vaqtincha cheklovlar kiritildi 🚧",
@@ -240,11 +234,17 @@
       "headline": "Maldivga sayohat qilgan o'zbeklar soni 4,8 baravar oshdi 🌴✈️",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/007df4aa76ec67dad12be4b60e4416189bff66c2089937d913e8f1ed5303aaf8.webp",
       "ts": 1796547655.8288105
+    },
+    {
+      "source_title": "Chirchiqdagi maktabda 9-sinf o‘quvchisi ikkinchi qavatdan yiqilib tushdi",
+      "headline": "Chirchiqdagi maktabda o'quvchi yiqildi",
+      "image": "https://gocdn.daryo.uz/large/2026/09/28/083b457a159cd176b918ddee9ec4a79a50a6e475628f6b84274ae11be322ba2d.webp",
+      "ts": 1796551253.738559
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796549447.7316477,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 10
+    "count": 11
   }
 }

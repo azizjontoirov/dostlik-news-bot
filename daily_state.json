@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796572851.275008,
+  "last_post_ts": 1796574647.2711394,
   "recent_posts": [
-    {
-      "source_title": "Prezident Jahon banki rahbariyatini qabul qildi",
-      "headline": "Prezident Jahon banki rahbariyatini qabul qildi 🌍🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/48a6fc7b8f4cf57104258603bdf5dc0a9af0c3953d49f90a471c10dc37614e62.webp",
-      "ts": 1796401847.8032289
-    },
     {
       "source_title": "Hasanboy Dösmatov WBA Gold va IBA Pro çempionlik kamarlarini qölga kiritdi",
       "headline": "Hasanboy Dösmatov WBA Gold va IBA Pro kamarlarini qo'lga kiritdi 🥊",
@@ -240,11 +234,17 @@
       "headline": "Xorijda safar qilayotgan O'zbek fuqarolariga muhim ogohlantirish",
       "image": "",
       "ts": 1796572849.270964
+    },
+    {
+      "source_title": "O‘zbekistonlik MMA jangchisi doping sabab Osiyo o‘yinlari-2026 bronza medalidan mahrum etildi",
+      "headline": "O'zbekistonlik MMA jangchisi doping sabab bronza medalidan mahrum etildi 🥉🚫",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/21456e4d1ce8de7c86193f4dddc0c680ad9a80338ed424de5138e789a28b0dc8.webp",
+      "ts": 1796574645.2670932
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796571040.1785095,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 19
+    "count": 20
   }
 }

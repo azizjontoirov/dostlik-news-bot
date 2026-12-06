@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796540449.7193475,
+  "last_post_ts": 1796542243.2743819,
   "recent_posts": [
-    {
-      "source_title": "Кечаси -10 даражагача пасайиши мумкин. Ўзгидромет январь учун дастлабки прогнозини эълон қилди",
-      "headline": "Kechasi -10 darajagacha pasayishi mumkin 🌡️❄️",
-      "image": "https://www.gazeta.uz/media/img/2026/01/7essbumooknk91iLFOn17691106872645_212410_og.webp?r=1796368829",
-      "ts": 1796369451.0534403
-    },
     {
       "source_title": "Toshkentda sovuq havo sabab gaz zapravkalar ishiga vaqtinchalik cheklovlar kiritilishi mumkin",
       "headline": "Toshkentda gaz zapravkalariga vaqtinchalik cheklovlar kiritilishi mumkin ❄️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston 2028-yildan Xalqaro Taraqqiyot Uyushmasining donor mamlakatlari qatoriga qo'shiladi 🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/d8dd1e38ec2e21f093fb860b69e2bd25af64abf7667a8cf31a9713c07a20f3a6.webp",
       "ts": 1796540447.7152214
+    },
+    {
+      "source_title": "Pensiyani kartada oluvchilarga 1 foizlik ustama qayta ko‘rib chiqilishi mumkin",
+      "headline": "Pensiya kartasiga 1% ustama qayta ko'rib chiqilishi mumkin 💳📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/952a1a1bc3ed286d06b86a68ce012a40445a11061308aeac4f5791d36991891b.webp",
+      "ts": 1796542241.2711089
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796538634.657646,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 7
+    "count": 8
   }
 }

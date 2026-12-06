@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796571040.180997,
+  "last_post_ts": 1796572851.275008,
   "recent_posts": [
-    {
-      "source_title": "“Bugun zimmamga ulkan mas’uliyat yuklandi” — Saida Mirziyoyeva",
-      "headline": "Bugun zimmamga ulkan mas'uliyat yuklandi 🚀🗳️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/68febf33bce1dca5b25299d91294e1a5a3470b9ba7cce95bdf706e2db8e76098.webp",
-      "ts": 1796400055.7106748
-    },
     {
       "source_title": "Prezident Jahon banki rahbariyatini qabul qildi",
       "headline": "Prezident Jahon banki rahbariyatini qabul qildi 🌍🤝",
@@ -240,11 +234,17 @@
       "headline": "Barça tuman va shahar hokimlari barqaror rivojlanish sohasida Britaniya tajribasini o'rganmoqda 🌍🤝",
       "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
       "ts": 1796569253.7288024
+    },
+    {
+      "source_title": "Xorijda bölib turgan va tranzit yönalişida harakatlanayotgan özbekistonliklar ogohlantirildi",
+      "headline": "Xorijda safar qilayotgan O'zbek fuqarolariga muhim ogohlantirish",
+      "image": "",
+      "ts": 1796572849.270964
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796571040.1785095,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 18
+    "count": 19
   }
 }

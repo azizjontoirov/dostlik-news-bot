@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796556644.896376,
+  "last_post_ts": 1796558453.1287582,
   "recent_posts": [
-    {
-      "source_title": "Тошкентликлар ноқулай об-ҳаво сабабли автобуслар кечикиши мумкинлигидан огоҳлантирилди",
-      "headline": "Toshkentda ob-havo sababli avtobus kechikishi mumkin 🚍",
-      "image": "https://www.gazeta.uz/media/img/2025/02/mKVEO017407233338880_212488_og.webp?r=1796385508",
-      "ts": 1796385660.9323244
-    },
     {
       "source_title": "O‘zbekistonda dollar kursi ketma-ket uchinchi kun ko‘tarildi",
       "headline": "Dollar kursi uchinchi kun ketma‑ket ko'tarildi",
@@ -240,11 +234,17 @@
       "headline": "Superliga o'tish o'yini: “Qo'qon‑1912” “Surxon”ni mag'lub etib, elitadagi o'rnini saqlab qoldi",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/1ff11291fe4a16452a8b9b98cfbb33ad25528a81d7f6085deb9cdb92f37b1dff.webp",
       "ts": 1796556642.8922231
+    },
+    {
+      "source_title": "Vazningiz muammo emas: 40 yoshdan keyin tarozidagi raqamlardan ko‘ra ancha muhimroq bo‘lgan 5 ta ko‘rsatkich",
+      "headline": "Vazningiz muammo emas: 40 yoshdan keyin tanangizni kuzatish uchun 5 muhim ko'rsatkich",
+      "image": "https://gocdn.daryo.uz/large/2026/12/06/3b4d3580c8aebd6cdb0666507a283a8ef1543088555b15cfdb86f18d10854ac5.webp",
+      "ts": 1796558451.120105
     }
   ],
   "morning_sent_date": "2026-12-06",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796554846.5508249,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-06",
-    "count": 13
+    "count": 14
   }
 }

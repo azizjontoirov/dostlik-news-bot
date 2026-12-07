@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796646641.6648183,
+  "last_post_ts": 1796648461.8649015,
   "recent_posts": [
-    {
-      "source_title": "Pokistondagi oltin konida jangarilar 1000 ga yaqin odamni garovga oldi. Qurbonlar bor",
-      "headline": "Pokistondagi oltin koni hujumi: 1000 ga yaqin odam garovda ⚠️🛡️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/8182760ed2af68cc0a5c44806de0f1735634b26ded8bb57ac986884f803bc951.webp",
-      "ts": 1796475657.3532135
-    },
     {
       "source_title": "Toshkent viloyatida 24 ta korxona monitoring stansiyalarini o‘chirib qo‘ygani, 36 tasi esa umuman o‘rnatmagani aniqlandi",
       "headline": "Toshkent viloyatida monitoring stansiyalarini o'chirib qo'ygan 24 ta korxona aniqlandi",
@@ -240,11 +234,17 @@
       "headline": "Saida Mirziyoyeva Sky Grace Cup 2026 turnirini ko'rdi 🌟🤸‍♀️",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/a07c3ff8e0986a11b044ea07812ddec80393460c91024e92c8f15a9aa7d34e20.webp",
       "ts": 1796644864.4575887
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
+      "headline": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatini ko'rib chiqdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/d8fead078156a5bf68246d644ba0d9f122b2637a84c4a84af58f876b30922535.webp",
+      "ts": 1796648459.8603306
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796646641.6620493,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 14
+    "count": 15
   }
 }

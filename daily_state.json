@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796632251.9677298,
+  "last_post_ts": 1796634059.3247578,
   "recent_posts": [
-    {
-      "source_title": "“Bu o‘yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” — Javohir Sindorov",
-      "headline": "Bu o'yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” ♟️🗣️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/3fc535bab790abd83286773308ad37a38fba5ee25c8c24c18b480c3624c2ea86.webp",
-      "ts": 1796461253.135555
-    },
     {
       "source_title": "Kredit shartlari sizni qoniqtirmayaptimi? Uni Octobank’da qulay shartlarda qayta moliyalashtiring",
       "headline": "Octobank'da kreditni qayta moliyalashtiring – qulay shartlar! 💳✨",
@@ -240,11 +234,17 @@
       "headline": "O'rta hosildorlikka erishgan paxta fermerlariga foizsiz kredit! 🌾💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/bf5a1741298716e910fd8abd4906f699bfbd3d5ea57d3dd75669da541d875d22.webp",
       "ts": 1796632249.9627128
+    },
+    {
+      "source_title": "Ҳафта ўртасидан ҳудудларда ёмғир ва қор ёғиши кутилмоқда",
+      "headline": "Hafta o'rtasida yomg'ir va qor yog'ishi kutilmoqda",
+      "image": "https://www.gazeta.uz/media/img/2025/12/htkvl7nvct434aCOWJv17661222755007_212599_og.webp?r=1796633462",
+      "ts": 1796634057.3206224
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796630447.9386523,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 9
+    "count": 10
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796648461.8649015,
+  "last_post_ts": 1796650255.0435948,
   "recent_posts": [
-    {
-      "source_title": "Toshkent viloyatida 24 ta korxona monitoring stansiyalarini o‘chirib qo‘ygani, 36 tasi esa umuman o‘rnatmagani aniqlandi",
-      "headline": "Toshkent viloyatida monitoring stansiyalarini o'chirib qo'ygan 24 ta korxona aniqlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/dbb36f7afbc9edc6175933640c0c80aa5ed19cc0f90921da8fdb0ddace2d05f1.webp",
-      "ts": 1796477448.2302117
-    },
     {
       "source_title": "“Fuqarolik jamiyati haftaligi” bölib ötdi",
       "headline": "Fuqarolik jamiyati haftaligi 📢",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatini ko'rib chiqdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/d8fead078156a5bf68246d644ba0d9f122b2637a84c4a84af58f876b30922535.webp",
       "ts": 1796648459.8603306
+    },
+    {
+      "source_title": "Qirg‘iziston O‘zbekistondan kelgan 23 tonna qand lavlagini ortga qaytarib yubordi",
+      "headline": "Qirg'izistonga 23 tonna qand lavlagi qaytarildi 🚚❌",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/f750d0a31c73581a2069c3c1fcb2f343cd6fb55c8a8936fddb5cdbe573728087.webp",
+      "ts": 1796650253.0402703
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796646641.6620493,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 15
+    "count": 16
   }
 }

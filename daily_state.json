@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796576444.437857,
+  "last_post_ts": 1796610645.443227,
   "recent_posts": [
-    {
-      "source_title": "Hasanboy Dösmatov WBA Gold va IBA Pro çempionlik kamarlarini qölga kiritdi",
-      "headline": "Hasanboy Dösmatov WBA Gold va IBA Pro kamarlarini qo'lga kiritdi 🥊",
-      "image": "https://storage.kun.uz/source/1/w0VBP3pKdkGKuMszwC-31wd-EmrEcH6l.jpg",
-      "ts": 1796437859.1803927
-    },
     {
       "source_title": "Namanganda ko‘rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er-xotin qamaldi",
       "headline": "Namanganda ko'rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er‑xotin qamaldi 🛑",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonlik MMA jangchisi doping sabab bronza medalidan mahrum etildi 🥉🚫",
       "image": "https://gocdn.daryo.uz/large/2026/12/06/21456e4d1ce8de7c86193f4dddc0c680ad9a80338ed424de5138e789a28b0dc8.webp",
       "ts": 1796574645.2670932
+    },
+    {
+      "source_title": "Шахмат тожигача яна 1,5 очко: Синдаров Гукеш билан баҳсда устунликни сақлаб қолмоқда",
+      "headline": "Shaxmat toji yana 1,5 ball: Sinadorov Gukesh bilan bahsda ustunlikni saqlab qolmoqda",
+      "image": "https://www.gazeta.uz/media/img/2026/12/m2d636jb03n4fPPvQW317965796572541_212564_og.webp?r=1796584233",
+      "ts": 1796610643.438807
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796608853.0952277,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-06",
-    "count": 20
+    "day": "2026-12-07",
+    "count": 1
   }
 }

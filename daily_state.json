@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796635840.9739478,
+  "last_post_ts": 1796637655.3453627,
   "recent_posts": [
-    {
-      "source_title": "Kredit shartlari sizni qoniqtirmayaptimi? Uni Octobank’da qulay shartlarda qayta moliyalashtiring",
-      "headline": "Octobank'da kreditni qayta moliyalashtiring – qulay shartlar! 💳✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/8d6652b4ba2de87fc4c19d912191c832777a5d0d7e84b778c8f47e7af6efdd75.webp",
-      "ts": 1796464850.999494
-    },
     {
       "source_title": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
       "headline": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
@@ -240,11 +234,17 @@
       "headline": "Hafta o'rtasida yomg'ir va qor yog'ishi kutilmoqda",
       "image": "https://www.gazeta.uz/media/img/2025/12/htkvl7nvct434aCOWJv17661222755007_212599_og.webp?r=1796633462",
       "ts": 1796634057.3206224
+    },
+    {
+      "source_title": "Боғчалардан маҳаллаларгача: Ўзбекистонда гимнастикани оммалаштириш учун қандай чоралар белгиланди?",
+      "headline": "Gimnastikani ommalashtirish bo'yicha yangi chora‑tadbirlar",
+      "image": "https://www.gazeta.uz/media/img/2013/06/IpgkO413705198621243_b.jpg",
+      "ts": 1796637653.3421092
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796635840.9712205,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 10
+    "count": 11
   }
 }

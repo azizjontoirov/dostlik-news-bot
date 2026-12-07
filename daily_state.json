@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796610645.443227,
+  "last_post_ts": 1796612457.601129,
   "recent_posts": [
-    {
-      "source_title": "Namanganda ko‘rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er-xotin qamaldi",
-      "headline": "Namanganda ko'rishda nuqsoni bor farzandini 2400 dollarga sotishga uringan er‑xotin qamaldi 🛑",
-      "image": "https://gocdn.daryo.uz/large/2026/12/04/44d0a2c4b47fda2556a4d8f441b3a8c5966a229e6c332e7885ba6017874b1b48.webp",
-      "ts": 1796439668.2636018
-    },
     {
       "source_title": "O‘zbekistonda to‘rt oyda firibgarlikda ishlatilgan qariyb 1,4 mingta bank kartasi haqida ma’lumot kelib tushdi",
       "headline": "Bank kartalarida firibgarlik: 1 377 ta karta bloklandi",
@@ -240,11 +234,17 @@
       "headline": "Shaxmat toji yana 1,5 ball: Sinadorov Gukesh bilan bahsda ustunlikni saqlab qolmoqda",
       "image": "https://www.gazeta.uz/media/img/2026/12/m2d636jb03n4fPPvQW317965796572541_212564_og.webp?r=1796584233",
       "ts": 1796610643.438807
+    },
+    {
+      "source_title": "Туман туфайли Тошкент аэропортида самолётларни қабул қилишга чекловлар жорий этилди",
+      "headline": "Tuman tufayli Toshkent aeroportida samolyotlarni qabul qilishga cheklovlar joriy etildi",
+      "image": "https://www.gazeta.uz/media/img/2022/11/bb57is16694483554632_b.jpg",
+      "ts": 1796612455.596855
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796608853.0952277,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 1
+    "count": 2
   }
 }

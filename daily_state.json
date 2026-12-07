@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796625042.6176288,
+  "last_post_ts": 1796626856.2450173,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda elektr va gaz uchun kompensatsiyaga endi onlayn ariza topshirish mumkin",
-      "headline": "Elektr‑gaz kompensatsiyasi onlayn ariza bilan! 📄",
-      "image": "https://gocdn.daryo.uz/large/2026/10/09/386cee0d27e1401e750a4b4bde63acad33696d2e7e71bf30a539e019e546ac59.webp",
-      "ts": 1796454054.9354234
-    },
     {
       "source_title": "O‘zbekistonda 10 oyda ijara shartnomalari bo‘yicha 1,2 trln so‘mdan ortiq soliq hisoblandi",
       "headline": "O'zbekistonda ijara shartnomalari bo'yicha 1,2 trln so'mdan ortiq soliq hisoblandi 📊🏠",
@@ -240,11 +234,17 @@
       "headline": "Elektromobilga o'tmasak, qiynalib yuraveramiz",
       "image": "https://storage.kun.uz/source/1/n0TyS6Z6_oPCQrd0J-jvQIUkEPq4m3uG.jpg",
       "ts": 1796623266.893177
+    },
+    {
+      "source_title": "Superligaga oʻtish oʻyinlari kerakmi?",
+      "headline": "Superligaga o'tish o'yinlari kerakmi? ⚽️🤔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/182f399b9728122962d69e817700f6b4ac7dc68b3f5a76b5cebb5154efcd77c8.webp",
+      "ts": 1796626854.2408638
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796625042.612997,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 6
+    "count": 7
   }
 }

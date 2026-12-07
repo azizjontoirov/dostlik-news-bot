@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796612457.601129,
+  "last_post_ts": 1796614240.1753027,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda to‘rt oyda firibgarlikda ishlatilgan qariyb 1,4 mingta bank kartasi haqida ma’lumot kelib tushdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796608853.0952277,
+    "last_ad_ts": 1796614240.1728246,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 169,
@@ -261,13 +261,14 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 40,
+      "ad_jcb": 41,
       "ad_alfa_plus": 4
     },
     "permanent_index": 2,
     "day": "2026-12-07",
     "today": {
-      "ad_flour": 1
+      "ad_flour": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1796608853.095225,
@@ -282,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796565643.8939319,
+      "ad_jcb": 1796614240.1728222,
       "ad_alfa_plus": 1796571040.1785069
     },
     "morning_ad_date": "2026-12-07"

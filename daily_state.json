@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796637655.3453627,
+  "last_post_ts": 1796639456.0250576,
   "recent_posts": [
-    {
-      "source_title": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
-      "headline": "Şaharga yaraşmagan odam haqida ğamgin ballada | 5 daqiqa",
-      "image": "https://storage.kun.uz/source/1/0KuRc46cSlYzKz29r3WZtQ2EKzYcmtWO.png",
-      "ts": 1796466645.046791
-    },
     {
       "source_title": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21-oraliq anjumani ishtirokchilariga tabrik yo‘lladi",
       "headline": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21‑oraliq anjumani ishtirokchilariga tabrik yo'lladi 🎉🌍",
@@ -240,11 +234,17 @@
       "headline": "Gimnastikani ommalashtirish bo'yicha yangi chora‑tadbirlar",
       "image": "https://www.gazeta.uz/media/img/2013/06/IpgkO413705198621243_b.jpg",
       "ts": 1796637653.3421092
+    },
+    {
+      "source_title": "Хонадонларда боқиладиган чорва озуқаси учун 10 фоиз кешбэк қайтарилади",
+      "headline": "Chорва озуқасига 10% кешбэк! 🐄",
+      "image": "https://www.gazeta.uz/media/img/2022/05/UE1MSw16527842885304_b.jpg",
+      "ts": 1796639454.0219846
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796635840.9712205,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 11
+    "count": 12
   }
 }

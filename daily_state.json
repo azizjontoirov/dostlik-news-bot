@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796630447.9410553,
+  "last_post_ts": 1796632251.9677298,
   "recent_posts": [
-    {
-      "source_title": "Prezident kutubxonani “axborot-resurs markazi”, yotoqxonani “talabalar turar joyi” deb ataşni tanqid qildi",
-      "headline": "Prezident kutubxonani “axborot‑resurs markazi”, yotoqxonani “talabalar turar joyi” deb atashni tanqid qildi 📚🏠",
-      "image": "https://storage.kun.uz/source/1/vqy21xtZGtRZpBQrCfMruvvhKi_HsLUE.webp",
-      "ts": 1796459446.6932323
-    },
     {
       "source_title": "“Bu o‘yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” — Javohir Sindorov",
       "headline": "Bu o'yin bilan faxrlanmayman, lekin yutqazmaganimdan xursandman” ♟️🗣️",
@@ -240,11 +234,17 @@
       "headline": "Қамчиқ довонида кучли қор ва туман кутилмоқда ⚠️",
       "image": "https://www.gazeta.uz/media/img/2021/03/yyu1Gk16164809508219_b.jpg",
       "ts": 1796628641.1772766
+    },
+    {
+      "source_title": "O‘zbekistonda yuqori hosildorlikka erishgan paxta yetishtiruvchilarga foizsiz kredit olish imkoniyati yaratiladi",
+      "headline": "O'rta hosildorlikka erishgan paxta fermerlariga foizsiz kredit! 🌾💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/bf5a1741298716e910fd8abd4906f699bfbd3d5ea57d3dd75669da541d875d22.webp",
+      "ts": 1796632249.9627128
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796630447.9386523,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 8
+    "count": 9
   }
 }

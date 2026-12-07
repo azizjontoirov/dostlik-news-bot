@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796614240.1753027,
+  "last_post_ts": 1796616055.0604951,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda to‘rt oyda firibgarlikda ishlatilgan qariyb 1,4 mingta bank kartasi haqida ma’lumot kelib tushdi",
-      "headline": "Bank kartalarida firibgarlik: 1 377 ta karta bloklandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/e2771170db07b435bff2f17d62cf233084d49d2bed6e0376cecc967dd49afeeb.webp",
-      "ts": 1796443249.312249
-    },
     {
       "source_title": "Toşkentda Çorsu maydoni ostida yonğin çiqdi",
       "headline": "To'shkentda Çorsu maydonida yerosti kollektorida yong'in⚡️",
@@ -240,11 +234,17 @@
       "headline": "Tuman tufayli Toshkent aeroportida samolyotlarni qabul qilishga cheklovlar joriy etildi",
       "image": "https://www.gazeta.uz/media/img/2022/11/bb57is16694483554632_b.jpg",
       "ts": 1796612455.596855
+    },
+    {
+      "source_title": "Toşkent aeroportida beşta reys tuman sabab qöna olmadi",
+      "headline": "Tashkent aeroportida 5 ta reys tuman sabab bekor qilindi",
+      "image": "https://storage.kun.uz/source/1/r-0DdA5kOC7qtCHx2UQlgxubdOx6sr5o.jpg",
+      "ts": 1796616053.0566232
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796614240.1728246,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 2
+    "count": 3
   }
 }

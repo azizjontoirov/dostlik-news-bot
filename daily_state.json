@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796657194.4512043,
+  "last_post_ts": 1796659256.0293894,
   "recent_posts": [
-    {
-      "source_title": "Pensionerlar uchun mol-mulk solig‘i imtiyozini kengaytirish taklif qilindi",
-      "headline": "Pensionerlar uchun mol‑mulk solig'i imtiyozini kengaytirish taklifi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/5fabd1a87fbdfbcb1433e607beda10927729ae8ef15243dcb736491e722e66bd.webp",
-      "ts": 1796486453.074734
-    },
     {
       "source_title": "Jizzaxda 17 nafar fuqaroni umraga yuborgan firma rahbariga nisbatan jinoyat ishi qo‘zg‘atildi",
       "headline": "Jizzaxda umra ziyorati firibgarligi – 17 nafar fuqaroni o'g'irlagan firma rahbari haqida jinoyat ishi qo'zg'atildi 🌐⚖️",
@@ -240,11 +234,17 @@
       "headline": "Issiqxona xo'jaliklari uch yildan ortiq soliqdan ozod! 🌞",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/b7d4438a795b339b102cf76670e51d9c2705f48b0e1ef8b1e0c3e85cc6be5797.webp",
       "ts": 1796655660.8407683
+    },
+    {
+      "source_title": "Elit OCHL. “Paxtakor” o‘z maydonida “Traktor”dan ustun keldi",
+      "headline": "Paxtakor “Traktor”ni o'z maydonida mag'lub etdi! ⚽️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/6e0c1713c8b919332e24e49b4d50634740985049ddc384bc58ceb35208977235.webp",
+      "ts": 1796659254.0257335
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796657194.448754,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 18
+    "count": 19
   }
 }

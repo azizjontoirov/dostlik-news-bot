@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796643057.8108885,
+  "last_post_ts": 1796644866.4608996,
   "recent_posts": [
-    {
-      "source_title": "Nasiya savdo bozorini tartibga soluvçi alohida qonun qabul qilinadi",
-      "headline": "Nasiya savdo bozorini tartibga soluvchi qonun qabul qilindi",
-      "image": "https://storage.kun.uz/source/1/hLMpySni0O4Ce4SJEjKrXc8ltVRb6z-j.png",
-      "ts": 1796472057.6595604
-    },
     {
       "source_title": "Pokistondagi oltin konida jangarilar 1000 ga yaqin odamni garovga oldi. Qurbonlar bor",
       "headline": "Pokistondagi oltin koni hujumi: 1000 ga yaqin odam garovda ⚠️🛡️",
@@ -240,11 +234,17 @@
       "headline": "Fermerlar qarzlarini to'lash muddati 2 yilga uzaytirildi 📈💰",
       "image": "https://storage.kun.uz/source/1/8X7Vqq8wZzuoFCMyShtXTx40Mcvi8aSB.jpg",
       "ts": 1796643055.8077078
+    },
+    {
+      "source_title": "Saida Mirziyoyeva Sky Grace Cup 2026 xalqaro turnirini borib ko‘rdi",
+      "headline": "Saida Mirziyoyeva Sky Grace Cup 2026 turnirini ko'rdi 🌟🤸‍♀️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/a07c3ff8e0986a11b044ea07812ddec80393460c91024e92c8f15a9aa7d34e20.webp",
+      "ts": 1796644864.4575887
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796641260.8458622,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 13
+    "count": 14
   }
 }

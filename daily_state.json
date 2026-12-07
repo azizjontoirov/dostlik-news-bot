@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796641260.848011,
+  "last_post_ts": 1796643057.8108885,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21-oraliq anjumani ishtirokchilariga tabrik yo‘lladi",
-      "headline": "Shavkat Mirziyoyev Xalqaro taraqqiyot uyushmasining 21‑oraliq anjumani ishtirokchilariga tabrik yo'lladi 🎉🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/d1e1ad7763da0a7e3a45b95c65a2ad4b619ece3a51abd4ba80eacbda0612cf6d.webp",
-      "ts": 1796470249.7696326
-    },
     {
       "source_title": "Nasiya savdo bozorini tartibga soluvçi alohida qonun qabul qilinadi",
       "headline": "Nasiya savdo bozorini tartibga soluvchi qonun qabul qilindi",
@@ -240,11 +234,17 @@
       "headline": "Chорва озуқасига 10% кешбэк! 🐄",
       "image": "https://www.gazeta.uz/media/img/2022/05/UE1MSw16527842885304_b.jpg",
       "ts": 1796639454.0219846
+    },
+    {
+      "source_title": "Fermerlarning qarzlarni tölaş muddati 2 yilga keçiktiriladi",
+      "headline": "Fermerlar qarzlarini to'lash muddati 2 yilga uzaytirildi 📈💰",
+      "image": "https://storage.kun.uz/source/1/8X7Vqq8wZzuoFCMyShtXTx40Mcvi8aSB.jpg",
+      "ts": 1796643055.8077078
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796641260.8458622,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 12
+    "count": 13
   }
 }

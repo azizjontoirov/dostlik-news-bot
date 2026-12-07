@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796628643.1995394,
+  "last_post_ts": 1796630447.9410553,
   "recent_posts": [
     {
       "source_title": "Prezident kutubxonani “axborot-resurs markazi”, yotoqxonani “talabalar turar joyi” deb ataşni tanqid qildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796625042.612997,
+    "last_ad_ts": 1796630447.9386523,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 170,
@@ -262,14 +262,15 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 41,
-      "ad_alfa_plus": 4
+      "ad_alfa_plus": 5
     },
     "permanent_index": 2,
     "day": "2026-12-07",
     "today": {
       "ad_flour": 2,
       "ad_jcb": 1,
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_alfa_plus": 1
     },
     "last_shown": {
       "ad_flour": 1796625042.6129951,
@@ -285,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796614240.1728222,
-      "ad_alfa_plus": 1796571040.1785069
+      "ad_alfa_plus": 1796630447.9386494
     },
     "morning_ad_date": "2026-12-07"
   },

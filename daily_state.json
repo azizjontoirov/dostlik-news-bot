@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796655662.8443973,
+  "last_post_ts": 1796657194.4512043,
   "recent_posts": [
     {
       "source_title": "Pensionerlar uchun mol-mulk solig‘i imtiyozini kengaytirish taklif qilindi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796652047.7504675,
+    "last_ad_ts": 1796657194.448754,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 171,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 42,
-      "ad_alfa_plus": 5
+      "ad_alfa_plus": 6
     },
     "permanent_index": 2,
     "day": "2026-12-07",
@@ -270,7 +270,7 @@
       "ad_flour": 3,
       "ad_jcb": 2,
       "ad_water": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796641260.8458598,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796652047.750466,
-      "ad_alfa_plus": 1796630447.9386494
+      "ad_alfa_plus": 1796657194.4487526
     },
     "morning_ad_date": "2026-12-07"
   },

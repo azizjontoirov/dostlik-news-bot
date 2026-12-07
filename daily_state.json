@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796621446.1219046,
+  "last_post_ts": 1796623268.8961868,
   "recent_posts": [
-    {
-      "source_title": "Nodirbek Abdusattorov ketma-ket ikkinçi bor Londonda çempion böldi",
-      "headline": "Nodirbek Abdusattorov London Chess Classicda ikkinchi marta g'olib!",
-      "image": "https://storage.kun.uz/source/1/BJZnAGC56IYLWPcvByigydO47CKkQZ8y.jpg",
-      "ts": 1796450460.5930188
-    },
     {
       "source_title": "O‘zbekistonda elektr va gaz uchun kompensatsiyaga endi onlayn ariza topshirish mumkin",
       "headline": "Elektr‑gaz kompensatsiyasi onlayn ariza bilan! 📄",
@@ -240,11 +234,17 @@
       "headline": "Surxondaryo: Qizil kitobga kirgan baliqlarni noqonuniy ovlash 350 mln so'm zarar keltirdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/nkstbhlc91ut83jzIP217966210552070_212575_og.webp?r=1796621152",
       "ts": 1796621444.1184185
+    },
+    {
+      "source_title": "«Elektromobilga ötmasak, qiynalib yuraveramiz» - Surxondaryo viloyati hokimi",
+      "headline": "Elektromobilga o'tmasak, qiynalib yuraveramiz",
+      "image": "https://storage.kun.uz/source/1/n0TyS6Z6_oPCQrd0J-jvQIUkEPq4m3uG.jpg",
+      "ts": 1796623266.893177
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796619648.3684044,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 5
+    "count": 6
   }
 }

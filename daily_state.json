@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796626856.2450173,
+  "last_post_ts": 1796628643.1995394,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 10 oyda ijara shartnomalari bo‘yicha 1,2 trln so‘mdan ortiq soliq hisoblandi",
-      "headline": "O'zbekistonda ijara shartnomalari bo'yicha 1,2 trln so'mdan ortiq soliq hisoblandi 📊🏠",
-      "image": "https://gocdn.daryo.uz/large/2026/12/05/308b1f34d503b3a00475b67809ec362d0c3d7ab9ea6df5899c55d5fe55536f53.webp",
-      "ts": 1796455847.1512043
-    },
     {
       "source_title": "Prezident kutubxonani “axborot-resurs markazi”, yotoqxonani “talabalar turar joyi” deb ataşni tanqid qildi",
       "headline": "Prezident kutubxonani “axborot‑resurs markazi”, yotoqxonani “talabalar turar joyi” deb atashni tanqid qildi 📚🏠",
@@ -240,11 +234,17 @@
       "headline": "Superligaga o'tish o'yinlari kerakmi? ⚽️🤔",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/182f399b9728122962d69e817700f6b4ac7dc68b3f5a76b5cebb5154efcd77c8.webp",
       "ts": 1796626854.2408638
+    },
+    {
+      "source_title": "Қамчиқ довонида кучли қор ва туман кутилмоқда, тоғларда қор кўчиш хавфи эълон қилинди",
+      "headline": "Қамчиқ довонида кучли қор ва туман кутилмоқда ⚠️",
+      "image": "https://www.gazeta.uz/media/img/2021/03/yyu1Gk16164809508219_b.jpg",
+      "ts": 1796628641.1772766
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796625042.612997,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 7
+    "count": 8
   }
 }

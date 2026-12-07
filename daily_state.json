@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796650255.0435948,
+  "last_post_ts": 1796652047.753274,
   "recent_posts": [
     {
       "source_title": "“Fuqarolik jamiyati haftaligi” bölib ötdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796646641.6620493,
+    "last_ad_ts": 1796652047.7504675,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 171,
@@ -261,14 +261,14 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 41,
+      "ad_jcb": 42,
       "ad_alfa_plus": 5
     },
     "permanent_index": 2,
     "day": "2026-12-07",
     "today": {
       "ad_flour": 3,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_water": 3,
       "ad_alfa_plus": 1
     },
@@ -285,7 +285,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796614240.1728222,
+      "ad_jcb": 1796652047.750466,
       "ad_alfa_plus": 1796630447.9386494
     },
     "morning_ad_date": "2026-12-07"

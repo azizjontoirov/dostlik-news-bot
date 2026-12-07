@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796653851.5984488,
+  "last_post_ts": 1796655662.8443973,
   "recent_posts": [
-    {
-      "source_title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
-      "headline": "Prezident qishloq xo'jaligi sohasini faxriy unvonlar bilan taqdirladi 🌾🏅",
-      "image": "https://gocdn.daryo.uz/large/2026/10/20/c41d075a2ed0958329a8891916ef596c3dcfba768a3df46aa3f1a2cbc882e5eb.webp",
-      "ts": 1796482856.4137077
-    },
     {
       "source_title": "Pensionerlar uchun mol-mulk solig‘i imtiyozini kengaytirish taklif qilindi",
       "headline": "Pensionerlar uchun mol‑mulk solig'i imtiyozini kengaytirish taklifi",
@@ -240,11 +234,17 @@
       "headline": "Bunyodkor futbol klubida bosh direktor o'zgardi ⚽️🔄",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/7eed43bd01e7098ecb6871b47d5ad8182562c4c02c0eb137e688e3c2ebe8d845.webp",
       "ts": 1796653849.5937345
+    },
+    {
+      "source_title": "O‘zbekistonda issiqxona xo‘jaliklari uch yilga aylanmadan olinadigan soliqdan ozod qilinishi mumkin",
+      "headline": "Issiqxona xo'jaliklari uch yildan ortiq soliqdan ozod! 🌞",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/b7d4438a795b339b102cf76670e51d9c2705f48b0e1ef8b1e0c3e85cc6be5797.webp",
+      "ts": 1796655660.8407683
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796652047.7504675,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 17
+    "count": 18
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796616055.0604951,
+  "last_post_ts": 1796617846.7675426,
   "recent_posts": [
-    {
-      "source_title": "Toşkentda Çorsu maydoni ostida yonğin çiqdi",
-      "headline": "To'shkentda Çorsu maydonida yerosti kollektorida yong'in⚡️",
-      "image": "https://storage.kun.uz/source/1/uxed44rn0xwu4bDfFOcNUBktAq9V8yDu.jpg",
-      "ts": 1796445042.9443133
-    },
     {
       "source_title": "Yoşlar uçun Germaniyada işlaş va öqiş imkoniyatlari kengayadi",
       "headline": "Yo'shilar uchun Germaniyada ishlash va o'qish imkoniyatlari kengaydi 🌍📚",
@@ -240,11 +234,17 @@
       "headline": "Tashkent aeroportida 5 ta reys tuman sabab bekor qilindi",
       "image": "https://storage.kun.uz/source/1/r-0DdA5kOC7qtCHx2UQlgxubdOx6sr5o.jpg",
       "ts": 1796616053.0566232
+    },
+    {
+      "source_title": "Фарғонада қарийб 4,8 минг дона «Регапен» кучли таъсир қилувчи дори воситалари мусодара қилинди",
+      "headline": "Farghona viloyatida «Regapen» dori vositalari musodara qilindi 🚨",
+      "image": "https://www.gazeta.uz/media/img/2026/12/g093b5ceaio9e6X9NOt17966176216072_212571_og.webp?r=1796617645",
+      "ts": 1796617844.7645545
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796614240.1728246,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 3
+    "count": 4
   }
 }

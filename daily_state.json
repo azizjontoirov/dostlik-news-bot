@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796652047.753274,
+  "last_post_ts": 1796653851.5984488,
   "recent_posts": [
-    {
-      "source_title": "“Fuqarolik jamiyati haftaligi” bölib ötdi",
-      "headline": "Fuqarolik jamiyati haftaligi 📢",
-      "image": "https://storage.kun.uz/source/1/KIn_BDKEJYfgXFB5h0eK-97rGQJ70Cbs.jpg",
-      "ts": 1796481047.0675766
-    },
     {
       "source_title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
       "headline": "Prezident qishloq xo'jaligi sohasini faxriy unvonlar bilan taqdirladi 🌾🏅",
@@ -240,11 +234,17 @@
       "headline": "Qirg'izistonga 23 tonna qand lavlagi qaytarildi 🚚❌",
       "image": "https://gocdn.daryo.uz/large/2026/12/07/f750d0a31c73581a2069c3c1fcb2f343cd6fb55c8a8936fddb5cdbe573728087.webp",
       "ts": 1796650253.0402703
+    },
+    {
+      "source_title": "“Bunyodkor” futbol klubi bosh direktori o‘zgardi",
+      "headline": "Bunyodkor futbol klubida bosh direktor o'zgardi ⚽️🔄",
+      "image": "https://gocdn.daryo.uz/large/2026/12/07/7eed43bd01e7098ecb6871b47d5ad8182562c4c02c0eb137e688e3c2ebe8d845.webp",
+      "ts": 1796653849.5937345
     }
   ],
   "morning_sent_date": "2026-12-07",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796652047.7504675,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-07",
-    "count": 16
+    "count": 17
   }
 }

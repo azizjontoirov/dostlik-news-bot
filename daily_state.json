@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796711446.0877845,
+  "last_post_ts": 1796713255.9423647,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekiston 2028-yildan Xalqaro taraqqiyot uyushmasining donor mamlakatlari qatoriga qoʻshiladi",
-      "headline": "O'zbekiston 2028-yildan Xalqaro Taraqqiyot Uyushmasining donor mamlakatlari qatoriga qo'shiladi 🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/d8dd1e38ec2e21f093fb860b69e2bd25af64abf7667a8cf31a9713c07a20f3a6.webp",
-      "ts": 1796540447.7152214
-    },
     {
       "source_title": "Pensiyani kartada oluvchilarga 1 foizlik ustama qayta ko‘rib chiqilishi mumkin",
       "headline": "Pensiya kartasiga 1% ustama qayta ko'rib chiqilishi mumkin 💳📈",
@@ -240,11 +234,17 @@
       "headline": "Istanbul aeroportida O'zbekiston fuqarolari uchun alohida pasport nazorati yo'laklari ko'rsatilmoqda ✈️🛂",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/494614fedc31fb5095ddbcd9c5324ba1bb76069a9570114158cc5c1c6cd77faa.webp",
       "ts": 1796709660.446058
+    },
+    {
+      "source_title": "Janubiy Koreyada ishlab qaytgan 2,6 mingdan ortiq o‘zbekistonlikka qariyb 1,5 mln dollar qaytarib beriladi",
+      "headline": "Janubiy Koreyada ishlagan o'zbeklarga 1,5 mln $ qaytarildi 💰🌏",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/7103ee1d76cb347be038e62d59a882de71eadbee4c20fd7d9652536b1012c3b7.webp",
+      "ts": 1796713253.9393113
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796711446.085248,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 6
+    "count": 7
   }
 }

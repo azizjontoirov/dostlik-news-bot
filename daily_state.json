@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796734862.1091907,
+  "last_post_ts": 1796736665.8335133,
   "recent_posts": [
-    {
-      "source_title": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi",
-      "headline": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi 📞🤝",
-      "image": "https://storage.kun.uz/source/1/dySRtoEdGDV_0vDi_ienReSs9gww-Itm.jpg",
-      "ts": 1796563844.0895846
-    },
     {
       "source_title": "Sariosiyoda noqonuniy ov oqibatida tabiatga 350 million so‘mdan ortiq zarar yetkazildi",
       "headline": "Sariosiyoda noqonuniy ov natijasida 350 mln so'mdan ortiq zarar! 🚨",
@@ -240,11 +234,17 @@
       "headline": "Bibisora Assaubayeva O'zbek fuqaroligini olishi mumkin 🇺🇿♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/2816ffcdf85b6b30922cdc1b99ebefc9b412c84e484b3bf9dd6c0447ddd5160a.webp",
       "ts": 1796734860.1043851
+    },
+    {
+      "source_title": "Markaziy bank Uzcard va Humo orqali to‘lovlarda kuzatilgan muammolarga izoh berdi",
+      "headline": "Markaziy bank: Uzcard va Humo to'lovlaridagi uzilishlar texnik nosozlik 🏦🔧",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/630453e59a18e74e07bbefac5600ebfad1c917d4b29b7815cf6abb8e43c112ff.webp",
+      "ts": 1796736663.8304062
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796733038.312423,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 15
+    "count": 16
   }
 }

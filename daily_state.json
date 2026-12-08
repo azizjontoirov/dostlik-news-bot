@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796720458.9338732,
+  "last_post_ts": 1796722239.4232526,
   "recent_posts": [
     {
       "source_title": "Chirchiqdagi maktabda 9-sinf o‘quvchisi ikkinchi qavatdan yiqilib tushdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796716844.4367783,
+    "last_ad_ts": 1796722239.4181297,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 173,
+      "ad_flour": 174,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 172,
@@ -269,11 +269,11 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 1,
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796706048.8631494,
+      "ad_flour": 1796722239.418127,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796711446.0852456,

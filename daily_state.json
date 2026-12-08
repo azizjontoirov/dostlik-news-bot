@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796745366.200592,
+  "last_post_ts": 1796747459.5944302,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonlik MMA jangchisi doping sabab Osiyo o‘yinlari-2026 bronza medalidan mahrum etildi",
-      "headline": "O'zbekistonlik MMA jangchisi doping sabab bronza medalidan mahrum etildi 🥉🚫",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/21456e4d1ce8de7c86193f4dddc0c680ad9a80338ed424de5138e789a28b0dc8.webp",
-      "ts": 1796574645.2670932
-    },
     {
       "source_title": "Шахмат тожигача яна 1,5 очко: Синдаров Гукеш билан баҳсда устунликни сақлаб қолмоқда",
       "headline": "Shaxmat toji yana 1,5 ball: Sinadorov Gukesh bilan bahsda ustunlikni saqlab qolmoqda",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/4087f92223194bba9ae79c8ef2849c26eb155d0fbd466f82f2ad31d16b270a93.webp",
       "ts": 1796745364.1972034
+    },
+    {
+      "source_title": "Buxoroda 1,5 ming dollar evaziga haydovchilik guvohnomasi olib berishni va’da qilgan shaxs ushlandi",
+      "headline": "Buxoroda haydovchilik guvohnomasi uchun pora olgan shaxs ushlangandi 🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/360a6c682ce3ae3b5e3a14cb832617ba1a37d25f86e49391cf3d512d395d03d9.webp",
+      "ts": 1796747457.5912569
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796743841.8859546,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 19
+    "count": 20
   }
 }

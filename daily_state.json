@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796697042.097948,
+  "last_post_ts": 1796698865.5369763,
   "recent_posts": [
-    {
-      "source_title": "Saida Mirziyoyeva Mehribon Aliyevaga minnatdorlik bildirdi",
-      "headline": "Saida Mirziyoyeva Aliyevaga minnatdorlik bildirdi 🙏🇺🇿",
-      "image": "https://storage.kun.uz/source/1/6ojSirV546ZRdNWTxic6GjR7I50G8lLg.jpg",
-      "ts": 1796526054.2643964
-    },
     {
       "source_title": "Bir yil oldin sunʼiy intellekt oʻzbekcha gapira olmasdi — prezident bilan uchrashgan Kotib AI startapi haqida",
       "headline": "Sun'iy intellektda yangi sahna: Kotib AI startapi prezident bilan uchrashdi",
@@ -240,11 +234,17 @@
       "headline": "FIDE Jahon shaxmat chempionati: Sindorov 11‑partiyada Gukeshga mag'lub bo'ldi 🏆♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/de9a3cd05b967fd13ae49aa79b7d866ce5e4371d54894adfbfba38dad4550c7c.webp",
       "ts": 1796697040.0932877
+    },
+    {
+      "source_title": "Sindarov ön birinçi partiyada Gukeşga yutqazdi",
+      "headline": "Javohir Sindarov Gukeşga birinchi partiyada yutqazdi 🏆♟️",
+      "image": "https://storage.kun.uz/source/1/xIr8AHWKmFUq5lfZQMsLv1JmjPXmVKfu.jpg",
+      "ts": 1796698863.533772
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796695246.6785285,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 1
+    "count": 2
   }
 }

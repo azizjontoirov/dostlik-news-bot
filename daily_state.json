@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796700636.056495,
+  "last_post_ts": 1796702455.6796958,
   "recent_posts": [
-    {
-      "source_title": "Bir yil oldin sunʼiy intellekt oʻzbekcha gapira olmasdi — prezident bilan uchrashgan Kotib AI startapi haqida",
-      "headline": "Sun'iy intellektda yangi sahna: Kotib AI startapi prezident bilan uchrashdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/f740e5106717072b5efce1c1ab4ee3e0f86bfbb31ce49224fd425d2e5ccaff9b.webp",
-      "ts": 1796529651.0988052
-    },
     {
       "source_title": "Fargʻonada ayolni traktor gʻildiragi bosib qoldi",
       "headline": "Traktor g'ildiragi ayolni bosib qoldi – Farg'ona",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindarov Gukeşga birinchi partiyada yutqazdi 🏆♟️",
       "image": "https://storage.kun.uz/source/1/xIr8AHWKmFUq5lfZQMsLv1JmjPXmVKfu.jpg",
       "ts": 1796698863.533772
+    },
+    {
+      "source_title": "«Ўзбекнефтгаз» «Бунёдкор»нинг Ривалдо олдидаги 60 млрд сўмлик қарзини тўлаб бериши мумкин",
+      "headline": "Ўзбекнефтгаз» Бунёдкор клубининг 60 млрд сўмлик қарзини тўлаши мумкин ⚽️💰",
+      "image": "https://www.gazeta.uz/media/img/2026/12/e8ip5dqvd4up3OlnuWH17966590313563_212656_og.webp?r=1796670187",
+      "ts": 1796702453.6754735
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796700635.9827871,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 2
+    "count": 3
   }
 }

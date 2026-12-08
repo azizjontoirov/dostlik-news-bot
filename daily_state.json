@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796733038.3739936,
+  "last_post_ts": 1796734862.1091907,
   "recent_posts": [
-    {
-      "source_title": "Aholiga issiqlik ulaşadigan maskan – kömir omboridan reportaj",
-      "headline": "Aholiga issiqlik yetkazadigan maskan – kömir omboridan reportaj 🔥🚂",
-      "image": "https://storage.kun.uz/source/1/SA7TVuu-mfpAWprO11EeyBaGlvJkjB9q.jpg",
-      "ts": 1796562048.0143647
-    },
     {
       "source_title": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi",
       "headline": "Şavkat Mirziyoyev Sadir Japarov bilan telefon orqali muloqot qildi 📞🤝",
@@ -240,11 +234,17 @@
       "headline": "Namanganda qishloq va suv xo'jaligi tashkilotlari yagona kompleksga ko'chiriladi 🌾🏢",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/a99e3087f5bfbd0c341278e6b073cdd4283a5fddd06e75ee869e718d0b47f945.webp",
       "ts": 1796731254.4382038
+    },
+    {
+      "source_title": "Bibisora Assaubayeva O‘zbekiston fuqaroligini olishi mumkin — OAV",
+      "headline": "Bibisora Assaubayeva O'zbek fuqaroligini olishi mumkin 🇺🇿♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/2816ffcdf85b6b30922cdc1b99ebefc9b412c84e484b3bf9dd6c0447ddd5160a.webp",
+      "ts": 1796734860.1043851
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796733038.312423,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 14
+    "count": 15
   }
 }

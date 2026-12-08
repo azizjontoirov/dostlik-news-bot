@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796704246.3849614,
+  "last_post_ts": 1796706048.86551,
   "recent_posts": [
     {
       "source_title": "Хоразм, Қашқадарё ва Самарқандда ҳам метан заправкалар фаолиятига чекловлар киритилади",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796700635.9827871,
+    "last_ad_ts": 1796706048.8631518,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 172,
+      "ad_flour": 173,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 171,
@@ -268,10 +268,11 @@
     "day": "2026-12-08",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1796662852.8888571,
+      "ad_flour": 1796706048.8631494,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796695246.678526,

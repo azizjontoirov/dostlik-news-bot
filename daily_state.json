@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796738448.4308264,
+  "last_post_ts": 1796740247.1952193,
   "recent_posts": [
-    {
-      "source_title": "Sariosiyoda noqonuniy ov oqibatida tabiatga 350 million so‘mdan ortiq zarar yetkazildi",
-      "headline": "Sariosiyoda noqonuniy ov natijasida 350 mln so'mdan ortiq zarar! 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/cbd648f51c21519033b17d64349c24c9a23831f63bcef3faf619bbbedbc405f1.webp",
-      "ts": 1796567452.5215247
-    },
     {
       "source_title": "Barça tuman va şaharlar hokimlari barqaror rivojlaniş sohasida Britaniya tajribasini örganmoqda",
       "headline": "Barça tuman va shahar hokimlari barqaror rivojlanish sohasida Britaniya tajribasini o'rganmoqda 🌍🤝",
@@ -240,11 +234,17 @@
       "headline": "Markaziy bank: Uzcard va Humo to'lovlaridagi uzilishlar texnik nosozlik 🏦🔧",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/630453e59a18e74e07bbefac5600ebfad1c917d4b29b7815cf6abb8e43c112ff.webp",
       "ts": 1796736663.8304062
+    },
+    {
+      "source_title": "«Мамлакатга керак бўлмай қолганимизда, муваффақиятга эришилган ҳисобланади». Тошкентда ўтган IDA21 учрашувида нималар муҳокама қилинди?",
+      "headline": "IDA21 Toshkent yig'ilishida muhim muhokamalar! 🌐📈",
+      "image": "https://www.gazeta.uz/media/img/2026/12/jn5k66sgqkn5cxRwdDv17966430142987_212680_og.webp?r=1796739974",
+      "ts": 1796740245.190708
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796738448.4289324,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 16
+    "count": 17
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796706048.86551,
+  "last_post_ts": 1796707858.9578416,
   "recent_posts": [
-    {
-      "source_title": "Хоразм, Қашқадарё ва Самарқандда ҳам метан заправкалар фаолиятига чекловлар киритилади",
-      "headline": "Metan zapravkalariga vaqtincha cheklovlar 🚧",
-      "image": "https://www.gazeta.uz/media/img/2025/03/AoXyvV17426999077064_212546_og.webp?r=1796534537",
-      "ts": 1796535052.8213036
-    },
     {
       "source_title": "Қандли диабет. Касалликни қандай аниқлаш мумкин ва ташхис қўйилгандан кейин нима қилиш керак?",
       "headline": "Qandli diabet: qanday aniqlash va keyingi qadamlar?",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorov Gukeshga mag'lub bo'ldi – nima sabab? 🤔♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/a17ab097ff0c86c75d0352d70289d0cc7b15afe5909a85d94416b46772dadea0.webp",
       "ts": 1796704244.3804631
+    },
+    {
+      "source_title": "Toshkentda 41 kg giyohvandlik moddasi tarqalishining oldi olindi, qidiruvdagi 388 kishi ushlandi",
+      "headline": "Toshkentda 41 kg giyohvandlik moddasi tarqalishi oldi olindi 🚔🔍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/1c6ea7f7572f68f06595f5b05af752a0ba5cfe733379a59929220b7a261c2b82.webp",
+      "ts": 1796707856.9545326
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796706048.8631518,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 4
+    "count": 5
   }
 }

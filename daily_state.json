@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796724067.1870875,
+  "last_post_ts": 1796725849.6334999,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda yillik inflyatsiya 7 foizgacha pasaydi",
-      "headline": "O'zbekistonda yillik inflyatsiya 7%gacha pasaydi 📉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/e51c1ca16b1126cfe54dc886799fd257796925da8ad181e2b8ed4bc42476c6fe.webp",
-      "ts": 1796553046.45581
-    },
     {
       "source_title": "Superliga o‘tish o‘yini: “Qo‘qon-1912” “Surxon”ni mag‘lub etib, elitadagi o‘rnini saqlab qoldi",
       "headline": "Superliga o'tish o'yini: “Qo'qon‑1912” “Surxon”ni mag'lub etib, elitadagi o'rnini saqlab qoldi",
@@ -240,11 +234,17 @@
       "headline": "Bojxona 2 tonnadangina giyohvandlik vositalarini ushlab qoldi 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/5d881b88d3786f86d05fab3c8f6d3f85f53ab438f8b80e34ec004255c10c92e6.webp",
       "ts": 1796724065.1840944
+    },
+    {
+      "source_title": "Ayrim foydalanuvchilarda Uzcard kartalarini xizmatlarga bog‘lash va ular orqali to‘lov qilishda qiyinchiliklar yuzaga keldi",
+      "headline": "Uzcard kartalarini xizmatlarga bog'lashda muammolar ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/10/27/e1ac9250c31952eb222a30fbd1f84ffd1d9a297dc56890d4eac37573815fc137.webp",
+      "ts": 1796725847.623105
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796722239.4181297,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 11
+    "count": 12
   }
 }

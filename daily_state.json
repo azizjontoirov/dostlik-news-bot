@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796736665.8335133,
+  "last_post_ts": 1796738448.4308264,
   "recent_posts": [
     {
       "source_title": "Sariosiyoda noqonuniy ov oqibatida tabiatga 350 million so‘mdan ortiq zarar yetkazildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796733038.312423,
+    "last_ad_ts": 1796738448.4289324,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 175,
@@ -261,14 +261,14 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 43,
+      "ad_jcb": 44,
       "ad_alfa_plus": 7
     },
     "permanent_index": 2,
     "day": "2026-12-08",
     "today": {
       "ad_water": 3,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_flour": 3,
       "ad_alfa_plus": 1
     },
@@ -285,7 +285,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796700635.982785,
+      "ad_jcb": 1796738448.4289296,
       "ad_alfa_plus": 1796716844.4367757
     },
     "morning_ad_date": "2026-12-08"

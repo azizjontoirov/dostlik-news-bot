@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796731256.44249,
+  "last_post_ts": 1796733038.3739936,
   "recent_posts": [
     {
       "source_title": "Aholiga issiqlik ulaşadigan maskan – kömir omboridan reportaj",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796727653.0753975,
+    "last_ad_ts": 1796733038.312423,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 174,
+      "ad_flour": 175,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 173,
@@ -269,11 +269,11 @@
     "today": {
       "ad_water": 3,
       "ad_jcb": 1,
-      "ad_flour": 2,
+      "ad_flour": 3,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796722239.418127,
+      "ad_flour": 1796733038.3124208,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796727653.0753944,

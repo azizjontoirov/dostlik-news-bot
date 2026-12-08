@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796727653.0774744,
+  "last_post_ts": 1796729456.1613045,
   "recent_posts": [
-    {
-      "source_title": "Superliga o‘tish o‘yini: “Qo‘qon-1912” “Surxon”ni mag‘lub etib, elitadagi o‘rnini saqlab qoldi",
-      "headline": "Superliga o'tish o'yini: “Qo'qon‑1912” “Surxon”ni mag'lub etib, elitadagi o'rnini saqlab qoldi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/1ff11291fe4a16452a8b9b98cfbb33ad25528a81d7f6085deb9cdb92f37b1dff.webp",
-      "ts": 1796556642.8922231
-    },
     {
       "source_title": "Vazningiz muammo emas: 40 yoshdan keyin tarozidagi raqamlardan ko‘ra ancha muhimroq bo‘lgan 5 ta ko‘rsatkich",
       "headline": "Vazningiz muammo emas: 40 yoshdan keyin tanangizni kuzatish uchun 5 muhim ko'rsatkich",
@@ -240,11 +234,17 @@
       "headline": "Uzcard kartalarini xizmatlarga bog'lashda muammolar ⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/10/27/e1ac9250c31952eb222a30fbd1f84ffd1d9a297dc56890d4eac37573815fc137.webp",
       "ts": 1796725847.623105
+    },
+    {
+      "source_title": "Afg‘oniston Pokiston aviazarbasi oqibatida xavfsizlik xodimlari halok bo‘lganini ma’lum qildi",
+      "headline": "Afg'oniston‑Pokiston aviazarbasi Nimrozda xavfsizlik xodimlarini halok qildi ⚔️✈️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/82d5c5e2d9505735120024c45c23c065bacf6ca61c3d16a3f37ed1070762d806.webp",
+      "ts": 1796729454.15821
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796727653.0753975,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 12
+    "count": 13
   }
 }

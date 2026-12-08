@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796729456.1613045,
+  "last_post_ts": 1796731256.44249,
   "recent_posts": [
-    {
-      "source_title": "Vazningiz muammo emas: 40 yoshdan keyin tarozidagi raqamlardan ko‘ra ancha muhimroq bo‘lgan 5 ta ko‘rsatkich",
-      "headline": "Vazningiz muammo emas: 40 yoshdan keyin tanangizni kuzatish uchun 5 muhim ko'rsatkich",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/3b4d3580c8aebd6cdb0666507a283a8ef1543088555b15cfdb86f18d10854ac5.webp",
-      "ts": 1796558451.120105
-    },
     {
       "source_title": "Aholiga issiqlik ulaşadigan maskan – kömir omboridan reportaj",
       "headline": "Aholiga issiqlik yetkazadigan maskan – kömir omboridan reportaj 🔥🚂",
@@ -240,11 +234,17 @@
       "headline": "Afg'oniston‑Pokiston aviazarbasi Nimrozda xavfsizlik xodimlarini halok qildi ⚔️✈️",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/82d5c5e2d9505735120024c45c23c065bacf6ca61c3d16a3f37ed1070762d806.webp",
       "ts": 1796729454.15821
+    },
+    {
+      "source_title": "Namanganda qishloq va suv xo‘jaligi tashkilotlari yagona kompleksga joylashtiriladi",
+      "headline": "Namanganda qishloq va suv xo'jaligi tashkilotlari yagona kompleksga ko'chiriladi 🌾🏢",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/a99e3087f5bfbd0c341278e6b073cdd4283a5fddd06e75ee869e718d0b47f945.webp",
+      "ts": 1796731254.4382038
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796727653.0753975,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 13
+    "count": 14
   }
 }

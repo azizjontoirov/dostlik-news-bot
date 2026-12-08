@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796742075.7810655,
+  "last_post_ts": 1796743841.8877978,
   "recent_posts": [
     {
       "source_title": "Xorijda bölib turgan va tranzit yönalişida harakatlanayotgan özbekistonliklar ogohlantirildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796738448.4289324,
+    "last_ad_ts": 1796743841.8859546,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 175,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 44,
-      "ad_alfa_plus": 7
+      "ad_alfa_plus": 8
     },
     "permanent_index": 2,
     "day": "2026-12-08",
@@ -270,7 +270,7 @@
       "ad_water": 3,
       "ad_jcb": 2,
       "ad_flour": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796733038.3124208,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796738448.4289296,
-      "ad_alfa_plus": 1796716844.4367757
+      "ad_alfa_plus": 1796743841.8859518
     },
     "morning_ad_date": "2026-12-08"
   },

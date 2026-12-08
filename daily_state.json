@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796707858.9578416,
+  "last_post_ts": 1796709662.4500308,
   "recent_posts": [
-    {
-      "source_title": "Қандли диабет. Касалликни қандай аниқлаш мумкин ва ташхис қўйилгандан кейин нима қилиш керак?",
-      "headline": "Qandli diabet: qanday aniqlash va keyingi qadamlar?",
-      "image": "https://www.gazeta.uz/media/img/2026/12/8e9s9rmhr8g63XqQrde17962143247504_212509_og.webp?r=1796397893",
-      "ts": 1796536850.9214034
-    },
     {
       "source_title": "Oʻzbekiston 2028-yildan Xalqaro taraqqiyot uyushmasining donor mamlakatlari qatoriga qoʻshiladi",
       "headline": "O'zbekiston 2028-yildan Xalqaro Taraqqiyot Uyushmasining donor mamlakatlari qatoriga qo'shiladi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 41 kg giyohvandlik moddasi tarqalishi oldi olindi 🚔🔍",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/1c6ea7f7572f68f06595f5b05af752a0ba5cfe733379a59929220b7a261c2b82.webp",
       "ts": 1796707856.9545326
+    },
+    {
+      "source_title": "Istanbul aeroportida oʻzbekistonliklar uchun alohida alohida yo‘lak ochilishi mumkin",
+      "headline": "Istanbul aeroportida O'zbekiston fuqarolari uchun alohida pasport nazorati yo'laklari ko'rsatilmoqda ✈️🛂",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/494614fedc31fb5095ddbcd9c5324ba1bb76069a9570114158cc5c1c6cd77faa.webp",
+      "ts": 1796709660.446058
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796706048.8631518,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 5
+    "count": 6
   }
 }

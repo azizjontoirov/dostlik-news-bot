@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796662852.8908162,
+  "last_post_ts": 1796697042.097948,
   "recent_posts": [
-    {
-      "source_title": "“Oltin olma, duo ol. Harakatda barakat” – dunyoga maşhur bloger Toşkentga keldi",
-      "headline": "Oltin olma, duo ol! 🌟✈️",
-      "image": "https://storage.kun.uz/source/1/wB9V7K-9BuLXKMnWznvNOpER0lcUQ3ye.webp",
-      "ts": 1796524245.0768356
-    },
     {
       "source_title": "Saida Mirziyoyeva Mehribon Aliyevaga minnatdorlik bildirdi",
       "headline": "Saida Mirziyoyeva Aliyevaga minnatdorlik bildirdi 🙏🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "Özi bir, sözi bir, işi bir” tamoyili temiryölçilar uchun ham bo'sh mezon",
       "image": "https://storage.kun.uz/source/1/TzNTqoEQZtnXydwIqkh4p15t3MVC2vMW.jpg",
       "ts": 1796661046.8380456
+    },
+    {
+      "source_title": "FIDE Jahon chempionati. Sindorov 11-partiyada Gukeshga mag‘lub bo‘ldi",
+      "headline": "FIDE Jahon shaxmat chempionati: Sindorov 11‑partiyada Gukeshga mag'lub bo'ldi 🏆♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/de9a3cd05b967fd13ae49aa79b7d866ce5e4371d54894adfbfba38dad4550c7c.webp",
+      "ts": 1796697040.0932877
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796695246.6785285,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-07",
-    "count": 20
+    "day": "2026-12-08",
+    "count": 1
   }
 }

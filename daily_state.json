@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796716844.438487,
+  "last_post_ts": 1796718645.7544706,
   "recent_posts": [
-    {
-      "source_title": "Dam olish kunlari uchun seriallar: qish oqshomlarida nima tomosha qilish mumkin?",
-      "headline": "Dam olish kunlari uchun serial tavsiyalari 📺✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/06/304c25272ef7167e120197e695afcb7a41b0987652a9a3da3ceb19fdceefdaf4.webp",
-      "ts": 1796545845.4305024
-    },
     {
       "source_title": "Maldivga sayohat qilgan oʻzbekistonliklar soni besh baravar oshdi",
       "headline": "Maldivga sayohat qilgan o'zbeklar soni 4,8 baravar oshdi 🌴✈️",
@@ -240,11 +234,17 @@
       "headline": "Dunyoning eng yirik iqtisodiyotlari 46‑yilda keskin o'zgardi 🌍📈",
       "image": "https://storage.kun.uz/source/1/cWtHULtYO_1aX44ejCWqpqcZxx0eHAjJ.webp",
       "ts": 1796715051.9930272
+    },
+    {
+      "source_title": "«Формула-1» учун трасса, гибрид газон ва 76 та VIP ложа. Янги Тошкентдаги стадион қандай бўлади?",
+      "headline": "Yangi Toshkent stadioni: 55 ming o'rin, hybrid gazon, 76 ta VIP lo'ja va Formula‑1 trassasi! 🏎️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/rv8t6gp4o4hnf5IdtJ917967153865094_212676_og.webp?r=1796717111",
+      "ts": 1796718643.7503493
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796716844.4367783,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 8
+    "count": 9
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796743841.8877978,
+  "last_post_ts": 1796745366.200592,
   "recent_posts": [
-    {
-      "source_title": "Xorijda bölib turgan va tranzit yönalişida harakatlanayotgan özbekistonliklar ogohlantirildi",
-      "headline": "Xorijda safar qilayotgan O'zbek fuqarolariga muhim ogohlantirish",
-      "image": "",
-      "ts": 1796572849.270964
-    },
     {
       "source_title": "O‘zbekistonlik MMA jangchisi doping sabab Osiyo o‘yinlari-2026 bronza medalidan mahrum etildi",
       "headline": "O'zbekistonlik MMA jangchisi doping sabab bronza medalidan mahrum etildi 🥉🚫",
@@ -240,11 +234,17 @@
       "headline": "O'zsuvta'minot” global suv barqarorligi alyansining ta'sischi a'zosi bo'ldi 🌊",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/12b93ab2cd580e4aa72f51b5171616b5f128882001ff571bc37a5d627a0e9711.webp",
       "ts": 1796742073.777948
+    },
+    {
+      "source_title": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
+      "headline": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/4087f92223194bba9ae79c8ef2849c26eb155d0fbd466f82f2ad31d16b270a93.webp",
+      "ts": 1796745364.1972034
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796743841.8859546,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 18
+    "count": 19
   }
 }

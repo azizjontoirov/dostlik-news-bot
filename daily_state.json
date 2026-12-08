@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796722239.4232526,
+  "last_post_ts": 1796724067.1870875,
   "recent_posts": [
-    {
-      "source_title": "Chirchiqdagi maktabda 9-sinf o‘quvchisi ikkinchi qavatdan yiqilib tushdi",
-      "headline": "Chirchiqdagi maktabda o'quvchi yiqildi",
-      "image": "https://gocdn.daryo.uz/large/2026/09/28/083b457a159cd176b918ddee9ec4a79a50a6e475628f6b84274ae11be322ba2d.webp",
-      "ts": 1796551253.738559
-    },
     {
       "source_title": "O‘zbekistonda yillik inflyatsiya 7 foizgacha pasaydi",
       "headline": "O'zbekistonda yillik inflyatsiya 7%gacha pasaydi 📉",
@@ -240,11 +234,17 @@
       "headline": "Andijonda sobiq turmush o'rtog'ini kaltaklagan erkak bir yilga qamaldi ⚖️👊",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/0ddb6ea19265905ff65e363982dbda42f761961d1361a297885d16b72fb3b045.webp",
       "ts": 1796720456.9306514
+    },
+    {
+      "source_title": "O‘zbekistonda bojxonachilar 2 tonnadan ortiq giyohvandlik vositalarini ushlab qoldi",
+      "headline": "Bojxona 2 tonnadangina giyohvandlik vositalarini ushlab qoldi 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/5d881b88d3786f86d05fab3c8f6d3f85f53ab438f8b80e34ec004255c10c92e6.webp",
+      "ts": 1796724065.1840944
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796722239.4181297,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 10
+    "count": 11
   }
 }

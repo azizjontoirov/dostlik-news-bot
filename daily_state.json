@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796740247.1952193,
+  "last_post_ts": 1796742075.7810655,
   "recent_posts": [
-    {
-      "source_title": "Barça tuman va şaharlar hokimlari barqaror rivojlaniş sohasida Britaniya tajribasini örganmoqda",
-      "headline": "Barça tuman va shahar hokimlari barqaror rivojlanish sohasida Britaniya tajribasini o'rganmoqda 🌍🤝",
-      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
-      "ts": 1796569253.7288024
-    },
     {
       "source_title": "Xorijda bölib turgan va tranzit yönalişida harakatlanayotgan özbekistonliklar ogohlantirildi",
       "headline": "Xorijda safar qilayotgan O'zbek fuqarolariga muhim ogohlantirish",
@@ -240,11 +234,17 @@
       "headline": "IDA21 Toshkent yig'ilishida muhim muhokamalar! 🌐📈",
       "image": "https://www.gazeta.uz/media/img/2026/12/jn5k66sgqkn5cxRwdDv17966430142987_212680_og.webp?r=1796739974",
       "ts": 1796740245.190708
+    },
+    {
+      "source_title": "“O‘zsuvta’minot” Suv barqarorligi bo‘yicha global alyansning ta’sischi a’zosi bo‘ldi",
+      "headline": "O'zsuvta'minot” global suv barqarorligi alyansining ta'sischi a'zosi bo'ldi 🌊",
+      "image": "https://gocdn.daryo.uz/large/2026/12/08/12b93ab2cd580e4aa72f51b5171616b5f128882001ff571bc37a5d627a0e9711.webp",
+      "ts": 1796742073.777948
     }
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796738448.4289324,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-08",
-    "count": 17
+    "count": 18
   }
 }

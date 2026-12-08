@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796715053.9985545,
+  "last_post_ts": 1796716844.438487,
   "recent_posts": [
     {
       "source_title": "Dam olish kunlari uchun seriallar: qish oqshomlarida nima tomosha qilish mumkin?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-08",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796711446.085248,
+    "last_ad_ts": 1796716844.4367783,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 173,
@@ -262,14 +262,15 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 43,
-      "ad_alfa_plus": 6
+      "ad_alfa_plus": 7
     },
     "permanent_index": 2,
     "day": "2026-12-08",
     "today": {
       "ad_water": 2,
       "ad_jcb": 1,
-      "ad_flour": 1
+      "ad_flour": 1,
+      "ad_alfa_plus": 1
     },
     "last_shown": {
       "ad_flour": 1796706048.8631494,
@@ -285,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796700635.982785,
-      "ad_alfa_plus": 1796657194.4487526
+      "ad_alfa_plus": 1796716844.4367757
     },
     "morning_ad_date": "2026-12-08"
   },

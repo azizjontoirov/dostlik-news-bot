@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796814055.309032,
+  "last_post_ts": 1796815846.402582,
   "recent_posts": [
-    {
-      "source_title": "Fermerlarning qarzlarni tölaş muddati 2 yilga keçiktiriladi",
-      "headline": "Fermerlar qarzlarini to'lash muddati 2 yilga uzaytirildi 📈💰",
-      "image": "https://storage.kun.uz/source/1/8X7Vqq8wZzuoFCMyShtXTx40Mcvi8aSB.jpg",
-      "ts": 1796643055.8077078
-    },
     {
       "source_title": "Saida Mirziyoyeva Sky Grace Cup 2026 xalqaro turnirini borib ko‘rdi",
       "headline": "Saida Mirziyoyeva Sky Grace Cup 2026 turnirini ko'rdi 🌟🤸‍♀️",
@@ -240,11 +234,17 @@
       "headline": "Uy‑joy bozorida yangi qonun – barqaror kelajak! 🛡️",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/ee2ef5a7ece4ed025b461ff70af1e4ae30d19dc245d4b181fafcd6a9dfc4095c.webp",
       "ts": 1796812251.9094965
+    },
+    {
+      "source_title": "Senat prezident taklif etgan yangi mukofotlar to‘g‘risidagi qonunlarni ma’qulladi",
+      "headline": "Senat yangi mukofotlar to'g'risidagi qonunni ma'qulladi 🏅",
+      "image": "https://gocdn.daryo.uz/large/2026/12/03/2e2a95020c5e1ac2c08b5147f17aa411fa6a21069402f10a1366d167b013ef1c.webp",
+      "ts": 1796815844.3979309
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796814055.3064628,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 12
+    "count": 13
   }
 }

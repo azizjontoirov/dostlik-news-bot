@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796794246.1030436,
+  "last_post_ts": 1796796060.3888335,
   "recent_posts": [
-    {
-      "source_title": "«Elektromobilga ötmasak, qiynalib yuraveramiz» - Surxondaryo viloyati hokimi",
-      "headline": "Elektromobilga o'tmasak, qiynalib yuraveramiz",
-      "image": "https://storage.kun.uz/source/1/n0TyS6Z6_oPCQrd0J-jvQIUkEPq4m3uG.jpg",
-      "ts": 1796623266.893177
-    },
     {
       "source_title": "Superligaga oʻtish oʻyinlari kerakmi?",
       "headline": "Superligaga o'tish o'yinlari kerakmi? ⚽️🤔",
@@ -240,11 +234,17 @@
       "headline": "46 ta suv obyekti xususiy sheriklikka beriladi",
       "image": "https://www.gazeta.uz/media/img/2026/05/908l916jvk2i5SAMNuj17790172367077_212703_og.webp?r=1796793744",
       "ts": 1796794244.0989506
+    },
+    {
+      "source_title": "Toshkentda Tesla’ni katta tezlikda boshqargan shaxs 1 yilga “prava”dan mahrum etildi",
+      "headline": "Tesla haydovchisiga 1 yilga “prava”dan mahrum etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/162c68dd0e522fb5cbf8e1d7ec192806501889bcc378db9375d3cedf3d35d5b5.webp",
+      "ts": 1796796058.384975
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796792448.3453577,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 5
+    "count": 6
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796819449.9329083,
+  "last_post_ts": 1796821264.4569077,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
-      "headline": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatini ko'rib chiqdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/d8fead078156a5bf68246d644ba0d9f122b2637a84c4a84af58f876b30922535.webp",
-      "ts": 1796648459.8603306
-    },
     {
       "source_title": "Qirg‘iziston O‘zbekistondan kelgan 23 tonna qand lavlagini ortga qaytarib yubordi",
       "headline": "Qirg'izistonga 23 tonna qand lavlagi qaytarildi 🚚❌",
@@ -240,11 +234,17 @@
       "headline": "Yer va mol‑mulk soliq stavkalarini 6% ga oshirish rejalashtirilmoqda 📈💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/7fb963091604b458b66a45c033eac574a10e3ad9a0a1db5652c1c4ca458bf31a.webp",
       "ts": 1796817656.3264284
+    },
+    {
+      "source_title": "Ўзбекистонда 2027 йилда солиқлар: нималарни ўзгартириш таклиф этилмоқда?",
+      "headline": "2027 yilda soliq tizimida katta o'zgarishlar! 📊",
+      "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_212734_og.webp?r=1796820938",
+      "ts": 1796821262.4538786
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796819449.9311273,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 14
+    "count": 15
   }
 }

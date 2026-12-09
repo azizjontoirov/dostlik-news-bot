@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796792448.3476844,
+  "last_post_ts": 1796794246.1030436,
   "recent_posts": [
-    {
-      "source_title": "Сурхондарёда Қизил китобга киритилган балиқлар ноқонуний овланиши оқибатида табиатга 350 млн сўмдан зиёд зарар етказилди",
-      "headline": "Surxondaryo: Qizil kitobga kirgan baliqlarni noqonuniy ovlash 350 mln so'm zarar keltirdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/nkstbhlc91ut83jzIP217966210552070_212575_og.webp?r=1796621152",
-      "ts": 1796621444.1184185
-    },
     {
       "source_title": "«Elektromobilga ötmasak, qiynalib yuraveramiz» - Surxondaryo viloyati hokimi",
       "headline": "Elektromobilga o'tmasak, qiynalib yuraveramiz",
@@ -240,11 +234,17 @@
       "headline": "Noyabr oyida ko'chmas mulk‑transport bitimlari kamaydi",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/d918acdf8264a875078f758913e90a8de5804f1acccaf19eeec72a7f65cca2a2.webp",
       "ts": 1796790642.649076
+    },
+    {
+      "source_title": "Ўзбекистонда 46 та сув объекти ДХШга берилади",
+      "headline": "46 ta suv obyekti xususiy sheriklikka beriladi",
+      "image": "https://www.gazeta.uz/media/img/2026/05/908l916jvk2i5SAMNuj17790172367077_212703_og.webp?r=1796793744",
+      "ts": 1796794244.0989506
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796792448.3453577,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 4
+    "count": 5
   }
 }

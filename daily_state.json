@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796810456.3334172,
+  "last_post_ts": 1796812253.9144049,
   "recent_posts": [
-    {
-      "source_title": "Хонадонларда боқиладиган чорва озуқаси учун 10 фоиз кешбэк қайтарилади",
-      "headline": "Chорва озуқасига 10% кешбэк! 🐄",
-      "image": "https://www.gazeta.uz/media/img/2022/05/UE1MSw16527842885304_b.jpg",
-      "ts": 1796639454.0219846
-    },
     {
       "source_title": "Fermerlarning qarzlarni tölaş muddati 2 yilga keçiktiriladi",
       "headline": "Fermerlar qarzlarini to'lash muddati 2 yilga uzaytirildi 📈💰",
@@ -240,11 +234,17 @@
       "headline": "Toshkent‑Termiz yo'li Zangiota tumanida harakat cheklangan",
       "image": "https://www.gazeta.uz/media/img/2026/12/o761cgga925r66ks7fm17968095885256_212731_og.webp?r=1796810215",
       "ts": 1796810454.3294291
+    },
+    {
+      "source_title": "“Uy-joy bozoridagi asosiy xavf-xatarlarga barham beradi” — Sherzod Kudbiyev eskrou tizimi to‘g‘risidagi qonun haqida",
+      "headline": "Uy‑joy bozorida yangi qonun – barqaror kelajak! 🛡️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/ee2ef5a7ece4ed025b461ff70af1e4ae30d19dc245d4b181fafcd6a9dfc4095c.webp",
+      "ts": 1796812251.9094965
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796808640.7524953,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 11
+    "count": 12
   }
 }

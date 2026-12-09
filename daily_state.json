@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796828463.845318,
+  "last_post_ts": 1796830239.990451,
   "recent_posts": [
     {
       "source_title": "Elit OCHL. “Paxtakor” o‘z maydonida “Traktor”dan ustun keldi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796824853.1504757,
+    "last_ad_ts": 1796830239.9878368,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 178,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 46,
-      "ad_alfa_plus": 9
+      "ad_alfa_plus": 10
     },
     "permanent_index": 2,
     "day": "2026-12-09",
@@ -270,7 +270,7 @@
       "ad_flour": 3,
       "ad_jcb": 2,
       "ad_water": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796814055.3064606,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796824853.1504729,
-      "ad_alfa_plus": 1796803249.9637947
+      "ad_alfa_plus": 1796830239.9878342
     },
     "morning_ad_date": "2026-12-09"
   },

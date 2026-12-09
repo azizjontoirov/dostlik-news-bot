@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796833852.556162,
+  "last_post_ts": 1796835652.9143472,
   "recent_posts": [
     {
       "source_title": "FIDE Jahon chempionati. Sindorov 11-partiyada Gukeshga mag‘lub bo‘ldi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796830239.9878368,
+    "last_ad_ts": 1796835652.905445,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 178,
+      "ad_flour": 179,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 177,
@@ -267,13 +267,13 @@
     "permanent_index": 2,
     "day": "2026-12-09",
     "today": {
-      "ad_flour": 3,
+      "ad_flour": 4,
       "ad_jcb": 2,
       "ad_water": 3,
       "ad_alfa_plus": 2
     },
     "last_shown": {
-      "ad_flour": 1796814055.3064606,
+      "ad_flour": 1796835652.905443,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796819449.9311252,

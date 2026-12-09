@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796830239.990451,
+  "last_post_ts": 1796832068.9064496,
   "recent_posts": [
-    {
-      "source_title": "Elit OCHL. “Paxtakor” o‘z maydonida “Traktor”dan ustun keldi",
-      "headline": "Paxtakor “Traktor”ni o'z maydonida mag'lub etdi! ⚽️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/6e0c1713c8b919332e24e49b4d50634740985049ddc384bc58ceb35208977235.webp",
-      "ts": 1796659254.0257335
-    },
     {
       "source_title": "«Özi bir, sözi bir, işi bir» tamoyili temiryölçilar uçun ham boş mezon",
       "headline": "Özi bir, sözi bir, işi bir” tamoyili temiryölçilar uchun ham bo'sh mezon",
@@ -240,11 +234,17 @@
       "headline": "Yangi uy topshirish muddati 3 oydan oshsa, quruvchi javobgar!",
       "image": "https://storage.kun.uz/source/1/4GAq2e_rml5txHmMvPfhcTvYDJCuTKg5.webp",
       "ts": 1796828461.8403473
+    },
+    {
+      "source_title": "Ўзбекистонда камбағаллик бутунлай бартараф этилдими? Ҳукумат нима деди ва расмий маълумотлар нимани кўрсатмоқда?",
+      "headline": "Kamba'gallik butunlay bartaraf etildimi?",
+      "image": "https://www.gazeta.uz/media/img/2026/12/g6cltjqh2dbb04TJOta17968297672656_212773_og.webp?r=1796832056",
+      "ts": 1796832066.9017887
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796830239.9878368,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 18
+    "count": 19
   }
 }

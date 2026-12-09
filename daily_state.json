@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796803249.9656966,
+  "last_post_ts": 1796805062.671132,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda yuqori hosildorlikka erishgan paxta yetishtiruvchilarga foizsiz kredit olish imkoniyati yaratiladi",
-      "headline": "O'rta hosildorlikka erishgan paxta fermerlariga foizsiz kredit! 🌾💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/bf5a1741298716e910fd8abd4906f699bfbd3d5ea57d3dd75669da541d875d22.webp",
-      "ts": 1796632249.9627128
-    },
     {
       "source_title": "Ҳафта ўртасидан ҳудудларда ёмғир ва қор ёғиши кутилмоқда",
       "headline": "Hafta o'rtasida yomg'ir va qor yog'ishi kutilmoqda",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda narkotik guruhlar ushlandi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/cc5c79b136b317bf04b7d4ce0c9b6c066b1fbde36dc9b13e96325e0652596e6e.webp",
       "ts": 1796801444.4848766
+    },
+    {
+      "source_title": "“Javobgarlar orasida bizning xodimlar ham bor” — FVV mas’uli “Aviator”dagi yong‘in tergovi haqida",
+      "headline": "Yong'in tergovi: javobgarlik ko'rib chiqilmoqda 🔥",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/8c35a0e4c5e55ec0528d59bf3d235e4df3449710b385ce2dfad59bb039772015.webp",
+      "ts": 1796805060.6680617
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796803249.9637973,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 8
+    "count": 9
   }
 }

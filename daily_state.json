@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796821264.4569077,
+  "last_post_ts": 1796823053.5905201,
   "recent_posts": [
-    {
-      "source_title": "Qirg‘iziston O‘zbekistondan kelgan 23 tonna qand lavlagini ortga qaytarib yubordi",
-      "headline": "Qirg'izistonga 23 tonna qand lavlagi qaytarildi 🚚❌",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/f750d0a31c73581a2069c3c1fcb2f343cd6fb55c8a8936fddb5cdbe573728087.webp",
-      "ts": 1796650253.0402703
-    },
     {
       "source_title": "“Bunyodkor” futbol klubi bosh direktori o‘zgardi",
       "headline": "Bunyodkor futbol klubida bosh direktor o'zgardi ⚽️🔄",
@@ -240,11 +234,17 @@
       "headline": "2027 yilda soliq tizimida katta o'zgarishlar! 📊",
       "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_212734_og.webp?r=1796820938",
       "ts": 1796821262.4538786
+    },
+    {
+      "source_title": "2027-yilda bolalar nafaqasi va moddiy yordam oluvçi oilalar soni 42 foizga qisqaradi",
+      "headline": "2027‑yilda bolalar nafaqasi va moddiy yordam oluvchilar soni 42 %ga qisqaradi 📉",
+      "image": "https://storage.kun.uz/source/1/mb27sZqGBPiSr9XGwLKTM8Ih2ucBXqAW.webp",
+      "ts": 1796823051.58693
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796819449.9311273,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 15
+    "count": 16
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796824853.1532152,
+  "last_post_ts": 1796826648.9861934,
   "recent_posts": [
-    {
-      "source_title": "“Bunyodkor” futbol klubi bosh direktori o‘zgardi",
-      "headline": "Bunyodkor futbol klubida bosh direktor o'zgardi ⚽️🔄",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/7eed43bd01e7098ecb6871b47d5ad8182562c4c02c0eb137e688e3c2ebe8d845.webp",
-      "ts": 1796653849.5937345
-    },
     {
       "source_title": "O‘zbekistonda issiqxona xo‘jaliklari uch yilga aylanmadan olinadigan soliqdan ozod qilinishi mumkin",
       "headline": "Issiqxona xo'jaliklari uch yildan ortiq soliqdan ozod! 🌞",
@@ -240,11 +234,17 @@
       "headline": "2027‑yilda bolalar nafaqasi va moddiy yordam oluvchilar soni 42 %ga qisqaradi 📉",
       "image": "https://storage.kun.uz/source/1/mb27sZqGBPiSr9XGwLKTM8Ih2ucBXqAW.webp",
       "ts": 1796823051.58693
+    },
+    {
+      "source_title": "Bojxonadagi \"tuynuk\" işi: Abdulla Abdurasulov 9,5 yilga qamaldi",
+      "headline": "Bojxonadagi “tuynuk” işi: Abdulla Abdurasulov 9,5 yilga qamaldi 🚔",
+      "image": "https://storage.kun.uz/source/1/Iqqrd_ESbh7GtVlPYtTynH0YyJAU6C5C.png",
+      "ts": 1796826646.9768639
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796824853.1504757,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 16
+    "count": 17
   }
 }

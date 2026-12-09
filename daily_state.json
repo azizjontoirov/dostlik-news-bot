@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796790644.6525445,
+  "last_post_ts": 1796792448.3476844,
   "recent_posts": [
     {
       "source_title": "Сурхондарёда Қизил китобга киритилган балиқлар ноқонуний овланиши оқибатида табиатга 350 млн сўмдан зиёд зарар етказилди",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796787036.1878872,
+    "last_ad_ts": 1796792448.3453577,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 176,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 174,
+      "ad_water": 175,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -268,13 +268,14 @@
     "day": "2026-12-09",
     "today": {
       "ad_flour": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_water": 1
     },
     "last_shown": {
       "ad_flour": 1796781648.22231,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1796749252.9307895,
+      "ad_water": 1796792448.3453553,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

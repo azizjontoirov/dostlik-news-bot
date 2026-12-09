@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796788849.8469453,
+  "last_post_ts": 1796790644.6525445,
   "recent_posts": [
-    {
-      "source_title": "Фарғонада қарийб 4,8 минг дона «Регапен» кучли таъсир қилувчи дори воситалари мусодара қилинди",
-      "headline": "Farghona viloyatida «Regapen» dori vositalari musodara qilindi 🚨",
-      "image": "https://www.gazeta.uz/media/img/2026/12/g093b5ceaio9e6X9NOt17966176216072_212571_og.webp?r=1796617645",
-      "ts": 1796617844.7645545
-    },
     {
       "source_title": "Сурхондарёда Қизил китобга киритилган балиқлар ноқонуний овланиши оқибатида табиатга 350 млн сўмдан зиёд зарар етказилди",
       "headline": "Surxondaryo: Qizil kitobga kirgan baliqlarni noqonuniy ovlash 350 mln so'm zarar keltirdi",
@@ -240,11 +234,17 @@
       "headline": "Ozarboyjon muxolifati yetakchisi 17 yilga qamaldi",
       "image": "https://storage.kun.uz/source/1/UttwKKMlCHJAOY_076lFwkdfDDu23O8C.webp",
       "ts": 1796788847.8419495
+    },
+    {
+      "source_title": "Oʻzbekistonda koʻchmas mulk va transport oldi-sotdisi boʻyicha bitimlar soni kamaydi",
+      "headline": "Noyabr oyida ko'chmas mulk‑transport bitimlari kamaydi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/d918acdf8264a875078f758913e90a8de5804f1acccaf19eeec72a7f65cca2a2.webp",
+      "ts": 1796790642.649076
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796787036.1878872,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 3
+    "count": 4
   }
 }

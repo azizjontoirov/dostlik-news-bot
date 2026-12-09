@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796815846.402582,
+  "last_post_ts": 1796817658.3308396,
   "recent_posts": [
-    {
-      "source_title": "Saida Mirziyoyeva Sky Grace Cup 2026 xalqaro turnirini borib ko‘rdi",
-      "headline": "Saida Mirziyoyeva Sky Grace Cup 2026 turnirini ko'rdi 🌟🤸‍♀️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/a07c3ff8e0986a11b044ea07812ddec80393460c91024e92c8f15a9aa7d34e20.webp",
-      "ts": 1796644864.4575887
-    },
     {
       "source_title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
       "headline": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatini ko'rib chiqdi",
@@ -240,11 +234,17 @@
       "headline": "Senat yangi mukofotlar to'g'risidagi qonunni ma'qulladi 🏅",
       "image": "https://gocdn.daryo.uz/large/2026/12/03/2e2a95020c5e1ac2c08b5147f17aa411fa6a21069402f10a1366d167b013ef1c.webp",
       "ts": 1796815844.3979309
+    },
+    {
+      "source_title": "Yer va mol-mulk soliqlarini 6 foizga indeksatsiya qilish rejalashtirilmoqda",
+      "headline": "Yer va mol‑mulk soliq stavkalarini 6% ga oshirish rejalashtirilmoqda 📈💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/7fb963091604b458b66a45c033eac574a10e3ad9a0a1db5652c1c4ca458bf31a.webp",
+      "ts": 1796817656.3264284
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796814055.3064628,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 13
+    "count": 14
   }
 }

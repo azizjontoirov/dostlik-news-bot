@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796749252.9353075,
+  "last_post_ts": 1796783455.5490484,
   "recent_posts": [
-    {
-      "source_title": "Шахмат тожигача яна 1,5 очко: Синдаров Гукеш билан баҳсда устунликни сақлаб қолмоқда",
-      "headline": "Shaxmat toji yana 1,5 ball: Sinadorov Gukesh bilan bahsda ustunlikni saqlab qolmoqda",
-      "image": "https://www.gazeta.uz/media/img/2026/12/m2d636jb03n4fPPvQW317965796572541_212564_og.webp?r=1796584233",
-      "ts": 1796610643.438807
-    },
     {
       "source_title": "Туман туфайли Тошкент аэропортида самолётларни қабул қилишга чекловлар жорий этилди",
       "headline": "Tuman tufayli Toshkent aeroportida samolyotlarni qabul qilishga cheklovlar joriy etildi",
@@ -240,11 +234,17 @@
       "headline": "Buxoroda haydovchilik guvohnomasi uchun pora olgan shaxs ushlangandi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/08/360a6c682ce3ae3b5e3a14cb832617ba1a37d25f86e49391cf3d512d395d03d9.webp",
       "ts": 1796747457.5912569
+    },
+    {
+      "source_title": "Фарзин қурбонлиги, Карлсен билан ўхшашлик ва яқинлар қўллови. Синдаров — Гукеш устидан қозонилган 3-ғалаба ҳақида",
+      "headline": "Sinadarovning 3‑galabasi: Farzin qurbonligi va yaqinlar qo'llovi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/0ot1j48dkkvaemru9F317967563300608_212695_og.webp?r=1796764597",
+      "ts": 1796783453.5453374
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796781648.2223127,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-08",
-    "count": 20
+    "day": "2026-12-09",
+    "count": 1
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796787036.189893,
+  "last_post_ts": 1796788849.8469453,
   "recent_posts": [
-    {
-      "source_title": "Toşkent aeroportida beşta reys tuman sabab qöna olmadi",
-      "headline": "Tashkent aeroportida 5 ta reys tuman sabab bekor qilindi",
-      "image": "https://storage.kun.uz/source/1/r-0DdA5kOC7qtCHx2UQlgxubdOx6sr5o.jpg",
-      "ts": 1796616053.0566232
-    },
     {
       "source_title": "Фарғонада қарийб 4,8 минг дона «Регапен» кучли таъсир қилувчи дори воситалари мусодара қилинди",
       "headline": "Farghona viloyatida «Regapen» dori vositalari musodara qilindi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Bugun hayotimdagi eng yaxshi kun! 🌟",
       "image": "https://www.gazeta.uz/media/img/2026/12/cae9n4v4dke61OI3ASL17967528108959_212692_og.webp?r=1796755943",
       "ts": 1796785252.5498297
+    },
+    {
+      "source_title": "Ozarboyjon muxolifati yetakçisi 17 yilga qamaldi",
+      "headline": "Ozarboyjon muxolifati yetakchisi 17 yilga qamaldi",
+      "image": "https://storage.kun.uz/source/1/UttwKKMlCHJAOY_076lFwkdfDDu23O8C.webp",
+      "ts": 1796788847.8419495
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796787036.1878872,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 2
+    "count": 3
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796832068.9064496,
+  "last_post_ts": 1796833852.556162,
   "recent_posts": [
-    {
-      "source_title": "«Özi bir, sözi bir, işi bir» tamoyili temiryölçilar uçun ham boş mezon",
-      "headline": "Özi bir, sözi bir, işi bir” tamoyili temiryölçilar uchun ham bo'sh mezon",
-      "image": "https://storage.kun.uz/source/1/TzNTqoEQZtnXydwIqkh4p15t3MVC2vMW.jpg",
-      "ts": 1796661046.8380456
-    },
     {
       "source_title": "FIDE Jahon chempionati. Sindorov 11-partiyada Gukeshga mag‘lub bo‘ldi",
       "headline": "FIDE Jahon shaxmat chempionati: Sindorov 11‑partiyada Gukeshga mag'lub bo'ldi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Kamba'gallik butunlay bartaraf etildimi?",
       "image": "https://www.gazeta.uz/media/img/2026/12/g6cltjqh2dbb04TJOta17968297672656_212773_og.webp?r=1796832056",
       "ts": 1796832066.9017887
+    },
+    {
+      "source_title": "Mental salomatlik milliy tibbiyot markazi taşkil etiladi",
+      "headline": "Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
+      "image": "https://storage.kun.uz/source/1/Yj93vUWdfjVdHaiHo9ea8Bk_Milfqx3L.jpg",
+      "ts": 1796833850.5535064
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796830239.9878368,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 19
+    "count": 20
   }
 }

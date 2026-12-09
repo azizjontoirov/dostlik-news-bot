@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796799654.8904858,
+  "last_post_ts": 1796801446.4888601,
   "recent_posts": [
-    {
-      "source_title": "Қамчиқ довонида кучли қор ва туман кутилмоқда, тоғларда қор кўчиш хавфи эълон қилинди",
-      "headline": "Қамчиқ довонида кучли қор ва туман кутилмоқда ⚠️",
-      "image": "https://www.gazeta.uz/media/img/2021/03/yyu1Gk16164809508219_b.jpg",
-      "ts": 1796628641.1772766
-    },
     {
       "source_title": "O‘zbekistonda yuqori hosildorlikka erishgan paxta yetishtiruvchilarga foizsiz kredit olish imkoniyati yaratiladi",
       "headline": "O'rta hosildorlikka erishgan paxta fermerlariga foizsiz kredit! 🌾💰",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet: 10-dekabrda yomg'ir ehtimoli ⚡️",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/8e575b5b5b4384523dc93f4b3726e525614c86892f70472d18505dea0ac385a6.webp",
       "ts": 1796799652.887402
+    },
+    {
+      "source_title": "Toshkent shahri va viloyatida narkotiklarni tarqatishda gumonlangan guruhlar ushlandi",
+      "headline": "Toshkentda narkotik guruhlar ushlandi 🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/cc5c79b136b317bf04b7d4ce0c9b6c066b1fbde36dc9b13e96325e0652596e6e.webp",
+      "ts": 1796801444.4848766
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796797842.8929138,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796808640.7550209,
+  "last_post_ts": 1796810456.3334172,
   "recent_posts": [
-    {
-      "source_title": "Боғчалардан маҳаллаларгача: Ўзбекистонда гимнастикани оммалаштириш учун қандай чоралар белгиланди?",
-      "headline": "Gimnastikani ommalashtirish bo'yicha yangi chora‑tadbirlar",
-      "image": "https://www.gazeta.uz/media/img/2013/06/IpgkO413705198621243_b.jpg",
-      "ts": 1796637653.3421092
-    },
     {
       "source_title": "Хонадонларда боқиладиган чорва озуқаси учун 10 фоиз кешбэк қайтарилади",
       "headline": "Chорва озуқасига 10% кешбэк! 🐄",
@@ -240,11 +234,17 @@
       "headline": "Yangi O'zbekiston\" partiyasi Qonunchilik palatasida ro'yxatdan o'tdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/ikl206lulc702QzwQuJ17968031373960_212721_og.webp?r=1796806346",
       "ts": 1796806858.8905597
+    },
+    {
+      "source_title": "Тошкент — Термиз автомобиль йўлининг Зангиота туманидан ўтган қисмида ҳаракат чекланди",
+      "headline": "Toshkent‑Termiz yo'li Zangiota tumanida harakat cheklangan",
+      "image": "https://www.gazeta.uz/media/img/2026/12/o761cgga925r66ks7fm17968095885256_212731_og.webp?r=1796810215",
+      "ts": 1796810454.3294291
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796808640.7524953,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 10
+    "count": 11
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796783455.5490484,
+  "last_post_ts": 1796785254.552587,
   "recent_posts": [
-    {
-      "source_title": "Туман туфайли Тошкент аэропортида самолётларни қабул қилишга чекловлар жорий этилди",
-      "headline": "Tuman tufayli Toshkent aeroportida samolyotlarni qabul qilishga cheklovlar joriy etildi",
-      "image": "https://www.gazeta.uz/media/img/2022/11/bb57is16694483554632_b.jpg",
-      "ts": 1796612455.596855
-    },
     {
       "source_title": "Toşkent aeroportida beşta reys tuman sabab qöna olmadi",
       "headline": "Tashkent aeroportida 5 ta reys tuman sabab bekor qilindi",
@@ -240,11 +234,17 @@
       "headline": "Sinadarovning 3‑galabasi: Farzin qurbonligi va yaqinlar qo'llovi",
       "image": "https://www.gazeta.uz/media/img/2026/12/0ot1j48dkkvaemru9F317967563300608_212695_og.webp?r=1796764597",
       "ts": 1796783453.5453374
+    },
+    {
+      "source_title": "«Бугун ҳаётимдаги энг яхши кун бўлди». Синдаров Гукешга мағлуб бўлганидан кейин қандай қилиб ўзига келганини очиқлади",
+      "headline": "Bugun hayotimdagi eng yaxshi kun! 🌟",
+      "image": "https://www.gazeta.uz/media/img/2026/12/cae9n4v4dke61OI3ASL17967528108959_212692_og.webp?r=1796755943",
+      "ts": 1796785252.5498297
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796781648.2223127,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 1
+    "count": 2
   }
 }

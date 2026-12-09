@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796785254.552587,
+  "last_post_ts": 1796787036.189893,
   "recent_posts": [
     {
       "source_title": "Toşkent aeroportida beşta reys tuman sabab qöna olmadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796781648.2223127,
+    "last_ad_ts": 1796787036.1878872,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 176,
@@ -261,13 +261,14 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 44,
+      "ad_jcb": 45,
       "ad_alfa_plus": 8
     },
     "permanent_index": 2,
     "day": "2026-12-09",
     "today": {
-      "ad_flour": 1
+      "ad_flour": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1796781648.22231,
@@ -282,7 +283,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796738448.4289296,
+      "ad_jcb": 1796787036.1878846,
       "ad_alfa_plus": 1796743841.8859518
     },
     "morning_ad_date": "2026-12-09"

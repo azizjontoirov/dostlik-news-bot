@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796812253.9144049,
+  "last_post_ts": 1796814055.309032,
   "recent_posts": [
     {
       "source_title": "Fermerlarning qarzlarni tölaş muddati 2 yilga keçiktiriladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796808640.7524953,
+    "last_ad_ts": 1796814055.3064628,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 177,
+      "ad_flour": 178,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 176,
@@ -267,13 +267,13 @@
     "permanent_index": 2,
     "day": "2026-12-09",
     "today": {
-      "ad_flour": 2,
+      "ad_flour": 3,
       "ad_jcb": 1,
       "ad_water": 2,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796797842.8929114,
+      "ad_flour": 1796814055.3064606,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796808640.7524924,

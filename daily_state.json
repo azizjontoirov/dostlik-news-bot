@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796805062.671132,
+  "last_post_ts": 1796806860.8947527,
   "recent_posts": [
-    {
-      "source_title": "Ҳафта ўртасидан ҳудудларда ёмғир ва қор ёғиши кутилмоқда",
-      "headline": "Hafta o'rtasida yomg'ir va qor yog'ishi kutilmoqda",
-      "image": "https://www.gazeta.uz/media/img/2025/12/htkvl7nvct434aCOWJv17661222755007_212599_og.webp?r=1796633462",
-      "ts": 1796634057.3206224
-    },
     {
       "source_title": "Боғчалардан маҳаллаларгача: Ўзбекистонда гимнастикани оммалаштириш учун қандай чоралар белгиланди?",
       "headline": "Gimnastikani ommalashtirish bo'yicha yangi chora‑tadbirlar",
@@ -240,11 +234,17 @@
       "headline": "Yong'in tergovi: javobgarlik ko'rib chiqilmoqda 🔥",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/8c35a0e4c5e55ec0528d59bf3d235e4df3449710b385ce2dfad59bb039772015.webp",
       "ts": 1796805060.6680617
+    },
+    {
+      "source_title": "«Янги Ўзбекистон» партияси фракцияси Қонунчилик палатасида рўйхатдан ўтказилди",
+      "headline": "Yangi O'zbekiston\" partiyasi Qonunchilik palatasida ro'yxatdan o'tdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/ikl206lulc702QzwQuJ17968031373960_212721_og.webp?r=1796806346",
+      "ts": 1796806858.8905597
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796803249.9637973,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 9
+    "count": 10
   }
 }

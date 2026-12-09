@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796797842.8966978,
+  "last_post_ts": 1796799654.8904858,
   "recent_posts": [
-    {
-      "source_title": "Superligaga oʻtish oʻyinlari kerakmi?",
-      "headline": "Superligaga o'tish o'yinlari kerakmi? ⚽️🤔",
-      "image": "https://gocdn.daryo.uz/large/2026/12/07/182f399b9728122962d69e817700f6b4ac7dc68b3f5a76b5cebb5154efcd77c8.webp",
-      "ts": 1796626854.2408638
-    },
     {
       "source_title": "Қамчиқ довонида кучли қор ва туман кутилмоқда, тоғларда қор кўчиш хавфи эълон қилинди",
       "headline": "Қамчиқ довонида кучли қор ва туман кутилмоқда ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Tesla haydovchisiga 1 yilga “prava”dan mahrum etildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/162c68dd0e522fb5cbf8e1d7ec192806501889bcc378db9375d3cedf3d35d5b5.webp",
       "ts": 1796796058.384975
+    },
+    {
+      "source_title": "“O‘zgidromet” 10-dekabrda yomg‘ir yog‘ishi ehtimoli bor hududlarni ma’lum qildi",
+      "headline": "O'zgidromet: 10-dekabrda yomg'ir ehtimoli ⚡️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/8e575b5b5b4384523dc93f4b3726e525614c86892f70472d18505dea0ac385a6.webp",
+      "ts": 1796799652.887402
     }
   ],
   "morning_sent_date": "2026-12-09",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796797842.8929138,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-09",
-    "count": 6
+    "count": 7
   }
 }

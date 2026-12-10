@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796911251.5921853,
+  "last_post_ts": 1796913053.5070662,
   "recent_posts": [
-    {
-      "source_title": "«Мамлакатга керак бўлмай қолганимизда, муваффақиятга эришилган ҳисобланади». Тошкентда ўтган IDA21 учрашувида нималар муҳокама қилинди?",
-      "headline": "IDA21 Toshkent yig'ilishida muhim muhokamalar! 🌐📈",
-      "image": "https://www.gazeta.uz/media/img/2026/12/jn5k66sgqkn5cxRwdDv17966430142987_212680_og.webp?r=1796739974",
-      "ts": 1796740245.190708
-    },
     {
       "source_title": "“O‘zsuvta’minot” Suv barqarorligi bo‘yicha global alyansning ta’sischi a’zosi bo‘ldi",
       "headline": "O'zsuvta'minot” global suv barqarorligi alyansining ta'sischi a'zosi bo'ldi 🌊",
@@ -240,11 +234,17 @@
       "headline": "2027/2028‑yilgi yagona davlat imtihoni sinovi",
       "image": "https://www.gazeta.uz/media/img/2026/12/v7bau1utavk2bi5rbPL17969069160435_212845_og.webp?r=1796908395",
       "ts": 1796909454.9026875
+    },
+    {
+      "source_title": "Hozirda O‘zbekistondagi 17 ta bozorda yong‘in xavfi mavjud — favqulodda vaziyatlar vaziri o‘rinbosari",
+      "headline": "17 bozorda yong'in xavfi – Favqulodda vaziyatlar vaziri o'rinbosari ogohlantirdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/10/1de8100ff9be30f2c2c986b81bdcff2f3b69a9ab03962754336a64af1c97b1f2.webp",
+      "ts": 1796913051.5017762
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796911251.5905886,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 16
+    "count": 17
   }
 }

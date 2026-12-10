@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796880655.9495873,
+  "last_post_ts": 1796882458.6851068,
   "recent_posts": [
-    {
-      "source_title": "Istanbul aeroportida oʻzbekistonliklar uchun alohida alohida yo‘lak ochilishi mumkin",
-      "headline": "Istanbul aeroportida O'zbekiston fuqarolari uchun alohida pasport nazorati yo'laklari ko'rsatilmoqda ✈️🛂",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/494614fedc31fb5095ddbcd9c5324ba1bb76069a9570114158cc5c1c6cd77faa.webp",
-      "ts": 1796709660.446058
-    },
     {
       "source_title": "Janubiy Koreyada ishlab qaytgan 2,6 mingdan ortiq o‘zbekistonlikka qariyb 1,5 mln dollar qaytarib beriladi",
       "headline": "Janubiy Koreyada ishlagan o'zbeklarga 1,5 mln $ qaytarildi 💰🌏",
@@ -240,11 +234,17 @@
       "headline": "Farğona‑Toshkentda narkotarmoq tarqatish bo'yicha katta operatsiya! 🚨",
       "image": "https://storage.kun.uz/source/1/j5IEqgFS8SP9jEkLezL3ybtispA4Ln4s.jpg",
       "ts": 1796880653.9456863
+    },
+    {
+      "source_title": "“Tog‘lik kuyov” orqali mashhur bo‘lgan, “Esmeralda”da 13 kishiga ovoz bergan va 45 yildan beri uyqusizlik bilan kurashadigan Barno Qodirova 68 yoshda (foto, video)",
+      "headline": "Barno Qodirova – 68‑yoshda dublyaj ustasi 🎙️✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/10/1cb0d6bc00ce699818eb04e3ad0ec8def56882d0961ab27d7475ce63e8cfb15c.webp",
+      "ts": 1796882456.6808817
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796878852.5780683,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 5
+    "count": 6
   }
 }

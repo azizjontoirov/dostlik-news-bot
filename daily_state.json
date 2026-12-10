@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796875255.8229785,
+  "last_post_ts": 1796877045.0395372,
   "recent_posts": [
-    {
-      "source_title": "Javohir Sindorov nega Gukeshga mag‘lub bo‘ldi?",
-      "headline": "Javohir Sindorov Gukeshga mag'lub bo'ldi – nima sabab? 🤔♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/a17ab097ff0c86c75d0352d70289d0cc7b15afe5909a85d94416b46772dadea0.webp",
-      "ts": 1796704244.3804631
-    },
     {
       "source_title": "Toshkentda 41 kg giyohvandlik moddasi tarqalishining oldi olindi, qidiruvdagi 388 kishi ushlandi",
       "headline": "Toshkentda 41 kg giyohvandlik moddasi tarqalishi oldi olindi 🚔🔍",
@@ -240,11 +234,17 @@
       "headline": "Tashkent halqa yo'lining 5 km qismida harakat cheklangan",
       "image": "https://storage.kun.uz/source/1/HDSPSChudvZKYzJmUtGyHApp2vVfNvxp.jpg",
       "ts": 1796875253.819146
+    },
+    {
+      "source_title": "Korrupsiya haqida xabar berganlarga pul mukofoti berilişi mumkin",
+      "headline": "Korrupsiya haqida xabar berganlarga mukofot! 🛡️",
+      "image": "https://storage.kun.uz/source/1/tssSsT6qw68RD9ONaI47XvI5sDuHrezk.webp",
+      "ts": 1796877043.0347311
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796873435.1089277,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 3
+    "count": 4
   }
 }

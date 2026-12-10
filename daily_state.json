@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796902252.1411607,
+  "last_post_ts": 1796904062.5256298,
   "recent_posts": [
-    {
-      "source_title": "Namanganda qishloq va suv xo‘jaligi tashkilotlari yagona kompleksga joylashtiriladi",
-      "headline": "Namanganda qishloq va suv xo'jaligi tashkilotlari yagona kompleksga ko'chiriladi 🌾🏢",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/a99e3087f5bfbd0c341278e6b073cdd4283a5fddd06e75ee869e718d0b47f945.webp",
-      "ts": 1796731254.4382038
-    },
     {
       "source_title": "Bibisora Assaubayeva O‘zbekiston fuqaroligini olishi mumkin — OAV",
       "headline": "Bibisora Assaubayeva O'zbek fuqaroligini olishi mumkin 🇺🇿♟️",
@@ -240,11 +234,17 @@
       "headline": "Intellektual mulk huquqlarini garovga qo'yish imkoniyati ✅",
       "image": "https://www.gazeta.uz/media/img/2024/09/kbKw2Z17261401987876_b.jpg",
       "ts": 1796902250.1366901
+    },
+    {
+      "source_title": "Ikkinçi qöl buyumlarni qanday xarid qiliş va oilaviy byudjetni tejaş mumkin?",
+      "headline": "Ikkinchi qo'lda buyumlar – byudjetni tejashning ajoyib usuli 🛒💡",
+      "image": "https://storage.kun.uz/source/1/7isvLTx9qVOgxl0hjzKrmYB5m-3CSAIa.jpg",
+      "ts": 1796904060.521392
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796900452.3885796,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 13
+    "count": 14
   }
 }

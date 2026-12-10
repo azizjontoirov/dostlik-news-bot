@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796916639.1854017,
+  "last_post_ts": 1796918472.9683504,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
-      "headline": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/4087f92223194bba9ae79c8ef2849c26eb155d0fbd466f82f2ad31d16b270a93.webp",
-      "ts": 1796745364.1972034
-    },
     {
       "source_title": "Buxoroda 1,5 ming dollar evaziga haydovchilik guvohnomasi olib berishni va’da qilgan shaxs ushlandi",
       "headline": "Buxoroda haydovchilik guvohnomasi uchun pora olgan shaxs ushlangandi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Maktablar “yashil”, “sariq” va “qizil” toifalariga ajratiladi",
       "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_212857_og.webp?r=1796914520",
       "ts": 1796914868.6875458
+    },
+    {
+      "source_title": "“Lokomotiv” O‘zbekiston Kubogi sohibiga aylandi",
+      "headline": "Lokomotiv” O'zbekiston Kubogi sohibiga aylandi 🏆",
+      "image": "https://gocdn.daryo.uz/large/2026/12/10/bbdf988f4fe0f4659bbd92806962728495d72d580f890a03532318c207607eb6.webp",
+      "ts": 1796918470.9650877
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796916639.1775467,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 18
+    "count": 19
   }
 }

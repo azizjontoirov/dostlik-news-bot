@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796907659.1337628,
+  "last_post_ts": 1796909456.9872673,
   "recent_posts": [
-    {
-      "source_title": "Markaziy bank Uzcard va Humo orqali to‘lovlarda kuzatilgan muammolarga izoh berdi",
-      "headline": "Markaziy bank: Uzcard va Humo to'lovlaridagi uzilishlar texnik nosozlik 🏦🔧",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/630453e59a18e74e07bbefac5600ebfad1c917d4b29b7815cf6abb8e43c112ff.webp",
-      "ts": 1796736663.8304062
-    },
     {
       "source_title": "«Мамлакатга керак бўлмай қолганимизда, муваффақиятга эришилган ҳисобланади». Тошкентда ўтган IDA21 учрашувида нималар муҳокама қилинди?",
       "headline": "IDA21 Toshkent yig'ilishida muhim muhokamalar! 🌐📈",
@@ -240,11 +234,17 @@
       "headline": "Maktabda Yagona Davlat Imtihoni orqali oliygohga qabul tizimi taklifi 📚",
       "image": "https://storage.kun.uz/source/1/PgdeuCD6y2eg67hFe6Tn-LRkdDOm2wfL.jpg",
       "ts": 1796907657.1287417
+    },
+    {
+      "source_title": "2027/2028 ўқув йилида Навоий ва Тошкент вилоятларида ягона давлат имтиҳони синовдан ўтказилади",
+      "headline": "2027/2028‑yilgi yagona davlat imtihoni sinovi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/v7bau1utavk2bi5rbPL17969069160435_212845_og.webp?r=1796908395",
+      "ts": 1796909454.9026875
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796905845.4223275,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 15
+    "count": 16
   }
 }

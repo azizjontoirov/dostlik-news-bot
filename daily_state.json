@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796886058.9909892,
+  "last_post_ts": 1796887850.559129,
   "recent_posts": [
-    {
-      "source_title": "Dunyoning eng yirik iqtisodiyotlari reytingi 46 yilda keskin özgardi",
-      "headline": "Dunyoning eng yirik iqtisodiyotlari 46‑yilda keskin o'zgardi 🌍📈",
-      "image": "https://storage.kun.uz/source/1/cWtHULtYO_1aX44ejCWqpqcZxx0eHAjJ.webp",
-      "ts": 1796715051.9930272
-    },
     {
       "source_title": "«Формула-1» учун трасса, гибрид газон ва 76 та VIP ложа. Янги Тошкентдаги стадион қандай бўлади?",
       "headline": "Yangi Toshkent stadioni: 55 ming o'rin, hybrid gazon, 76 ta VIP lo'ja va Formula‑1 trassasi! 🏎️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston madaniy merosini yangilash! 📚",
       "image": "https://www.gazeta.uz/media/img/2019/03/YKBKs215519375209858_b.jpg",
       "ts": 1796886056.986093
+    },
+    {
+      "source_title": "Sudyalikka nomzodlar yoshini 30 yoshga tushirish to‘g‘risidagi qonun Senatda ma’qullandi",
+      "headline": "Sudyalik nomzodlari yoshini 30 ga tushirish qonuni Senatda ma'qullandi 🏛️",
+      "image": "https://gocdn.daryo.uz/large/2026/11/11/b5f34ce0546dc63ef1e18e9dce4e0a086a304b98cd720b46da5132ffa79fb5ce.webp",
+      "ts": 1796887848.5547388
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796884247.2939997,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 7
+    "count": 8
   }
 }

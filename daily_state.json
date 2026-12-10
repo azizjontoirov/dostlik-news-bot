@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796895048.0276709,
+  "last_post_ts": 1796896950.2591326,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda bojxonachilar 2 tonnadan ortiq giyohvandlik vositalarini ushlab qoldi",
-      "headline": "Bojxona 2 tonnadangina giyohvandlik vositalarini ushlab qoldi 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/5d881b88d3786f86d05fab3c8f6d3f85f53ab438f8b80e34ec004255c10c92e6.webp",
-      "ts": 1796724065.1840944
-    },
     {
       "source_title": "Ayrim foydalanuvchilarda Uzcard kartalarini xizmatlarga bog‘lash va ular orqali to‘lov qilishda qiyinchiliklar yuzaga keldi",
       "headline": "Uzcard kartalarini xizmatlarga bog'lashda muammolar ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkent va Samarqandda yirik investitsiya loyihalari uchun soliq imtiyozlari belgilandi",
       "image": "https://www.gazeta.uz/media/img/2026/12/il9op58hhf2v5vsXIu517968906866654_212810_og.webp?r=1796891684",
       "ts": 1796893342.946603
+    },
+    {
+      "source_title": "Ташқи савдода валюта тушуми кечикканда айрим тадбиркорларга жарима икки баравар камайтирилади",
+      "headline": "Tashqi savdoda jarima ikki baravar kamaytirildi",
+      "image": "https://www.gazeta.uz/media/img/2026/04/r3t7e8ldlao71ZV3lzm17769275631464_212821_og.webp?r=1796896867",
+      "ts": 1796896948.2557404
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796895048.0252116,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 10
+    "count": 11
   }
 }

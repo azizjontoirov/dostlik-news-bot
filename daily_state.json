@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796914870.6912215,
+  "last_post_ts": 1796916639.1854017,
   "recent_posts": [
     {
       "source_title": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796911251.5905886,
+    "last_ad_ts": 1796916639.1775467,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 182,
@@ -262,7 +262,7 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 48,
-      "ad_alfa_plus": 11
+      "ad_alfa_plus": 12
     },
     "permanent_index": 2,
     "day": "2026-12-10",
@@ -270,7 +270,7 @@
       "ad_water": 3,
       "ad_jcb": 2,
       "ad_flour": 3,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 2
     },
     "last_shown": {
       "ad_flour": 1796905845.4223256,
@@ -286,7 +286,7 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796911251.5905874,
-      "ad_alfa_plus": 1796889650.4960265
+      "ad_alfa_plus": 1796916639.177545
     },
     "morning_ad_date": "2026-12-10"
   },

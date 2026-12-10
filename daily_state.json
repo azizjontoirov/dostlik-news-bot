@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796896950.2591326,
+  "last_post_ts": 1796898649.8098123,
   "recent_posts": [
-    {
-      "source_title": "Ayrim foydalanuvchilarda Uzcard kartalarini xizmatlarga bog‘lash va ular orqali to‘lov qilishda qiyinchiliklar yuzaga keldi",
-      "headline": "Uzcard kartalarini xizmatlarga bog'lashda muammolar ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/10/27/e1ac9250c31952eb222a30fbd1f84ffd1d9a297dc56890d4eac37573815fc137.webp",
-      "ts": 1796725847.623105
-    },
     {
       "source_title": "Afg‘oniston Pokiston aviazarbasi oqibatida xavfsizlik xodimlari halok bo‘lganini ma’lum qildi",
       "headline": "Afg'oniston‑Pokiston aviazarbasi Nimrozda xavfsizlik xodimlarini halok qildi ⚔️✈️",
@@ -240,11 +234,17 @@
       "headline": "Tashqi savdoda jarima ikki baravar kamaytirildi",
       "image": "https://www.gazeta.uz/media/img/2026/04/r3t7e8ldlao71ZV3lzm17769275631464_212821_og.webp?r=1796896867",
       "ts": 1796896948.2557404
+    },
+    {
+      "source_title": "Ўзбекистонда оилаларни болалар нафақаси ва моддий ёрдам билан қамраб олиш даражасини 42 фоизга қисқартириш режалаштирилмоқда",
+      "headline": "Oila va bolalar nafaqasiga oid muhim o'zgarish! 📉",
+      "image": "https://www.gazeta.uz/media/img/2024/01/frGzqJ17055820861141_b.jpg",
+      "ts": 1796898647.8057957
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796895048.0252116,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796900452.3917437,
+  "last_post_ts": 1796902252.1411607,
   "recent_posts": [
-    {
-      "source_title": "Afg‘oniston Pokiston aviazarbasi oqibatida xavfsizlik xodimlari halok bo‘lganini ma’lum qildi",
-      "headline": "Afg'oniston‑Pokiston aviazarbasi Nimrozda xavfsizlik xodimlarini halok qildi ⚔️✈️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/82d5c5e2d9505735120024c45c23c065bacf6ca61c3d16a3f37ed1070762d806.webp",
-      "ts": 1796729454.15821
-    },
     {
       "source_title": "Namanganda qishloq va suv xo‘jaligi tashkilotlari yagona kompleksga joylashtiriladi",
       "headline": "Namanganda qishloq va suv xo'jaligi tashkilotlari yagona kompleksga ko'chiriladi 🌾🏢",
@@ -240,11 +234,17 @@
       "headline": "Oila va bolalar nafaqasiga oid muhim o'zgarish! 📉",
       "image": "https://www.gazeta.uz/media/img/2024/01/frGzqJ17055820861141_b.jpg",
       "ts": 1796898647.8057957
+    },
+    {
+      "source_title": "Ўзбекистонда интеллектуал мулк ҳуқуқларини гаровга қўйишга рухсат берилмоқда",
+      "headline": "Intellektual mulk huquqlarini garovga qo'yish imkoniyati ✅",
+      "image": "https://www.gazeta.uz/media/img/2024/09/kbKw2Z17261401987876_b.jpg",
+      "ts": 1796902250.1366901
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796900452.3885796,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 12
+    "count": 13
   }
 }

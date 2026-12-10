@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796913053.5070662,
+  "last_post_ts": 1796914870.6912215,
   "recent_posts": [
-    {
-      "source_title": "“O‘zsuvta’minot” Suv barqarorligi bo‘yicha global alyansning ta’sischi a’zosi bo‘ldi",
-      "headline": "O'zsuvta'minot” global suv barqarorligi alyansining ta'sischi a'zosi bo'ldi 🌊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/12b93ab2cd580e4aa72f51b5171616b5f128882001ff571bc37a5d627a0e9711.webp",
-      "ts": 1796742073.777948
-    },
     {
       "source_title": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
       "headline": "Toshkentda 2030-yilgacha 11 ta yangi elektr podstansiyasi quriladi",
@@ -240,11 +234,17 @@
       "headline": "17 bozorda yong'in xavfi – Favqulodda vaziyatlar vaziri o'rinbosari ogohlantirdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/10/1de8100ff9be30f2c2c986b81bdcff2f3b69a9ab03962754336a64af1c97b1f2.webp",
       "ts": 1796913051.5017762
+    },
+    {
+      "source_title": "Ўзбекистонда мактаблар таълим сифатига кўра «яшил», «сариқ» ва «қизил» тоифаларга ажратилади",
+      "headline": "Maktablar “yashil”, “sariq” va “qizil” toifalariga ajratiladi",
+      "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_212857_og.webp?r=1796914520",
+      "ts": 1796914868.6875458
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796911251.5905886,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 17
+    "count": 18
   }
 }

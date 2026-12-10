@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796884247.2966278,
+  "last_post_ts": 1796886058.9909892,
   "recent_posts": [
-    {
-      "source_title": "Janubiy Koreyada ishlab qaytgan 2,6 mingdan ortiq o‘zbekistonlikka qariyb 1,5 mln dollar qaytarib beriladi",
-      "headline": "Janubiy Koreyada ishlagan o'zbeklarga 1,5 mln $ qaytarildi 💰🌏",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/7103ee1d76cb347be038e62d59a882de71eadbee4c20fd7d9652536b1012c3b7.webp",
-      "ts": 1796713253.9393113
-    },
     {
       "source_title": "Dunyoning eng yirik iqtisodiyotlari reytingi 46 yilda keskin özgardi",
       "headline": "Dunyoning eng yirik iqtisodiyotlari 46‑yilda keskin o'zgardi 🌍📈",
@@ -240,11 +234,17 @@
       "headline": "Barno Qodirova – 68‑yoshda dublyaj ustasi 🎙️✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/10/1cb0d6bc00ce699818eb04e3ad0ec8def56882d0961ab27d7475ce63e8cfb15c.webp",
       "ts": 1796882456.6808817
+    },
+    {
+      "source_title": "Ўзбекистондаги барча маданий мерос объектлари қайта экспертизадан ўтказилмоқда",
+      "headline": "O'zbekiston madaniy merosini yangilash! 📚",
+      "image": "https://www.gazeta.uz/media/img/2019/03/YKBKs215519375209858_b.jpg",
+      "ts": 1796886056.986093
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796884247.2939997,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796893344.9499917,
+  "last_post_ts": 1796895048.0276709,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda bojxonachilar 2 tonnadan ortiq giyohvandlik vositalarini ushlab qoldi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796889650.4960287,
+    "last_ad_ts": 1796895048.0252116,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 180,
+      "ad_flour": 181,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 179,
@@ -269,11 +269,11 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 1,
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796878852.5780656,
+      "ad_flour": 1796895048.0252094,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796884247.293997,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796889650.4985552,
+  "last_post_ts": 1796891497.1724846,
   "recent_posts": [
-    {
-      "source_title": "«Формула-1» учун трасса, гибрид газон ва 76 та VIP ложа. Янги Тошкентдаги стадион қандай бўлади?",
-      "headline": "Yangi Toshkent stadioni: 55 ming o'rin, hybrid gazon, 76 ta VIP lo'ja va Formula‑1 trassasi! 🏎️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/rv8t6gp4o4hnf5IdtJ917967153865094_212676_og.webp?r=1796717111",
-      "ts": 1796718643.7503493
-    },
     {
       "source_title": "Andijonda sobiq turmush o‘rtog‘ini kaltaklagan erkak bir yilga qamaldi",
       "headline": "Andijonda sobiq turmush o'rtog'ini kaltaklagan erkak bir yilga qamaldi ⚖️👊",
@@ -240,11 +234,17 @@
       "headline": "Sudyalik nomzodlari yoshini 30 ga tushirish qonuni Senatda ma'qullandi 🏛️",
       "image": "https://gocdn.daryo.uz/large/2026/11/11/b5f34ce0546dc63ef1e18e9dce4e0a086a304b98cd720b46da5132ffa79fb5ce.webp",
       "ts": 1796887848.5547388
+    },
+    {
+      "source_title": "“Sindorov Gukeshga yutqazganida, bu mening aybim ekanligi haqida juda ko‘p xabarlar oldim” — Bibisora Assaubayeva",
+      "headline": "Javohir Sindorovning Gukeshga mag'lubiyatida jamoatchilikdan ko'p tanqid kelmoqda ♟️🗣️",
+      "image": "https://gocdn.daryo.uz/large/uploads/f7/f71225d06416e599cb3ba02234fbc8426230ab1c51b69c62ea332ece2ba8f32c.webp",
+      "ts": 1796891495.1686444
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796889650.4960287,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 8
+    "count": 9
   }
 }

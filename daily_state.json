@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796918472.9683504,
+  "last_post_ts": 1796920250.3820438,
   "recent_posts": [
-    {
-      "source_title": "Buxoroda 1,5 ming dollar evaziga haydovchilik guvohnomasi olib berishni va’da qilgan shaxs ushlandi",
-      "headline": "Buxoroda haydovchilik guvohnomasi uchun pora olgan shaxs ushlangandi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/360a6c682ce3ae3b5e3a14cb832617ba1a37d25f86e49391cf3d512d395d03d9.webp",
-      "ts": 1796747457.5912569
-    },
     {
       "source_title": "Фарзин қурбонлиги, Карлсен билан ўхшашлик ва яқинлар қўллови. Синдаров — Гукеш устидан қозонилган 3-ғалаба ҳақида",
       "headline": "Sinadarovning 3‑galabasi: Farzin qurbonligi va yaqinlar qo'llovi",
@@ -240,11 +234,17 @@
       "headline": "Lokomotiv” O'zbekiston Kubogi sohibiga aylandi 🏆",
       "image": "https://gocdn.daryo.uz/large/2026/12/10/bbdf988f4fe0f4659bbd92806962728495d72d580f890a03532318c207607eb6.webp",
       "ts": 1796918470.9650877
+    },
+    {
+      "source_title": "O‘zbekistonda 283 ta korxonaga elektr energiyasi va gaz uchun 24,4 mlrd so‘m ortiqcha hisoblangani aniqlandi",
+      "headline": "283 korxonaga ortiqcha hisob!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/10/2aeed563c63d482937fd185477febadfe2b2d075a70341ee8761dd5aefdc2552.webp",
+      "ts": 1796920248.3773084
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796916639.1775467,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 19
+    "count": 20
   }
 }

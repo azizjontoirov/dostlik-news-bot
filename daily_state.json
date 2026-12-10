@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796835652.9143472,
+  "last_post_ts": 1796869843.8716748,
   "recent_posts": [
-    {
-      "source_title": "FIDE Jahon chempionati. Sindorov 11-partiyada Gukeshga mag‘lub bo‘ldi",
-      "headline": "FIDE Jahon shaxmat chempionati: Sindorov 11‑partiyada Gukeshga mag'lub bo'ldi 🏆♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/de9a3cd05b967fd13ae49aa79b7d866ce5e4371d54894adfbfba38dad4550c7c.webp",
-      "ts": 1796697040.0932877
-    },
     {
       "source_title": "Sindarov ön birinçi partiyada Gukeşga yutqazdi",
       "headline": "Javohir Sindarov Gukeşga birinchi partiyada yutqazdi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
       "image": "https://storage.kun.uz/source/1/Yj93vUWdfjVdHaiHo9ea8Bk_Milfqx3L.jpg",
       "ts": 1796833850.5535064
+    },
+    {
+      "source_title": "“Bu holat ko‘plab bayram tortlarini bezab turadi” — Kasparov Sindorovning g‘alabasiga munosabat bildirdi",
+      "headline": "Kasparov Sindorovning g'alabasini maqtadi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/d331d72de760ef4e049fb8b3bf3335b10917331897155118fb2880eaf4432788.webp",
+      "ts": 1796869841.8666685
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796868043.6976826,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-09",
-    "count": 20
+    "day": "2026-12-10",
+    "count": 1
   }
 }

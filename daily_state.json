@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796873435.1108475,
+  "last_post_ts": 1796875255.8229785,
   "recent_posts": [
-    {
-      "source_title": "«Ўзбекнефтгаз» «Бунёдкор»нинг Ривалдо олдидаги 60 млрд сўмлик қарзини тўлаб бериши мумкин",
-      "headline": "Ўзбекнефтгаз» Бунёдкор клубининг 60 млрд сўмлик қарзини тўлаши мумкин ⚽️💰",
-      "image": "https://www.gazeta.uz/media/img/2026/12/e8ip5dqvd4up3OlnuWH17966590313563_212656_og.webp?r=1796670187",
-      "ts": 1796702453.6754735
-    },
     {
       "source_title": "Javohir Sindorov nega Gukeshga mag‘lub bo‘ldi?",
       "headline": "Javohir Sindorov Gukeshga mag'lub bo'ldi – nima sabab? 🤔♟️",
@@ -240,11 +234,17 @@
       "headline": "Surxondaryoda yangi turizm markazlari qurilishi! 🌍🛎️",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/b5859f3d904813050a35712f367b6ec9244d34fba80407530b74440cf3d3aebe.webp",
       "ts": 1796871661.533556
+    },
+    {
+      "source_title": "Toşkent halqa yölining 5 kilometrida harakat çeklandi",
+      "headline": "Tashkent halqa yo'lining 5 km qismida harakat cheklangan",
+      "image": "https://storage.kun.uz/source/1/HDSPSChudvZKYzJmUtGyHApp2vVfNvxp.jpg",
+      "ts": 1796875253.819146
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796873435.1089277,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 2
+    "count": 3
   }
 }

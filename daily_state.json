@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796905845.424678,
+  "last_post_ts": 1796907659.1337628,
   "recent_posts": [
-    {
-      "source_title": "Bibisora Assaubayeva O‘zbekiston fuqaroligini olishi mumkin — OAV",
-      "headline": "Bibisora Assaubayeva O'zbek fuqaroligini olishi mumkin 🇺🇿♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/2816ffcdf85b6b30922cdc1b99ebefc9b412c84e484b3bf9dd6c0447ddd5160a.webp",
-      "ts": 1796734860.1043851
-    },
     {
       "source_title": "Markaziy bank Uzcard va Humo orqali to‘lovlarda kuzatilgan muammolarga izoh berdi",
       "headline": "Markaziy bank: Uzcard va Humo to'lovlaridagi uzilishlar texnik nosozlik 🏦🔧",
@@ -240,11 +234,17 @@
       "headline": "Ikkinchi qo'lda buyumlar – byudjetni tejashning ajoyib usuli 🛒💡",
       "image": "https://storage.kun.uz/source/1/7isvLTx9qVOgxl0hjzKrmYB5m-3CSAIa.jpg",
       "ts": 1796904060.521392
+    },
+    {
+      "source_title": "Maktabdagi Yagona davlat imtihoni orqali oliygohga qabul qiliş tizimi taklif etildi",
+      "headline": "Maktabda Yagona Davlat Imtihoni orqali oliygohga qabul tizimi taklifi 📚",
+      "image": "https://storage.kun.uz/source/1/PgdeuCD6y2eg67hFe6Tn-LRkdDOm2wfL.jpg",
+      "ts": 1796907657.1287417
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796905845.4223275,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 14
+    "count": 15
   }
 }

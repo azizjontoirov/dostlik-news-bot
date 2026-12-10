@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796891497.1724846,
+  "last_post_ts": 1796893344.9499917,
   "recent_posts": [
-    {
-      "source_title": "Andijonda sobiq turmush o‘rtog‘ini kaltaklagan erkak bir yilga qamaldi",
-      "headline": "Andijonda sobiq turmush o'rtog'ini kaltaklagan erkak bir yilga qamaldi ⚖️👊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/08/0ddb6ea19265905ff65e363982dbda42f761961d1361a297885d16b72fb3b045.webp",
-      "ts": 1796720456.9306514
-    },
     {
       "source_title": "O‘zbekistonda bojxonachilar 2 tonnadan ortiq giyohvandlik vositalarini ushlab qoldi",
       "headline": "Bojxona 2 tonnadangina giyohvandlik vositalarini ushlab qoldi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorovning Gukeshga mag'lubiyatida jamoatchilikdan ko'p tanqid kelmoqda ♟️🗣️",
       "image": "https://gocdn.daryo.uz/large/uploads/f7/f71225d06416e599cb3ba02234fbc8426230ab1c51b69c62ea332ece2ba8f32c.webp",
       "ts": 1796891495.1686444
+    },
+    {
+      "source_title": "Янги Тошкент ва Самарқанддаги йирик инвестиция лойиҳалари учун солиқ имтиёзларини қўллаш шартлари белгиланмоқда",
+      "headline": "Yangi Toshkent va Samarqandda yirik investitsiya loyihalari uchun soliq imtiyozlari belgilandi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/il9op58hhf2v5vsXIu517968906866654_212810_og.webp?r=1796891684",
+      "ts": 1796893342.946603
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796889650.4960287,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 9
+    "count": 10
   }
 }

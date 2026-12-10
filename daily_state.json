@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796869843.8716748,
+  "last_post_ts": 1796871663.5368888,
   "recent_posts": [
-    {
-      "source_title": "Sindarov ön birinçi partiyada Gukeşga yutqazdi",
-      "headline": "Javohir Sindarov Gukeşga birinchi partiyada yutqazdi 🏆♟️",
-      "image": "https://storage.kun.uz/source/1/xIr8AHWKmFUq5lfZQMsLv1JmjPXmVKfu.jpg",
-      "ts": 1796698863.533772
-    },
     {
       "source_title": "«Ўзбекнефтгаз» «Бунёдкор»нинг Ривалдо олдидаги 60 млрд сўмлик қарзини тўлаб бериши мумкин",
       "headline": "Ўзбекнефтгаз» Бунёдкор клубининг 60 млрд сўмлик қарзини тўлаши мумкин ⚽️💰",
@@ -240,11 +234,17 @@
       "headline": "Kasparov Sindorovning g'alabasini maqtadi",
       "image": "https://gocdn.daryo.uz/large/2026/12/09/d331d72de760ef4e049fb8b3bf3335b10917331897155118fb2880eaf4432788.webp",
       "ts": 1796869841.8666685
+    },
+    {
+      "source_title": "Surxondaryoda o‘ndan ziyod yangi turizm markazi tashkil etilishi mumkin",
+      "headline": "Surxondaryoda yangi turizm markazlari qurilishi! 🌍🛎️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/09/b5859f3d904813050a35712f367b6ec9244d34fba80407530b74440cf3d3aebe.webp",
+      "ts": 1796871661.533556
     }
   ],
   "morning_sent_date": "2026-12-10",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796868043.6976826,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-10",
-    "count": 1
+    "count": 2
   }
 }

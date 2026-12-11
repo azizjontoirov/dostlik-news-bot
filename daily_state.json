@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796961665.8552449,
+  "last_post_ts": 1796963449.6956544,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda koʻchmas mulk va transport oldi-sotdisi boʻyicha bitimlar soni kamaydi",
-      "headline": "Noyabr oyida ko'chmas mulk‑transport bitimlari kamaydi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/d918acdf8264a875078f758913e90a8de5804f1acccaf19eeec72a7f65cca2a2.webp",
-      "ts": 1796790642.649076
-    },
     {
       "source_title": "Ўзбекистонда 46 та сув объекти ДХШга берилади",
       "headline": "46 ta suv obyekti xususiy sheriklikka beriladi",
@@ -240,11 +234,17 @@
       "headline": "Mahkumlar bilan uchrashuv tariflari belgilandi",
       "image": "https://storage.kun.uz/source/1/MDeZ2me2VxtmYGl7UuQL24pp43lxBJTz.jpg",
       "ts": 1796961663.8514898
+    },
+    {
+      "source_title": "Туман сабабли Фарғона, Андижон ва Термиз аэропортларида авиарейсларга чекловлар киритилди",
+      "headline": "Tuman sababi bilan Farxona, Andijon va Termiz aeroportlarida cheklovlar",
+      "image": "https://www.gazeta.uz/media/img/2026/12/l232hce1t1q0b6ZLv1A17969627083683_212898_og.webp?r=1796962806",
+      "ts": 1796963447.6913867
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796959840.3090377,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 3
+    "count": 4
   }
 }

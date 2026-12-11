@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796956250.3933392,
+  "last_post_ts": 1796958058.5471747,
   "recent_posts": [
-    {
-      "source_title": "«Бугун ҳаётимдаги энг яхши кун бўлди». Синдаров Гукешга мағлуб бўлганидан кейин қандай қилиб ўзига келганини очиқлади",
-      "headline": "Bugun hayotimdagi eng yaxshi kun! 🌟",
-      "image": "https://www.gazeta.uz/media/img/2026/12/cae9n4v4dke61OI3ASL17967528108959_212692_og.webp?r=1796755943",
-      "ts": 1796785252.5498297
-    },
     {
       "source_title": "Ozarboyjon muxolifati yetakçisi 17 yilga qamaldi",
       "headline": "Ozarboyjon muxolifati yetakchisi 17 yilga qamaldi",
@@ -240,11 +234,17 @@
       "headline": "Prezident Javohir Sindorovni “Büyük Xizmatlari Uchun” ordeni bilan muqofotladi 🏅✨",
       "image": "https://www.gazeta.uz/media/img/2026/12/89r6khqcbunm4HFJKHM17969530597606_212888_og.webp?r=1796955021",
       "ts": 1796956248.3890877
+    },
+    {
+      "source_title": "“Maqsadimga yetdim, juda baxtiyorman” — Javohir Sindorov Jahon chempionligidan keyin nimalar dedi?",
+      "headline": "Javohir Sindorov: “Maqsadimga yetdim, juda baxtiyorman” 🏆✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/890ab17dfbb1977ebe71f43e7a81134d715a5e9fe3b2b4bf6772abe6d15f37cd.webp",
+      "ts": 1796958056.5415812
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796954463.8287964,
@@ -290,6 +290,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 1
+    "count": 2
   }
 }

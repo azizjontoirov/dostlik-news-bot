@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796992241.2292316,
+  "last_post_ts": 1796994059.6160452,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда 2027 йилда солиқлар: нималарни ўзгартириш таклиф этилмоқда?",
-      "headline": "2027 yilda soliq tizimida katta o'zgarishlar! 📊",
-      "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_212734_og.webp?r=1796820938",
-      "ts": 1796821262.4538786
-    },
     {
       "source_title": "2027-yilda bolalar nafaqasi va moddiy yordam oluvçi oilalar soni 42 foizga qisqaradi",
       "headline": "2027‑yilda bolalar nafaqasi va moddiy yordam oluvchilar soni 42 %ga qisqaradi 📉",
@@ -240,11 +234,17 @@
       "headline": "Oliy ta'limda ilmiy daraja muammosi 📚",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/9485ef768313ec8766738336236610d8015dc53b8cef584d241ef327400d1af6.webp",
       "ts": 1796990456.4710648
+    },
+    {
+      "source_title": "Oʻzbekiston 2026-yilda qaysi taronalarni tingladi? Yandex Music yil artistlari va relizlarini eʼlon qildi",
+      "headline": "Yandex Music 2026‑yil musiqiy sarhisobi 🎧✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/20db811a9f37c4b811d6e6a222f382f647dbcf0aa63e047238e91b3e566f2155.webp",
+      "ts": 1796994057.5851467
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796992241.2269146,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 14
+    "count": 15
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796994059.6160452,
+  "last_post_ts": 1796995860.7304854,
   "recent_posts": [
-    {
-      "source_title": "2027-yilda bolalar nafaqasi va moddiy yordam oluvçi oilalar soni 42 foizga qisqaradi",
-      "headline": "2027‑yilda bolalar nafaqasi va moddiy yordam oluvchilar soni 42 %ga qisqaradi 📉",
-      "image": "https://storage.kun.uz/source/1/mb27sZqGBPiSr9XGwLKTM8Ih2ucBXqAW.webp",
-      "ts": 1796823051.58693
-    },
     {
       "source_title": "Bojxonadagi \"tuynuk\" işi: Abdulla Abdurasulov 9,5 yilga qamaldi",
       "headline": "Bojxonadagi “tuynuk” işi: Abdulla Abdurasulov 9,5 yilga qamaldi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Yandex Music 2026‑yil musiqiy sarhisobi 🎧✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/20db811a9f37c4b811d6e6a222f382f647dbcf0aa63e047238e91b3e566f2155.webp",
       "ts": 1796994057.5851467
+    },
+    {
+      "source_title": "Sobiq energetika vaziri Jo‘rabek Mirzamahmudovga oid jinoyat ishi sudda ko‘rilmoqda",
+      "headline": "Sobiq energetika vaziri Jo'rabek Mirzamahmudovga jinoyat ishi sudda ko'rilmoqda 🏛️⚖️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/431de111b170f2063fae08c5c114a252fea6d69a51bff1c30cd7d6c56df57ef8.webp",
+      "ts": 1796995858.727205
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796992241.2269146,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 15
+    "count": 16
   }
 }

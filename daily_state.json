@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796977857.1714518,
+  "last_post_ts": 1796979660.8822155,
   "recent_posts": [
-    {
-      "source_title": "«Янги Ўзбекистон» партияси фракцияси Қонунчилик палатасида рўйхатдан ўтказилди",
-      "headline": "Yangi O'zbekiston\" partiyasi Qonunchilik palatasida ro'yxatdan o'tdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/ikl206lulc702QzwQuJ17968031373960_212721_og.webp?r=1796806346",
-      "ts": 1796806858.8905597
-    },
     {
       "source_title": "Тошкент — Термиз автомобиль йўлининг Зангиота туманидан ўтган қисмида ҳаракат чекланди",
       "headline": "Toshkent‑Termiz yo'li Zangiota tumanida harakat cheklangan",
@@ -240,11 +234,17 @@
       "headline": "Prezident Mirziyoyevni Javohir Sindarovning tarixiy g'alabasi bilan tabrikladi",
       "image": "https://storage.kun.uz/source/1/M799VyFBgUJhVsDD7Y-T2A3LkTy1zXzy.jpg",
       "ts": 1796977855.119471
+    },
+    {
+      "source_title": "UzMetronom бош муҳаррири Сергей Ежков вафот этди",
+      "headline": "UzMetronom bosh muharriri Sergey Ejkov vafot etdi 🕊️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/uoibm20rn95nbeCxRpw17969784125211_212932_og.webp?r=1796979510",
+      "ts": 1796979658.8777368
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796976047.8131568,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 9
+    "count": 10
   }
 }

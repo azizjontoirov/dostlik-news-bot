@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796965247.4669635,
+  "last_post_ts": 1796967049.3575535,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда 46 та сув объекти ДХШга берилади",
-      "headline": "46 ta suv obyekti xususiy sheriklikka beriladi",
-      "image": "https://www.gazeta.uz/media/img/2026/05/908l916jvk2i5SAMNuj17790172367077_212703_og.webp?r=1796793744",
-      "ts": 1796794244.0989506
-    },
     {
       "source_title": "Toshkentda Tesla’ni katta tezlikda boshqargan shaxs 1 yilga “prava”dan mahrum etildi",
       "headline": "Tesla haydovchisiga 1 yilga “prava”dan mahrum etildi",
@@ -240,11 +234,17 @@
       "headline": "Tuman sababi bilan Farxona, Andijon va Termiz aeroportlarida cheklovlar",
       "image": "https://www.gazeta.uz/media/img/2026/12/l232hce1t1q0b6ZLv1A17969627083683_212898_og.webp?r=1796962806",
       "ts": 1796963447.6913867
+    },
+    {
+      "source_title": "Toshkentda 2-sinf oʻquvchisi Labo urib yuborishidan vafot etdi",
+      "headline": "Toshkentda 2‑sinf o'quvchisi Labo halok bo'ldi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/e84f0b5542e4acbda79e1c775bc47464645f7f8d44eb8b0bbf6b9f8010a62422.webp",
+      "ts": 1796967047.3543725
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796965247.4629622,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 4
+    "count": 5
   }
 }

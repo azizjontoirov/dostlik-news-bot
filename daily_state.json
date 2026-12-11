@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796988649.7393355,
+  "last_post_ts": 1796990458.4766366,
   "recent_posts": [
-    {
-      "source_title": "Yer va mol-mulk soliqlarini 6 foizga indeksatsiya qilish rejalashtirilmoqda",
-      "headline": "Yer va mol‑mulk soliq stavkalarini 6% ga oshirish rejalashtirilmoqda 📈💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/7fb963091604b458b66a45c033eac574a10e3ad9a0a1db5652c1c4ca458bf31a.webp",
-      "ts": 1796817656.3264284
-    },
     {
       "source_title": "Ўзбекистонда 2027 йилда солиқлар: нималарни ўзгартириш таклиф этилмоқда?",
       "headline": "2027 yilda soliq tizimida katta o'zgarishlar! 📊",
@@ -240,11 +234,17 @@
       "headline": "Yo'lovchi poyezdlar jadvali o'zgardi!",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/4ff8cf61530ff1d1929be954cde205015def73a86d04e355a3fa3facb2ef632c.webp",
       "ts": 1796988647.734859
+    },
+    {
+      "source_title": "Oliygohlarda o‘qituvchilarning yarmidan ko‘pi ilmiy darajaga ega emas — agentlik",
+      "headline": "Oliy ta'limda ilmiy daraja muammosi 📚",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/9485ef768313ec8766738336236610d8015dc53b8cef584d241ef327400d1af6.webp",
+      "ts": 1796990456.4710648
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796986850.3831577,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 13
+    "count": 14
   }
 }

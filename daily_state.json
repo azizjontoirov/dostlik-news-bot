@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796922058.516428,
+  "last_post_ts": 1796956250.3933392,
   "recent_posts": [
-    {
-      "source_title": "Фарзин қурбонлиги, Карлсен билан ўхшашлик ва яқинлар қўллови. Синдаров — Гукеш устидан қозонилган 3-ғалаба ҳақида",
-      "headline": "Sinadarovning 3‑galabasi: Farzin qurbonligi va yaqinlar qo'llovi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/0ot1j48dkkvaemru9F317967563300608_212695_og.webp?r=1796764597",
-      "ts": 1796783453.5453374
-    },
     {
       "source_title": "«Бугун ҳаётимдаги энг яхши кун бўлди». Синдаров Гукешга мағлуб бўлганидан кейин қандай қилиб ўзига келганини очиқлади",
       "headline": "Bugun hayotimdagi eng yaxshi kun! 🌟",
@@ -240,11 +234,17 @@
       "headline": "283 korxonaga ortiqcha hisob!",
       "image": "https://gocdn.daryo.uz/large/2026/12/10/2aeed563c63d482937fd185477febadfe2b2d075a70341ee8761dd5aefdc2552.webp",
       "ts": 1796920248.3773084
+    },
+    {
+      "source_title": "Президент Жавоҳир Синдаровни «Буюк хизматлари учун» ордени билан мукофотлади",
+      "headline": "Prezident Javohir Sindorovni “Büyük Xizmatlari Uchun” ordeni bilan muqofotladi 🏅✨",
+      "image": "https://www.gazeta.uz/media/img/2026/12/89r6khqcbunm4HFJKHM17969530597606_212888_og.webp?r=1796955021",
+      "ts": 1796956248.3890877
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796954463.8287964,
@@ -289,7 +289,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-10",
-    "count": 20
+    "day": "2026-12-11",
+    "count": 1
   }
 }

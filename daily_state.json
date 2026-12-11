@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797006659.916333,
+  "last_post_ts": 1797008451.9007974,
   "recent_posts": [
     {
       "source_title": "“Bu holat ko‘plab bayram tortlarini bezab turadi” — Kasparov Sindorovning g‘alabasiga munosabat bildirdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797003044.7591271,
+    "last_ad_ts": 1797008451.8988278,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 185,
+      "ad_flour": 186,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 184,
@@ -268,14 +268,14 @@
     "permanent_index": 2,
     "day": "2026-12-11",
     "today": {
-      "ad_flour": 3,
+      "ad_flour": 4,
       "ad_jcb": 2,
       "ad_water": 3,
       "ad_universal_usta": 1,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1796986850.383155,
+      "ad_flour": 1797008451.8988254,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796992241.2269123,

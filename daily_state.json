@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797001259.6682153,
+  "last_post_ts": 1797003044.7616704,
   "recent_posts": [
     {
       "source_title": "Ўзбекистонда камбағаллик бутунлай бартараф этилдими? Ҳукумат нима деди ва расмий маълумотлар нимани кўрсатмоқда?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796997653.1519418,
+    "last_ad_ts": 1797003044.7591271,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 185,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 49,
+      "ad_jcb": 50,
       "ad_alfa_plus": 13,
       "ad_universal_usta": 1
     },
@@ -269,7 +269,7 @@
     "day": "2026-12-11",
     "today": {
       "ad_flour": 3,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_water": 3,
       "ad_universal_usta": 1,
       "ad_alfa_plus": 1
@@ -287,7 +287,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1796959840.309035,
+      "ad_jcb": 1797003044.7591243,
       "ad_alfa_plus": 1796997653.151939,
       "ad_universal_usta": 1796976047.8131542
     },

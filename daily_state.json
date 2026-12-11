@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796976047.8151665,
+  "last_post_ts": 1796977857.1714518,
   "recent_posts": [
-    {
-      "source_title": "“Javobgarlar orasida bizning xodimlar ham bor” — FVV mas’uli “Aviator”dagi yong‘in tergovi haqida",
-      "headline": "Yong'in tergovi: javobgarlik ko'rib chiqilmoqda 🔥",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/8c35a0e4c5e55ec0528d59bf3d235e4df3449710b385ce2dfad59bb039772015.webp",
-      "ts": 1796805060.6680617
-    },
     {
       "source_title": "«Янги Ўзбекистон» партияси фракцияси Қонунчилик палатасида рўйхатдан ўтказилди",
       "headline": "Yangi O'zbekiston\" partiyasi Qonunchilik palatasida ro'yxatdan o'tdi",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet” dam olish kunlari ob-havo prognozi",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/d63ed06afdab9d87657b2b5d27aae37cf5ecf16271445ce86d107eff6205cf3d.webp",
       "ts": 1796974248.8396997
+    },
+    {
+      "source_title": "Töqayev Şavkat Mirziyoyevni Sindarovning tarixiy ğalabasi bilan tabrikladi",
+      "headline": "Prezident Mirziyoyevni Javohir Sindarovning tarixiy g'alabasi bilan tabrikladi",
+      "image": "https://storage.kun.uz/source/1/M799VyFBgUJhVsDD7Y-T2A3LkTy1zXzy.jpg",
+      "ts": 1796977855.119471
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796976047.8131568,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 8
+    "count": 9
   }
 }

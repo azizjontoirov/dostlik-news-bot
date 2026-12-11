@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796997653.1544204,
+  "last_post_ts": 1796999455.702751,
   "recent_posts": [
-    {
-      "source_title": "Bojxonadagi \"tuynuk\" işi: Abdulla Abdurasulov 9,5 yilga qamaldi",
-      "headline": "Bojxonadagi “tuynuk” işi: Abdulla Abdurasulov 9,5 yilga qamaldi 🚔",
-      "image": "https://storage.kun.uz/source/1/Iqqrd_ESbh7GtVlPYtTynH0YyJAU6C5C.png",
-      "ts": 1796826646.9768639
-    },
     {
       "source_title": "Endi yangi uyni topşiriş muddati 3 oydan keçiksa, quruvçi javobgar böladi",
       "headline": "Yangi uy topshirish muddati 3 oydan oshsa, quruvchi javobgar!",
@@ -240,11 +234,17 @@
       "headline": "Sobiq energetika vaziri Jo'rabek Mirzamahmudovga jinoyat ishi sudda ko'rilmoqda 🏛️⚖️",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/431de111b170f2063fae08c5c114a252fea6d69a51bff1c30cd7d6c56df57ef8.webp",
       "ts": 1796995858.727205
+    },
+    {
+      "source_title": "Raqobat qömitasi sunʼiy taqçillik yaratiş orqali benzin narxini oşiriş alomatlari yuzasidan iş qözğadi",
+      "headline": "Raqobat komitasi benzin narxini sun'iy oshirishga qarshi tekshiruv o'tkazdi 🚗📈",
+      "image": "https://storage.kun.uz/source/1/UeJnzXTmxPyDtW7o4bDzES_WNJt2wImz.jpg",
+      "ts": 1796999453.6986704
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796997653.1519418,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 16
+    "count": 17
   }
 }

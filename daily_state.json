@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797004859.2544355,
+  "last_post_ts": 1797006659.916333,
   "recent_posts": [
-    {
-      "source_title": "Mental salomatlik milliy tibbiyot markazi taşkil etiladi",
-      "headline": "Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
-      "image": "https://storage.kun.uz/source/1/Yj93vUWdfjVdHaiHo9ea8Bk_Milfqx3L.jpg",
-      "ts": 1796833850.5535064
-    },
     {
       "source_title": "“Bu holat ko‘plab bayram tortlarini bezab turadi” — Kasparov Sindorovning g‘alabasiga munosabat bildirdi",
       "headline": "Kasparov Sindorovning g'alabasini maqtadi",
@@ -240,11 +234,17 @@
       "headline": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/341c726232f9ca5d859a73443e9e211d64e5a3657de20d27f23229b21d94e0ec.webp",
       "ts": 1797004857.2499726
+    },
+    {
+      "source_title": "Qashqadaryoda daryoni kechib o‘tishga uringan Damas suv ichida qolib ketdi",
+      "headline": "Damas daryoni kesib o'tishga urindi, suv ichida qolib ketdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/9ddc03575ba93be3e267d1b21a057b305f67b3ed8588cce5f2c56cbb2d34e06e.webp",
+      "ts": 1797006657.9119236
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797003044.7591271,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 19
+    "count": 20
   }
 }

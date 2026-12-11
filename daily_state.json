@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796986850.385758,
+  "last_post_ts": 1796988649.7393355,
   "recent_posts": [
-    {
-      "source_title": "Senat prezident taklif etgan yangi mukofotlar to‘g‘risidagi qonunlarni ma’qulladi",
-      "headline": "Senat yangi mukofotlar to'g'risidagi qonunni ma'qulladi 🏅",
-      "image": "https://gocdn.daryo.uz/large/2026/12/03/2e2a95020c5e1ac2c08b5147f17aa411fa6a21069402f10a1366d167b013ef1c.webp",
-      "ts": 1796815844.3979309
-    },
     {
       "source_title": "Yer va mol-mulk soliqlarini 6 foizga indeksatsiya qilish rejalashtirilmoqda",
       "headline": "Yer va mol‑mulk soliq stavkalarini 6% ga oshirish rejalashtirilmoqda 📈💰",
@@ -240,11 +234,17 @@
       "headline": "Ko'p mandarinni yeyish – sarg'ayish xavfi? 🍊⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/8293ad12430517b387a6ddb9c6da98ec6d21836a9ba9cd4b9d2c1e9926f23c7d.webp",
       "ts": 1796985045.663837
+    },
+    {
+      "source_title": "O‘zbekistonda ayrim yo‘lovchi poyezdlarining harakat jadvali o‘zgaradi",
+      "headline": "Yo'lovchi poyezdlar jadvali o'zgardi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/4ff8cf61530ff1d1929be954cde205015def73a86d04e355a3fa3facb2ef632c.webp",
+      "ts": 1796988647.734859
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796986850.3831577,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 12
+    "count": 13
   }
 }

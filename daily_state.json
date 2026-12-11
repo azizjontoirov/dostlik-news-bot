@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796974250.8442955,
+  "last_post_ts": 1796976047.8151665,
   "recent_posts": [
     {
       "source_title": "“Javobgarlar orasida bizning xodimlar ham bor” — FVV mas’uli “Aviator”dagi yong‘in tergovi haqida",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796970641.1388183,
+    "last_ad_ts": 1796976047.8131568,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 184,
@@ -262,14 +262,16 @@
       "ad_home2": 4,
       "ad_chinor_job": 25,
       "ad_jcb": 49,
-      "ad_alfa_plus": 12
+      "ad_alfa_plus": 12,
+      "ad_universal_usta": 1
     },
     "permanent_index": 2,
     "day": "2026-12-11",
     "today": {
       "ad_flour": 2,
       "ad_jcb": 1,
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_universal_usta": 1
     },
     "last_shown": {
       "ad_flour": 1796970641.1388156,
@@ -285,7 +287,8 @@
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1796959840.309035,
-      "ad_alfa_plus": 1796916639.177545
+      "ad_alfa_plus": 1796916639.177545,
+      "ad_universal_usta": 1796976047.8131542
     },
     "morning_ad_date": "2026-12-11"
   },

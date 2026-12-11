@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1796968857.778117,
+  "last_post_ts": 1796970641.1414776,
   "recent_posts": [
     {
       "source_title": "“O‘zgidromet” 10-dekabrda yomg‘ir yog‘ishi ehtimoli bor hududlarni ma’lum qildi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1796965247.4629622,
+    "last_ad_ts": 1796970641.1388183,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 183,
+      "ad_flour": 184,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 182,
@@ -267,12 +267,12 @@
     "permanent_index": 2,
     "day": "2026-12-11",
     "today": {
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_jcb": 1,
       "ad_water": 1
     },
     "last_shown": {
-      "ad_flour": 1796954463.8287947,
+      "ad_flour": 1796970641.1388156,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1796965247.4629593,

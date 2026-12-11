@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796959840.3118298,
+  "last_post_ts": 1796961665.8552449,
   "recent_posts": [
-    {
-      "source_title": "Ozarboyjon muxolifati yetakçisi 17 yilga qamaldi",
-      "headline": "Ozarboyjon muxolifati yetakchisi 17 yilga qamaldi",
-      "image": "https://storage.kun.uz/source/1/UttwKKMlCHJAOY_076lFwkdfDDu23O8C.webp",
-      "ts": 1796788847.8419495
-    },
     {
       "source_title": "Oʻzbekistonda koʻchmas mulk va transport oldi-sotdisi boʻyicha bitimlar soni kamaydi",
       "headline": "Noyabr oyida ko'chmas mulk‑transport bitimlari kamaydi",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorov: “Maqsadimga yetdim, juda baxtiyorman” 🏆✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/890ab17dfbb1977ebe71f43e7a81134d715a5e9fe3b2b4bf6772abe6d15f37cd.webp",
       "ts": 1796958056.5415812
+    },
+    {
+      "source_title": "Mahkumlar bilan uçraşuv va suhbatlar uçun yangi tariflar belgilandi",
+      "headline": "Mahkumlar bilan uchrashuv tariflari belgilandi",
+      "image": "https://storage.kun.uz/source/1/MDeZ2me2VxtmYGl7UuQL24pp43lxBJTz.jpg",
+      "ts": 1796961663.8514898
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796959840.3090377,
@@ -291,6 +291,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 2
+    "count": 3
   }
 }

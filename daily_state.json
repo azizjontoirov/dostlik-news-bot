@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796983253.5125682,
+  "last_post_ts": 1796985047.6667485,
   "recent_posts": [
-    {
-      "source_title": "“Uy-joy bozoridagi asosiy xavf-xatarlarga barham beradi” — Sherzod Kudbiyev eskrou tizimi to‘g‘risidagi qonun haqida",
-      "headline": "Uy‑joy bozorida yangi qonun – barqaror kelajak! 🛡️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/ee2ef5a7ece4ed025b461ff70af1e4ae30d19dc245d4b181fafcd6a9dfc4095c.webp",
-      "ts": 1796812251.9094965
-    },
     {
       "source_title": "Senat prezident taklif etgan yangi mukofotlar to‘g‘risidagi qonunlarni ma’qulladi",
       "headline": "Senat yangi mukofotlar to'g'risidagi qonunni ma'qulladi 🏅",
@@ -240,11 +234,17 @@
       "headline": "HUMO – UzChess'ning Milliy Hamkori: O'zbekiston jahon shaxmati cho'qqisida",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/2c69964b9c0344d3184d4438311d81de00a891d86fe185000e9a2ecb79f16f76.webp",
       "ts": 1796983251.5099022
+    },
+    {
+      "source_title": "Ko‘p yesangiz, sarg‘ayib ketasiz: kuniga qancha mandarin iste’mol qilish mumkin?",
+      "headline": "Ko'p mandarinni yeyish – sarg'ayish xavfi? 🍊⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/8293ad12430517b387a6ddb9c6da98ec6d21836a9ba9cd4b9d2c1e9926f23c7d.webp",
+      "ts": 1796985045.663837
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796981440.0336037,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 11
+    "count": 12
   }
 }

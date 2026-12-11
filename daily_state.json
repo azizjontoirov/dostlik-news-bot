@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796999455.702751,
+  "last_post_ts": 1797001259.6682153,
   "recent_posts": [
-    {
-      "source_title": "Endi yangi uyni topşiriş muddati 3 oydan keçiksa, quruvçi javobgar böladi",
-      "headline": "Yangi uy topshirish muddati 3 oydan oshsa, quruvchi javobgar!",
-      "image": "https://storage.kun.uz/source/1/4GAq2e_rml5txHmMvPfhcTvYDJCuTKg5.webp",
-      "ts": 1796828461.8403473
-    },
     {
       "source_title": "Ўзбекистонда камбағаллик бутунлай бартараф этилдими? Ҳукумат нима деди ва расмий маълумотлар нимани кўрсатмоқда?",
       "headline": "Kamba'gallik butunlay bartaraf etildimi?",
@@ -240,11 +234,17 @@
       "headline": "Raqobat komitasi benzin narxini sun'iy oshirishga qarshi tekshiruv o'tkazdi 🚗📈",
       "image": "https://storage.kun.uz/source/1/UeJnzXTmxPyDtW7o4bDzES_WNJt2wImz.jpg",
       "ts": 1796999453.6986704
+    },
+    {
+      "source_title": "«Конституция ишлаши муҳим». Сиёсатшунос Ҳамид Содиқ ва ҳуқуқ ҳимоячиси Гулноз Мамарасулова билан суҳбат",
+      "headline": "Конституция ишлаши муҳим – суҳбат",
+      "image": "https://www.gazeta.uz/media/img/2026/12/dbdoct501t6ueoJcv7f17969729143947_b.webp?r=1797001177",
+      "ts": 1797001257.6634424
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796997653.1519418,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 17
+    "count": 18
   }
 }

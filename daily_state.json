@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796981440.035455,
+  "last_post_ts": 1796983253.5125682,
   "recent_posts": [
-    {
-      "source_title": "Тошкент — Термиз автомобиль йўлининг Зангиота туманидан ўтган қисмида ҳаракат чекланди",
-      "headline": "Toshkent‑Termiz yo'li Zangiota tumanida harakat cheklangan",
-      "image": "https://www.gazeta.uz/media/img/2026/12/o761cgga925r66ks7fm17968095885256_212731_og.webp?r=1796810215",
-      "ts": 1796810454.3294291
-    },
     {
       "source_title": "“Uy-joy bozoridagi asosiy xavf-xatarlarga barham beradi” — Sherzod Kudbiyev eskrou tizimi to‘g‘risidagi qonun haqida",
       "headline": "Uy‑joy bozorida yangi qonun – barqaror kelajak! 🛡️",
@@ -240,11 +234,17 @@
       "headline": "UzMetronom bosh muharriri Sergey Ejkov vafot etdi 🕊️",
       "image": "https://www.gazeta.uz/media/img/2026/12/uoibm20rn95nbeCxRpw17969784125211_212932_og.webp?r=1796979510",
       "ts": 1796979658.8777368
+    },
+    {
+      "source_title": "HUMO – UzChess’ning Milliy Hamkori: O‘zbekiston jahon shaxmati cho‘qqisida",
+      "headline": "HUMO – UzChess'ning Milliy Hamkori: O'zbekiston jahon shaxmati cho'qqisida",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/2c69964b9c0344d3184d4438311d81de00a891d86fe185000e9a2ecb79f16f76.webp",
+      "ts": 1796983251.5099022
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796981440.0336037,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 10
+    "count": 11
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1796970641.1414776,
+  "last_post_ts": 1796972457.4412339,
   "recent_posts": [
-    {
-      "source_title": "“O‘zgidromet” 10-dekabrda yomg‘ir yog‘ishi ehtimoli bor hududlarni ma’lum qildi",
-      "headline": "O'zgidromet: 10-dekabrda yomg'ir ehtimoli ⚡️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/8e575b5b5b4384523dc93f4b3726e525614c86892f70472d18505dea0ac385a6.webp",
-      "ts": 1796799652.887402
-    },
     {
       "source_title": "Toshkent shahri va viloyatida narkotiklarni tarqatishda gumonlangan guruhlar ushlandi",
       "headline": "Toshkentda narkotik guruhlar ushlandi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 2‑sinf o'quvchisi Labo bilan halok bo'ldi",
       "image": "https://storage.kun.uz/source/1/QOL7awTZX32l3zWyiXjbwk32iBl1HzEC.jpg",
       "ts": 1796968855.7749343
+    },
+    {
+      "source_title": "Ўзбекистонда 2027 йилдан энергия истеъмоли ягона рақамли платформада кузатилиши мумкин",
+      "headline": "2027 yildan energiya iste'moli yagona raqamli platformada kuzatiladi",
+      "image": "https://www.gazeta.uz/media/img/2021/03/2K791n16164838856897_b.jpg",
+      "ts": 1796972455.4344509
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1796970641.1388183,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797003044.7616704,
+  "last_post_ts": 1797004859.2544355,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда камбағаллик бутунлай бартараф этилдими? Ҳукумат нима деди ва расмий маълумотлар нимани кўрсатмоқда?",
-      "headline": "Kamba'gallik butunlay bartaraf etildimi?",
-      "image": "https://www.gazeta.uz/media/img/2026/12/g6cltjqh2dbb04TJOta17968297672656_212773_og.webp?r=1796832056",
-      "ts": 1796832066.9017887
-    },
     {
       "source_title": "Mental salomatlik milliy tibbiyot markazi taşkil etiladi",
       "headline": "Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
@@ -240,11 +234,17 @@
       "headline": "Конституция ишлаши муҳим – суҳбат",
       "image": "https://www.gazeta.uz/media/img/2026/12/dbdoct501t6ueoJcv7f17969729143947_b.webp?r=1797001177",
       "ts": 1797001257.6634424
+    },
+    {
+      "source_title": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
+      "headline": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/341c726232f9ca5d859a73443e9e211d64e5a3657de20d27f23229b21d94e0ec.webp",
+      "ts": 1797004857.2499726
     }
   ],
   "morning_sent_date": "2026-12-11",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797003044.7591271,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-11",
-    "count": 18
+    "count": 19
   }
 }

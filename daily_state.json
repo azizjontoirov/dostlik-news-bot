@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797057042.164657,
+  "last_post_ts": 1797058869.9310012,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистондаги барча маданий мерос объектлари қайта экспертизадан ўтказилмоқда",
-      "headline": "O'zbekiston madaniy merosini yangilash! 📚",
-      "image": "https://www.gazeta.uz/media/img/2019/03/YKBKs215519375209858_b.jpg",
-      "ts": 1796886056.986093
-    },
     {
       "source_title": "Sudyalikka nomzodlar yoshini 30 yoshga tushirish to‘g‘risidagi qonun Senatda ma’qullandi",
       "headline": "Sudyalik nomzodlari yoshini 30 ga tushirish qonuni Senatda ma'qullandi 🏛️",
@@ -240,11 +234,17 @@
       "headline": "Janubiy Koreyaning eng yaxshi qo'rqinchli filmlari 🎥",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/eba5eab6e77543cf53e2c1edaa08b55e6e9c832d957e60f4b785d4aef6ff9d61.webp",
       "ts": 1797055254.4692605
+    },
+    {
+      "source_title": "«Мақсадимиз — ўлим сонини камайтириш эмас, ҳаёт сифатини яхшилаш». Тошкентдаги катталар учун «Таскин» ҳосписи қандай ишлайди?",
+      "headline": "Таскин» хосписи – катталар учун янги ҳаёт сифати» 🏥✨",
+      "image": "https://www.gazeta.uz/media/img/2026/12/u62ic8m9aupod6OPvjz17969824513910_212940_og.webp?r=1797058333",
+      "ts": 1797058867.927814
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797057042.1584957,
@@ -294,6 +294,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 6
+    "count": 7
   }
 }

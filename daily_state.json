@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797084052.3347747,
+  "last_post_ts": 1797085845.473518,
   "recent_posts": [
-    {
-      "source_title": "Hozirda O‘zbekistondagi 17 ta bozorda yong‘in xavfi mavjud — favqulodda vaziyatlar vaziri o‘rinbosari",
-      "headline": "17 bozorda yong'in xavfi – Favqulodda vaziyatlar vaziri o'rinbosari ogohlantirdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/10/1de8100ff9be30f2c2c986b81bdcff2f3b69a9ab03962754336a64af1c97b1f2.webp",
-      "ts": 1796913051.5017762
-    },
     {
       "source_title": "Ўзбекистонда мактаблар таълим сифатига кўра «яшил», «сариқ» ва «қизил» тоифаларга ажратилади",
       "headline": "Maktablar “yashil”, “sariq” va “qizil” toifalariga ajratiladi",
@@ -240,11 +234,17 @@
       "headline": "Ўzbekgidroenergo» 5 ta GESni 39,6 mln dollar bilan modernizatsiya qiladi 🌊💰",
       "image": "https://www.gazeta.uz/media/img/2026/12/n0hs0u39u4pa9u9mx1W17970798204160_213061_og.webp?r=1797081453",
       "ts": 1797082244.8035095
+    },
+    {
+      "source_title": "“Surxon” “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi",
+      "headline": "Surxon “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi ⚽️🏆",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/ebb592a6333f11f078134865bb67a8dfbe4231dbb257008e624dd2cd882745a9.webp",
+      "ts": 1797085843.468707
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797084052.3304894,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 16
+    "count": 17
   }
 }

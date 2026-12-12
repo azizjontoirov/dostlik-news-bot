@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797046249.5972714,
+  "last_post_ts": 1797048053.9772053,
   "recent_posts": [
-    {
-      "source_title": "Toşkent halqa yölining 5 kilometrida harakat çeklandi",
-      "headline": "Tashkent halqa yo'lining 5 km qismida harakat cheklangan",
-      "image": "https://storage.kun.uz/source/1/HDSPSChudvZKYzJmUtGyHApp2vVfNvxp.jpg",
-      "ts": 1796875253.819146
-    },
     {
       "source_title": "Korrupsiya haqida xabar berganlarga pul mukofoti berilişi mumkin",
       "headline": "Korrupsiya haqida xabar berganlarga mukofot! 🛡️",
@@ -240,11 +234,17 @@
       "headline": "Prezident AQShga etib bordi, O'zbekistondan hamrohlikda!",
       "image": "https://www.gazeta.uz/media/img/2026/12/4dm9o3csob5rdgHGqUZ17970437877475_212997_og.webp?r=1797044000",
       "ts": 1797044463.2154725
+    },
+    {
+      "source_title": "Özbekistonda tungi şovqin uçun jarimalar keskin oşirildi",
+      "headline": "Tungi shovqin uchun jarimalar keskin pasaytirildi",
+      "image": "https://storage.kun.uz/source/1/8gExrP9uYX-9G_rILXgpfLZ7iFZfXes5.webp",
+      "ts": 1797048051.973144
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797046249.5954227,
@@ -293,6 +293,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 2
+    "count": 3
   }
 }

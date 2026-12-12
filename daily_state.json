@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797089440.765972,
+  "last_post_ts": 1797091257.8404655,
   "recent_posts": [
-    {
-      "source_title": "“Lokomotiv” O‘zbekiston Kubogi sohibiga aylandi",
-      "headline": "Lokomotiv” O'zbekiston Kubogi sohibiga aylandi 🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/10/bbdf988f4fe0f4659bbd92806962728495d72d580f890a03532318c207607eb6.webp",
-      "ts": 1796918470.9650877
-    },
     {
       "source_title": "O‘zbekistonda 283 ta korxonaga elektr energiyasi va gaz uchun 24,4 mlrd so‘m ortiqcha hisoblangani aniqlandi",
       "headline": "283 korxonaga ortiqcha hisob!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda nodavlat o'quv markazlari uskunalari 5 yilga bojxona bojidan ozod! 📚✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/00432957e0174a342f05b698bb5e1379dcfc2ce00480b5232389737ad054de9e.webp",
       "ts": 1797087699.1883347
+    },
+    {
+      "source_title": "Талабалар учун қишки таътил 28 декабрдан бошланади",
+      "headline": "Talabalarga qishki ta'til 28 dekabrdan boshlanadi 📚❄️",
+      "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_213069_og.webp?r=1797091027",
+      "ts": 1797091255.8370745
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797089440.762753,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 18
+    "count": 19
   }
 }

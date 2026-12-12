@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797066058.076472,
+  "last_post_ts": 1797067838.1795292,
   "recent_posts": [
     {
       "source_title": "Ташқи савдода валюта тушуми кечикканда айрим тадбиркорларга жарима икки баравар камайтирилади",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797062450.9231834,
+    "last_ad_ts": 1797067838.1769273,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 187,
+      "ad_flour": 188,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 186,
@@ -270,11 +270,11 @@
     "today": {
       "ad_water": 2,
       "ad_universal_usta": 1,
-      "ad_flour": 1,
+      "ad_flour": 2,
       "ad_alfa_plus": 1
     },
     "last_shown": {
-      "ad_flour": 1797051649.8830173,
+      "ad_flour": 1797067838.176925,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797057042.158494,

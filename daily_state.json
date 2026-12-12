@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797075046.9144838,
+  "last_post_ts": 1797076853.7132947,
   "recent_posts": [
-    {
-      "source_title": "Ikkinçi qöl buyumlarni qanday xarid qiliş va oilaviy byudjetni tejaş mumkin?",
-      "headline": "Ikkinchi qo'lda buyumlar – byudjetni tejashning ajoyib usuli 🛒💡",
-      "image": "https://storage.kun.uz/source/1/7isvLTx9qVOgxl0hjzKrmYB5m-3CSAIa.jpg",
-      "ts": 1796904060.521392
-    },
     {
       "source_title": "Maktabdagi Yagona davlat imtihoni orqali oliygohga qabul qiliş tizimi taklif etildi",
       "headline": "Maktabda Yagona Davlat Imtihoni orqali oliygohga qabul tizimi taklifi 📚",
@@ -240,11 +234,17 @@
       "headline": "Navoi viloyatida sudya YTХ natijasida vafot etdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/58peqhk49ll20FR97F917970728875458_213053_og.webp?r=1797073705",
       "ts": 1797075044.910591
+    },
+    {
+      "source_title": "«Менинг мактабим» лойиҳасининг навбатдаги мавсуми 16 декабрда бошланади",
+      "headline": "Mening maktabim» loyihasining yangi bosqichi 16-dekabrda boshlanadi 📚✨",
+      "image": "https://www.gazeta.uz/media/img/2025/09/lLikcR17567928632613_213057_og.webp?r=1797076627",
+      "ts": 1797076851.7087646
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797073262.338151,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 13
+    "count": 14
   }
 }

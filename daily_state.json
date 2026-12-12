@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797053449.5942173,
+  "last_post_ts": 1797055256.4732962,
   "recent_posts": [
-    {
-      "source_title": "“Tog‘lik kuyov” orqali mashhur bo‘lgan, “Esmeralda”da 13 kishiga ovoz bergan va 45 yildan beri uyqusizlik bilan kurashadigan Barno Qodirova 68 yoshda (foto, video)",
-      "headline": "Barno Qodirova – 68‑yoshda dublyaj ustasi 🎙️✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/10/1cb0d6bc00ce699818eb04e3ad0ec8def56882d0961ab27d7475ce63e8cfb15c.webp",
-      "ts": 1796882456.6808817
-    },
     {
       "source_title": "Ўзбекистондаги барча маданий мерос объектлари қайта экспертизадан ўтказилмоқда",
       "headline": "O'zbekiston madaniy merosini yangilash! 📚",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston va Keniya o'rtasida to'g'ridan-to'g'ri aviaqatnovlar! 🌍",
       "image": "https://storage.kun.uz/source/1/ogQBI_DywHoojnZBX8QZ_Hln0NeZfNrM.webp",
       "ts": 1797053447.5897179
+    },
+    {
+      "source_title": "Kinotavsiya: Janubiy Koreyaning eng yaxshi qo‘rqinchli filmlari",
+      "headline": "Janubiy Koreyaning eng yaxshi qo'rqinchli filmlari 🎥",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/eba5eab6e77543cf53e2c1edaa08b55e6e9c832d957e60f4b785d4aef6ff9d61.webp",
+      "ts": 1797055254.4692605
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797051649.8830194,
@@ -294,6 +294,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 5
+    "count": 6
   }
 }

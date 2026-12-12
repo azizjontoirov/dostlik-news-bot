@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797042646.139279,
+  "last_post_ts": 1797044465.218923,
   "recent_posts": [
-    {
-      "source_title": "Surxondaryoda o‘ndan ziyod yangi turizm markazi tashkil etilishi mumkin",
-      "headline": "Surxondaryoda yangi turizm markazlari qurilishi! 🌍🛎️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/09/b5859f3d904813050a35712f367b6ec9244d34fba80407530b74440cf3d3aebe.webp",
-      "ts": 1796871661.533556
-    },
     {
       "source_title": "Toşkent halqa yölining 5 kilometrida harakat çeklandi",
       "headline": "Tashkent halqa yo'lining 5 km qismida harakat cheklangan",
@@ -240,11 +234,17 @@
       "headline": "Oliy ta'limda o'qituvchilar yetishmasligi! 📚",
       "image": "https://storage.kun.uz/source/1/ZYihMvZ5CD_vgM881lAriltjafyZNt42.jpg",
       "ts": 1797042644.133455
+    },
+    {
+      "source_title": "Президент АҚШга етиб борди ва ўзбекистонликлар билан суҳбатлашди",
+      "headline": "Prezident AQShga etib bordi, O'zbekistondan hamrohlikda!",
+      "image": "https://www.gazeta.uz/media/img/2026/12/4dm9o3csob5rdgHGqUZ17970437877475_212997_og.webp?r=1797044000",
+      "ts": 1797044463.2154725
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797040853.6476052,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 1
+    "count": 2
   }
 }

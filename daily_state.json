@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797080455.4959128,
+  "last_post_ts": 1797082246.806557,
   "recent_posts": [
-    {
-      "source_title": "2027/2028 ўқув йилида Навоий ва Тошкент вилоятларида ягона давлат имтиҳони синовдан ўтказилади",
-      "headline": "2027/2028‑yilgi yagona davlat imtihoni sinovi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/v7bau1utavk2bi5rbPL17969069160435_212845_og.webp?r=1796908395",
-      "ts": 1796909454.9026875
-    },
     {
       "source_title": "Hozirda O‘zbekistondagi 17 ta bozorda yong‘in xavfi mavjud — favqulodda vaziyatlar vaziri o‘rinbosari",
       "headline": "17 bozorda yong'in xavfi – Favqulodda vaziyatlar vaziri o'rinbosari ogohlantirdi",
@@ -240,11 +234,17 @@
       "headline": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlari autsorsingga berildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/3009c045e6430ab05bcca0c397b7bf20cb7e2c2c51866da0e054d28b0a693f71.webp",
       "ts": 1797080453.4908748
+    },
+    {
+      "source_title": "«Ўзбекгидроэнерго» бешта ГЭСни модернизация қилиш учун 39,6 млн доллар жалб қилди",
+      "headline": "Ўzbekgidroenergo» 5 ta GESni 39,6 mln dollar bilan modernizatsiya qiladi 🌊💰",
+      "image": "https://www.gazeta.uz/media/img/2026/12/n0hs0u39u4pa9u9mx1W17970798204160_213061_og.webp?r=1797081453",
+      "ts": 1797082244.8035095
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797078643.2756639,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 15
+    "count": 16
   }
 }

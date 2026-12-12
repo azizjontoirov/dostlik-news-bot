@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797051649.8874545,
+  "last_post_ts": 1797053449.5942173,
   "recent_posts": [
-    {
-      "source_title": "Farğonada foş etilgan narkotarmoqning izi Toşkentgaça bordi",
-      "headline": "Farğona‑Toshkentda narkotarmoq tarqatish bo'yicha katta operatsiya! 🚨",
-      "image": "https://storage.kun.uz/source/1/j5IEqgFS8SP9jEkLezL3ybtispA4Ln4s.jpg",
-      "ts": 1796880653.9456863
-    },
     {
       "source_title": "“Tog‘lik kuyov” orqali mashhur bo‘lgan, “Esmeralda”da 13 kishiga ovoz bergan va 45 yildan beri uyqusizlik bilan kurashadigan Barno Qodirova 68 yoshda (foto, video)",
       "headline": "Barno Qodirova – 68‑yoshda dublyaj ustasi 🎙️✨",
@@ -240,11 +234,17 @@
       "headline": "Freestyle Friday: Nodirbek Yoqubboyev yarimfinalga chiqdi 🏆♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/1d28abb50e1e0c4b98a459ea0506d2c26623f10c9b61a11e3d6474c10433b736.webp",
       "ts": 1797049842.4069004
+    },
+    {
+      "source_title": "Özbekiston va Keniya örtasida töğridan töğri aviaqatnovlar oçilişi mumkin",
+      "headline": "O'zbekiston va Keniya o'rtasida to'g'ridan-to'g'ri aviaqatnovlar! 🌍",
+      "image": "https://storage.kun.uz/source/1/ogQBI_DywHoojnZBX8QZ_Hln0NeZfNrM.webp",
+      "ts": 1797053447.5897179
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797051649.8830194,
@@ -294,6 +294,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 4
+    "count": 5
   }
 }

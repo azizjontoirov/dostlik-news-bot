@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797062450.9253237,
+  "last_post_ts": 1797064247.9117453,
   "recent_posts": [
-    {
-      "source_title": "“Sindorov Gukeshga yutqazganida, bu mening aybim ekanligi haqida juda ko‘p xabarlar oldim” — Bibisora Assaubayeva",
-      "headline": "Javohir Sindorovning Gukeshga mag'lubiyatida jamoatchilikdan ko'p tanqid kelmoqda ♟️🗣️",
-      "image": "https://gocdn.daryo.uz/large/uploads/f7/f71225d06416e599cb3ba02234fbc8426230ab1c51b69c62ea332ece2ba8f32c.webp",
-      "ts": 1796891495.1686444
-    },
     {
       "source_title": "Янги Тошкент ва Самарқанддаги йирик инвестиция лойиҳалари учун солиқ имтиёзларини қўллаш шартлари белгиланмоқда",
       "headline": "Yangi Toshkent va Samarqandda yirik investitsiya loyihalari uchun soliq imtiyozlari belgilandi",
@@ -240,11 +234,17 @@
       "headline": "Prezident Shavkat Mirziyoyev AQShda vatandoshlar bilan uchrashdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/qc6djr76a8q65ggZssG17970598307707_213019_og.webp?r=1797060409",
       "ts": 1797060647.7526822
+    },
+    {
+      "source_title": "Namanganda fuqaroni qamatish bilan qo‘rqitib, pul talab qilgan profilaktika inspektori 3,2 yilga qamaldi",
+      "headline": "Namanganda profilaktika inspektori 3,2 yil qamaldi 🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/11/16/adf7555cd34df071e60833a88eac41d7891a92a8caacc66947468f058454b7bf.webp",
+      "ts": 1797064245.9080079
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797062450.9231834,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 8
+    "count": 9
   }
 }

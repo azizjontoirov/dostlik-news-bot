@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797078643.2939448,
+  "last_post_ts": 1797080455.4959128,
   "recent_posts": [
-    {
-      "source_title": "Maktabdagi Yagona davlat imtihoni orqali oliygohga qabul qiliş tizimi taklif etildi",
-      "headline": "Maktabda Yagona Davlat Imtihoni orqali oliygohga qabul tizimi taklifi 📚",
-      "image": "https://storage.kun.uz/source/1/PgdeuCD6y2eg67hFe6Tn-LRkdDOm2wfL.jpg",
-      "ts": 1796907657.1287417
-    },
     {
       "source_title": "2027/2028 ўқув йилида Навоий ва Тошкент вилоятларида ягона давлат имтиҳони синовдан ўтказилади",
       "headline": "2027/2028‑yilgi yagona davlat imtihoni sinovi",
@@ -240,11 +234,17 @@
       "headline": "Mening maktabim» loyihasining yangi bosqichi 16-dekabrda boshlanadi 📚✨",
       "image": "https://www.gazeta.uz/media/img/2025/09/lLikcR17567928632613_213057_og.webp?r=1797076627",
       "ts": 1797076851.7087646
+    },
+    {
+      "source_title": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlarini autsorsingga berishga ruxsat berildi",
+      "headline": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlari autsorsingga berildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/3009c045e6430ab05bcca0c397b7bf20cb7e2c2c51866da0e054d28b0a693f71.webp",
+      "ts": 1797080453.4908748
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797078643.2756639,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 14
+    "count": 15
   }
 }

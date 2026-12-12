@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797058869.9310012,
+  "last_post_ts": 1797060649.7569416,
   "recent_posts": [
-    {
-      "source_title": "Sudyalikka nomzodlar yoshini 30 yoshga tushirish to‘g‘risidagi qonun Senatda ma’qullandi",
-      "headline": "Sudyalik nomzodlari yoshini 30 ga tushirish qonuni Senatda ma'qullandi 🏛️",
-      "image": "https://gocdn.daryo.uz/large/2026/11/11/b5f34ce0546dc63ef1e18e9dce4e0a086a304b98cd720b46da5132ffa79fb5ce.webp",
-      "ts": 1796887848.5547388
-    },
     {
       "source_title": "“Sindorov Gukeshga yutqazganida, bu mening aybim ekanligi haqida juda ko‘p xabarlar oldim” — Bibisora Assaubayeva",
       "headline": "Javohir Sindorovning Gukeshga mag'lubiyatida jamoatchilikdan ko'p tanqid kelmoqda ♟️🗣️",
@@ -240,11 +234,17 @@
       "headline": "Таскин» хосписи – катталар учун янги ҳаёт сифати» 🏥✨",
       "image": "https://www.gazeta.uz/media/img/2026/12/u62ic8m9aupod6OPvjz17969824513910_212940_og.webp?r=1797058333",
       "ts": 1797058867.927814
+    },
+    {
+      "source_title": "«Миллат оёққа турди, давлат оёққа турди, қудратли бўляпмиз». Президент АҚШдаги ватандошлар билан учрашди",
+      "headline": "Prezident Shavkat Mirziyoyev AQShda vatandoshlar bilan uchrashdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/qc6djr76a8q65ggZssG17970598307707_213019_og.webp?r=1797060409",
+      "ts": 1797060647.7526822
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797057042.1584957,
@@ -294,6 +294,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797073262.3402996,
+  "last_post_ts": 1797075046.9144838,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда интеллектуал мулк ҳуқуқларини гаровга қўйишга рухсат берилмоқда",
-      "headline": "Intellektual mulk huquqlarini garovga qo'yish imkoniyati ✅",
-      "image": "https://www.gazeta.uz/media/img/2024/09/kbKw2Z17261401987876_b.jpg",
-      "ts": 1796902250.1366901
-    },
     {
       "source_title": "Ikkinçi qöl buyumlarni qanday xarid qiliş va oilaviy byudjetni tejaş mumkin?",
       "headline": "Ikkinchi qo'lda buyumlar – byudjetni tejashning ajoyib usuli 🛒💡",
@@ -240,11 +234,17 @@
       "headline": "Paxtaçi tuman sudyasi halok bo'ldi",
       "image": "https://storage.kun.uz/source/1/Zg1CP-ZecuDATL43WKaiwcsEUWC7udUy.jpg",
       "ts": 1797071442.0153
+    },
+    {
+      "source_title": "Навоий вилоятида судья ЙТҲ оқибатида вафот этди",
+      "headline": "Navoi viloyatida sudya YTХ natijasida vafot etdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/58peqhk49ll20FR97F917970728875458_213053_og.webp?r=1797073705",
+      "ts": 1797075044.910591
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797073262.338151,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 12
+    "count": 13
   }
 }

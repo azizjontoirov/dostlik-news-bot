@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797085845.473518,
+  "last_post_ts": 1797087701.192758,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда мактаблар таълим сифатига кўра «яшил», «сариқ» ва «қизил» тоифаларга ажратилади",
-      "headline": "Maktablar “yashil”, “sariq” va “qizil” toifalariga ajratiladi",
-      "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_212857_og.webp?r=1796914520",
-      "ts": 1796914868.6875458
-    },
     {
       "source_title": "“Lokomotiv” O‘zbekiston Kubogi sohibiga aylandi",
       "headline": "Lokomotiv” O'zbekiston Kubogi sohibiga aylandi 🏆",
@@ -240,11 +234,17 @@
       "headline": "Surxon “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi ⚽️🏆",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/ebb592a6333f11f078134865bb67a8dfbe4231dbb257008e624dd2cd882745a9.webp",
       "ts": 1797085843.468707
+    },
+    {
+      "source_title": "O‘zbekistonda nodavlat o‘quv markazlari olib kiradigan ayrim uskunalar besh yilga bojxona bojidan ozod qilinadi",
+      "headline": "O'zbekistonda nodavlat o'quv markazlari uskunalari 5 yilga bojxona bojidan ozod! 📚✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/00432957e0174a342f05b698bb5e1379dcfc2ce00480b5232389737ad054de9e.webp",
+      "ts": 1797087699.1883347
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797084052.3304894,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 17
+    "count": 18
   }
 }

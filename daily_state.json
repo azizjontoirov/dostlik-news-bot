@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797067838.1795292,
+  "last_post_ts": 1797069699.9626646,
   "recent_posts": [
-    {
-      "source_title": "Ташқи савдода валюта тушуми кечикканда айрим тадбиркорларга жарима икки баравар камайтирилади",
-      "headline": "Tashqi savdoda jarima ikki baravar kamaytirildi",
-      "image": "https://www.gazeta.uz/media/img/2026/04/r3t7e8ldlao71ZV3lzm17769275631464_212821_og.webp?r=1796896867",
-      "ts": 1796896948.2557404
-    },
     {
       "source_title": "Ўзбекистонда оилаларни болалар нафақаси ва моддий ёрдам билан қамраб олиш даражасини 42 фоизга қисқартириш режалаштирилмоқда",
       "headline": "Oila va bolalar nafaqasiga oid muhim o'zgarish! 📉",
@@ -240,11 +234,17 @@
       "headline": "Turk seriallarining unutilmas rollari 🎬✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/6d05279fcdb391e45ff28ea62dc4690d438568ca729003c81a80dc860d05a8fa.webp",
       "ts": 1797066056.071765
+    },
+    {
+      "source_title": "Yangi Sergelida 5,5 kilometrlik tezkor avtobus yo‘lagi tashkil etilishi rejalashtirilmoqda",
+      "headline": "Yangi Sergelida 5,5 km BRT yo'lagi barpo etiladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/076ba5858297eb2f70e5acfffba3e0a7a96ca85956deb7270e5dae8f6e1740e0.webp",
+      "ts": 1797069697.958866
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797067838.1769273,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 10
+    "count": 11
   }
 }

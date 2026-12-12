@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797064247.9117453,
+  "last_post_ts": 1797066058.076472,
   "recent_posts": [
-    {
-      "source_title": "Янги Тошкент ва Самарқанддаги йирик инвестиция лойиҳалари учун солиқ имтиёзларини қўллаш шартлари белгиланмоқда",
-      "headline": "Yangi Toshkent va Samarqandda yirik investitsiya loyihalari uchun soliq imtiyozlari belgilandi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/il9op58hhf2v5vsXIu517968906866654_212810_og.webp?r=1796891684",
-      "ts": 1796893342.946603
-    },
     {
       "source_title": "Ташқи савдода валюта тушуми кечикканда айрим тадбиркорларга жарима икки баравар камайтирилади",
       "headline": "Tashqi savdoda jarima ikki baravar kamaytirildi",
@@ -240,11 +234,17 @@
       "headline": "Namanganda profilaktika inspektori 3,2 yil qamaldi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/11/16/adf7555cd34df071e60833a88eac41d7891a92a8caacc66947468f058454b7bf.webp",
       "ts": 1797064245.9080079
+    },
+    {
+      "source_title": "Sulaymon, Ferit, Emir: turk aktyorlarining eng mashhur rollari",
+      "headline": "Turk seriallarining unutilmas rollari 🎬✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/6d05279fcdb391e45ff28ea62dc4690d438568ca729003c81a80dc860d05a8fa.webp",
+      "ts": 1797066056.071765
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797062450.9231834,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 9
+    "count": 10
   }
 }

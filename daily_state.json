@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797044465.218923,
+  "last_post_ts": 1797046249.5972714,
   "recent_posts": [
     {
       "source_title": "Toşkent halqa yölining 5 kilometrida harakat çeklandi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797040853.6476052,
+    "last_ad_ts": 1797046249.5954227,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 186,
@@ -263,12 +263,13 @@
       "ad_chinor_job": 25,
       "ad_jcb": 50,
       "ad_alfa_plus": 13,
-      "ad_universal_usta": 1
+      "ad_universal_usta": 2
     },
     "permanent_index": 2,
     "day": "2026-12-12",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_universal_usta": 1
     },
     "last_shown": {
       "ad_flour": 1797008451.8988254,
@@ -285,7 +286,7 @@
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1797003044.7591243,
       "ad_alfa_plus": 1796997653.151939,
-      "ad_universal_usta": 1796976047.8131542
+      "ad_universal_usta": 1797046249.595421
     },
     "morning_ad_date": "2026-12-12"
   },

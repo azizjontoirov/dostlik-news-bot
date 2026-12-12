@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797091257.8404655,
+  "last_post_ts": 1797093044.8249588,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 283 ta korxonaga elektr energiyasi va gaz uchun 24,4 mlrd so‘m ortiqcha hisoblangani aniqlandi",
-      "headline": "283 korxonaga ortiqcha hisob!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/10/2aeed563c63d482937fd185477febadfe2b2d075a70341ee8761dd5aefdc2552.webp",
-      "ts": 1796920248.3773084
-    },
     {
       "source_title": "Президент Жавоҳир Синдаровни «Буюк хизматлари учун» ордени билан мукофотлади",
       "headline": "Prezident Javohir Sindorovni “Büyük Xizmatlari Uchun” ordeni bilan muqofotladi 🏅✨",
@@ -240,11 +234,17 @@
       "headline": "Talabalarga qishki ta'til 28 dekabrdan boshlanadi 📚❄️",
       "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_213069_og.webp?r=1797091027",
       "ts": 1797091255.8370745
+    },
+    {
+      "source_title": "Şaffof suv ham zaharli bölişi mumkin: özbek olimlari suvdagi qörğoşinni aniqlaş usulini yaratdi",
+      "headline": "Şaffof suv ham zaharli bo'lishi mumkin 🌊🔬",
+      "image": "https://storage.kun.uz/source/1/fT_-AvAmxFJRMKENjwYeo9XKERwnWG9u.jpg",
+      "ts": 1797093042.8195372
     }
   ],
   "morning_sent_date": "2026-12-12",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797089440.762753,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-12",
-    "count": 19
+    "count": 20
   }
 }

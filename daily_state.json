@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797157848.262759,
+  "last_post_ts": 1797159646.841389,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda ayrim yo‘lovchi poyezdlarining harakat jadvali o‘zgaradi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797154239.4905717,
+    "last_ad_ts": 1797159646.839111,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 191,
+      "ad_flour": 192,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 190,
@@ -270,13 +270,13 @@
     "permanent_index": 2,
     "day": "2026-12-13",
     "today": {
-      "ad_flour": 2,
+      "ad_flour": 3,
       "ad_kiyim_1": 1,
       "ad_water": 2,
       "ad_kiyim_2": 1
     },
     "last_shown": {
-      "ad_flour": 1797143437.6532173,
+      "ad_flour": 1797159646.8391087,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797154239.49057,

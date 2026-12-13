@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797130857.5351987,
+  "last_post_ts": 1797132650.9485617,
   "recent_posts": [
     {
       "source_title": "Mahkumlar bilan uçraşuv va suhbatlar uçun yangi tariflar belgilandi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797127248.2174518,
+    "last_ad_ts": 1797132650.9465883,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 190,
@@ -263,12 +263,14 @@
       "ad_chinor_job": 25,
       "ad_jcb": 51,
       "ad_alfa_plus": 14,
-      "ad_universal_usta": 3
+      "ad_universal_usta": 3,
+      "ad_kiyim_1": 1
     },
     "permanent_index": 2,
     "day": "2026-12-13",
     "today": {
-      "ad_flour": 1
+      "ad_flour": 1,
+      "ad_kiyim_1": 1
     },
     "last_shown": {
       "ad_flour": 1797127248.2174494,
@@ -285,7 +287,8 @@
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1797084052.330487,
       "ad_alfa_plus": 1797062450.9231803,
-      "ad_universal_usta": 1797089440.7627504
+      "ad_universal_usta": 1797089440.7627504,
+      "ad_kiyim_1": 1797132650.9465864
     },
     "morning_ad_date": "2026-12-13"
   },

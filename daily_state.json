@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797156053.4685729,
+  "last_post_ts": 1797157848.262759,
   "recent_posts": [
-    {
-      "source_title": "Ko‘p yesangiz, sarg‘ayib ketasiz: kuniga qancha mandarin iste’mol qilish mumkin?",
-      "headline": "Ko'p mandarinni yeyish – sarg'ayish xavfi? 🍊⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/8293ad12430517b387a6ddb9c6da98ec6d21836a9ba9cd4b9d2c1e9926f23c7d.webp",
-      "ts": 1796985045.663837
-    },
     {
       "source_title": "O‘zbekistonda ayrim yo‘lovchi poyezdlarining harakat jadvali o‘zgaradi",
       "headline": "Yo'lovchi poyezdlar jadvali o'zgardi!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda yirik gaz konlaridagi zaxiralar kamaymoqda ⛽️📉",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/1cbd3ebce03506d7f49a1e38283e6f8200f6b4657675e71b23cab9577a04e62a.webp",
       "ts": 1797156051.4647977
+    },
+    {
+      "source_title": "Yulduz Usmonova 63 yoshda: falastinlik bolalarga uy bergan va tug‘ilgan kunini Makkada nishonlashni odat qilgan xalq artisti haqida",
+      "headline": "Yulduz Usmonova 63‑yoshda: falastinlik bolalarga uy beruvchi, Makkada tug'ilgan kunini nishonlaydigan xalq artisti 🌟🎂",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/ca4fef4aa54b4ff6844253eeeec2656f7d608f0245e63b57e5ed19f136eb15df.webp",
+      "ts": 1797157846.258213
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797154239.4905717,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 11
+    "count": 12
   }
 }

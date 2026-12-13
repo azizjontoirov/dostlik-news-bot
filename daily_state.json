@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797159646.841389,
+  "last_post_ts": 1797161447.7970867,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ayrim yo‘lovchi poyezdlarining harakat jadvali o‘zgaradi",
-      "headline": "Yo'lovchi poyezdlar jadvali o'zgardi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/4ff8cf61530ff1d1929be954cde205015def73a86d04e355a3fa3facb2ef632c.webp",
-      "ts": 1796988647.734859
-    },
     {
       "source_title": "Oliygohlarda o‘qituvchilarning yarmidan ko‘pi ilmiy darajaga ega emas — agentlik",
       "headline": "Oliy ta'limda ilmiy daraja muammosi 📚",
@@ -240,11 +234,17 @@
       "headline": "Yulduz Usmonova 63‑yoshda: falastinlik bolalarga uy beruvchi, Makkada tug'ilgan kunini nishonlaydigan xalq artisti 🌟🎂",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/ca4fef4aa54b4ff6844253eeeec2656f7d608f0245e63b57e5ed19f136eb15df.webp",
       "ts": 1797157846.258213
+    },
+    {
+      "source_title": "Ayollarda infarkt qanday namoyon bo‘ladi? Ko‘pchilik bilmaydigan xavfli belgilar",
+      "headline": "Ayollarda infarkt: ko'pchilik bilmaydigan xavfli belgilar",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/16714591fa2a775d3e30523c8fe73b72146f005d9bfa231f3dd79052d7f92555.webp",
+      "ts": 1797161445.793236
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797159646.839111,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797136247.986007,
+  "last_post_ts": 1797138058.8226755,
   "recent_posts": [
     {
       "source_title": "Toshkentda 2-sinf oʻquvchisi Labo urib yuborishidan vafot etdi",
@@ -244,16 +244,16 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797132650.9465883,
+    "last_ad_ts": 1797138058.8206995,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 190,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 188,
+      "ad_water": 189,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -270,13 +270,14 @@
     "day": "2026-12-13",
     "today": {
       "ad_flour": 1,
-      "ad_kiyim_1": 1
+      "ad_kiyim_1": 1,
+      "ad_water": 1
     },
     "last_shown": {
       "ad_flour": 1797127248.2174494,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1797094848.7371373,
+      "ad_water": 1797138058.8206968,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,

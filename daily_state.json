@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797129059.1744947,
+  "last_post_ts": 1797130857.5351987,
   "recent_posts": [
-    {
-      "source_title": "“Maqsadimga yetdim, juda baxtiyorman” — Javohir Sindorov Jahon chempionligidan keyin nimalar dedi?",
-      "headline": "Javohir Sindorov: “Maqsadimga yetdim, juda baxtiyorman” 🏆✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/890ab17dfbb1977ebe71f43e7a81134d715a5e9fe3b2b4bf6772abe6d15f37cd.webp",
-      "ts": 1796958056.5415812
-    },
     {
       "source_title": "Mahkumlar bilan uçraşuv va suhbatlar uçun yangi tariflar belgilandi",
       "headline": "Mahkumlar bilan uchrashuv tariflari belgilandi",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Doral shahrining ramziy kalitini topshirdi 🇺🇸🔑",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/e01f2ffbb2369c7c20e8bd8012d2518cb306a420478eaf25b502df464383b6b4.webp",
       "ts": 1797129057.1712728
+    },
+    {
+      "source_title": "Green University’ning ikki instituti yilning eng yaxshi 10 ta ilmiy-tadqiqot instituti qatoriga kirdi",
+      "headline": "Green University ikki instituti “Yilning eng yaxshi ilmiy‑tadqiqot instituti” qatoriga kirdi 🌍✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/98b814f75e912fee6541e4fba73c3e3ce5413940a908d385d3e3a2e5ba6577ec.webp",
+      "ts": 1797130855.5320103
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797127248.2174518,
@@ -292,6 +292,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 1
+    "count": 2
   }
 }

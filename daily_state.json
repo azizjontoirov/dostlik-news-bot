@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797161447.7970867,
+  "last_post_ts": 1797163256.768188,
   "recent_posts": [
-    {
-      "source_title": "Oliygohlarda o‘qituvchilarning yarmidan ko‘pi ilmiy darajaga ega emas — agentlik",
-      "headline": "Oliy ta'limda ilmiy daraja muammosi 📚",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/9485ef768313ec8766738336236610d8015dc53b8cef584d241ef327400d1af6.webp",
-      "ts": 1796990456.4710648
-    },
     {
       "source_title": "Oʻzbekiston 2026-yilda qaysi taronalarni tingladi? Yandex Music yil artistlari va relizlarini eʼlon qildi",
       "headline": "Yandex Music 2026‑yil musiqiy sarhisobi 🎧✨",
@@ -240,11 +234,17 @@
       "headline": "Ayollarda infarkt: ko'pchilik bilmaydigan xavfli belgilar",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/16714591fa2a775d3e30523c8fe73b72146f005d9bfa231f3dd79052d7f92555.webp",
       "ts": 1797161445.793236
+    },
+    {
+      "source_title": "Quşlar - tabiat muvozanatining bebaho neʼmati",
+      "headline": "Quşlar - tabiat muvozanatining bebaho ne'mati 🐦🌿",
+      "image": "https://storage.kun.uz/source/1/1MkkLuuOQIjWKoQcpLw9_XI7DhFW3rNI.png",
+      "ts": 1797163254.7641368
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797159646.839111,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 13
+    "count": 14
   }
 }

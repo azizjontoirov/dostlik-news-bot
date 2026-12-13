@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797143437.6572182,
+  "last_post_ts": 1797145256.7284472,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда 2027 йилдан энергия истеъмоли ягона рақамли платформада кузатилиши мумкин",
-      "headline": "2027 yildan energiya iste'moli yagona raqamli platformada kuzatiladi",
-      "image": "https://www.gazeta.uz/media/img/2021/03/2K791n16164838856897_b.jpg",
-      "ts": 1796972455.4344509
-    },
     {
       "source_title": "“O‘zgidromet” dam olish kunlari qanday ob-havo kutilayotganini ma’lum qildi",
       "headline": "O'zgidromet” dam olish kunlari ob-havo prognozi",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev sharafiga Mayamida tantanali qabul marosimi",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/9815d98e8a602e1b1f09e57a0e01919e67353dbf3e40115b2b057947053e1b74.webp",
       "ts": 1797141648.5439653
+    },
+    {
+      "source_title": "Ortiqcha suyuqlikdan xalos bo‘lish: shishlarni kamaytirishga yordam beradigan 9 ta mahsulot",
+      "headline": "Ortiqcha suyuqlikdan xalos bo'lish: 9 foydali mahsulot 🥒💧",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/31622fc37e9bfcf285b85ec2c6ee57dff6be37b4f33c4ebcb57b8e95a72b0931.webp",
+      "ts": 1797145254.725191
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797143437.6532192,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 6
+    "count": 7
   }
 }

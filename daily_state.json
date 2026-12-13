@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797139843.6909118,
+  "last_post_ts": 1797141650.5488987,
   "recent_posts": [
-    {
-      "source_title": "Toşkentda Labo urib yuborgan 2-sinf öquvçisi halok böldi",
-      "headline": "Toshkentda 2‑sinf o'quvchisi Labo bilan halok bo'ldi",
-      "image": "https://storage.kun.uz/source/1/QOL7awTZX32l3zWyiXjbwk32iBl1HzEC.jpg",
-      "ts": 1796968855.7749343
-    },
     {
       "source_title": "Ўзбекистонда 2027 йилдан энергия истеъмоли ягона рақамли платформада кузатилиши мумкин",
       "headline": "2027 yildan energiya iste'moli yagona raqamli platformada kuzatiladi",
@@ -240,11 +234,17 @@
       "headline": "Namanqanda fohishalikga urinishda ayol ushladi",
       "image": "https://www.gazeta.uz/media/img/2026/12/3i1e5glfoouf5lBUVln17971386457977_213085_og.webp?r=1797138750",
       "ts": 1797139841.686962
+    },
+    {
+      "source_title": "Mayamida Shavkat Mirziyoyev sharafiga tantanali qabul marosimi uyushtirildi",
+      "headline": "Shavkat Mirziyoyev sharafiga Mayamida tantanali qabul marosimi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/9815d98e8a602e1b1f09e57a0e01919e67353dbf3e40115b2b057947053e1b74.webp",
+      "ts": 1797141648.5439653
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797138058.8206995,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 5
+    "count": 6
   }
 }

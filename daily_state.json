@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797145256.7284472,
+  "last_post_ts": 1797147044.1424024,
   "recent_posts": [
-    {
-      "source_title": "“O‘zgidromet” dam olish kunlari qanday ob-havo kutilayotganini ma’lum qildi",
-      "headline": "O'zgidromet” dam olish kunlari ob-havo prognozi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/d63ed06afdab9d87657b2b5d27aae37cf5ecf16271445ce86d107eff6205cf3d.webp",
-      "ts": 1796974248.8396997
-    },
     {
       "source_title": "Töqayev Şavkat Mirziyoyevni Sindarovning tarixiy ğalabasi bilan tabrikladi",
       "headline": "Prezident Mirziyoyevni Javohir Sindarovning tarixiy g'alabasi bilan tabrikladi",
@@ -240,11 +234,17 @@
       "headline": "Ortiqcha suyuqlikdan xalos bo'lish: 9 foydali mahsulot 🥒💧",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/31622fc37e9bfcf285b85ec2c6ee57dff6be37b4f33c4ebcb57b8e95a72b0931.webp",
       "ts": 1797145254.725191
+    },
+    {
+      "source_title": "“O‘zgidromet” hafta boshida qanday ob-havo bo‘lishini ma’lum qildi",
+      "headline": "O'zgidromet: 14-dekabrda ob‑havo prognozi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/e4c3f4d3f576a6a202961885ed8a6a45d3aeffb9247637010eeb6d2fc7a69ed8.webp",
+      "ts": 1797147042.1382518
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797143437.6532192,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797170457.079385,
+  "last_post_ts": 1797172247.313243,
   "recent_posts": [
-    {
-      "source_title": "Raqobat qömitasi sunʼiy taqçillik yaratiş orqali benzin narxini oşiriş alomatlari yuzasidan iş qözğadi",
-      "headline": "Raqobat komitasi benzin narxini sun'iy oshirishga qarshi tekshiruv o'tkazdi 🚗📈",
-      "image": "https://storage.kun.uz/source/1/UeJnzXTmxPyDtW7o4bDzES_WNJt2wImz.jpg",
-      "ts": 1796999453.6986704
-    },
     {
       "source_title": "«Конституция ишлаши муҳим». Сиёсатшунос Ҳамид Содиқ ва ҳуқуқ ҳимоячиси Гулноз Мамарасулова билан суҳбат",
       "headline": "Конституция ишлаши муҳим – суҳбат",
@@ -240,11 +234,17 @@
       "headline": "Navoiyda oltin qazib olayotgan jinoiy guruh qo'lga olindi 🛑💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/0e39291e3f91a4639a0e774c164a6fa9d747ea5146a4e5b8a03f8ed7e6b7d30c.webp",
       "ts": 1797168644.7994297
+    },
+    {
+      "source_title": "Benzin eksporti töliq çeklanadi, import yengillaştiriladi",
+      "headline": "Benzin eksporti to'liq to'xtatiladi, import yengillashtiriladi",
+      "image": "https://storage.kun.uz/source/1/Uam5HaYh1XWJoKB8o_9uXrn6-a0XdXXJ.jpg",
+      "ts": 1797172245.3088424
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797170457.076893,
@@ -302,6 +302,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 16
+    "count": 17
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797172247.313243,
+  "last_post_ts": 1797174061.4444053,
   "recent_posts": [
-    {
-      "source_title": "«Конституция ишлаши муҳим». Сиёсатшунос Ҳамид Содиқ ва ҳуқуқ ҳимоячиси Гулноз Мамарасулова билан суҳбат",
-      "headline": "Конституция ишлаши муҳим – суҳбат",
-      "image": "https://www.gazeta.uz/media/img/2026/12/dbdoct501t6ueoJcv7f17969729143947_b.webp?r=1797001177",
-      "ts": 1797001257.6634424
-    },
     {
       "source_title": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
       "headline": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
@@ -240,11 +234,17 @@
       "headline": "Benzin eksporti to'liq to'xtatiladi, import yengillashtiriladi",
       "image": "https://storage.kun.uz/source/1/Uam5HaYh1XWJoKB8o_9uXrn6-a0XdXXJ.jpg",
       "ts": 1797172245.3088424
+    },
+    {
+      "source_title": "Benzinga naqd pulda tölov qilişga ruxsat berildi",
+      "headline": "Benzinga naqd pulda to'lovga ruxsat berildi ⛽️💰",
+      "image": "https://storage.kun.uz/source/1/lPqDm841PsxaPiDwOttZopXwofTjoYsJ.webp",
+      "ts": 1797174059.439559
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797170457.076893,
@@ -302,6 +302,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 17
+    "count": 18
   }
 }

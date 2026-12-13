@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797138058.8226755,
+  "last_post_ts": 1797139843.6909118,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda 2-sinf oʻquvchisi Labo urib yuborishidan vafot etdi",
-      "headline": "Toshkentda 2‑sinf o'quvchisi Labo halok bo'ldi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/e84f0b5542e4acbda79e1c775bc47464645f7f8d44eb8b0bbf6b9f8010a62422.webp",
-      "ts": 1796967047.3543725
-    },
     {
       "source_title": "Toşkentda Labo urib yuborgan 2-sinf öquvçisi halok böldi",
       "headline": "Toshkentda 2‑sinf o'quvchisi Labo bilan halok bo'ldi",
@@ -240,11 +234,17 @@
       "headline": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026‑yil 9 oylik natijalar 📊✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/12/e6f117e682ca0bccb456b581d9767744d3560ed8aeef24cf69e76c84d0756a17.webp",
       "ts": 1797136245.9817612
+    },
+    {
+      "source_title": "Наманганда икки нафар қизни Туркияга фоҳишалик учун жўнатмоқчи бўлган аёл ушланди",
+      "headline": "Namanqanda fohishalikga urinishda ayol ushladi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/3i1e5glfoouf5lBUVln17971386457977_213085_og.webp?r=1797138750",
+      "ts": 1797139841.686962
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797138058.8206995,
@@ -296,6 +296,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 4
+    "count": 5
   }
 }

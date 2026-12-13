@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797148858.861713,
+  "last_post_ts": 1797150646.462018,
   "recent_posts": [
-    {
-      "source_title": "Töqayev Şavkat Mirziyoyevni Sindarovning tarixiy ğalabasi bilan tabrikladi",
-      "headline": "Prezident Mirziyoyevni Javohir Sindarovning tarixiy g'alabasi bilan tabrikladi",
-      "image": "https://storage.kun.uz/source/1/M799VyFBgUJhVsDD7Y-T2A3LkTy1zXzy.jpg",
-      "ts": 1796977855.119471
-    },
     {
       "source_title": "UzMetronom бош муҳаррири Сергей Ежков вафот этди",
       "headline": "UzMetronom bosh muharriri Sergey Ejkov vafot etdi 🕊️",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet: 14-dekabrda ob‑havo prognozi",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/e4c3f4d3f576a6a202961885ed8a6a45d3aeffb9247637010eeb6d2fc7a69ed8.webp",
       "ts": 1797147042.1382518
+    },
+    {
+      "source_title": "Bayram arafasida shamollab qolmaslik uchun nima qilish kerak?",
+      "headline": "Bayram arafasida sog'lom bo'ling! 🌿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/61353d2da58eee8ae576b25874fb04b6133324e2da6f001c509c55cda8bb8e1e.webp",
+      "ts": 1797150644.457955
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797148858.8598645,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 8
+    "count": 9
   }
 }

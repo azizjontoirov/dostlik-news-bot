@@ -247,10 +247,10 @@
     "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797094848.7371395,
+    "last_ad_ts": 1797127248.2174518,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 189,
+      "ad_flour": 190,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 188,
@@ -266,16 +266,12 @@
       "ad_universal_usta": 3
     },
     "permanent_index": 2,
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "today": {
-      "ad_water": 4,
-      "ad_universal_usta": 2,
-      "ad_flour": 3,
-      "ad_alfa_plus": 1,
-      "ad_jcb": 1
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797078643.2756622,
+      "ad_flour": 1797127248.2174494,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797094848.7371373,
@@ -291,7 +287,7 @@
       "ad_alfa_plus": 1797062450.9231803,
       "ad_universal_usta": 1797089440.7627504
     },
-    "morning_ad_date": "2026-12-12"
+    "morning_ad_date": "2026-12-13"
   },
   "tg_update_offset": 652091514,
   "news_stats": {

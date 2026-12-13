@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797179446.3391335,
+  "last_post_ts": 1797181254.102241,
   "recent_posts": [
     {
       "source_title": "Oliygohlarda 30 mingdan ortiq öqituvçi yetişmaydi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797175842.6991737,
+    "last_ad_ts": 1797181254.0885055,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 192,
+      "ad_flour": 193,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 191,
@@ -272,7 +272,7 @@
     "permanent_index": 2,
     "day": "2026-12-13",
     "today": {
-      "ad_flour": 3,
+      "ad_flour": 4,
       "ad_kiyim_1": 1,
       "ad_water": 3,
       "ad_kiyim_2": 1,
@@ -280,7 +280,7 @@
       "ad_kiyim_4": 1
     },
     "last_shown": {
-      "ad_flour": 1797159646.8391087,
+      "ad_flour": 1797181254.0885034,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797165039.797955,

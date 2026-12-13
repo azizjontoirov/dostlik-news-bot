@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797175842.702545,
+  "last_post_ts": 1797177667.801145,
   "recent_posts": [
-    {
-      "source_title": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
-      "headline": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/341c726232f9ca5d859a73443e9e211d64e5a3657de20d27f23229b21d94e0ec.webp",
-      "ts": 1797004857.2499726
-    },
     {
       "source_title": "Qashqadaryoda daryoni kechib o‘tishga uringan Damas suv ichida qolib ketdi",
       "headline": "Damas daryoni kesib o'tishga urindi, suv ichida qolib ketdi",
@@ -240,11 +234,17 @@
       "headline": "Benzinga naqd pulda to'lovga ruxsat berildi ⛽️💰",
       "image": "https://storage.kun.uz/source/1/lPqDm841PsxaPiDwOttZopXwofTjoYsJ.webp",
       "ts": 1797174059.439559
+    },
+    {
+      "source_title": "Gurbanguli Berdimuhamedov Sindorovning g‘alabasi munosabati bilan Shavkat Mirziyoyevga tabrik yo‘lladi",
+      "headline": "Turkmen yetakchisi Gurbanguli Berdimuhamedovdan Shavkat Mirziyoyevga tabrik! 🎉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/fa94d1d442d1347399862a5ceb6ddf5b39e4e954b96180b66b01a12d77776d7f.webp",
+      "ts": 1797177665.7980888
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797175842.6991737,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 18
+    "count": 19
   }
 }

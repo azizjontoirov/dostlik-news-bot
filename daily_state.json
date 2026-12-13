@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797174061.4444053,
+  "last_post_ts": 1797175842.702545,
   "recent_posts": [
     {
       "source_title": "Elektronika qabristoni: dunyoning eski texnikalari qayerga ketadi?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797170457.076893,
+    "last_ad_ts": 1797175842.6991737,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 192,
@@ -266,7 +266,8 @@
       "ad_universal_usta": 3,
       "ad_kiyim_1": 1,
       "ad_kiyim_2": 1,
-      "ad_kiyim_3": 1
+      "ad_kiyim_3": 1,
+      "ad_kiyim_4": 1
     },
     "permanent_index": 2,
     "day": "2026-12-13",
@@ -275,7 +276,8 @@
       "ad_kiyim_1": 1,
       "ad_water": 3,
       "ad_kiyim_2": 1,
-      "ad_kiyim_3": 1
+      "ad_kiyim_3": 1,
+      "ad_kiyim_4": 1
     },
     "last_shown": {
       "ad_flour": 1797159646.8391087,
@@ -295,7 +297,8 @@
       "ad_universal_usta": 1797089440.7627504,
       "ad_kiyim_1": 1797132650.9465864,
       "ad_kiyim_2": 1797148858.8598626,
-      "ad_kiyim_3": 1797170457.0768912
+      "ad_kiyim_3": 1797170457.0768912,
+      "ad_kiyim_4": 1797175842.6991713
     },
     "morning_ad_date": "2026-12-13"
   },

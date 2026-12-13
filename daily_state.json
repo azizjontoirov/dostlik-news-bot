@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797168646.8020277,
+  "last_post_ts": 1797170457.079385,
   "recent_posts": [
     {
       "source_title": "Raqobat qömitasi sunʼiy taqçillik yaratiş orqali benzin narxini oşiriş alomatlari yuzasidan iş qözğadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797165039.7979577,
+    "last_ad_ts": 1797170457.076893,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 192,
@@ -265,7 +265,8 @@
       "ad_alfa_plus": 14,
       "ad_universal_usta": 3,
       "ad_kiyim_1": 1,
-      "ad_kiyim_2": 1
+      "ad_kiyim_2": 1,
+      "ad_kiyim_3": 1
     },
     "permanent_index": 2,
     "day": "2026-12-13",
@@ -273,7 +274,8 @@
       "ad_flour": 3,
       "ad_kiyim_1": 1,
       "ad_water": 3,
-      "ad_kiyim_2": 1
+      "ad_kiyim_2": 1,
+      "ad_kiyim_3": 1
     },
     "last_shown": {
       "ad_flour": 1797159646.8391087,
@@ -292,7 +294,8 @@
       "ad_alfa_plus": 1797062450.9231803,
       "ad_universal_usta": 1797089440.7627504,
       "ad_kiyim_1": 1797132650.9465864,
-      "ad_kiyim_2": 1797148858.8598626
+      "ad_kiyim_2": 1797148858.8598626,
+      "ad_kiyim_3": 1797170457.0768912
     },
     "morning_ad_date": "2026-12-13"
   },

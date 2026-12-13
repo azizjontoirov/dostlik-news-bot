@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797147044.1424024,
+  "last_post_ts": 1797148858.861713,
   "recent_posts": [
     {
       "source_title": "Töqayev Şavkat Mirziyoyevni Sindarovning tarixiy ğalabasi bilan tabrikladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797143437.6532192,
+    "last_ad_ts": 1797148858.8598645,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 191,
@@ -264,14 +264,16 @@
       "ad_jcb": 51,
       "ad_alfa_plus": 14,
       "ad_universal_usta": 3,
-      "ad_kiyim_1": 1
+      "ad_kiyim_1": 1,
+      "ad_kiyim_2": 1
     },
     "permanent_index": 2,
     "day": "2026-12-13",
     "today": {
       "ad_flour": 2,
       "ad_kiyim_1": 1,
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_kiyim_2": 1
     },
     "last_shown": {
       "ad_flour": 1797143437.6532173,
@@ -289,7 +291,8 @@
       "ad_jcb": 1797084052.330487,
       "ad_alfa_plus": 1797062450.9231803,
       "ad_universal_usta": 1797089440.7627504,
-      "ad_kiyim_1": 1797132650.9465864
+      "ad_kiyim_1": 1797132650.9465864,
+      "ad_kiyim_2": 1797148858.8598626
     },
     "morning_ad_date": "2026-12-13"
   },

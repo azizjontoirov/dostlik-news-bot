@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797094848.739975,
+  "last_post_ts": 1797129059.1744947,
   "recent_posts": [
-    {
-      "source_title": "Президент Жавоҳир Синдаровни «Буюк хизматлари учун» ордени билан мукофотлади",
-      "headline": "Prezident Javohir Sindorovni “Büyük Xizmatlari Uchun” ordeni bilan muqofotladi 🏅✨",
-      "image": "https://www.gazeta.uz/media/img/2026/12/89r6khqcbunm4HFJKHM17969530597606_212888_og.webp?r=1796955021",
-      "ts": 1796956248.3890877
-    },
     {
       "source_title": "“Maqsadimga yetdim, juda baxtiyorman” — Javohir Sindorov Jahon chempionligidan keyin nimalar dedi?",
       "headline": "Javohir Sindorov: “Maqsadimga yetdim, juda baxtiyorman” 🏆✨",
@@ -240,11 +234,17 @@
       "headline": "Şaffof suv ham zaharli bo'lishi mumkin 🌊🔬",
       "image": "https://storage.kun.uz/source/1/fT_-AvAmxFJRMKENjwYeo9XKERwnWG9u.jpg",
       "ts": 1797093042.8195372
+    },
+    {
+      "source_title": "AQSHga tashrifi doirasida Shavkat Mirziyoyevga Doral shahrining kaliti topshirildi",
+      "headline": "Shavkat Mirziyoyev Doral shahrining ramziy kalitini topshirdi 🇺🇸🔑",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/e01f2ffbb2369c7c20e8bd8012d2518cb306a420478eaf25b502df464383b6b4.webp",
+      "ts": 1797129057.1712728
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797127248.2174518,
@@ -291,7 +291,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-12",
-    "count": 20
+    "day": "2026-12-13",
+    "count": 1
   }
 }

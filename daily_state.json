@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797134452.7029724,
+  "last_post_ts": 1797136247.986007,
   "recent_posts": [
-    {
-      "source_title": "Туман сабабли Фарғона, Андижон ва Термиз аэропортларида авиарейсларга чекловлар киритилди",
-      "headline": "Tuman sababi bilan Farxona, Andijon va Termiz aeroportlarida cheklovlar",
-      "image": "https://www.gazeta.uz/media/img/2026/12/l232hce1t1q0b6ZLv1A17969627083683_212898_og.webp?r=1796962806",
-      "ts": 1796963447.6913867
-    },
     {
       "source_title": "Toshkentda 2-sinf oʻquvchisi Labo urib yuborishidan vafot etdi",
       "headline": "Toshkentda 2‑sinf o'quvchisi Labo halok bo'ldi",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkentda AQSHning Pittsburgh universiteti filiali va zamonaviy tibbiyot klinikasi barpo etilishi taklif qilindi 🌟🏥",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/e01f72c16dee42e0bf1d1da071fe25fbcb18a61480a646cca2b88adf7567153e.webp",
       "ts": 1797134450.6997144
+    },
+    {
+      "source_title": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026-yil 9 oylik natijalari va ustuvor vazifalar",
+      "headline": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026‑yil 9 oylik natijalar 📊✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/12/e6f117e682ca0bccb456b581d9767744d3560ed8aeef24cf69e76c84d0756a17.webp",
+      "ts": 1797136245.9817612
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797132650.9465883,
@@ -295,6 +295,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 3
+    "count": 4
   }
 }

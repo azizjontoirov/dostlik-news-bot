@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797150646.462018,
+  "last_post_ts": 1797152463.5907552,
   "recent_posts": [
-    {
-      "source_title": "UzMetronom бош муҳаррири Сергей Ежков вафот этди",
-      "headline": "UzMetronom bosh muharriri Sergey Ejkov vafot etdi 🕊️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/uoibm20rn95nbeCxRpw17969784125211_212932_og.webp?r=1796979510",
-      "ts": 1796979658.8777368
-    },
     {
       "source_title": "HUMO – UzChess’ning Milliy Hamkori: O‘zbekiston jahon shaxmati cho‘qqisida",
       "headline": "HUMO – UzChess'ning Milliy Hamkori: O'zbekiston jahon shaxmati cho'qqisida",
@@ -240,11 +234,17 @@
       "headline": "Bayram arafasida sog'lom bo'ling! 🌿",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/61353d2da58eee8ae576b25874fb04b6133324e2da6f001c509c55cda8bb8e1e.webp",
       "ts": 1797150644.457955
+    },
+    {
+      "source_title": "Oʻzbekistonda abilitatsiya va reabilitatsiya xarajatlarini vaucher asosida qoplab berish yo‘lga qo‘yilishi mumkin",
+      "headline": "Abilitatsiya va reabilitatsiya xizmatlari vaucher asosida! 💳",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/84fd6a299991b52190d16f4e2fc825792a8e94b4ff2f4b576a64f6aec7e29b3c.webp",
+      "ts": 1797152461.5860977
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797148858.8598645,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 9
+    "count": 10
   }
 }

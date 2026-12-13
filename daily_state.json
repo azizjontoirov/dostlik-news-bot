@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797166853.7254627,
+  "last_post_ts": 1797168646.8020277,
   "recent_posts": [
-    {
-      "source_title": "Sobiq energetika vaziri Jo‘rabek Mirzamahmudovga oid jinoyat ishi sudda ko‘rilmoqda",
-      "headline": "Sobiq energetika vaziri Jo'rabek Mirzamahmudovga jinoyat ishi sudda ko'rilmoqda 🏛️⚖️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/431de111b170f2063fae08c5c114a252fea6d69a51bff1c30cd7d6c56df57ef8.webp",
-      "ts": 1796995858.727205
-    },
     {
       "source_title": "Raqobat qömitasi sunʼiy taqçillik yaratiş orqali benzin narxini oşiriş alomatlari yuzasidan iş qözğadi",
       "headline": "Raqobat komitasi benzin narxini sun'iy oshirishga qarshi tekshiruv o'tkazdi 🚗📈",
@@ -240,11 +234,17 @@
       "headline": "Luganskda 86 rossiyalik harbiy halok bo'ldi ⚔️",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/965c0b5e9988e2bc3cd0e1de525f125eb314afb39b8eea9d7046e72202bc2264.webp",
       "ts": 1797166851.720532
+    },
+    {
+      "source_title": "Navoiyda oltin tarkibli tosh-qumlarni qazib olayotgan jinoiy guruh qo‘lga olindi",
+      "headline": "Navoiyda oltin qazib olayotgan jinoiy guruh qo'lga olindi 🛑💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/13/0e39291e3f91a4639a0e774c164a6fa9d747ea5146a4e5b8a03f8ed7e6b7d30c.webp",
+      "ts": 1797168644.7994297
     }
   ],
   "morning_sent_date": "2026-12-13",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797165039.7979577,
@@ -299,6 +299,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-13",
-    "count": 15
+    "count": 16
   }
 }

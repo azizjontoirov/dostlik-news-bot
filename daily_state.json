@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797255052.1237109,
+  "last_post_ts": 1797256848.094927,
   "recent_posts": [
     {
       "source_title": "“Surxon” “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797251442.3728411,
+    "last_ad_ts": 1797256848.0930824,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 193,
@@ -267,7 +267,7 @@
       "ad_kiyim_1": 2,
       "ad_kiyim_2": 2,
       "ad_kiyim_3": 2,
-      "ad_kiyim_4": 1,
+      "ad_kiyim_4": 2,
       "ad_kiyim_5": 1
     },
     "permanent_index": 2,
@@ -280,7 +280,8 @@
       "ad_universal_usta": 1,
       "ad_kiyim_1": 1,
       "ad_kiyim_2": 1,
-      "ad_kiyim_3": 1
+      "ad_kiyim_3": 1,
+      "ad_kiyim_4": 1
     },
     "last_shown": {
       "ad_flour": 1797181254.0885034,
@@ -301,7 +302,7 @@
       "ad_kiyim_1": 1797240641.1523497,
       "ad_kiyim_2": 1797246047.9220579,
       "ad_kiyim_3": 1797251442.3728392,
-      "ad_kiyim_4": 1797175842.6991713,
+      "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797219044.272979
     },
     "morning_ad_date": "2026-12-14"

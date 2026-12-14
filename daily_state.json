@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797242463.866083,
+  "last_post_ts": 1797244248.0380387,
   "recent_posts": [
-    {
-      "source_title": "Paxtaçidagi YTHda tergov sudyasi halok böldi",
-      "headline": "Paxtaçi tuman sudyasi halok bo'ldi",
-      "image": "https://storage.kun.uz/source/1/Zg1CP-ZecuDATL43WKaiwcsEUWC7udUy.jpg",
-      "ts": 1797071442.0153
-    },
     {
       "source_title": "Навоий вилоятида судья ЙТҲ оқибатида вафот этди",
       "headline": "Navoi viloyatida sudya YTХ natijasida vafot etdi",
@@ -240,11 +234,17 @@
       "headline": "Tarix yaratgan OLDNOT'ni qo'llab-quvvatlaylik!",
       "image": "https://storage.kun.uz/source/1/WGlm0K-hobARdjD3wf-uWT8Cvjv9ccuV.jpg",
       "ts": 1797242461.8625975
+    },
+    {
+      "source_title": "Мактабларда ягона тарбия, баҳолаш ва имтиҳонлар тизими жорий этилади. Бу қандай амалга оширилади?",
+      "headline": "Yagona baholash va imtihon tizimi joriy etiladi! 🚀",
+      "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_213165_og.webp?r=1797243777",
+      "ts": 1797244246.0336635
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797240641.1523523,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797256848.094927,
+  "last_post_ts": 1797258648.4340243,
   "recent_posts": [
-    {
-      "source_title": "“Surxon” “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi",
-      "headline": "Surxon “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi ⚽️🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/ebb592a6333f11f078134865bb67a8dfbe4231dbb257008e624dd2cd882745a9.webp",
-      "ts": 1797085843.468707
-    },
     {
       "source_title": "O‘zbekistonda nodavlat o‘quv markazlari olib kiradigan ayrim uskunalar besh yilga bojxona bojidan ozod qilinadi",
       "headline": "O'zbekistonda nodavlat o'quv markazlari uskunalari 5 yilga bojxona bojidan ozod! 📚✨",
@@ -240,11 +234,17 @@
       "headline": "Tölqin Teşaboyev yangi rektor lavozimiga tayinlandi",
       "image": "https://storage.kun.uz/source/1/3yhgUC5WX5ujiaQWSg7VMYfRUq0RhUAD.jpg",
       "ts": 1797255050.1202686
+    },
+    {
+      "source_title": "O‘zbekistonda 36 ta ko‘chma zapravka ish boshladi",
+      "headline": "36 ta ko'chma yonilg'i shoxobchasi ishga tushdi! ⛽",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/c384a395adffba922f4fa13863de0e67b4ddb7c8973bd69ccc9dd1ff96418aa7.webp",
+      "ts": 1797258646.4305792
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797256848.0930824,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 16
+    "count": 17
   }
 }

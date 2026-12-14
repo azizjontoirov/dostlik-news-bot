@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797220852.2839777,
+  "last_post_ts": 1797222649.5721815,
   "recent_posts": [
-    {
-      "source_title": "Freestyle Friday. Nodirbek Yoqubboyev Hans Nimanni yengib, yarimfinalga chiqdi",
-      "headline": "Freestyle Friday: Nodirbek Yoqubboyev yarimfinalga chiqdi 🏆♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/1d28abb50e1e0c4b98a459ea0506d2c26623f10c9b61a11e3d6474c10433b736.webp",
-      "ts": 1797049842.4069004
-    },
     {
       "source_title": "Özbekiston va Keniya örtasida töğridan töğri aviaqatnovlar oçilişi mumkin",
       "headline": "O'zbekiston va Keniya o'rtasida to'g'ridan-to'g'ri aviaqatnovlar! 🌍",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston‑AQSh 33 mlrd dollarlik yangi hamkorlik loyihalari",
       "image": "https://www.gazeta.uz/media/img/2026/12/5k3hgivaa8331ys1Z5c17972204448083_213119_og.webp?r=1797220762",
       "ts": 1797220850.2802575
+    },
+    {
+      "source_title": "“AQŞ bilan aloqalar yanada rivojlanib, fundamental ahamiyat kasb etadi” - Marko Rubio",
+      "headline": "AQŞ bilan aloqalar yanada rivojlanib, fundamental ahamiyat kasb etadi 🌐🤝",
+      "image": "https://storage.kun.uz/source/1/4s8Zq5nxXykDsbz59xGTM_aPZx_xwY_F.jpg",
+      "ts": 1797222647.5669746
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797219044.2729812,
@@ -303,6 +303,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 3
+    "count": 4
   }
 }

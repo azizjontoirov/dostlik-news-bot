@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797253261.8641763,
+  "last_post_ts": 1797255052.1237109,
   "recent_posts": [
-    {
-      "source_title": "«Ўзбекгидроэнерго» бешта ГЭСни модернизация қилиш учун 39,6 млн доллар жалб қилди",
-      "headline": "Ўzbekgidroenergo» 5 ta GESni 39,6 mln dollar bilan modernizatsiya qiladi 🌊💰",
-      "image": "https://www.gazeta.uz/media/img/2026/12/n0hs0u39u4pa9u9mx1W17970798204160_213061_og.webp?r=1797081453",
-      "ts": 1797082244.8035095
-    },
     {
       "source_title": "“Surxon” “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi",
       "headline": "Surxon “Olimpik Mobiuz”ni yengib, Superligada qolish vazifasini uddaladi ⚽️🏆",
@@ -240,11 +234,17 @@
       "headline": "Jahon tillari universitetiga yangi rektor tayinlandi",
       "image": "https://storage.kun.uz/source/1/_6-Q4zxbJ_098kV0F6TqRj5FFA47NB_s.jpg",
       "ts": 1797253259.8606114
+    },
+    {
+      "source_title": "Tölqin Teşaboyev boşqa OTM rektorligiga ötkazildi",
+      "headline": "Tölqin Teşaboyev yangi rektor lavozimiga tayinlandi",
+      "image": "https://storage.kun.uz/source/1/3yhgUC5WX5ujiaQWSg7VMYfRUq0RhUAD.jpg",
+      "ts": 1797255050.1202686
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797251442.3728411,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 15
+    "count": 16
   }
 }

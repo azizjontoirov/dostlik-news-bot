@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797231659.8225265,
+  "last_post_ts": 1797233451.516158,
   "recent_posts": [
-    {
-      "source_title": "«Миллат оёққа турди, давлат оёққа турди, қудратли бўляпмиз». Президент АҚШдаги ватандошлар билан учрашди",
-      "headline": "Prezident Shavkat Mirziyoyev AQShda vatandoshlar bilan uchrashdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/qc6djr76a8q65ggZssG17970598307707_213019_og.webp?r=1797060409",
-      "ts": 1797060647.7526822
-    },
     {
       "source_title": "Namanganda fuqaroni qamatish bilan qo‘rqitib, pul talab qilgan profilaktika inspektori 3,2 yilga qamaldi",
       "headline": "Namanganda profilaktika inspektori 3,2 yil qamaldi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Tarix yaratgan Oldnot'ni qo'llab-quvvatlaylik! 🎮🏆",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/0d0ad5ff4a95d74754b44b5f0f1b6e6f2fba4ff45dda5e037b5ec21da854fd81.webp",
       "ts": 1797231657.819495
+    },
+    {
+      "source_title": "Туғуруқхоналардаги «суюнчи» ва жинсий тамагирлик. Ўзбекистонда коррупция аёлларга қандай таъсир қилади?",
+      "headline": "Korruptsiya va ayollar: xavfli nuqtalar",
+      "image": "https://www.gazeta.uz/media/img/2026/12/r3p6p2mtn7er06ieBQr17971860972617_213118_og.webp?r=1797233225",
+      "ts": 1797233449.5123696
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797229841.4158037,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 7
+    "count": 8
   }
 }

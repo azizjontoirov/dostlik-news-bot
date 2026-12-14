@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797219044.275107,
+  "last_post_ts": 1797220852.2839777,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda tungi şovqin uçun jarimalar keskin oşirildi",
-      "headline": "Tungi shovqin uchun jarimalar keskin pasaytirildi",
-      "image": "https://storage.kun.uz/source/1/8gExrP9uYX-9G_rILXgpfLZ7iFZfXes5.webp",
-      "ts": 1797048051.973144
-    },
     {
       "source_title": "Freestyle Friday. Nodirbek Yoqubboyev Hans Nimanni yengib, yarimfinalga chiqdi",
       "headline": "Freestyle Friday: Nodirbek Yoqubboyev yarimfinalga chiqdi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "AQSH kompaniyalari bilan qo'shma loyihalar muhokamasi",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/26a974e6cbe0464c7325101654b66d6262191bdf895886db3afc3607b0075a48.webp",
       "ts": 1797217263.723626
+    },
+    {
+      "source_title": "Ўзбекистон АҚШ билан 33 млрд долларлик янги лойиҳалар режалаштирмоқда",
+      "headline": "O'zbekiston‑AQSh 33 mlrd dollarlik yangi hamkorlik loyihalari",
+      "image": "https://www.gazeta.uz/media/img/2026/12/5k3hgivaa8331ys1Z5c17972204448083_213119_og.webp?r=1797220762",
+      "ts": 1797220850.2802575
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797219044.2729812,
@@ -303,6 +303,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 2
+    "count": 3
   }
 }

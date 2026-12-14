@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797181254.102241,
+  "last_post_ts": 1797215445.1121116,
   "recent_posts": [
-    {
-      "source_title": "Oliygohlarda 30 mingdan ortiq öqituvçi yetişmaydi",
-      "headline": "Oliy ta'limda o'qituvchilar yetishmasligi! 📚",
-      "image": "https://storage.kun.uz/source/1/ZYihMvZ5CD_vgM881lAriltjafyZNt42.jpg",
-      "ts": 1797042644.133455
-    },
     {
       "source_title": "Президент АҚШга етиб борди ва ўзбекистонликлар билан суҳбатлашди",
       "headline": "Prezident AQShga etib bordi, O'zbekistondan hamrohlikda!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistondagi eng ko'p talaba qaysi oliygohda o'qiydi?",
       "image": "https://gocdn.daryo.uz/large/2026/12/13/99e339fd6c4b4c9bd28e44ed95e1e8ff8dde3e0a09a780bed259f30afd24d152.webp",
       "ts": 1797179444.3349328
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar o‘tkazdi",
+      "headline": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar 🗣️🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/cc2534f796110139c1d62c2852a6226a97ac30f934abcb3e31f70b29d201ffeb.webp",
+      "ts": 1797215443.1080709
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797213654.8270674,
@@ -299,7 +299,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-13",
-    "count": 20
+    "day": "2026-12-14",
+    "count": 1
   }
 }

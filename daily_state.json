@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797240641.160557,
+  "last_post_ts": 1797242463.866083,
   "recent_posts": [
-    {
-      "source_title": "Yangi Sergelida 5,5 kilometrlik tezkor avtobus yo‘lagi tashkil etilishi rejalashtirilmoqda",
-      "headline": "Yangi Sergelida 5,5 km BRT yo'lagi barpo etiladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/076ba5858297eb2f70e5acfffba3e0a7a96ca85956deb7270e5dae8f6e1740e0.webp",
-      "ts": 1797069697.958866
-    },
     {
       "source_title": "Paxtaçidagi YTHda tergov sudyasi halok böldi",
       "headline": "Paxtaçi tuman sudyasi halok bo'ldi",
@@ -240,11 +234,17 @@
       "headline": "Elektr nega öçyapti? – Vazirning izohi",
       "image": "https://storage.kun.uz/source/1/8LlzRlvlZxK1e4xhg7QRdhAIdirsm9Na.jpg",
       "ts": 1797238863.3377383
+    },
+    {
+      "source_title": "Tarix yaratgan OLDNOT’ni qöllab-quvvatlaylik! Ular PUBG MOBILE jahon grand finaliga yöllanma olgan ilk Özbekiston jamoasi",
+      "headline": "Tarix yaratgan OLDNOT'ni qo'llab-quvvatlaylik!",
+      "image": "https://storage.kun.uz/source/1/WGlm0K-hobARdjD3wf-uWT8Cvjv9ccuV.jpg",
+      "ts": 1797242461.8625975
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797240641.1523523,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 10
+    "count": 11
   }
 }

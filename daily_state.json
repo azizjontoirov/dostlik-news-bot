@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797251442.375111,
+  "last_post_ts": 1797253261.8641763,
   "recent_posts": [
-    {
-      "source_title": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlarini autsorsingga berishga ruxsat berildi",
-      "headline": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlari autsorsingga berildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/3009c045e6430ab05bcca0c397b7bf20cb7e2c2c51866da0e054d28b0a693f71.webp",
-      "ts": 1797080453.4908748
-    },
     {
       "source_title": "«Ўзбекгидроэнерго» бешта ГЭСни модернизация қилиш учун 39,6 млн доллар жалб қилди",
       "headline": "Ўzbekgidroenergo» 5 ta GESni 39,6 mln dollar bilan modernizatsiya qiladi 🌊💰",
@@ -240,11 +234,17 @@
       "headline": "Mayamida G20 sammiti: Tramp golf klubida dunyo yetakchilarini kutib oladi 🌍⛳",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/26ae1b32d288e04c1b63315cfe5479ab84ea4ac2efce7b4b42d1294310e6fd45.webp",
       "ts": 1797249669.2423494
+    },
+    {
+      "source_title": "Jahon tillari universitetiga yangi rektor tayinlandi",
+      "headline": "Jahon tillari universitetiga yangi rektor tayinlandi",
+      "image": "https://storage.kun.uz/source/1/_6-Q4zxbJ_098kV0F6TqRj5FFA47NB_s.jpg",
+      "ts": 1797253259.8606114
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797251442.3728411,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 14
+    "count": 15
   }
 }

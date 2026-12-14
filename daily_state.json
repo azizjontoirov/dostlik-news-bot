@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797224447.9962783,
+  "last_post_ts": 1797226254.9381046,
   "recent_posts": [
-    {
-      "source_title": "Özbekiston va Keniya örtasida töğridan töğri aviaqatnovlar oçilişi mumkin",
-      "headline": "O'zbekiston va Keniya o'rtasida to'g'ridan-to'g'ri aviaqatnovlar! 🌍",
-      "image": "https://storage.kun.uz/source/1/ogQBI_DywHoojnZBX8QZ_Hln0NeZfNrM.webp",
-      "ts": 1797053447.5897179
-    },
     {
       "source_title": "Kinotavsiya: Janubiy Koreyaning eng yaxshi qo‘rqinchli filmlari",
       "headline": "Janubiy Koreyaning eng yaxshi qo'rqinchli filmlari 🎥",
@@ -240,11 +234,17 @@
       "headline": "AQŞ bilan aloqalar yanada rivojlanib, fundamental ahamiyat kasb etadi 🌐🤝",
       "image": "https://storage.kun.uz/source/1/4s8Zq5nxXykDsbz59xGTM_aPZx_xwY_F.jpg",
       "ts": 1797222647.5669746
+    },
+    {
+      "source_title": "Maktablarda yagona davlat imtihoni joriy etiladi",
+      "headline": "Yagona davlat imtihoni – yangi bosqich! 🎓✨",
+      "image": "https://storage.kun.uz/source/1/yDYlpIcnvpLtOmj-KxS-XGyPQ7UE8mZY.jpg",
+      "ts": 1797226252.9332693
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797224447.9910266,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 4
+    "count": 5
   }
 }

@@ -3,11 +3,11 @@
 DO'STLIK BOZOR | YANGILIKLAR — Telegram yangiliklar boti (v3).
 
 Oqim:
-  1. (har kuni soat 06:00 da, bir marta) ob-havo + valyuta posti (rasmsiz).
-  2. gov.uz/jizzax va respublika RSS manbalaridan yangi xabarlarni yig'ish.
-  3. Maqola sahifasidan rasm (og:image) va to'liq matnni olish (sayt logotipi/standart rasmlar e'tiborga olinmaydi).
-  4. Groq AI: O'zbekistonga aloqadorligini baholash (aks holda SKIP) + o'zbek lotin imlosida qayta yozish.
-  5. Post RASM + CAPTION (1024 belgiga sig'adigan) ko'rinishida kanal(lar)ga joylanadi.
+1. (har kuni soat 06:00 da, bir marta) ob-havo + valyuta posti (rasmsiz).
+2. gov.uz/jizzax va respublika RSS manbalaridan yangi xabarlarni yig'ish.
+3. Maqola sahifasidan rasm (og:image) va to'liq matnni olish (sayt logotipi/standart rasmlar e'tiborga olinmaydi).
+4. Groq AI: O'zbekistonga aloqadorligini baholash (aks holda SKIP) + o'zbek lotin imlosida qayta yozish.
+5. Post RASM + CAPTION (1024 belgiga sig'adigan) ko'rinishida kanal(lar)ga joylanadi.
 
 Muhit o'zgaruvchilari:
   TELEGRAM_BOT_TOKEN  (majburiy)
@@ -126,7 +126,7 @@ ACTIVE_UNTIL_MIN = 22 * 60 + 30  # 22:30 gacha (shu vaqtdan keyin kechasi post j
 POSTS_PER_AD = 2                 # har 2 ta yangilikdan keyin 1 ta reklama (slot)
 PRIME_CENTERS_MIN = (8 * 60 + 30, 12 * 60 + 30, 18 * 60 + 30, 20 * 60 + 30)  # prime-time: 08:30, 12:30, 18:30, 20:30
 PRIME_RADIUS_MIN = 45            # prime-time oynasi: shu vaqtlarning ±45 daqiqasi (pullik reklamalarga ustunlik)
-PERMANENT_MAX_PER_DAY = 4        # har doimiy reklama kuniga ko'pi bilan shuncha (reklamada daily_limit bo'lsa, o'sha ustun)
+PERMANENT_MAX_PER_DAY = 2        # har doimiy reklama kuniga ko'pi bilan shuncha (reklamada daily_limit bo'lsa, o'sha ustun)
 MORNING_AD_HOUR = 7              # kunni ochuvchi doimiy reklama: 07:00–07:29 oralig'ida
 MORNING_AD_FROM_MIN = 0
 MORNING_AD_UNTIL_MIN = 30
@@ -1032,7 +1032,8 @@ def maybe_send_morning(publisher: TelegramPublisher, session: requests.Session,
 #   every_days    — har N kunda bir marta chiqadi (ixtiyoriy): 2 = ikki kunda bir marta, 3 = uch kunda bir marta.
 #                   Oxirgi ko'rsatilgan kundan N kun o'tgach navbatdagi mos reklama slotida chiqadi.
 #
-# Jadval: prime-time (08:30, 12:30, 18:30, 20:30 atrofi) da pullik, qolgan vaqtda doimiy reklamalar; 07:00 da kunni doimiy reklama ochadi.
+# Jadval: avvalo bugun hali chiqmagan pullik reklamalar navbat bilan chiqadi; so'ngra prime-time (08:30, 12:30, 18:30, 20:30 atrofi) da pullik,
+# qolgan vaqtda doimiy reklamalar; 07:00 da kunni doimiy reklama ochadi.
 # Har guruh ichida bugun eng kam chiqqan reklama tanlanadi (adolatli). Kunlik hisob daily_state.json → "ads_state" da.
 
 
@@ -1244,6 +1245,7 @@ def is_prime_time(now: datetime) -> bool:
 def decide_ad(ads: dict[str, Any], ads_state: dict[str, Any], now: datetime) -> tuple[Optional[dict[str, Any]], str]:
     """
     Reklama slotida qaysi reklama chiqishini tanlaydi.
+      1-navbat    — bugun hali 1 marta ham chiqmagan PULLIK reklamalar (birortasi qolib ketmasligi uchun).
       Prime-time  — avval PULLIK reklamalar (end_date va daily_limit hisobga olinadi), bo'lmasa doimiy.
       Qolgan vaqt — avval DOIMIY reklamalar navbat bilan aylanadi, hammasi limitga yetsa pullik.
     every_days belgilangan reklama faqat o'z kuni keladi. Qaytaradi: (reklama, "paid"/"permanent") yoki (None, "").
@@ -1258,6 +1260,12 @@ def decide_ad(ads: dict[str, Any], ads_state: dict[str, Any], now: datetime) -> 
         "paid": _eligible(paid, "paid", counts, last_shown, today),
         "permanent": _eligible(permanent, "permanent", counts, last_shown, today),
     }
+
+    # Bugun hali biror marta chiqmagan pullik reklamalar birinchi navbatda chiqadi
+    unshown_paid = [a for a in pools["paid"] if _as_int(counts.get(_ad_id(a))) == 0]
+    if unshown_paid:
+        return _least_shown(unshown_paid, counts, last_shown), "paid"
+
     order = ("paid", "permanent") if is_prime_time(now) else ("permanent", "paid")
     for kind in order:
         if pools[kind]:

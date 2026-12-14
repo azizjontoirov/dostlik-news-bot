@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797258648.4340243,
+  "last_post_ts": 1797260459.8268783,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda nodavlat o‘quv markazlari olib kiradigan ayrim uskunalar besh yilga bojxona bojidan ozod qilinadi",
-      "headline": "O'zbekistonda nodavlat o'quv markazlari uskunalari 5 yilga bojxona bojidan ozod! 📚✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/00432957e0174a342f05b698bb5e1379dcfc2ce00480b5232389737ad054de9e.webp",
-      "ts": 1797087699.1883347
-    },
     {
       "source_title": "Талабалар учун қишки таътил 28 декабрдан бошланади",
       "headline": "Talabalarga qishki ta'til 28 dekabrdan boshlanadi 📚❄️",
@@ -240,11 +234,17 @@
       "headline": "36 ta ko'chma yonilg'i shoxobchasi ishga tushdi! ⛽",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/c384a395adffba922f4fa13863de0e67b4ddb7c8973bd69ccc9dd1ff96418aa7.webp",
       "ts": 1797258646.4305792
+    },
+    {
+      "source_title": "O‘zbekistonda yana uchta oliy ta’lim muassasasiga yangi rektorlar tayinlandi",
+      "headline": "O'zbekistonda uchta oliy ta'lim muassasasiga yangi rektorlar tayinlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/335b2e84790c2a35ae1e79155b27a66fce859a3208b71a5beee3c21a9c851dfb.webp",
+      "ts": 1797260457.8219867
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797256848.0930824,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 17
+    "count": 18
   }
 }

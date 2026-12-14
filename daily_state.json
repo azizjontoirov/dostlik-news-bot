@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797235250.4561865,
+  "last_post_ts": 1797237046.9467654,
   "recent_posts": [
-    {
-      "source_title": "Namanganda fuqaroni qamatish bilan qo‘rqitib, pul talab qilgan profilaktika inspektori 3,2 yilga qamaldi",
-      "headline": "Namanganda profilaktika inspektori 3,2 yil qamaldi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/11/16/adf7555cd34df071e60833a88eac41d7891a92a8caacc66947468f058454b7bf.webp",
-      "ts": 1797064245.9080079
-    },
     {
       "source_title": "Sulaymon, Ferit, Emir: turk aktyorlarining eng mashhur rollari",
       "headline": "Turk seriallarining unutilmas rollari 🎬✨",
@@ -240,11 +234,17 @@
       "headline": "Korruptsiya va ayollar: xavfli nuqtalar",
       "image": "https://www.gazeta.uz/media/img/2026/12/r3p6p2mtn7er06ieBQr17971860972617_213118_og.webp?r=1797233225",
       "ts": 1797233449.5123696
+    },
+    {
+      "source_title": "“Yeb-ichib, tug‘dirib, uxlaydiganlar zamoni kelganday”. 17 yil kitob chiqara olmasa ham Moskvaga qalamini sotmagan yozuvchi qismati",
+      "headline": "Yeb‑ichib, tug'dirib, uxlaydiganlar zamoni kelganday 📚🖋️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/e559fb8f41fbc0978e7d0ef7c2d5a3592fdb340ed6f8dce8e3524bbd23f5e046.webp",
+      "ts": 1797237044.9428847
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797235250.4532533,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 8
+    "count": 9
   }
 }

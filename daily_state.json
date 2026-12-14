@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797233451.516158,
+  "last_post_ts": 1797235250.4561865,
   "recent_posts": [
     {
       "source_title": "Namanganda fuqaroni qamatish bilan qo‘rqitib, pul talab qilgan profilaktika inspektori 3,2 yilga qamaldi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797229841.4158037,
+    "last_ad_ts": 1797235250.4532533,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 193,
@@ -263,7 +263,7 @@
       "ad_chinor_job": 25,
       "ad_jcb": 52,
       "ad_alfa_plus": 15,
-      "ad_universal_usta": 3,
+      "ad_universal_usta": 4,
       "ad_kiyim_1": 1,
       "ad_kiyim_2": 1,
       "ad_kiyim_3": 1,
@@ -276,7 +276,8 @@
       "ad_water": 1,
       "ad_kiyim_5": 1,
       "ad_alfa_plus": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_universal_usta": 1
     },
     "last_shown": {
       "ad_flour": 1797181254.0885034,
@@ -293,7 +294,7 @@
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1797229841.4158008,
       "ad_alfa_plus": 1797224447.991025,
-      "ad_universal_usta": 1797089440.7627504,
+      "ad_universal_usta": 1797235250.4532506,
       "ad_kiyim_1": 1797132650.9465864,
       "ad_kiyim_2": 1797148858.8598626,
       "ad_kiyim_3": 1797170457.0768912,

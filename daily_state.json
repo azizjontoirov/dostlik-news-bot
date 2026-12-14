@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797246047.9242363,
+  "last_post_ts": 1797247862.7343886,
   "recent_posts": [
-    {
-      "source_title": "Навоий вилоятида судья ЙТҲ оқибатида вафот этди",
-      "headline": "Navoi viloyatida sudya YTХ natijasida vafot etdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/58peqhk49ll20FR97F917970728875458_213053_og.webp?r=1797073705",
-      "ts": 1797075044.910591
-    },
     {
       "source_title": "«Менинг мактабим» лойиҳасининг навбатдаги мавсуми 16 декабрда бошланади",
       "headline": "Mening maktabim» loyihasining yangi bosqichi 16-dekabrda boshlanadi 📚✨",
@@ -240,11 +234,17 @@
       "headline": "Yagona baholash va imtihon tizimi joriy etiladi! 🚀",
       "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_213165_og.webp?r=1797243777",
       "ts": 1797244246.0336635
+    },
+    {
+      "source_title": "Ўзбекистонда бензин етказиб бериш устидан назорат кучайтирилади. Биржа савдолари шанба кунлари ҳам ўтказилади",
+      "headline": "O'zbekistonda benzin yetkazib berish nazorati kuchaytiriladi",
+      "image": "https://www.gazeta.uz/media/img/2020/03/CeoQRM15832350301085_b.jpg",
+      "ts": 1797247860.7313592
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797246047.9220603,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 12
+    "count": 13
   }
 }

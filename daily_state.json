@@ -247,13 +247,13 @@
     "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797181254.0885055,
+    "last_ad_ts": 1797213654.8270674,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 193,
       "gilam_eag": 14,
       "ad_job": 50,
-      "ad_water": 191,
+      "ad_water": 192,
       "home": 9,
       "home_dom": 8,
       "uchastka_sale": 3,
@@ -270,20 +270,15 @@
       "ad_kiyim_4": 1
     },
     "permanent_index": 2,
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "today": {
-      "ad_flour": 4,
-      "ad_kiyim_1": 1,
-      "ad_water": 3,
-      "ad_kiyim_2": 1,
-      "ad_kiyim_3": 1,
-      "ad_kiyim_4": 1
+      "ad_water": 1
     },
     "last_shown": {
       "ad_flour": 1797181254.0885034,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
-      "ad_water": 1797165039.797955,
+      "ad_water": 1797213654.8270648,
       "gilam_eag": 1792764054.4116373,
       "home": 1793806237.8342073,
       "home_dom": 1793800848.7919803,
@@ -300,7 +295,7 @@
       "ad_kiyim_3": 1797170457.0768912,
       "ad_kiyim_4": 1797175842.6991713
     },
-    "morning_ad_date": "2026-12-13"
+    "morning_ad_date": "2026-12-14"
   },
   "tg_update_offset": 652091514,
   "news_stats": {

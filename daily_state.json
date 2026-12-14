@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797247862.7343886,
+  "last_post_ts": 1797249671.2453647,
   "recent_posts": [
-    {
-      "source_title": "«Менинг мактабим» лойиҳасининг навбатдаги мавсуми 16 декабрда бошланади",
-      "headline": "Mening maktabim» loyihasining yangi bosqichi 16-dekabrda boshlanadi 📚✨",
-      "image": "https://www.gazeta.uz/media/img/2025/09/lLikcR17567928632613_213057_og.webp?r=1797076627",
-      "ts": 1797076851.7087646
-    },
     {
       "source_title": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlarini autsorsingga berishga ruxsat berildi",
       "headline": "Davlat shifoxonalarida MRT, gemodializ va stomatologiya xizmatlari autsorsingga berildi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda benzin yetkazib berish nazorati kuchaytiriladi",
       "image": "https://www.gazeta.uz/media/img/2020/03/CeoQRM15832350301085_b.jpg",
       "ts": 1797247860.7313592
+    },
+    {
+      "source_title": "Mayamida G20 sammiti: Tramp dunyo yetakchilarini o‘zining golf klubida kutib oladi",
+      "headline": "Mayamida G20 sammiti: Tramp golf klubida dunyo yetakchilarini kutib oladi 🌍⛳",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/26ae1b32d288e04c1b63315cfe5479ab84ea4ac2efce7b4b42d1294310e6fd45.webp",
+      "ts": 1797249669.2423494
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797246047.9220603,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 13
+    "count": 14
   }
 }

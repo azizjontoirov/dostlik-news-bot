@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797262243.9798415,
+  "last_post_ts": 1797264060.210946,
   "recent_posts": [
-    {
-      "source_title": "Талабалар учун қишки таътил 28 декабрдан бошланади",
-      "headline": "Talabalarga qishki ta'til 28 dekabrdan boshlanadi 📚❄️",
-      "image": "https://www.gazeta.uz/media/img/2025/09/al6qx017567926041829_213069_og.webp?r=1797091027",
-      "ts": 1797091255.8370745
-    },
     {
       "source_title": "Şaffof suv ham zaharli bölişi mumkin: özbek olimlari suvdagi qörğoşinni aniqlaş usulini yaratdi",
       "headline": "Şaffof suv ham zaharli bo'lishi mumkin 🌊🔬",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda uchta oliy ta'lim muassasasiga yangi rektorlar tayinlandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/335b2e84790c2a35ae1e79155b27a66fce859a3208b71a5beee3c21a9c851dfb.webp",
       "ts": 1797260457.8219867
+    },
+    {
+      "source_title": "Toshkent markazidagi uchta ko‘chada 12-yanvargacha transport harakati cheklanadi",
+      "headline": "Toshkent markazida transport cheklovi! 🚧",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/86432130bf7000ab64febf243939e36c7415377fd565ee7995736a43dfd9912c.webp",
+      "ts": 1797264058.2073758
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797262243.9761875,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 18
+    "count": 19
   }
 }

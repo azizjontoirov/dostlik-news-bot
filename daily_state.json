@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797228060.8370464,
+  "last_post_ts": 1797229841.4183304,
   "recent_posts": [
     {
       "source_title": "«Мақсадимиз — ўлим сонини камайтириш эмас, ҳаёт сифатини яхшилаш». Тошкентдаги катталар учун «Таскин» ҳосписи қандай ишлайди?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797224447.9910266,
+    "last_ad_ts": 1797229841.4158037,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 193,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 51,
+      "ad_jcb": 52,
       "ad_alfa_plus": 15,
       "ad_universal_usta": 3,
       "ad_kiyim_1": 1,
@@ -275,7 +275,8 @@
     "today": {
       "ad_water": 1,
       "ad_kiyim_5": 1,
-      "ad_alfa_plus": 1
+      "ad_alfa_plus": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1797181254.0885034,
@@ -290,7 +291,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1797084052.330487,
+      "ad_jcb": 1797229841.4158008,
       "ad_alfa_plus": 1797224447.991025,
       "ad_universal_usta": 1797089440.7627504,
       "ad_kiyim_1": 1797132650.9465864,

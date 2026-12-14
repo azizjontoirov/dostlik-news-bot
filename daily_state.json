@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797237046.9467654,
+  "last_post_ts": 1797238865.3426564,
   "recent_posts": [
-    {
-      "source_title": "Sulaymon, Ferit, Emir: turk aktyorlarining eng mashhur rollari",
-      "headline": "Turk seriallarining unutilmas rollari 🎬✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/6d05279fcdb391e45ff28ea62dc4690d438568ca729003c81a80dc860d05a8fa.webp",
-      "ts": 1797066056.071765
-    },
     {
       "source_title": "Yangi Sergelida 5,5 kilometrlik tezkor avtobus yo‘lagi tashkil etilishi rejalashtirilmoqda",
       "headline": "Yangi Sergelida 5,5 km BRT yo'lagi barpo etiladi",
@@ -240,11 +234,17 @@
       "headline": "Yeb‑ichib, tug'dirib, uxlaydiganlar zamoni kelganday 📚🖋️",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/e559fb8f41fbc0978e7d0ef7c2d5a3592fdb340ed6f8dce8e3524bbd23f5e046.webp",
       "ts": 1797237044.9428847
+    },
+    {
+      "source_title": "Elektr nega öçyapti? Energetika vaziri rejali çeklovlar joriy qilinganini tan oldi",
+      "headline": "Elektr nega öçyapti? – Vazirning izohi",
+      "image": "https://storage.kun.uz/source/1/8LlzRlvlZxK1e4xhg7QRdhAIdirsm9Na.jpg",
+      "ts": 1797238863.3377383
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797235250.4532533,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 9
+    "count": 10
   }
 }

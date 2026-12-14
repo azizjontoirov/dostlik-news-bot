@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797226254.9381046,
+  "last_post_ts": 1797228060.8370464,
   "recent_posts": [
-    {
-      "source_title": "Kinotavsiya: Janubiy Koreyaning eng yaxshi qo‘rqinchli filmlari",
-      "headline": "Janubiy Koreyaning eng yaxshi qo'rqinchli filmlari 🎥",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/eba5eab6e77543cf53e2c1edaa08b55e6e9c832d957e60f4b785d4aef6ff9d61.webp",
-      "ts": 1797055254.4692605
-    },
     {
       "source_title": "«Мақсадимиз — ўлим сонини камайтириш эмас, ҳаёт сифатини яхшилаш». Тошкентдаги катталар учун «Таскин» ҳосписи қандай ишлайди?",
       "headline": "Таскин» хосписи – катталар учун янги ҳаёт сифати» 🏥✨",
@@ -240,11 +234,17 @@
       "headline": "Yagona davlat imtihoni – yangi bosqich! 🎓✨",
       "image": "https://storage.kun.uz/source/1/yDYlpIcnvpLtOmj-KxS-XGyPQ7UE8mZY.jpg",
       "ts": 1797226252.9332693
+    },
+    {
+      "source_title": "Oʻzbekistonda ayrim oʻqituvchilarga 30 mln soʻmdan pul mukofoti beriladi",
+      "headline": "O'qituvchilarga 30 mln so'mdan mukofot! 🎉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/0464f4baa904fd2acb0cf7b4e67033a9c6213bad2e3ebee955d4e12ecf50ed9f.webp",
+      "ts": 1797228058.832656
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797224447.9910266,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 5
+    "count": 6
   }
 }

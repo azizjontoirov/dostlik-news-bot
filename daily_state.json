@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797229841.4183304,
+  "last_post_ts": 1797231659.8225265,
   "recent_posts": [
-    {
-      "source_title": "«Мақсадимиз — ўлим сонини камайтириш эмас, ҳаёт сифатини яхшилаш». Тошкентдаги катталар учун «Таскин» ҳосписи қандай ишлайди?",
-      "headline": "Таскин» хосписи – катталар учун янги ҳаёт сифати» 🏥✨",
-      "image": "https://www.gazeta.uz/media/img/2026/12/u62ic8m9aupod6OPvjz17969824513910_212940_og.webp?r=1797058333",
-      "ts": 1797058867.927814
-    },
     {
       "source_title": "«Миллат оёққа турди, давлат оёққа турди, қудратли бўляпмиз». Президент АҚШдаги ватандошлар билан учрашди",
       "headline": "Prezident Shavkat Mirziyoyev AQShda vatandoshlar bilan uchrashdi",
@@ -240,11 +234,17 @@
       "headline": "O'qituvchilarga 30 mln so'mdan mukofot! 🎉",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/0464f4baa904fd2acb0cf7b4e67033a9c6213bad2e3ebee955d4e12ecf50ed9f.webp",
       "ts": 1797228058.832656
+    },
+    {
+      "source_title": "Tarix yaratgan Oldnot’ni qo‘llab-quvvatlaylik! Ular PUBG Mobile jahon grand finaliga yo‘llanma olgan ilk O‘zbekiston jamoasi",
+      "headline": "Tarix yaratgan Oldnot'ni qo'llab-quvvatlaylik! 🎮🏆",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/0d0ad5ff4a95d74754b44b5f0f1b6e6f2fba4ff45dda5e037b5ec21da854fd81.webp",
+      "ts": 1797231657.819495
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797229841.4158037,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 6
+    "count": 7
   }
 }

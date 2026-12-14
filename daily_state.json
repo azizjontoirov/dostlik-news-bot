@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797215445.1121116,
+  "last_post_ts": 1797217265.726758,
   "recent_posts": [
-    {
-      "source_title": "Президент АҚШга етиб борди ва ўзбекистонликлар билан суҳбатлашди",
-      "headline": "Prezident AQShga etib bordi, O'zbekistondan hamrohlikda!",
-      "image": "https://www.gazeta.uz/media/img/2026/12/4dm9o3csob5rdgHGqUZ17970437877475_212997_og.webp?r=1797044000",
-      "ts": 1797044463.2154725
-    },
     {
       "source_title": "Özbekistonda tungi şovqin uçun jarimalar keskin oşirildi",
       "headline": "Tungi shovqin uchun jarimalar keskin pasaytirildi",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar 🗣️🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/cc2534f796110139c1d62c2852a6226a97ac30f934abcb3e31f70b29d201ffeb.webp",
       "ts": 1797215443.1080709
+    },
+    {
+      "source_title": "O‘zbekiston prezidenti Mayamida AQSH kompaniyalari rahbariyati bilan qo‘shma loyihalarni muhokama qildi",
+      "headline": "AQSH kompaniyalari bilan qo'shma loyihalar muhokamasi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/26a974e6cbe0464c7325101654b66d6262191bdf895886db3afc3607b0075a48.webp",
+      "ts": 1797217263.723626
     }
   ],
   "morning_sent_date": "2026-12-14",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797213654.8270674,
@@ -300,6 +300,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-14",
-    "count": 1
+    "count": 2
   }
 }

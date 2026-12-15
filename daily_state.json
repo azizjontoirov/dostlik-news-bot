@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797345060.7004101,
+  "last_post_ts": 1797346850.4886432,
   "recent_posts": [
-    {
-      "source_title": "Benzinga naqd pulda tölov qilişga ruxsat berildi",
-      "headline": "Benzinga naqd pulda to'lovga ruxsat berildi ⛽️💰",
-      "image": "https://storage.kun.uz/source/1/lPqDm841PsxaPiDwOttZopXwofTjoYsJ.webp",
-      "ts": 1797174059.439559
-    },
     {
       "source_title": "Gurbanguli Berdimuhamedov Sindorovning g‘alabasi munosabati bilan Shavkat Mirziyoyevga tabrik yo‘lladi",
       "headline": "Turkmen yetakchisi Gurbanguli Berdimuhamedovdan Shavkat Mirziyoyevga tabrik! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Deputatlar O'zbekistonda transchegaraviy korruptsiya uchun sudlanganlar reestri to'g'risida qonunni qabul qildi",
       "image": "https://www.gazeta.uz/media/img/2026/12/d4f7q5diejoo0sAhnnO17973403976171_213273_og.webp?r=1797344936",
       "ts": 1797345058.6968813
+    },
+    {
+      "source_title": "Boğça va maktabga işga kirişda yangi tartib va hududlarda gaz isteʼmoli limiti - mahalliy dayjest",
+      "headline": "Bo'g'cha va maktabga kirish tartibi yangilandi, gaz iste'moli limitlari belgilandi",
+      "image": "https://storage.kun.uz/source/1/zVog63tzziS8jAWYJTRonnoEaD8LcKHh.jpg",
+      "ts": 1797346848.4839616
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797343238.5512474,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 17
+    "count": 18
   }
 }

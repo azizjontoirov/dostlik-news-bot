@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797348634.0170126,
+  "last_post_ts": 1797350459.478091,
   "recent_posts": [
-    {
-      "source_title": "Gurbanguli Berdimuhamedov Sindorovning g‘alabasi munosabati bilan Shavkat Mirziyoyevga tabrik yo‘lladi",
-      "headline": "Turkmen yetakchisi Gurbanguli Berdimuhamedovdan Shavkat Mirziyoyevga tabrik! 🎉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/fa94d1d442d1347399862a5ceb6ddf5b39e4e954b96180b66b01a12d77776d7f.webp",
-      "ts": 1797177665.7980888
-    },
     {
       "source_title": "Oʻzbekistondagi qaysi oliygohda eng koʻp talaba oʻqiydi?",
       "headline": "O'zbekistondagi eng ko'p talaba qaysi oliygohda o'qiydi?",
@@ -240,11 +234,17 @@
       "headline": "Bo'g'cha va maktabga kirish tartibi yangilandi, gaz iste'moli limitlari belgilandi",
       "image": "https://storage.kun.uz/source/1/zVog63tzziS8jAWYJTRonnoEaD8LcKHh.jpg",
       "ts": 1797346848.4839616
+    },
+    {
+      "source_title": "Toşkentda «Ayollar, tinçlik va xavfsizlik» mavzusida mintaqaviy konferensiya ötkazildi",
+      "headline": "Toshkentda “Ayollar, tinçlik va xavfsizlik” konferensiyasi o'tkazildi 🌍",
+      "image": "https://storage.kun.uz/source/1/mBJIpXGS2M0gRk8vxgNknUV5Zt-v1IHC.jpg",
+      "ts": 1797350457.474915
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797348633.9999986,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 18
+    "count": 19
   }
 }

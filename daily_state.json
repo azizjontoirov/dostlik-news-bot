@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797312651.1827502,
+  "last_post_ts": 1797314455.5420613,
   "recent_posts": [
-    {
-      "source_title": "Mayamida Shavkat Mirziyoyev sharafiga tantanali qabul marosimi uyushtirildi",
-      "headline": "Shavkat Mirziyoyev sharafiga Mayamida tantanali qabul marosimi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/9815d98e8a602e1b1f09e57a0e01919e67353dbf3e40115b2b057947053e1b74.webp",
-      "ts": 1797141648.5439653
-    },
     {
       "source_title": "Ortiqcha suyuqlikdan xalos bo‘lish: shishlarni kamaytirishga yordam beradigan 9 ta mahsulot",
       "headline": "Ortiqcha suyuqlikdan xalos bo'lish: 9 foydali mahsulot 🥒💧",
@@ -240,11 +234,17 @@
       "headline": "Energiya tizimi barqaror va xavfsiz ishlashi uchun",
       "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
       "ts": 1797312649.179109
+    },
+    {
+      "source_title": "O‘tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor haqida (video)",
+      "headline": "O'tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor (video)",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/1fb2a9322f67d609bf232485c2c8ef7ada5840760cb6eefca9aca17dd3ed1201.webp",
+      "ts": 1797314453.5373936
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797310855.9786735,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 5
+    "count": 6
   }
 }

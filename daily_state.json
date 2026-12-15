@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797350459.478091,
+  "last_post_ts": 1797352256.1913629,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistondagi qaysi oliygohda eng koʻp talaba oʻqiydi?",
-      "headline": "O'zbekistondagi eng ko'p talaba qaysi oliygohda o'qiydi?",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/99e339fd6c4b4c9bd28e44ed95e1e8ff8dde3e0a09a780bed259f30afd24d152.webp",
-      "ts": 1797179444.3349328
-    },
     {
       "source_title": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar o‘tkazdi",
       "headline": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar 🗣️🤝",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda “Ayollar, tinçlik va xavfsizlik” konferensiyasi o'tkazildi 🌍",
       "image": "https://storage.kun.uz/source/1/mBJIpXGS2M0gRk8vxgNknUV5Zt-v1IHC.jpg",
       "ts": 1797350457.474915
+    },
+    {
+      "source_title": "Фото: Шавкат Мирзиёев рафиқаси билан G20 саммити расмий қабулида иштирок этди",
+      "headline": "G20 sammitida Shavkat Mirziyoyev rafiqasi bilan rasmiy qabulda! 🇺🇿🤝",
+      "image": "https://www.gazeta.uz/media/img/2026/12/06vh16auc8e28SY9QR017973508211793_213281_og.webp?r=1797351124",
+      "ts": 1797352254.18802
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797348633.9999986,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 19
+    "count": 20
   }
 }

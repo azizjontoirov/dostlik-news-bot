@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797318058.462683,
+  "last_post_ts": 1797319848.0222433,
   "recent_posts": [
-    {
-      "source_title": "“O‘zgidromet” hafta boshida qanday ob-havo bo‘lishini ma’lum qildi",
-      "headline": "O'zgidromet: 14-dekabrda ob‑havo prognozi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/e4c3f4d3f576a6a202961885ed8a6a45d3aeffb9247637010eeb6d2fc7a69ed8.webp",
-      "ts": 1797147042.1382518
-    },
     {
       "source_title": "Bayram arafasida shamollab qolmaslik uchun nima qilish kerak?",
       "headline": "Bayram arafasida sog'lom bo'ling! 🌿",
@@ -240,11 +234,17 @@
       "headline": "Hududlarga gaz iste'moli limitlari belgilandi 🚨",
       "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
       "ts": 1797318056.4579623
+    },
+    {
+      "source_title": "Farg‘onaning uch hududida 10 kg giyohvandlik vositalari musodara qilindi",
+      "headline": "Farg'onada 10 kg giyohvandlik vositalari musodara qilindi 🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/dda8cf921a05f19f08af5c9d54692e7d7d00fd1cbf3262c160f4d45824021355.webp",
+      "ts": 1797319846.0177336
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797316238.0127525,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 7
+    "count": 8
   }
 }

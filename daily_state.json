@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797328843.7426748,
+  "last_post_ts": 1797330636.2862759,
   "recent_posts": [
-    {
-      "source_title": "Yulduz Usmonova 63 yoshda: falastinlik bolalarga uy bergan va tug‘ilgan kunini Makkada nishonlashni odat qilgan xalq artisti haqida",
-      "headline": "Yulduz Usmonova 63‑yoshda: falastinlik bolalarga uy beruvchi, Makkada tug'ilgan kunini nishonlaydigan xalq artisti 🌟🎂",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/ca4fef4aa54b4ff6844253eeeec2656f7d608f0245e63b57e5ed19f136eb15df.webp",
-      "ts": 1797157846.258213
-    },
     {
       "source_title": "Ayollarda infarkt qanday namoyon bo‘ladi? Ko‘pchilik bilmaydigan xavfli belgilar",
       "headline": "Ayollarda infarkt: ko'pchilik bilmaydigan xavfli belgilar",
@@ -240,11 +234,17 @@
       "headline": "Korxonalar avtomobiliga logotip joylashtirish yig'imsiz! 🚗✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/dddf1a54bfaea07ceaffd2cfd75b95c53b2d7ff5805b42b46a9939d77d48c82f.webp",
       "ts": 1797328841.7376008
+    },
+    {
+      "source_title": "O‘zbekistonda bog‘cha va maktablarga ishga kirish tartibi o‘zgaradi",
+      "headline": "Pedagoglar uchun yagona ochiq tanlov tizimi joriy etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/93fedbdf696d2251ba0049319d1f45359aba9a3356eb00296c7c028d70becfa2.webp",
+      "ts": 1797330634.2795358
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797327044.890329,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 11
+    "count": 12
   }
 }

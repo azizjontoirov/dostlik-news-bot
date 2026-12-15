@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797334253.3984287,
+  "last_post_ts": 1797336045.8673272,
   "recent_posts": [
-    {
-      "source_title": "Quşlar - tabiat muvozanatining bebaho neʼmati",
-      "headline": "Quşlar - tabiat muvozanatining bebaho ne'mati 🐦🌿",
-      "image": "https://storage.kun.uz/source/1/1MkkLuuOQIjWKoQcpLw9_XI7DhFW3rNI.png",
-      "ts": 1797163254.7641368
-    },
     {
       "source_title": "Ukrainaning 2023-yilda Lugansk viloyatiga hujumi oqibatida 86 nafar rossiyalik harbiy halok bo‘lgani aniqlandi",
       "headline": "Luganskda 86 rossiyalik harbiy halok bo'ldi ⚔️",
@@ -240,11 +234,17 @@
       "headline": "Soliq qo'mitasi tubdan isloh qilinadi – 302 trln so'mlik vazifa! 📊🚀",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/f1926b889fed35fe17bcde61fdf66e8e6dce4ffd22f478e9119dca83bea6994d.webp",
       "ts": 1797334251.3951442
+    },
+    {
+      "source_title": "Ўзбекистоннинг 2027 йилги бюджети лойиҳасида энергетика тарифлари оширилиши ҳисобга олинди",
+      "headline": "2027‑yilgi byudjetda energiya tariflari oshirildi ⚡️",
+      "image": "https://www.gazeta.uz/media/img/2026/04/4msn318vt1s84CieIGW17767648602061_213255_og.webp?r=1797335200",
+      "ts": 1797336043.862624
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797332439.6340199,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 13
+    "count": 14
   }
 }

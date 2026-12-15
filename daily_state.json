@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797267650.7245135,
+  "last_post_ts": 1797301845.6660023,
   "recent_posts": [
-    {
-      "source_title": "AQSHga tashrifi doirasida Shavkat Mirziyoyevga Doral shahrining kaliti topshirildi",
-      "headline": "Shavkat Mirziyoyev Doral shahrining ramziy kalitini topshirdi 🇺🇸🔑",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/e01f2ffbb2369c7c20e8bd8012d2518cb306a420478eaf25b502df464383b6b4.webp",
-      "ts": 1797129057.1712728
-    },
     {
       "source_title": "Green University’ning ikki instituti yilning eng yaxshi 10 ta ilmiy-tadqiqot instituti qatoriga kirdi",
       "headline": "Green University ikki instituti “Yilning eng yaxshi ilmiy‑tadqiqot instituti” qatoriga kirdi 🌍✨",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston‑Shveysariya aviakompaniyasi hamkorligi! ✈️🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/255fd7303ddc0cd3bc8439c06492ae27f0adc9e5d85b99ec7ffd96f486c5844e.webp",
       "ts": 1797265848.0354574
+    },
+    {
+      "source_title": "Şavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan muloqot qildi",
+      "headline": "Shavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan uchrashdi 🌍",
+      "image": "https://storage.kun.uz/source/1/9cXDdocD49GgQhUL4c0PZXw4HhccmAHR.jpg",
+      "ts": 1797301843.6595955
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797300046.5140977,
@@ -301,7 +301,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-14",
-    "count": 20
+    "day": "2026-12-15",
+    "count": 1
   }
 }

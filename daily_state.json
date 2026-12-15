@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797305440.7893105,
+  "last_post_ts": 1797307265.4938617,
   "recent_posts": [
-    {
-      "source_title": "Yangi Toshkentda AQSHning Pittsburg universiteti filiali tashkil etilishi mumkin",
-      "headline": "Yangi Toshkentda AQSHning Pittsburgh universiteti filiali va zamonaviy tibbiyot klinikasi barpo etilishi taklif qilindi 🌟🏥",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/e01f72c16dee42e0bf1d1da071fe25fbcb18a61480a646cca2b88adf7567153e.webp",
-      "ts": 1797134450.6997144
-    },
     {
       "source_title": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026-yil 9 oylik natijalari va ustuvor vazifalar",
       "headline": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026‑yil 9 oylik natijalar 📊✨",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Vyetnam Prezidenti To Lamni Toshkentdagi Qo'shilmaslik harakati sammitiga taklif qildi 🌏🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/4fae0cb2e2eb33716c2a637cdee62f7743feecc243af8dd362f33a8a5feb59df.webp",
       "ts": 1797303658.5621245
+    },
+    {
+      "source_title": "Пенсия ислоҳотининг молиявий оқибатлари асослашни талаб қилади — Ҳисоб палатаси",
+      "headline": "Pensiya islohoti moliyaviy oqibatlari – Hisob palatasi",
+      "image": "https://www.gazeta.uz/media/img/2025/04/DdsjLg17435795652496_213207_og.webp?r=1797307235",
+      "ts": 1797307263.4906726
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797305440.7863145,
@@ -303,6 +303,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 2
+    "count": 3
   }
 }

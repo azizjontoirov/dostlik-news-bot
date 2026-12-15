@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797337835.4287343,
+  "last_post_ts": 1797339652.307448,
   "recent_posts": [
-    {
-      "source_title": "Ukrainaning 2023-yilda Lugansk viloyatiga hujumi oqibatida 86 nafar rossiyalik harbiy halok bo‘lgani aniqlandi",
-      "headline": "Luganskda 86 rossiyalik harbiy halok bo'ldi ⚔️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/965c0b5e9988e2bc3cd0e1de525f125eb314afb39b8eea9d7046e72202bc2264.webp",
-      "ts": 1797166851.720532
-    },
     {
       "source_title": "Navoiyda oltin tarkibli tosh-qumlarni qazib olayotgan jinoiy guruh qo‘lga olindi",
       "headline": "Navoiyda oltin qazib olayotgan jinoiy guruh qo'lga olindi 🛑💰",
@@ -240,11 +234,17 @@
       "headline": "2027‑yilgi byudjetda energiya tariflari oshirildi ⚡️",
       "image": "https://www.gazeta.uz/media/img/2026/04/4msn318vt1s84CieIGW17767648602061_213255_og.webp?r=1797335200",
       "ts": 1797336043.862624
+    },
+    {
+      "source_title": "Click pul o’tkazmalari uchun beshta sayohat yo‘llanmasini o‘ynaydi",
+      "headline": "Click SuperApp'da yangi yil sayohat yo'llanmalari! 🎉✈️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/9d3d1bc18bb6d18a5a9b385b071f0559377998240e53678549915bfdfee8dde7.webp",
+      "ts": 1797339650.3041499
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797337835.4262972,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 14
+    "count": 15
   }
 }

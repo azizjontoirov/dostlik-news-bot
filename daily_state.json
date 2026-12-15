@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797343238.5539188,
+  "last_post_ts": 1797345060.7004101,
   "recent_posts": [
-    {
-      "source_title": "Benzin eksporti töliq çeklanadi, import yengillaştiriladi",
-      "headline": "Benzin eksporti to'liq to'xtatiladi, import yengillashtiriladi",
-      "image": "https://storage.kun.uz/source/1/Uam5HaYh1XWJoKB8o_9uXrn6-a0XdXXJ.jpg",
-      "ts": 1797172245.3088424
-    },
     {
       "source_title": "Benzinga naqd pulda tölov qilişga ruxsat berildi",
       "headline": "Benzinga naqd pulda to'lovga ruxsat berildi ⛽️💰",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda chiqindi tariflari 33,3% oshirildi 🚮📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/87d3c8409770706c09f6ec9b04c723453cf52ece9f911c8b9572fcd591862bff.webp",
       "ts": 1797341437.7067602
+    },
+    {
+      "source_title": "Депутатлар Ўзбекистонда трансчегаравий коррупция учун судланганлар реестри тўғрисидаги қонунни қабул қилди",
+      "headline": "Deputatlar O'zbekistonda transchegaraviy korruptsiya uchun sudlanganlar reestri to'g'risida qonunni qabul qildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/d4f7q5diejoo0sAhnnO17973403976171_213273_og.webp?r=1797344936",
+      "ts": 1797345058.6968813
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797343238.5512474,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 16
+    "count": 17
   }
 }

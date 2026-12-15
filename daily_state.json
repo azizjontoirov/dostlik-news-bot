@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797339652.307448,
+  "last_post_ts": 1797341439.7152345,
   "recent_posts": [
-    {
-      "source_title": "Navoiyda oltin tarkibli tosh-qumlarni qazib olayotgan jinoiy guruh qo‘lga olindi",
-      "headline": "Navoiyda oltin qazib olayotgan jinoiy guruh qo'lga olindi 🛑💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/0e39291e3f91a4639a0e774c164a6fa9d747ea5146a4e5b8a03f8ed7e6b7d30c.webp",
-      "ts": 1797168644.7994297
-    },
     {
       "source_title": "Benzin eksporti töliq çeklanadi, import yengillaştiriladi",
       "headline": "Benzin eksporti to'liq to'xtatiladi, import yengillashtiriladi",
@@ -240,11 +234,17 @@
       "headline": "Click SuperApp'da yangi yil sayohat yo'llanmalari! 🎉✈️",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/9d3d1bc18bb6d18a5a9b385b071f0559377998240e53678549915bfdfee8dde7.webp",
       "ts": 1797339650.3041499
+    },
+    {
+      "source_title": "Toshkentda 1-yanvardan chiqindi olib chiqish tarifi 11,2 ming so‘mga oshiriladi",
+      "headline": "Toshkentda chiqindi tariflari 33,3% oshirildi 🚮📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/87d3c8409770706c09f6ec9b04c723453cf52ece9f911c8b9572fcd591862bff.webp",
+      "ts": 1797341437.7067602
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797337835.4262972,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 15
+    "count": 16
   }
 }

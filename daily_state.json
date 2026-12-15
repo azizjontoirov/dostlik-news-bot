@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797323448.0183017,
+  "last_post_ts": 1797325242.7746568,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda abilitatsiya va reabilitatsiya xarajatlarini vaucher asosida qoplab berish yo‘lga qo‘yilishi mumkin",
-      "headline": "Abilitatsiya va reabilitatsiya xizmatlari vaucher asosida! 💳",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/84fd6a299991b52190d16f4e2fc825792a8e94b4ff2f4b576a64f6aec7e29b3c.webp",
-      "ts": 1797152461.5860977
-    },
     {
       "source_title": "O‘zbekistonda yirik gaz konlaridagi zaxiralar kamayib bormoqda — energetika vaziri",
       "headline": "O'zbekistonda yirik gaz konlaridagi zaxiralar kamaymoqda ⛽️📉",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonning 2027‑yilgi davlat byudjeti Senatga yuborildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/3444271e9c7c45b1245e077f0f272c79443af473497f1b95cae05ec9ac06b65a.webp",
       "ts": 1797323446.0134811
+    },
+    {
+      "source_title": "Qoraqalpoğiston SSVga yangi rahbar tayinlandi",
+      "headline": "Qoraqalpo'g'iston SSVga yangi sog'liqni saqlash vaziri tayinlandi 🩺",
+      "image": "https://storage.kun.uz/source/1/feobqNMQqY2SdMnqDwfFZgbOesSEvw5G.jpg",
+      "ts": 1797325240.7698755
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797321648.4398267,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 9
+    "count": 10
   }
 }

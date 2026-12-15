@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797310855.981354,
+  "last_post_ts": 1797312651.1827502,
   "recent_posts": [
-    {
-      "source_title": "Наманганда икки нафар қизни Туркияга фоҳишалик учун жўнатмоқчи бўлган аёл ушланди",
-      "headline": "Namanqanda fohishalikga urinishda ayol ushladi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/3i1e5glfoouf5lBUVln17971386457977_213085_og.webp?r=1797138750",
-      "ts": 1797139841.686962
-    },
     {
       "source_title": "Mayamida Shavkat Mirziyoyev sharafiga tantanali qabul marosimi uyushtirildi",
       "headline": "Shavkat Mirziyoyev sharafiga Mayamida tantanali qabul marosimi",
@@ -240,11 +234,17 @@
       "headline": "Navoiy» bojxona posti yuk mashinalari uchun qayta ochilmoqda 🚚",
       "image": "https://storage.kun.uz/source/1/WwKCHqd8WCctQpnlkfDxn93-Qpv63B06.webp",
       "ts": 1797309046.1248443
+    },
+    {
+      "source_title": "«Энерготизим барқарор ва хавфсиз ишлаши учун». Энергетика вазири электр энергиясини режали ўчиришлар борлигини тан олди",
+      "headline": "Energiya tizimi barqaror va xavfsiz ishlashi uchun",
+      "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
+      "ts": 1797312649.179109
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797310855.9786735,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 4
+    "count": 5
   }
 }

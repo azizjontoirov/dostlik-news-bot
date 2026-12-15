@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797316238.0152805,
+  "last_post_ts": 1797318058.462683,
   "recent_posts": [
-    {
-      "source_title": "Ortiqcha suyuqlikdan xalos bo‘lish: shishlarni kamaytirishga yordam beradigan 9 ta mahsulot",
-      "headline": "Ortiqcha suyuqlikdan xalos bo'lish: 9 foydali mahsulot 🥒💧",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/31622fc37e9bfcf285b85ec2c6ee57dff6be37b4f33c4ebcb57b8e95a72b0931.webp",
-      "ts": 1797145254.725191
-    },
     {
       "source_title": "“O‘zgidromet” hafta boshida qanday ob-havo bo‘lishini ma’lum qildi",
       "headline": "O'zgidromet: 14-dekabrda ob‑havo prognozi",
@@ -240,11 +234,17 @@
       "headline": "O'tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor (video)",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/1fb2a9322f67d609bf232485c2c8ef7ada5840760cb6eefca9aca17dd3ed1201.webp",
       "ts": 1797314453.5373936
+    },
+    {
+      "source_title": "Hududlarga gaz isteʼmoli limitlari belgilandi. Vazir buning sabablarini tuşuntirdi",
+      "headline": "Hududlarga gaz iste'moli limitlari belgilandi 🚨",
+      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
+      "ts": 1797318056.4579623
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797316238.0127525,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 6
+    "count": 7
   }
 }

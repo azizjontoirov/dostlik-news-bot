@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797341439.7152345,
+  "last_post_ts": 1797343238.5539188,
   "recent_posts": [
     {
       "source_title": "Benzin eksporti töliq çeklanadi, import yengillaştiriladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797337835.4262972,
+    "last_ad_ts": 1797343238.5512474,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 196,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 53,
+      "ad_jcb": 54,
       "ad_alfa_plus": 17,
       "ad_universal_usta": 5,
       "ad_kiyim_1": 2,
@@ -275,7 +275,7 @@
     "today": {
       "ad_water": 2,
       "ad_alfa_plus": 2,
-      "ad_jcb": 1,
+      "ad_jcb": 2,
       "ad_universal_usta": 1,
       "ad_flour": 2
     },
@@ -292,7 +292,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1797310855.978671,
+      "ad_jcb": 1797343238.5512455,
       "ad_alfa_plus": 1797321648.4398246,
       "ad_universal_usta": 1797316238.0127504,
       "ad_kiyim_1": 1797240641.1523497,

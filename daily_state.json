@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797321648.4443893,
+  "last_post_ts": 1797323448.0183017,
   "recent_posts": [
-    {
-      "source_title": "Bayram arafasida shamollab qolmaslik uchun nima qilish kerak?",
-      "headline": "Bayram arafasida sog'lom bo'ling! 🌿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/61353d2da58eee8ae576b25874fb04b6133324e2da6f001c509c55cda8bb8e1e.webp",
-      "ts": 1797150644.457955
-    },
     {
       "source_title": "Oʻzbekistonda abilitatsiya va reabilitatsiya xarajatlarini vaucher asosida qoplab berish yo‘lga qo‘yilishi mumkin",
       "headline": "Abilitatsiya va reabilitatsiya xizmatlari vaucher asosida! 💳",
@@ -240,11 +234,17 @@
       "headline": "Farg'onada 10 kg giyohvandlik vositalari musodara qilindi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/dda8cf921a05f19f08af5c9d54692e7d7d00fd1cbf3262c160f4d45824021355.webp",
       "ts": 1797319846.0177336
+    },
+    {
+      "source_title": "O‘zbekistonning 2027-yilgi davlat byudjeti to‘g‘risidagi qonun loyihasi Senatga yuborildi",
+      "headline": "O'zbekistonning 2027‑yilgi davlat byudjeti Senatga yuborildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/3444271e9c7c45b1245e077f0f272c79443af473497f1b95cae05ec9ac06b65a.webp",
+      "ts": 1797323446.0134811
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797321648.4398267,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 8
+    "count": 9
   }
 }

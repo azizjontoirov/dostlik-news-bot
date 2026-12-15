@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797307265.4938617,
+  "last_post_ts": 1797309048.129099,
   "recent_posts": [
-    {
-      "source_title": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026-yil 9 oylik natijalari va ustuvor vazifalar",
-      "headline": "Agrobankda korrupsiyaga qarshi kurashish tizimi: 2026‑yil 9 oylik natijalar 📊✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/12/e6f117e682ca0bccb456b581d9767744d3560ed8aeef24cf69e76c84d0756a17.webp",
-      "ts": 1797136245.9817612
-    },
     {
       "source_title": "Наманганда икки нафар қизни Туркияга фоҳишалик учун жўнатмоқчи бўлган аёл ушланди",
       "headline": "Namanqanda fohishalikga urinishda ayol ushladi",
@@ -240,11 +234,17 @@
       "headline": "Pensiya islohoti moliyaviy oqibatlari – Hisob palatasi",
       "image": "https://www.gazeta.uz/media/img/2025/04/DdsjLg17435795652496_213207_og.webp?r=1797307235",
       "ts": 1797307263.4906726
+    },
+    {
+      "source_title": "«Navoiy» çegara posti yuk maşinalari uçun qayta oçilmoqda",
+      "headline": "Navoiy» bojxona posti yuk mashinalari uchun qayta ochilmoqda 🚚",
+      "image": "https://storage.kun.uz/source/1/WwKCHqd8WCctQpnlkfDxn93-Qpv63B06.webp",
+      "ts": 1797309046.1248443
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797305440.7863145,
@@ -303,6 +303,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 3
+    "count": 4
   }
 }

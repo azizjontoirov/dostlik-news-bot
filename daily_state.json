@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797332439.6366332,
+  "last_post_ts": 1797334253.3984287,
   "recent_posts": [
-    {
-      "source_title": "Ayollarda infarkt qanday namoyon bo‘ladi? Ko‘pchilik bilmaydigan xavfli belgilar",
-      "headline": "Ayollarda infarkt: ko'pchilik bilmaydigan xavfli belgilar",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/16714591fa2a775d3e30523c8fe73b72146f005d9bfa231f3dd79052d7f92555.webp",
-      "ts": 1797161445.793236
-    },
     {
       "source_title": "Quşlar - tabiat muvozanatining bebaho neʼmati",
       "headline": "Quşlar - tabiat muvozanatining bebaho ne'mati 🐦🌿",
@@ -240,11 +234,17 @@
       "headline": "Pedagoglar uchun yagona ochiq tanlov tizimi joriy etildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/15/93fedbdf696d2251ba0049319d1f45359aba9a3356eb00296c7c028d70becfa2.webp",
       "ts": 1797330634.2795358
+    },
+    {
+      "source_title": "Soliq qo‘mitasi isloh qilinadi: 302 trln so‘mlik vazifa va yanvar oxirigacha muddat",
+      "headline": "Soliq qo'mitasi tubdan isloh qilinadi – 302 trln so'mlik vazifa! 📊🚀",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/f1926b889fed35fe17bcde61fdf66e8e6dce4ffd22f478e9119dca83bea6994d.webp",
+      "ts": 1797334251.3951442
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797332439.6340199,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797327044.8923862,
+  "last_post_ts": 1797328843.7426748,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda yirik gaz konlaridagi zaxiralar kamayib bormoqda — energetika vaziri",
-      "headline": "O'zbekistonda yirik gaz konlaridagi zaxiralar kamaymoqda ⛽️📉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/13/1cbd3ebce03506d7f49a1e38283e6f8200f6b4657675e71b23cab9577a04e62a.webp",
-      "ts": 1797156051.4647977
-    },
     {
       "source_title": "Yulduz Usmonova 63 yoshda: falastinlik bolalarga uy bergan va tug‘ilgan kunini Makkada nishonlashni odat qilgan xalq artisti haqida",
       "headline": "Yulduz Usmonova 63‑yoshda: falastinlik bolalarga uy beruvchi, Makkada tug'ilgan kunini nishonlaydigan xalq artisti 🌟🎂",
@@ -240,11 +234,17 @@
       "headline": "Qoraqalpo'g'iston SSVga yangi sog'liqni saqlash vaziri tayinlandi 🩺",
       "image": "https://storage.kun.uz/source/1/feobqNMQqY2SdMnqDwfFZgbOesSEvw5G.jpg",
       "ts": 1797325240.7698755
+    },
+    {
+      "source_title": "Korxonalar avtomobiliga logotip joylashtirish uchun yig‘im to‘lamaydi",
+      "headline": "Korxonalar avtomobiliga logotip joylashtirish yig'imsiz! 🚗✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/15/dddf1a54bfaea07ceaffd2cfd75b95c53b2d7ff5805b42b46a9939d77d48c82f.webp",
+      "ts": 1797328841.7376008
     }
   ],
   "morning_sent_date": "2026-12-15",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797327044.890329,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-15",
-    "count": 10
+    "count": 11
   }
 }

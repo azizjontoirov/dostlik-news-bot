@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797415245.8445022,
+  "last_post_ts": 1797417044.9838984,
   "recent_posts": [
-    {
-      "source_title": "Мактабларда ягона тарбия, баҳолаш ва имтиҳонлар тизими жорий этилади. Бу қандай амалга оширилади?",
-      "headline": "Yagona baholash va imtihon tizimi joriy etiladi! 🚀",
-      "image": "https://www.gazeta.uz/media/img/2025/09/fAIxpe17567928435396_213165_og.webp?r=1797243777",
-      "ts": 1797244246.0336635
-    },
     {
       "source_title": "Ўзбекистонда бензин етказиб бериш устидан назорат кучайтирилади. Биржа савдолари шанба кунлари ҳам ўтказилади",
       "headline": "O'zbekistonda benzin yetkazib berish nazorati kuchaytiriladi",
@@ -240,11 +234,17 @@
       "headline": "Uzbekistan va AQSh tinch atom hamkorligi deklaratsiyasini imzoladi 🌍",
       "image": "https://www.gazeta.uz/media/img/2018/10/GZJEFf15399512444042_b.jpg",
       "ts": 1797415243.8401482
+    },
+    {
+      "source_title": "O‘zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
+      "headline": "O'zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/11/16/9040921c7a0305c98617755b2f857f749bd0d64865651f80935f3194ff3aa692.webp",
+      "ts": 1797417042.9792187
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797413430.8465881,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 11
+    "count": 12
   }
 }

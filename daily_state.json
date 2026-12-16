@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797418836.4325902,
+  "last_post_ts": 1797420638.4276197,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда бензин етказиб бериш устидан назорат кучайтирилади. Биржа савдолари шанба кунлари ҳам ўтказилади",
-      "headline": "O'zbekistonda benzin yetkazib berish nazorati kuchaytiriladi",
-      "image": "https://www.gazeta.uz/media/img/2020/03/CeoQRM15832350301085_b.jpg",
-      "ts": 1797247860.7313592
-    },
     {
       "source_title": "Mayamida G20 sammiti: Tramp dunyo yetakchilarini o‘zining golf klubida kutib oladi",
       "headline": "Mayamida G20 sammiti: Tramp golf klubida dunyo yetakchilarini kutib oladi 🌍⛳",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
       "image": "https://gocdn.daryo.uz/large/2026/11/16/9040921c7a0305c98617755b2f857f749bd0d64865651f80935f3194ff3aa692.webp",
       "ts": 1797417042.9792187
+    },
+    {
+      "source_title": "GoInvest O‘zbekiston investorlariga AQSh fond bozoriga kirish imkoniyatini taqdim etmoqda",
+      "headline": "GoInvest O'zbek investorlariga AQSh fond bozoriga kirish imkoniyati 🌐📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/669bc289afe0a831706b124b3666b446986b1e0906146c7d5dd1d75ee5c76102.webp",
+      "ts": 1797420636.423024
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797418836.4274516,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 12
+    "count": 13
   }
 }

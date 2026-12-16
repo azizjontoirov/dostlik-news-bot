@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797431441.2997112,
+  "last_post_ts": 1797433272.3909822,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda yana uchta oliy ta’lim muassasasiga yangi rektorlar tayinlandi",
-      "headline": "O'zbekistonda uchta oliy ta'lim muassasasiga yangi rektorlar tayinlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/335b2e84790c2a35ae1e79155b27a66fce859a3208b71a5beee3c21a9c851dfb.webp",
-      "ts": 1797260457.8219867
-    },
     {
       "source_title": "Toshkent markazidagi uchta ko‘chada 12-yanvargacha transport harakati cheklanadi",
       "headline": "Toshkent markazida transport cheklovi! 🚧",
@@ -240,11 +234,17 @@
       "headline": "Uzbekistan Airways Boeing 737 MAX tanladi!",
       "image": "https://www.gazeta.uz/media/img/2026/12/dcl85bc07tg87Nrz4t617974271004344_213363_og.webp?r=1797430627",
       "ts": 1797431439.2954721
+    },
+    {
+      "source_title": "Isitish mavsumida davlatdan qanday yordam olish mumkin? Kompensatsiyalar, imtiyozlar va murojaat qilish tartibi",
+      "headline": "Isitish mavsumida davlatdan qanday yordam olish mumkin? 🔥💡",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/ec26dbc745e8b68d191ce43e883f9584315b6363a79ce609e6ce83464f1025b7.webp",
+      "ts": 1797433270.3879402
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797429636.3652663,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 17
+    "count": 18
   }
 }

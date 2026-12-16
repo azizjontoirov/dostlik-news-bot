@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797354048.0576181,
+  "last_post_ts": 1797388246.6462898,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar o‘tkazdi",
-      "headline": "Shavkat Mirziyoyev Mayamida AQSH savdo vaziri Xovard Latnik bilan muzokaralar 🗣️🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/cc2534f796110139c1d62c2852a6226a97ac30f934abcb3e31f70b29d201ffeb.webp",
-      "ts": 1797215443.1080709
-    },
     {
       "source_title": "O‘zbekiston prezidenti Mayamida AQSH kompaniyalari rahbariyati bilan qo‘shma loyihalarni muhokama qildi",
       "headline": "AQSH kompaniyalari bilan qo'shma loyihalar muhokamasi",
@@ -240,11 +234,17 @@
       "headline": "G20 sammitida Shavkat Mirziyoyev rafiqasi bilan rasmiy qabulda! 🇺🇿🤝",
       "image": "https://www.gazeta.uz/media/img/2026/12/06vh16auc8e28SY9QR017973508211793_213281_og.webp?r=1797351124",
       "ts": 1797352254.18802
+    },
+    {
+      "source_title": "«Мен доим тайёрман». Синдаров Карлсен билан матч ўтказишга тайёрлигини айтди",
+      "headline": "Men doim tayyorman” – Sindarov Carlsen bilan o'yin o'tkazishga tayyor!",
+      "image": "https://www.gazeta.uz/media/img/2026/12/8lfct8uhv68g6Xq5xdl17973593769790_213293_og.webp?r=1797384653",
+      "ts": 1797388244.643075
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797386436.612348,
@@ -301,7 +301,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-15",
-    "count": 20
+    "day": "2026-12-16",
+    "count": 1
   }
 }

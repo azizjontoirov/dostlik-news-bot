@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797429636.3674998,
+  "last_post_ts": 1797431441.2997112,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 36 ta ko‘chma zapravka ish boshladi",
-      "headline": "36 ta ko'chma yonilg'i shoxobchasi ishga tushdi! ⛽",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/c384a395adffba922f4fa13863de0e67b4ddb7c8973bd69ccc9dd1ff96418aa7.webp",
-      "ts": 1797258646.4305792
-    },
     {
       "source_title": "O‘zbekistonda yana uchta oliy ta’lim muassasasiga yangi rektorlar tayinlandi",
       "headline": "O'zbekistonda uchta oliy ta'lim muassasasiga yangi rektorlar tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "Bandit” laqabli jangchi: Navoi yigitining frontga safariga sababi 🪖✨",
       "image": "https://storage.kun.uz/source/1/oAqMf1jBgacTrwRJ-E5hYMb2K6r2OKfN.png",
       "ts": 1797427840.8611605
+    },
+    {
+      "source_title": "Uzbekistan Airways нега айнан Boeing 737 MAX самолётларини танлаганини тушунтирди",
+      "headline": "Uzbekistan Airways Boeing 737 MAX tanladi!",
+      "image": "https://www.gazeta.uz/media/img/2026/12/dcl85bc07tg87Nrz4t617974271004344_213363_og.webp?r=1797430627",
+      "ts": 1797431439.2954721
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797429636.3652663,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 16
+    "count": 17
   }
 }

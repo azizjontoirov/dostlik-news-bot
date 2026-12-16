@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797411645.2474532,
+  "last_post_ts": 1797413430.8573377,
   "recent_posts": [
     {
       "source_title": "Tarix yaratgan OLDNOT’ni qöllab-quvvatlaylik! Ular PUBG MOBILE jahon grand finaliga yöllanma olgan ilk Özbekiston jamoasi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797408037.3678973,
+    "last_ad_ts": 1797413430.8465881,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 196,
+      "ad_flour": 197,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 195,
@@ -277,10 +277,11 @@
       "ad_water": 1,
       "ad_jcb": 2,
       "ad_house": 1,
-      "ad_universal_usta": 1
+      "ad_universal_usta": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797337835.4262948,
+      "ad_flour": 1797413430.8465853,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797386436.612345,

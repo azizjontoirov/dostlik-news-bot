@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797404443.7532437,
+  "last_post_ts": 1797406235.7790504,
   "recent_posts": [
-    {
-      "source_title": "Туғуруқхоналардаги «суюнчи» ва жинсий тамагирлик. Ўзбекистонда коррупция аёлларга қандай таъсир қилади?",
-      "headline": "Korruptsiya va ayollar: xavfli nuqtalar",
-      "image": "https://www.gazeta.uz/media/img/2026/12/r3p6p2mtn7er06ieBQr17971860972617_213118_og.webp?r=1797233225",
-      "ts": 1797233449.5123696
-    },
     {
       "source_title": "“Yeb-ichib, tug‘dirib, uxlaydiganlar zamoni kelganday”. 17 yil kitob chiqara olmasa ham Moskvaga qalamini sotmagan yozuvchi qismati",
       "headline": "Yeb‑ichib, tug'dirib, uxlaydiganlar zamoni kelganday 📚🖋️",
@@ -240,11 +234,17 @@
       "headline": "Karlsendek bo'lishni – shaxmat va hayotdan zavqlanishni istayman”",
       "image": "https://www.gazeta.uz/media/img/2026/12/vnb0tuirafro306n9uX17973352056407_213262_og.webp?r=1797403991",
       "ts": 1797404441.7494714
+    },
+    {
+      "source_title": "Noyabrda aholiga sezilgan inflyatsiya 10,2 foiz boʻldi — Markaziy bank",
+      "headline": "Noyabrda inflyatsiya 10,2% ga yetdi 📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/bec34b8afaacc0a56ffe1fcb442f2def7adda82d943276fa1e3499f5005bd1bd.webp",
+      "ts": 1797406233.774623
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797402628.9780922,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 7
+    "count": 8
   }
 }

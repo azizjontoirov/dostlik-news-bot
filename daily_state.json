@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797413430.8573377,
+  "last_post_ts": 1797415245.8445022,
   "recent_posts": [
-    {
-      "source_title": "Tarix yaratgan OLDNOT’ni qöllab-quvvatlaylik! Ular PUBG MOBILE jahon grand finaliga yöllanma olgan ilk Özbekiston jamoasi",
-      "headline": "Tarix yaratgan OLDNOT'ni qo'llab-quvvatlaylik!",
-      "image": "https://storage.kun.uz/source/1/WGlm0K-hobARdjD3wf-uWT8Cvjv9ccuV.jpg",
-      "ts": 1797242461.8625975
-    },
     {
       "source_title": "Мактабларда ягона тарбия, баҳолаш ва имтиҳонлар тизими жорий этилади. Бу қандай амалга оширилади?",
       "headline": "Yagona baholash va imtihon tizimi joriy etiladi! 🚀",
@@ -240,11 +234,17 @@
       "headline": "Samarqandda yashirin bunker fosh etildi! 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/16/faf1f7f9c1652eda8a9f3be8f649a6afd695a569c68dd810adf3391c91217f83.webp",
       "ts": 1797411643.2442856
+    },
+    {
+      "source_title": "Ўзбекистон ва АҚШ атом энергиясидан тинч мақсадларда фойдаланиш тўғрисида декларация имзолади",
+      "headline": "Uzbekistan va AQSh tinch atom hamkorligi deklaratsiyasini imzoladi 🌍",
+      "image": "https://www.gazeta.uz/media/img/2018/10/GZJEFf15399512444042_b.jpg",
+      "ts": 1797415243.8401482
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797413430.8465881,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 10
+    "count": 11
   }
 }

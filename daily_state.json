@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797391829.6084723,
+  "last_post_ts": 1797393652.0259073,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон АҚШ билан 33 млрд долларлик янги лойиҳалар режалаштирмоқда",
-      "headline": "O'zbekiston‑AQSh 33 mlrd dollarlik yangi hamkorlik loyihalari",
-      "image": "https://www.gazeta.uz/media/img/2026/12/5k3hgivaa8331ys1Z5c17972204448083_213119_og.webp?r=1797220762",
-      "ts": 1797220850.2802575
-    },
     {
       "source_title": "“AQŞ bilan aloqalar yanada rivojlanib, fundamental ahamiyat kasb etadi” - Marko Rubio",
       "headline": "AQŞ bilan aloqalar yanada rivojlanib, fundamental ahamiyat kasb etadi 🌐🤝",
@@ -240,11 +234,17 @@
       "headline": "G20da Markaziy Osiyoda tinch atom hamkorligi taklifi",
       "image": "https://www.gazeta.uz/media/img/2026/12/mnm27fa4erfb5PsB3kh17973752040190_213294_og.webp?r=1797383324",
       "ts": 1797390036.778389
+    },
+    {
+      "source_title": "Telefon raqami, GPS va bank hisobvaraği ham şaxsiy maʼlumot hisoblanişi mumkin",
+      "headline": "Shaxsiy ma'lumotlar ro'yxati tasdiqlandi",
+      "image": "https://storage.kun.uz/source/1/OXxO-3xcZbDju_7yP1U16EQIEtZsMOd1.jpg",
+      "ts": 1797393650.0229192
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797391829.6056886,
@@ -303,6 +303,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 2
+    "count": 3
   }
 }

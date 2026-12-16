@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797435037.6462238,
+  "last_post_ts": 1797436843.305152,
   "recent_posts": [
-    {
-      "source_title": "Toshkent markazidagi uchta ko‘chada 12-yanvargacha transport harakati cheklanadi",
-      "headline": "Toshkent markazida transport cheklovi! 🚧",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/86432130bf7000ab64febf243939e36c7415377fd565ee7995736a43dfd9912c.webp",
-      "ts": 1797264058.2073758
-    },
     {
       "source_title": "O‘zbekiston va Shveysariya o‘rtasida haftasiga 28 tagacha aviaqatnov amalga oshirishga kelishildi",
       "headline": "O'zbekiston‑Shveysariya aviakompaniyasi hamkorligi! ✈️🤝",
@@ -240,11 +234,17 @@
       "headline": "Isitish mavsumida davlatdan qanday yordam olish mumkin? 🔥💡",
       "image": "https://gocdn.daryo.uz/large/2026/12/16/ec26dbc745e8b68d191ce43e883f9584315b6363a79ce609e6ce83464f1025b7.webp",
       "ts": 1797433270.3879402
+    },
+    {
+      "source_title": "Чиқиндидан қарздорлик учун электр энергиясига тўлов чекловлари 15 январгача тўхтатилди",
+      "headline": "Чиқиндидан қарздорлик учун электр тўлов чекловлари тўхтатилди (15 янв.)",
+      "image": "https://www.gazeta.uz/media/img/2018/06/s49QIj15281064764820_b.jpg",
+      "ts": 1797436841.3006504
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797435037.6407049,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 18
+    "count": 19
   }
 }

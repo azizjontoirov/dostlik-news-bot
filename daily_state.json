@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797400847.1677306,
+  "last_post_ts": 1797402628.980551,
   "recent_posts": [
     {
       "source_title": "Tarix yaratgan Oldnot’ni qo‘llab-quvvatlaylik! Ular PUBG Mobile jahon grand finaliga yo‘llanma olgan ilk O‘zbekiston jamoasi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797397248.7468052,
+    "last_ad_ts": 1797402628.9780922,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 196,
@@ -263,7 +263,7 @@
       "ad_chinor_job": 25,
       "ad_jcb": 55,
       "ad_alfa_plus": 18,
-      "ad_universal_usta": 6,
+      "ad_universal_usta": 7,
       "ad_kiyim_1": 2,
       "ad_kiyim_2": 2,
       "ad_kiyim_3": 2,
@@ -276,7 +276,8 @@
     "today": {
       "ad_water": 1,
       "ad_jcb": 1,
-      "ad_house": 1
+      "ad_house": 1,
+      "ad_universal_usta": 1
     },
     "last_shown": {
       "ad_flour": 1797337835.4262948,
@@ -293,7 +294,7 @@
       "ad_chinor_job": 1795534237.2364988,
       "ad_jcb": 1797391829.6056862,
       "ad_alfa_plus": 1797354048.0556366,
-      "ad_universal_usta": 1797348633.9999955,
+      "ad_universal_usta": 1797402628.9780903,
       "ad_kiyim_1": 1797240641.1523497,
       "ad_kiyim_2": 1797246047.9220579,
       "ad_kiyim_3": 1797251442.3728392,

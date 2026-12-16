@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797390038.7818043,
+  "last_post_ts": 1797391829.6084723,
   "recent_posts": [
     {
       "source_title": "Ўзбекистон АҚШ билан 33 млрд долларлик янги лойиҳалар режалаштирмоқда",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797386436.612348,
+    "last_ad_ts": 1797391829.6056886,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 196,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 54,
+      "ad_jcb": 55,
       "ad_alfa_plus": 18,
       "ad_universal_usta": 6,
       "ad_kiyim_1": 2,
@@ -273,7 +273,8 @@
     "permanent_index": 2,
     "day": "2026-12-16",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1797337835.4262948,
@@ -288,7 +289,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1797343238.5512455,
+      "ad_jcb": 1797391829.6056862,
       "ad_alfa_plus": 1797354048.0556366,
       "ad_universal_usta": 1797348633.9999955,
       "ad_kiyim_1": 1797240641.1523497,

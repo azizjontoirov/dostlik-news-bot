@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797397248.7490113,
+  "last_post_ts": 1797399050.8859088,
   "recent_posts": [
-    {
-      "source_title": "Maktablarda yagona davlat imtihoni joriy etiladi",
-      "headline": "Yagona davlat imtihoni – yangi bosqich! 🎓✨",
-      "image": "https://storage.kun.uz/source/1/yDYlpIcnvpLtOmj-KxS-XGyPQ7UE8mZY.jpg",
-      "ts": 1797226252.9332693
-    },
     {
       "source_title": "Oʻzbekistonda ayrim oʻqituvchilarga 30 mln soʻmdan pul mukofoti beriladi",
       "headline": "O'qituvchilarga 30 mln so'mdan mukofot! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Maktab direktorlarini rag'batlantirish bekor qilindi 📚🚫",
       "image": "https://gocdn.daryo.uz/large/2026/09/28/083b457a159cd176b918ddee9ec4a79a50a6e475628f6b84274ae11be322ba2d.webp",
       "ts": 1797395435.461998
+    },
+    {
+      "source_title": "Шавкат Мирзиёев Meta президенти билан стартаплар ва Llama моделини ўзбек тилига мослаштиришни муҳокама қилди",
+      "headline": "Shavkat Mirziyoyev Meta prezidenti bilan startaplar va Llama modelini o'zbek tiliga moslashtirishni muhokama qildi 🤝🧠",
+      "image": "https://www.gazeta.uz/media/img/2026/12/h41o8nr5tfj04vh1eFy17973981658808_213302_og.webp?r=1797398407",
+      "ts": 1797399048.8827758
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797397248.7468052,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 4
+    "count": 5
   }
 }

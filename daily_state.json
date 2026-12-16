@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797420638.4276197,
+  "last_post_ts": 1797422446.4287348,
   "recent_posts": [
-    {
-      "source_title": "Mayamida G20 sammiti: Tramp dunyo yetakchilarini o‘zining golf klubida kutib oladi",
-      "headline": "Mayamida G20 sammiti: Tramp golf klubida dunyo yetakchilarini kutib oladi 🌍⛳",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/26ae1b32d288e04c1b63315cfe5479ab84ea4ac2efce7b4b42d1294310e6fd45.webp",
-      "ts": 1797249669.2423494
-    },
     {
       "source_title": "Jahon tillari universitetiga yangi rektor tayinlandi",
       "headline": "Jahon tillari universitetiga yangi rektor tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "GoInvest O'zbek investorlariga AQSh fond bozoriga kirish imkoniyati 🌐📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/16/669bc289afe0a831706b124b3666b446986b1e0906146c7d5dd1d75ee5c76102.webp",
       "ts": 1797420636.423024
+    },
+    {
+      "source_title": "Тошкент вилоятида 1,4 кг олтин қуймаларни 140 минг долларга сотаётган шахслар қўлга олинди",
+      "headline": "TOSHKENT VILOYATIDA OLТIN QUYМАЛАРИ QO'LG'A OLINDI",
+      "image": "https://www.gazeta.uz/media/img/2026/12/th1tvpll1aakazWAfgb17974214189909_213350_og.webp?r=1797422257",
+      "ts": 1797422444.4241238
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797418836.4274516,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 13
+    "count": 14
   }
 }

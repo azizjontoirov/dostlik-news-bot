@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797436843.305152,
+  "last_post_ts": 1797438646.255435,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston va Shveysariya o‘rtasida haftasiga 28 tagacha aviaqatnov amalga oshirishga kelishildi",
-      "headline": "O'zbekiston‑Shveysariya aviakompaniyasi hamkorligi! ✈️🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/255fd7303ddc0cd3bc8439c06492ae27f0adc9e5d85b99ec7ffd96f486c5844e.webp",
-      "ts": 1797265848.0354574
-    },
     {
       "source_title": "Şavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan muloqot qildi",
       "headline": "Shavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan uchrashdi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Чиқиндидан қарздорлик учун электр тўлов чекловлари тўхтатилди (15 янв.)",
       "image": "https://www.gazeta.uz/media/img/2018/06/s49QIj15281064764820_b.jpg",
       "ts": 1797436841.3006504
+    },
+    {
+      "source_title": "Qarz undiruvçi notariuslar va öquvçilar haqini yegan kömirfuruşlar - mahalliy dayjest",
+      "headline": "Notarius orqali qarzdorlikni undirish! 📜",
+      "image": "",
+      "ts": 1797438644.2512505
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797435037.6407049,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 19
+    "count": 20
   }
 }

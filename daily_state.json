@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797424242.3101792,
+  "last_post_ts": 1797426042.887262,
   "recent_posts": [
-    {
-      "source_title": "Jahon tillari universitetiga yangi rektor tayinlandi",
-      "headline": "Jahon tillari universitetiga yangi rektor tayinlandi",
-      "image": "https://storage.kun.uz/source/1/_6-Q4zxbJ_098kV0F6TqRj5FFA47NB_s.jpg",
-      "ts": 1797253259.8606114
-    },
     {
       "source_title": "Tölqin Teşaboyev boşqa OTM rektorligiga ötkazildi",
       "headline": "Tölqin Teşaboyev yangi rektor lavozimiga tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "TOSHKENT VILOYATIDA OLТIN QUYМАЛАРИ QO'LG'A OLINDI",
       "image": "https://www.gazeta.uz/media/img/2026/12/th1tvpll1aakazWAfgb17974214189909_213350_og.webp?r=1797422257",
       "ts": 1797422444.4241238
+    },
+    {
+      "source_title": "O‘zbekistonda dollar kursi o‘n kunlik o‘sishdan so‘ng pasaydi",
+      "headline": "Dollar kursi pasaydi – 17-dekabr yangiligi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/14/896d3f2cea8b2649d26b5716c667942013bd906d377ace835768aba6b5bcba74.webp",
+      "ts": 1797426040.8836784
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797424242.308208,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 14
+    "count": 15
   }
 }

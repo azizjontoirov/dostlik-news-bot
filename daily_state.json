@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797409838.1403408,
+  "last_post_ts": 1797411645.2474532,
   "recent_posts": [
-    {
-      "source_title": "Elektr nega öçyapti? Energetika vaziri rejali çeklovlar joriy qilinganini tan oldi",
-      "headline": "Elektr nega öçyapti? – Vazirning izohi",
-      "image": "https://storage.kun.uz/source/1/8LlzRlvlZxK1e4xhg7QRdhAIdirsm9Na.jpg",
-      "ts": 1797238863.3377383
-    },
     {
       "source_title": "Tarix yaratgan OLDNOT’ni qöllab-quvvatlaylik! Ular PUBG MOBILE jahon grand finaliga yöllanma olgan ilk Özbekiston jamoasi",
       "headline": "Tarix yaratgan OLDNOT'ni qo'llab-quvvatlaylik!",
@@ -240,11 +234,17 @@
       "headline": "Bekobodda metan shoxobchasida navbat kutayotgan haydovchilarga sabr chaqirildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/16/acb9db0698eae9aa1b1f3850f0da731c30643252caf804e858eadebff535e2e5.webp",
       "ts": 1797409836.1364393
+    },
+    {
+      "source_title": "Samarqandda yashirin bunker tashkil etib, 27 tonna gazni o‘zlashtirgan jinoiy guruh fosh etildi",
+      "headline": "Samarqandda yashirin bunker fosh etildi! 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/faf1f7f9c1652eda8a9f3be8f649a6afd695a569c68dd810adf3391c91217f83.webp",
+      "ts": 1797411643.2442856
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797408037.3678973,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 9
+    "count": 10
   }
 }

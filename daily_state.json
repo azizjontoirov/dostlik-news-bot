@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797402628.980551,
+  "last_post_ts": 1797404443.7532437,
   "recent_posts": [
-    {
-      "source_title": "Tarix yaratgan Oldnot’ni qo‘llab-quvvatlaylik! Ular PUBG Mobile jahon grand finaliga yo‘llanma olgan ilk O‘zbekiston jamoasi",
-      "headline": "Tarix yaratgan Oldnot'ni qo'llab-quvvatlaylik! 🎮🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/0d0ad5ff4a95d74754b44b5f0f1b6e6f2fba4ff45dda5e037b5ec21da854fd81.webp",
-      "ts": 1797231657.819495
-    },
     {
       "source_title": "Туғуруқхоналардаги «суюнчи» ва жинсий тамагирлик. Ўзбекистонда коррупция аёлларга қандай таъсир қилади?",
       "headline": "Korruptsiya va ayollar: xavfli nuqtalar",
@@ -240,11 +234,17 @@
       "headline": "Xayriya mablag'lari firibgarlikda ishlatilmoqda! 🚨",
       "image": "https://storage.kun.uz/source/1/bmvFkBt3-70vFEzijmqX6XXskkcDCg0R.jpg",
       "ts": 1797400845.1634738
+    },
+    {
+      "source_title": "«Карлсендек бўлишни — шахмат ва ҳаётдан завқланишни истайман». Жавоҳир Синдаров — ўз мақсадлари ҳақида",
+      "headline": "Karlsendek bo'lishni – shaxmat va hayotdan zavqlanishni istayman”",
+      "image": "https://www.gazeta.uz/media/img/2026/12/vnb0tuirafro306n9uX17973352056407_213262_og.webp?r=1797403991",
+      "ts": 1797404441.7494714
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797402628.9780922,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 6
+    "count": 7
   }
 }

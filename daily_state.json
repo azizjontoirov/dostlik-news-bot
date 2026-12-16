@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797426042.887262,
+  "last_post_ts": 1797427842.865536,
   "recent_posts": [
-    {
-      "source_title": "Tölqin Teşaboyev boşqa OTM rektorligiga ötkazildi",
-      "headline": "Tölqin Teşaboyev yangi rektor lavozimiga tayinlandi",
-      "image": "https://storage.kun.uz/source/1/3yhgUC5WX5ujiaQWSg7VMYfRUq0RhUAD.jpg",
-      "ts": 1797255050.1202686
-    },
     {
       "source_title": "O‘zbekistonda 36 ta ko‘chma zapravka ish boshladi",
       "headline": "36 ta ko'chma yonilg'i shoxobchasi ishga tushdi! ⛽",
@@ -240,11 +234,17 @@
       "headline": "Dollar kursi pasaydi – 17-dekabr yangiligi",
       "image": "https://gocdn.daryo.uz/large/2026/12/14/896d3f2cea8b2649d26b5716c667942013bd906d377ace835768aba6b5bcba74.webp",
       "ts": 1797426040.8836784
+    },
+    {
+      "source_title": "“Bandit” laqabli jangçi: navoiylik yigit qanday qilib frontga borib qoldi?",
+      "headline": "Bandit” laqabli jangchi: Navoi yigitining frontga safariga sababi 🪖✨",
+      "image": "https://storage.kun.uz/source/1/oAqMf1jBgacTrwRJ-E5hYMb2K6r2OKfN.png",
+      "ts": 1797427840.8611605
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797424242.308208,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 15
+    "count": 16
   }
 }

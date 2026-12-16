@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797388246.6462898,
+  "last_post_ts": 1797390038.7818043,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston prezidenti Mayamida AQSH kompaniyalari rahbariyati bilan qo‘shma loyihalarni muhokama qildi",
-      "headline": "AQSH kompaniyalari bilan qo'shma loyihalar muhokamasi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/26a974e6cbe0464c7325101654b66d6262191bdf895886db3afc3607b0075a48.webp",
-      "ts": 1797217263.723626
-    },
     {
       "source_title": "Ўзбекистон АҚШ билан 33 млрд долларлик янги лойиҳалар режалаштирмоқда",
       "headline": "O'zbekiston‑AQSh 33 mlrd dollarlik yangi hamkorlik loyihalari",
@@ -240,11 +234,17 @@
       "headline": "Men doim tayyorman” – Sindarov Carlsen bilan o'yin o'tkazishga tayyor!",
       "image": "https://www.gazeta.uz/media/img/2026/12/8lfct8uhv68g6Xq5xdl17973593769790_213293_og.webp?r=1797384653",
       "ts": 1797388244.643075
+    },
+    {
+      "source_title": "Мирзиёев G20 мамлакатларига Марказий Осиёда тинч атом бўйича шерикликни таклиф қилди",
+      "headline": "G20da Markaziy Osiyoda tinch atom hamkorligi taklifi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/mnm27fa4erfb5PsB3kh17973752040190_213294_og.webp?r=1797383324",
+      "ts": 1797390036.778389
     }
   ],
   "morning_sent_date": "2026-12-16",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797386436.612348,
@@ -302,6 +302,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-16",
-    "count": 1
+    "count": 2
   }
 }

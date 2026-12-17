@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797507050.9419355,
+  "last_post_ts": 1797508853.4485345,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистоннинг 2027 йилги бюджети лойиҳасида энергетика тарифлари оширилиши ҳисобга олинди",
-      "headline": "2027‑yilgi byudjetda energiya tariflari oshirildi ⚡️",
-      "image": "https://www.gazeta.uz/media/img/2026/04/4msn318vt1s84CieIGW17767648602061_213255_og.webp?r=1797335200",
-      "ts": 1797336043.862624
-    },
     {
       "source_title": "Click pul o’tkazmalari uchun beshta sayohat yo‘llanmasini o‘ynaydi",
       "headline": "Click SuperApp'da yangi yil sayohat yo'llanmalari! 🎉✈️",
@@ -240,11 +234,17 @@
       "headline": "Hong Kongda O'zbekiston arxeologik yodgorliklari namoyish etildi 🌏🗿",
       "image": "https://www.gazeta.uz/media/img/2026/12/k0g10p4i9lch5kCnIw017975065935715_213431_og.webp?r=1797506880",
       "ts": 1797507048.9387815
+    },
+    {
+      "source_title": "“Imron va Islom xuddi o‘zimga o‘xshaydi” — Yigitali Mamajonov egizak farzandlari va Instagram’dagi bachkana trendlar haqida",
+      "headline": "Yigitali Mamajonov: “Imron va Islom xuddi menga o'xshaydi” 🎭✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/0d905186c675a8472e163a3d2e6faf34c0fd612287d6da7eaf6398be7e8dc628.webp",
+      "ts": 1797508851.4455416
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797505240.6365845,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 13
+    "count": 14
   }
 }

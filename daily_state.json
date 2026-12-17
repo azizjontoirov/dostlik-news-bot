@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797476442.7105124,
+  "last_post_ts": 1797478237.0318148,
   "recent_posts": [
     {
       "source_title": "Пенсия ислоҳотининг молиявий оқибатлари асослашни талаб қилади — Ҳисоб палатаси",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797472829.6201198,
+    "last_ad_ts": 1797478237.0269084,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 198,
@@ -269,12 +269,13 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 2
+      "ad_house": 3
     },
     "permanent_index": 2,
     "day": "2026-12-17",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_house": 1
     },
     "last_shown": {
       "ad_flour": 1797424242.3082056,
@@ -297,7 +298,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797429636.3652637
+      "ad_house": 1797478237.0269055
     },
     "morning_ad_date": "2026-12-17"
   },

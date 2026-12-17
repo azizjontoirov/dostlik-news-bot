@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797505240.6390696,
+  "last_post_ts": 1797507050.9419355,
   "recent_posts": [
-    {
-      "source_title": "Soliq qo‘mitasi isloh qilinadi: 302 trln so‘mlik vazifa va yanvar oxirigacha muddat",
-      "headline": "Soliq qo'mitasi tubdan isloh qilinadi – 302 trln so'mlik vazifa! 📊🚀",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/f1926b889fed35fe17bcde61fdf66e8e6dce4ffd22f478e9119dca83bea6994d.webp",
-      "ts": 1797334251.3951442
-    },
     {
       "source_title": "Ўзбекистоннинг 2027 йилги бюджети лойиҳасида энергетика тарифлари оширилиши ҳисобга олинди",
       "headline": "2027‑yilgi byudjetda energiya tariflari oshirildi ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Kattalar zo'ravonlikni tarbiya usuli deb biladi? 🚸⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/d2d86fa20052644ef7eebf6ccce5dbba04c01adda97e307a9eeaf69a1b37198d.webp",
       "ts": 1797503441.8340669
+    },
+    {
+      "source_title": "Гонконгдаги кўргазмада Ўзбекистоннинг учта археологик экспонати намойиш этилди",
+      "headline": "Hong Kongda O'zbekiston arxeologik yodgorliklari namoyish etildi 🌏🗿",
+      "image": "https://www.gazeta.uz/media/img/2026/12/k0g10p4i9lch5kCnIw017975065935715_213431_og.webp?r=1797506880",
+      "ts": 1797507048.9387815
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797505240.6365845,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797517834.689881,
+  "last_post_ts": 1797519661.2299237,
   "recent_posts": [
-    {
-      "source_title": "Boğça va maktabga işga kirişda yangi tartib va hududlarda gaz isteʼmoli limiti - mahalliy dayjest",
-      "headline": "Bo'g'cha va maktabga kirish tartibi yangilandi, gaz iste'moli limitlari belgilandi",
-      "image": "https://storage.kun.uz/source/1/zVog63tzziS8jAWYJTRonnoEaD8LcKHh.jpg",
-      "ts": 1797346848.4839616
-    },
     {
       "source_title": "Toşkentda «Ayollar, tinçlik va xavfsizlik» mavzusida mintaqaviy konferensiya ötkazildi",
       "headline": "Toshkentda “Ayollar, tinçlik va xavfsizlik” konferensiyasi o'tkazildi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Bog'chalarda qishki ta'tilda ham odatiy ish rejimi! ❄️📚",
       "image": "https://gocdn.daryo.uz/large/2026/11/13/63992186dad45bf390bfb964574a971edcf526d5becee0fea5fcfcab204eeae8.webp",
       "ts": 1797517832.6797593
+    },
+    {
+      "source_title": "Rossiyada mushkul ahvolda qolgan ayol va uning 8 oylik farzandi O‘zbekistonga qaytarildi",
+      "headline": "Rossiyada qiyin ahvolda qolgan o'zbek ayol va 8 oylik farzandi vatanga qaytarildi 🇺🇿✈️",
+      "image": "https://gocdn.daryo.uz/large/2026/10/09/c303254b6a8314a13c8b36aa78c20f38a708e5344a65bb897dedae9ee8bd0090.webp",
+      "ts": 1797519659.226545
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797516033.5455444,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 17
+    "count": 18
   }
 }

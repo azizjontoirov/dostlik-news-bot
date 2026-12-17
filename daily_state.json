@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797499837.8449295,
+  "last_post_ts": 1797501655.6873446,
   "recent_posts": [
-    {
-      "source_title": "Korxonalar avtomobiliga logotip joylashtirish uchun yig‘im to‘lamaydi",
-      "headline": "Korxonalar avtomobiliga logotip joylashtirish yig'imsiz! 🚗✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/dddf1a54bfaea07ceaffd2cfd75b95c53b2d7ff5805b42b46a9939d77d48c82f.webp",
-      "ts": 1797328841.7376008
-    },
     {
       "source_title": "O‘zbekistonda bog‘cha va maktablarga ishga kirish tartibi o‘zgaradi",
       "headline": "Pedagoglar uchun yagona ochiq tanlov tizimi joriy etildi",
@@ -240,11 +234,17 @@
       "headline": "Noqulay ob-havoda ham 10 000 qadam – 10 ta oddiy usul 🚶‍♀️❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/79226d9f0c1a8b1108d46e2880c83e16a4619d288d86e3408892ec6a86df1cd9.webp",
       "ts": 1797498064.4477808
+    },
+    {
+      "source_title": "O‘zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
+      "headline": "O'zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/75784775fc58ede8c6399652a74a706eefbd9f7c34d64cbdcb3b4563c7efc471.webp",
+      "ts": 1797501653.6838872
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797499837.8428938,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 10
+    "count": 11
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797496241.9368107,
+  "last_post_ts": 1797498066.4506686,
   "recent_posts": [
-    {
-      "source_title": "Qoraqalpoğiston SSVga yangi rahbar tayinlandi",
-      "headline": "Qoraqalpo'g'iston SSVga yangi sog'liqni saqlash vaziri tayinlandi 🩺",
-      "image": "https://storage.kun.uz/source/1/feobqNMQqY2SdMnqDwfFZgbOesSEvw5G.jpg",
-      "ts": 1797325240.7698755
-    },
     {
       "source_title": "Korxonalar avtomobiliga logotip joylashtirish uchun yig‘im to‘lamaydi",
       "headline": "Korxonalar avtomobiliga logotip joylashtirish yig'imsiz! 🚗✨",
@@ -240,11 +234,17 @@
       "headline": "Qishki ta'tilda qo'shimcha poezd qatnovlari! 🚂",
       "image": "https://www.gazeta.uz/media/img/2026/05/cpmk3t083nu4bOkxEUb17780598306541_213408_og.webp?r=1797496138",
       "ts": 1797496239.9332323
+    },
+    {
+      "source_title": "Noqulay ob-havoda ko‘chaga chiqmasdan kuniga 10 ming qadam yurishning 10 ta oddiy usuli",
+      "headline": "Noqulay ob-havoda ham 10 000 qadam – 10 ta oddiy usul 🚶‍♀️❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/79226d9f0c1a8b1108d46e2880c83e16a4619d288d86e3408892ec6a86df1cd9.webp",
+      "ts": 1797498064.4477808
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797494450.5601718,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 9
+    "count": 10
   }
 }

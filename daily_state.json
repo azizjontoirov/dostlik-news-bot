@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797498066.4506686,
+  "last_post_ts": 1797499837.8449295,
   "recent_posts": [
     {
       "source_title": "Korxonalar avtomobiliga logotip joylashtirish uchun yig‘im to‘lamaydi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797494450.5601718,
+    "last_ad_ts": 1797499837.8428938,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 198,
+      "ad_flour": 199,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 197,
@@ -277,10 +277,11 @@
       "ad_water": 1,
       "ad_house": 2,
       "ad_universal_usta": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797424242.3082056,
+      "ad_flour": 1797499837.842891,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797472829.6201184,

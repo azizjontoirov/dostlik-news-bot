@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797521442.64299,
+  "last_post_ts": 1797523242.552604,
   "recent_posts": [
-    {
-      "source_title": "Toşkentda «Ayollar, tinçlik va xavfsizlik» mavzusida mintaqaviy konferensiya ötkazildi",
-      "headline": "Toshkentda “Ayollar, tinçlik va xavfsizlik” konferensiyasi o'tkazildi 🌍",
-      "image": "https://storage.kun.uz/source/1/mBJIpXGS2M0gRk8vxgNknUV5Zt-v1IHC.jpg",
-      "ts": 1797350457.474915
-    },
     {
       "source_title": "Фото: Шавкат Мирзиёев рафиқаси билан G20 саммити расмий қабулида иштирок этди",
       "headline": "G20 sammitida Shavkat Mirziyoyev rafiqasi bilan rasmiy qabulda! 🇺🇿🤝",
@@ -240,11 +234,17 @@
       "headline": "Rossiyada qiyin ahvolda qolgan o'zbek ayol va 8 oylik farzandi vatanga qaytarildi 🇺🇿✈️",
       "image": "https://gocdn.daryo.uz/large/2026/10/09/c303254b6a8314a13c8b36aa78c20f38a708e5344a65bb897dedae9ee8bd0090.webp",
       "ts": 1797519659.226545
+    },
+    {
+      "source_title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
+      "headline": "Sun'iy intellekt bilan boshqariluvchi svetoforlar Toshkentda! 🤖",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/8f52ba39df5b5edaa0b6d48b9693c5df925dc8b0925dba9ae1a54b0ee60df089.webp",
+      "ts": 1797523240.5471048
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797521442.6409633,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 18
+    "count": 19
   }
 }

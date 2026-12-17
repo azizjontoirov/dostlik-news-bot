@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797508853.4485345,
+  "last_post_ts": 1797510636.7104921,
   "recent_posts": [
     {
       "source_title": "Click pul o’tkazmalari uchun beshta sayohat yo‘llanmasini o‘ynaydi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797505240.6365845,
+    "last_ad_ts": 1797510636.7078233,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 199,
+      "ad_flour": 200,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 198,
@@ -278,10 +278,10 @@
       "ad_house": 2,
       "ad_universal_usta": 1,
       "ad_jcb": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1797499837.842891,
+      "ad_flour": 1797510636.7078207,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797505240.6365821,

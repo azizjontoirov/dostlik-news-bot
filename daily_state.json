@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797523242.552604,
+  "last_post_ts": 1797525036.994373,
   "recent_posts": [
-    {
-      "source_title": "Фото: Шавкат Мирзиёев рафиқаси билан G20 саммити расмий қабулида иштирок этди",
-      "headline": "G20 sammitida Shavkat Mirziyoyev rafiqasi bilan rasmiy qabulda! 🇺🇿🤝",
-      "image": "https://www.gazeta.uz/media/img/2026/12/06vh16auc8e28SY9QR017973508211793_213281_og.webp?r=1797351124",
-      "ts": 1797352254.18802
-    },
     {
       "source_title": "«Мен доим тайёрман». Синдаров Карлсен билан матч ўтказишга тайёрлигини айтди",
       "headline": "Men doim tayyorman” – Sindarov Carlsen bilan o'yin o'tkazishga tayyor!",
@@ -240,11 +234,17 @@
       "headline": "Sun'iy intellekt bilan boshqariluvchi svetoforlar Toshkentda! 🤖",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/8f52ba39df5b5edaa0b6d48b9693c5df925dc8b0925dba9ae1a54b0ee60df089.webp",
       "ts": 1797523240.5471048
+    },
+    {
+      "source_title": "Birorta qarshi ovoz berilmadi: 2026-yilgi byudjet xarajatlari 61 trln soʻmga oshiriladi",
+      "headline": "Byudjet 2026: 61 trln so'mga oshirildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/0307567a117aec3daa40c3d2578b9d957354994b5daa142a3f85a8407500d495.webp",
+      "ts": 1797525034.9906032
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797521442.6409633,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 19
+    "count": 20
   }
 }

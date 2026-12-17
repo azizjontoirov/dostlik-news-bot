@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797483633.2497103,
+  "last_post_ts": 1797485439.4785123,
   "recent_posts": [
-    {
-      "source_title": "«Энерготизим барқарор ва хавфсиз ишлаши учун». Энергетика вазири электр энергиясини режали ўчиришлар борлигини тан олди",
-      "headline": "Energiya tizimi barqaror va xavfsiz ishlashi uchun",
-      "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
-      "ts": 1797312649.179109
-    },
     {
       "source_title": "O‘tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor haqida (video)",
       "headline": "O'tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor (video)",
@@ -240,11 +234,17 @@
       "headline": "Tinchlik korpusi” dasturi O'zbekistonda qayta tiklanadi",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/d440ec3b560a2a2ee46b4986eca049bed212c7d6bdc431b2fa30f3b71b792b3b.webp",
       "ts": 1797481836.0955687
+    },
+    {
+      "source_title": "Jetour O‘zbekistonda Coca-Cola’ning Yangi yil kampaniyasi rasmiy hamkoriga aylandi",
+      "headline": "Jetour va Coca‑Cola “Bayram Coca‑Cola bilan boshlanadi” kampaniyasining rasmiy hamkoriga aylandi 🎉🚗",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/b3e40816ac4b5090bdcaf924e155b94c17cbb26cae5efe3b6ebb643eca7fb36e.webp",
+      "ts": 1797485437.4737806
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797483633.2443123,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 4
+    "count": 5
   }
 }

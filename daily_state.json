@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797490856.6492212,
+  "last_post_ts": 1797492640.5503051,
   "recent_posts": [
-    {
-      "source_title": "Farg‘onaning uch hududida 10 kg giyohvandlik vositalari musodara qilindi",
-      "headline": "Farg'onada 10 kg giyohvandlik vositalari musodara qilindi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/dda8cf921a05f19f08af5c9d54692e7d7d00fd1cbf3262c160f4d45824021355.webp",
-      "ts": 1797319846.0177336
-    },
     {
       "source_title": "O‘zbekistonning 2027-yilgi davlat byudjeti to‘g‘risidagi qonun loyihasi Senatga yuborildi",
       "headline": "O'zbekistonning 2027‑yilgi davlat byudjeti Senatga yuborildi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda Chirqich daryosi bo'yi 50 qavatli binolar qurilishi taklifi",
       "image": "https://www.gazeta.uz/media/img/2024/05/0eLmv517154281683748_b.jpg",
       "ts": 1797490854.6460726
+    },
+    {
+      "source_title": "Assaubayeva to‘rtinchi jahon chempionligi sari harakatni boshladi",
+      "headline": "Assaubayeva to'rtinchi jahon chempionligi sari harakatni boshladi 🏆♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/760ca361769aa58b14b635404471c6469de8b8ae222ecab671c644f525dd3dbe.webp",
+      "ts": 1797492638.5454738
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797489030.8498118,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 7
+    "count": 8
   }
 }

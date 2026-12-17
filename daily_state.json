@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797510636.7104921,
+  "last_post_ts": 1797512444.6498399,
   "recent_posts": [
-    {
-      "source_title": "Click pul o’tkazmalari uchun beshta sayohat yo‘llanmasini o‘ynaydi",
-      "headline": "Click SuperApp'da yangi yil sayohat yo'llanmalari! 🎉✈️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/9d3d1bc18bb6d18a5a9b385b071f0559377998240e53678549915bfdfee8dde7.webp",
-      "ts": 1797339650.3041499
-    },
     {
       "source_title": "Toshkentda 1-yanvardan chiqindi olib chiqish tarifi 11,2 ming so‘mga oshiriladi",
       "headline": "Toshkentda chiqindi tariflari 33,3% oshirildi 🚮📈",
@@ -240,11 +234,17 @@
       "headline": "Yigitali Mamajonov: “Imron va Islom xuddi menga o'xshaydi” 🎭✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/0d905186c675a8472e163a3d2e6faf34c0fd612287d6da7eaf6398be7e8dc628.webp",
       "ts": 1797508851.4455416
+    },
+    {
+      "source_title": "O‘zbekistonda dollar kursi yana tushdi",
+      "headline": "Dollar kursi yana tushdi!",
+      "image": "https://gocdn.daryo.uz/large/2026/11/26/5f9a9b3299679200df9023d4c9b5cacbe67e1995a4dda7d95b9a0c282b3a933b.webp",
+      "ts": 1797512442.645859
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797510636.7078233,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 14
+    "count": 15
   }
 }

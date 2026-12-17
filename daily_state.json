@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797485439.4785123,
+  "last_post_ts": 1797487242.6334355,
   "recent_posts": [
-    {
-      "source_title": "O‘tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor haqida (video)",
-      "headline": "O'tkir Mengliyev 49 yoshda: “Sardor” serialidagi roli bilan tanilgan va 60 kiloga ozgan aktyor (video)",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/1fb2a9322f67d609bf232485c2c8ef7ada5840760cb6eefca9aca17dd3ed1201.webp",
-      "ts": 1797314453.5373936
-    },
     {
       "source_title": "Hududlarga gaz isteʼmoli limitlari belgilandi. Vazir buning sabablarini tuşuntirdi",
       "headline": "Hududlarga gaz iste'moli limitlari belgilandi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Jetour va Coca‑Cola “Bayram Coca‑Cola bilan boshlanadi” kampaniyasining rasmiy hamkoriga aylandi 🎉🚗",
       "image": "https://gocdn.daryo.uz/large/2026/12/16/b3e40816ac4b5090bdcaf924e155b94c17cbb26cae5efe3b6ebb643eca7fb36e.webp",
       "ts": 1797485437.4737806
+    },
+    {
+      "source_title": "SMS рекламага чеклов ва пуллик хизматни автоматик улашга тақиқ. Телекоммуникация қоидалари қандай ўзгармоқда?",
+      "headline": "SMS reklama va pullik xizmatga avtomatik ulash taqiqi",
+      "image": "https://www.gazeta.uz/media/img/2025/09/LfOblj17573194312375_213384_og.webp?r=1797487122",
+      "ts": 1797487240.6273866
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797483633.2443123,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 5
+    "count": 6
   }
 }

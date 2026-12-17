@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797512444.6498399,
+  "last_post_ts": 1797514239.682111,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda 1-yanvardan chiqindi olib chiqish tarifi 11,2 ming so‘mga oshiriladi",
-      "headline": "Toshkentda chiqindi tariflari 33,3% oshirildi 🚮📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/87d3c8409770706c09f6ec9b04c723453cf52ece9f911c8b9572fcd591862bff.webp",
-      "ts": 1797341437.7067602
-    },
     {
       "source_title": "Депутатлар Ўзбекистонда трансчегаравий коррупция учун судланганлар реестри тўғрисидаги қонунни қабул қилди",
       "headline": "Deputatlar O'zbekistonda transchegaraviy korruptsiya uchun sudlanganlar reestri to'g'risida qonunni qabul qildi",
@@ -240,11 +234,17 @@
       "headline": "Dollar kursi yana tushdi!",
       "image": "https://gocdn.daryo.uz/large/2026/11/26/5f9a9b3299679200df9023d4c9b5cacbe67e1995a4dda7d95b9a0c282b3a933b.webp",
       "ts": 1797512442.645859
+    },
+    {
+      "source_title": "Energetika vazirligi Toshkent IESda mazutdan foydalanish jarayoni ekologik talablarga muvofiq tashkil etilganini bildirdi",
+      "headline": "Energetika vazirligi: Toshkent IESda mazutdan foydalanish ekologik filtrlar bilan ta'minlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/17/d9f9d955e69d22ee6021ddbaffe41601a5eedcedb39c766b7a9d70f2303a5db3.webp",
+      "ts": 1797514237.6775362
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797510636.7078233,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 15
+    "count": 16
   }
 }

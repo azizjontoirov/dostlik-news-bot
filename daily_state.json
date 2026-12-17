@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797440443.9856796,
+  "last_post_ts": 1797474640.632857,
   "recent_posts": [
-    {
-      "source_title": "Şavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan muloqot qildi",
-      "headline": "Shavkat Mirziyoyev Yevropa ittifoqi rahbariyati bilan uchrashdi 🌍",
-      "image": "https://storage.kun.uz/source/1/9cXDdocD49GgQhUL4c0PZXw4HhccmAHR.jpg",
-      "ts": 1797301843.6595955
-    },
     {
       "source_title": "Shavkat Mirziyoyev Vyetnam prezidentini Toshkentdagi Qo‘shilmaslik harakati sammitiga taklif qildi",
       "headline": "Shavkat Mirziyoyev Vyetnam Prezidenti To Lamni Toshkentdagi Qo'shilmaslik harakati sammitiga taklif qildi 🌏🤝",
@@ -240,11 +234,17 @@
       "headline": "Notarius orqali qarzdorlikni undirish! 📜",
       "image": "",
       "ts": 1797438644.2512505
+    },
+    {
+      "source_title": "Toshkent IIBB tergovchi tomonidan zo‘rlanganini aytgan ayolning murojaatiga munosabat bildirdi",
+      "headline": "Toshkent IIBB sobiq tergovchiga qarshi raddiya e'lon qildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/16/29b248107a54d8e9c5b5ef33a36d44134e82d111b1d203dbb4f1b08de1560d0d.webp",
+      "ts": 1797474638.6286786
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797472829.6201198,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-16",
-    "count": 20
+    "day": "2026-12-17",
+    "count": 1
   }
 }

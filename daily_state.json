@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797478237.0318148,
+  "last_post_ts": 1797480045.402753,
   "recent_posts": [
-    {
-      "source_title": "Пенсия ислоҳотининг молиявий оқибатлари асослашни талаб қилади — Ҳисоб палатаси",
-      "headline": "Pensiya islohoti moliyaviy oqibatlari – Hisob palatasi",
-      "image": "https://www.gazeta.uz/media/img/2025/04/DdsjLg17435795652496_213207_og.webp?r=1797307235",
-      "ts": 1797307263.4906726
-    },
     {
       "source_title": "«Navoiy» çegara posti yuk maşinalari uçun qayta oçilmoqda",
       "headline": "Navoiy» bojxona posti yuk mashinalari uchun qayta ochilmoqda 🚚",
@@ -240,11 +234,17 @@
       "headline": "Qishki ta'til boshlanadi – 21-dekabr!",
       "image": "https://storage.kun.uz/source/1/1nSr9txPGWFRMxtBjNB3L3CHOnLmtgh6.webp",
       "ts": 1797476440.705912
+    },
+    {
+      "source_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
+      "headline": "AQSHning to'rtta shtati OpenAI, Google, Anthropic va boshqalarni sudga berdi 🤖⚖️",
+      "image": "https://gocdn.daryo.uz/large/uploads/75/75d299b52a2adfbfad5f8306f62b25543ee61bac33856eb671a9a56a7588a17e.webp",
+      "ts": 1797480043.385196
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797478237.0269084,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 2
+    "count": 3
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797516033.547476,
+  "last_post_ts": 1797517834.689881,
   "recent_posts": [
-    {
-      "source_title": "Депутатлар Ўзбекистонда трансчегаравий коррупция учун судланганлар реестри тўғрисидаги қонунни қабул қилди",
-      "headline": "Deputatlar O'zbekistonda transchegaraviy korruptsiya uchun sudlanganlar reestri to'g'risida qonunni qabul qildi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/d4f7q5diejoo0sAhnnO17973403976171_213273_og.webp?r=1797344936",
-      "ts": 1797345058.6968813
-    },
     {
       "source_title": "Boğça va maktabga işga kirişda yangi tartib va hududlarda gaz isteʼmoli limiti - mahalliy dayjest",
       "headline": "Bo'g'cha va maktabga kirish tartibi yangilandi, gaz iste'moli limitlari belgilandi",
@@ -240,11 +234,17 @@
       "headline": "Energetika vazirligi: Toshkent IESda mazutdan foydalanish ekologik filtrlar bilan ta'minlandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/d9f9d955e69d22ee6021ddbaffe41601a5eedcedb39c766b7a9d70f2303a5db3.webp",
       "ts": 1797514237.6775362
+    },
+    {
+      "source_title": "O‘zbekistonda bog‘chalar qishki ta’til davrida ham odatiy tartibda ishlaydi",
+      "headline": "Bog'chalarda qishki ta'tilda ham odatiy ish rejimi! ❄️📚",
+      "image": "https://gocdn.daryo.uz/large/2026/11/13/63992186dad45bf390bfb964574a971edcf526d5becee0fea5fcfcab204eeae8.webp",
+      "ts": 1797517832.6797593
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797516033.5455444,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 16
+    "count": 17
   }
 }

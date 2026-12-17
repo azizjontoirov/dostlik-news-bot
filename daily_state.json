@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797489030.8519588,
+  "last_post_ts": 1797490856.6492212,
   "recent_posts": [
-    {
-      "source_title": "Hududlarga gaz isteʼmoli limitlari belgilandi. Vazir buning sabablarini tuşuntirdi",
-      "headline": "Hududlarga gaz iste'moli limitlari belgilandi 🚨",
-      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
-      "ts": 1797318056.4579623
-    },
     {
       "source_title": "Farg‘onaning uch hududida 10 kg giyohvandlik vositalari musodara qilindi",
       "headline": "Farg'onada 10 kg giyohvandlik vositalari musodara qilindi 🚔",
@@ -240,11 +234,17 @@
       "headline": "SMS reklama va pullik xizmatga avtomatik ulash taqiqi",
       "image": "https://www.gazeta.uz/media/img/2025/09/LfOblj17573194312375_213384_og.webp?r=1797487122",
       "ts": 1797487240.6273866
+    },
+    {
+      "source_title": "Тошкентда Чирчиқ дарёси бўйида 50 қаватли бинолар қуришга рухсат бериш таклиф қилинмоқда",
+      "headline": "Toshkentda Chirqich daryosi bo'yi 50 qavatli binolar qurilishi taklifi",
+      "image": "https://www.gazeta.uz/media/img/2024/05/0eLmv517154281683748_b.jpg",
+      "ts": 1797490854.6460726
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797489030.8498118,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 6
+    "count": 7
   }
 }

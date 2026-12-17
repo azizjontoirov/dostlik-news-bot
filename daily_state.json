@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797494450.562474,
+  "last_post_ts": 1797496241.9368107,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonning 2027-yilgi davlat byudjeti to‘g‘risidagi qonun loyihasi Senatga yuborildi",
-      "headline": "O'zbekistonning 2027‑yilgi davlat byudjeti Senatga yuborildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/15/3444271e9c7c45b1245e077f0f272c79443af473497f1b95cae05ec9ac06b65a.webp",
-      "ts": 1797323446.0134811
-    },
     {
       "source_title": "Qoraqalpoğiston SSVga yangi rahbar tayinlandi",
       "headline": "Qoraqalpo'g'iston SSVga yangi sog'liqni saqlash vaziri tayinlandi 🩺",
@@ -240,11 +234,17 @@
       "headline": "Assaubayeva to'rtinchi jahon chempionligi sari harakatni boshladi 🏆♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/760ca361769aa58b14b635404471c6469de8b8ae222ecab671c644f525dd3dbe.webp",
       "ts": 1797492638.5454738
+    },
+    {
+      "source_title": "Ўзбекистонда қишки таътил пайтида қўшимча поезд қатновлари йўлга қўйилади",
+      "headline": "Qishki ta'tilda qo'shimcha poezd qatnovlari! 🚂",
+      "image": "https://www.gazeta.uz/media/img/2026/05/cpmk3t083nu4bOkxEUb17780598306541_213408_og.webp?r=1797496138",
+      "ts": 1797496239.9332323
     }
   ],
   "morning_sent_date": "2026-12-17",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797494450.5601718,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-17",
-    "count": 8
+    "count": 9
   }
 }

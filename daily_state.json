@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797582645.84331,
+  "last_post_ts": 1797584450.1025743,
   "recent_posts": [
-    {
-      "source_title": "Samarqandda yashirin bunker tashkil etib, 27 tonna gazni o‘zlashtirgan jinoiy guruh fosh etildi",
-      "headline": "Samarqandda yashirin bunker fosh etildi! 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/faf1f7f9c1652eda8a9f3be8f649a6afd695a569c68dd810adf3391c91217f83.webp",
-      "ts": 1797411643.2442856
-    },
     {
       "source_title": "Ўзбекистон ва АҚШ атом энергиясидан тинч мақсадларда фойдаланиш тўғрисида декларация имзолади",
       "headline": "Uzbekistan va AQSh tinch atom hamkorligi deklaratsiyasini imzoladi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Mansurbek Qilichev O'zbekistonning Marokashdagi elchisi bo'ldi 🇺🇿🤝",
       "image": "https://www.gazeta.uz/media/img/2026/12/b97tpo89cg9i92usQb017975820614053_213498_og.webp?r=1797582493",
       "ts": 1797582643.829557
+    },
+    {
+      "source_title": "O‘qituvchilarga dekabr uchun avans kechikayotganiga munosabat bildirildi",
+      "headline": "O'qituvchilarga dekabr avansi kechikmoqda!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/ef9f1d64928a5378eb06279065fa883c29e39f7d39968c6df4ff89893a1c680a.webp",
+      "ts": 1797584448.0868893
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797580834.7472293,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 9
+    "count": 10
   }
 }

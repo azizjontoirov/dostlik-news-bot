@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797577274.0293586,
+  "last_post_ts": 1797579040.5457718,
   "recent_posts": [
-    {
-      "source_title": "Noyabrda aholiga sezilgan inflyatsiya 10,2 foiz boʻldi — Markaziy bank",
-      "headline": "Noyabrda inflyatsiya 10,2% ga yetdi 📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/bec34b8afaacc0a56ffe1fcb442f2def7adda82d943276fa1e3499f5005bd1bd.webp",
-      "ts": 1797406233.774623
-    },
     {
       "source_title": "“Elga kelgan osh-da endi”. Bekobod shahar hokimi metan shoxobchasida navbat kutayotgan haydovchilarni sabr qilishga chaqirdi",
       "headline": "Bekobodda metan shoxobchasida navbat kutayotgan haydovchilarga sabr chaqirildi",
@@ -240,11 +234,17 @@
       "headline": "Bo'stonliqda qor ko'chish xavfi e'lon qilindi",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/9c75991cb35ea34cf8fb56cb90809f4c658e4b47d604a36c3434eb3766bf56a5.webp",
       "ts": 1797577272.0243425
+    },
+    {
+      "source_title": "Samarqand shahrini aylanib oʻtuvchi 75 kilometrlik avtomobil yoʻli qurilishi mumkin",
+      "headline": "Samarqandda 75 km uzunlikdagi aylanma avtomobil yo'li qurilishi taklifi 🚧🛣️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/10186c0d583c77cf2ba85d4c437c2593fd4970026547cab54a6eac1a279d98c3.webp",
+      "ts": 1797579038.5423303
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797575436.2652495,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 7
+    "count": 8
   }
 }

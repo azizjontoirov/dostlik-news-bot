@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797609649.4551346,
+  "last_post_ts": 1797611474.5264618,
   "recent_posts": [
-    {
-      "source_title": "Qarz undiruvçi notariuslar va öquvçilar haqini yegan kömirfuruşlar - mahalliy dayjest",
-      "headline": "Notarius orqali qarzdorlikni undirish! 📜",
-      "image": "",
-      "ts": 1797438644.2512505
-    },
     {
       "source_title": "Toshkent IIBB tergovchi tomonidan zo‘rlanganini aytgan ayolning murojaatiga munosabat bildirdi",
       "headline": "Toshkent IIBB sobiq tergovchiga qarshi raddiya e'lon qildi",
@@ -240,11 +234,17 @@
       "headline": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo'sh ish o'rinlari! 🚗💶",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/74c20c82994094cc64a84a7c5f4a118ddc47b1fd456a33621f5c2df734aaf58b.webp",
       "ts": 1797609647.4498208
+    },
+    {
+      "source_title": "«Ўзатом» ва Германиянинг Nukem компанияси АЭС қурилишини кузатиб бориш учун қўшма корхона ташкил этди",
+      "headline": "Ўзатом\" va Nukem birlashdi – Yadro qurilishida yangi hamkorlik! ⚡️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/m470dc7ppb9pc1xKDKC17976041897167_213553_og.webp?r=1797611219",
+      "ts": 1797611472.5227802
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797607849.4377544,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 19
+    "count": 20
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797586235.4067338,
+  "last_post_ts": 1797588043.2165554,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон ва АҚШ атом энергиясидан тинч мақсадларда фойдаланиш тўғрисида декларация имзолади",
-      "headline": "Uzbekistan va AQSh tinch atom hamkorligi deklaratsiyasini imzoladi 🌍",
-      "image": "https://www.gazeta.uz/media/img/2018/10/GZJEFf15399512444042_b.jpg",
-      "ts": 1797415243.8401482
-    },
     {
       "source_title": "O‘zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
       "headline": "O'zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
@@ -240,11 +234,17 @@
       "headline": "O'qituvchilarga dekabr avansi kechikmoqda!",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/ef9f1d64928a5378eb06279065fa883c29e39f7d39968c6df4ff89893a1c680a.webp",
       "ts": 1797584448.0868893
+    },
+    {
+      "source_title": "O‘zbekistonda dam olish kuni harorat yana pasayib, qator hududlarda qor yog‘ishi mumkin",
+      "headline": "Dam olish kunida harorat pasayadi, qator hududlarda qor yog'ishi mumkin",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/1d54095679b362036ac814a72ccdb28e8c5ae8eb346c4afa25c88900078ad4df.webp",
+      "ts": 1797588041.2118278
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797586235.399328,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 10
+    "count": 11
   }
 }

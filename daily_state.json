@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797575436.2671866,
+  "last_post_ts": 1797577274.0293586,
   "recent_posts": [
-    {
-      "source_title": "«Карлсендек бўлишни — шахмат ва ҳаётдан завқланишни истайман». Жавоҳир Синдаров — ўз мақсадлари ҳақида",
-      "headline": "Karlsendek bo'lishni – shaxmat va hayotdan zavqlanishni istayman”",
-      "image": "https://www.gazeta.uz/media/img/2026/12/vnb0tuirafro306n9uX17973352056407_213262_og.webp?r=1797403991",
-      "ts": 1797404441.7494714
-    },
     {
       "source_title": "Noyabrda aholiga sezilgan inflyatsiya 10,2 foiz boʻldi — Markaziy bank",
       "headline": "Noyabrda inflyatsiya 10,2% ga yetdi 📈",
@@ -240,11 +234,17 @@
       "headline": "Ta'til uzaytirilgani sababli o'qish to'lovlari qanday o'zgaradi? 📚⚖️",
       "image": "https://storage.kun.uz/source/1/HKzZwd0g9UGxe9-hegsZylcAbkDlBhRi.jpg",
       "ts": 1797573658.67971
+    },
+    {
+      "source_title": "Bo‘stonliqning tog‘li hududlarida qor ko‘chish xavfi eʼlon qilindi",
+      "headline": "Bo'stonliqda qor ko'chish xavfi e'lon qilindi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/9c75991cb35ea34cf8fb56cb90809f4c658e4b47d604a36c3434eb3766bf56a5.webp",
+      "ts": 1797577272.0243425
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797575436.2652495,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 6
+    "count": 7
   }
 }

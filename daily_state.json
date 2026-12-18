@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797593452.0153909,
+  "last_post_ts": 1797595264.800124,
   "recent_posts": [
-    {
-      "source_title": "Тошкент вилоятида 1,4 кг олтин қуймаларни 140 минг долларга сотаётган шахслар қўлга олинди",
-      "headline": "TOSHKENT VILOYATIDA OLТIN QUYМАЛАРИ QO'LG'A OLINDI",
-      "image": "https://www.gazeta.uz/media/img/2026/12/th1tvpll1aakazWAfgb17974214189909_213350_og.webp?r=1797422257",
-      "ts": 1797422444.4241238
-    },
     {
       "source_title": "O‘zbekistonda dollar kursi o‘n kunlik o‘sishdan so‘ng pasaydi",
       "headline": "Dollar kursi pasaydi – 17-dekabr yangiligi",
@@ -240,11 +234,17 @@
       "headline": "Tashqi qarzga xizmat ko'rsatish xarajatlari oshishi joriy operatsiyalar hisobi tаqchiligi qisqarishini cheklaydi 📈💰",
       "image": "https://www.gazeta.uz/media/img/2026/04/s3iqh377t8673KmoYgE17769274960583_213523_og.webp?r=1797593226",
       "ts": 1797593450.0118906
+    },
+    {
+      "source_title": "Qashqadaryoda 2,5 ming kishilik to‘y qilgan fuqaro 4,4 mln so‘m jarimaga tortildi",
+      "headline": "Qashqadaryoda 2,5 ming kishilik to'yda 4,4 mln so'm jarima! 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/62bb29c65742dc4d517595ca9d7039fddfbba857f01b88d201cb7c6e22aeb24f.webp",
+      "ts": 1797595262.7966557
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797591638.9984827,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 13
+    "count": 14
   }
 }

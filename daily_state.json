@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797570038.004252,
+  "last_post_ts": 1797571838.9927924,
   "recent_posts": [
-    {
-      "source_title": "Шавкат Мирзиёев Meta президенти билан стартаплар ва Llama моделини ўзбек тилига мослаштиришни муҳокама қилди",
-      "headline": "Shavkat Mirziyoyev Meta prezidenti bilan startaplar va Llama modelini o'zbek tiliga moslashtirishni muhokama qildi 🤝🧠",
-      "image": "https://www.gazeta.uz/media/img/2026/12/h41o8nr5tfj04vh1eFy17973981658808_213302_og.webp?r=1797398407",
-      "ts": 1797399048.8827758
-    },
     {
       "source_title": "Ehtiyojman oilaga yiğilgan 550 mln söm xayriya puli özlaştirilgani aniqlandi",
       "headline": "Xayriya mablag'lari firibgarlikda ishlatilmoqda! 🚨",
@@ -240,11 +234,17 @@
       "headline": "Ov qilishning yangi qoidalari e'lon qilindi",
       "image": "https://storage.kun.uz/source/1/5dOY1ljVZoeRvUaCjowo6L51kcnTEO4c.png",
       "ts": 1797568252.1577332
+    },
+    {
+      "source_title": "Жавоҳир Синдаровнинг тасвиридан рекламада рухсатсиз фойдаланган фуқаро иши судга юборилди",
+      "headline": "Жавоҳир Синдаров tasviridan ruxsatsiz foydalanish sudga yuborildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/c0h8pdp3dj3p04GUFfh17975707573462_213476_og.webp?r=1797571598",
+      "ts": 1797571836.9877608
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797570038.000062,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 4
+    "count": 5
   }
 }

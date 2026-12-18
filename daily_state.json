@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797589840.9122722,
+  "last_post_ts": 1797591639.0035079,
   "recent_posts": [
     {
       "source_title": "GoInvest O‘zbekiston investorlariga AQSh fond bozoriga kirish imkoniyatini taqdim etmoqda",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797586235.399328,
+    "last_ad_ts": 1797591638.9984827,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 201,
+      "ad_flour": 202,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 200,
@@ -277,10 +277,10 @@
       "ad_water": 2,
       "ad_jcb": 2,
       "ad_house": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1797575436.2652469,
+      "ad_flour": 1797591638.9984806,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797586235.3993256,

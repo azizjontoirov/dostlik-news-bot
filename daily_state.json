@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797566446.272669,
+  "last_post_ts": 1797568254.1611412,
   "recent_posts": [
-    {
-      "source_title": "Maktab direktorlarini o‘quvchilarning OTMga kirish koʻrsatkichlari asosida rag‘batlantirish bekor qilindi",
-      "headline": "Maktab direktorlarini rag'batlantirish bekor qilindi 📚🚫",
-      "image": "https://gocdn.daryo.uz/large/2026/09/28/083b457a159cd176b918ddee9ec4a79a50a6e475628f6b84274ae11be322ba2d.webp",
-      "ts": 1797395435.461998
-    },
     {
       "source_title": "Шавкат Мирзиёев Meta президенти билан стартаплар ва Llama моделини ўзбек тилига мослаштиришни муҳокама қилди",
       "headline": "Shavkat Mirziyoyev Meta prezidenti bilan startaplar va Llama modelini o'zbek tiliga moslashtirishni muhokama qildi 🤝🧠",
@@ -240,11 +234,17 @@
       "headline": "Xitoy‑Qirg'iziston‑O'zbekiston temiryo'li 2031‑yilda ishga tushadi 🚂🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/959ab9ebf82525ca900d1700657b2724f8afc9983b478a15fe8bdabe3032ecbf.webp",
       "ts": 1797566444.2685144
+    },
+    {
+      "source_title": "Özbekistonda ov qilişning yangi qoidalari belgilandi",
+      "headline": "Ov qilishning yangi qoidalari e'lon qilindi",
+      "image": "https://storage.kun.uz/source/1/5dOY1ljVZoeRvUaCjowo6L51kcnTEO4c.png",
+      "ts": 1797568252.1577332
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797564634.1470919,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 3
+    "count": 4
   }
 }

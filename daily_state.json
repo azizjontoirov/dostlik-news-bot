@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797607849.4402094,
+  "last_post_ts": 1797609649.4551346,
   "recent_posts": [
-    {
-      "source_title": "Чиқиндидан қарздорлик учун электр энергиясига тўлов чекловлари 15 январгача тўхтатилди",
-      "headline": "Чиқиндидан қарздорлик учун электр тўлов чекловлари тўхтатилди (15 янв.)",
-      "image": "https://www.gazeta.uz/media/img/2018/06/s49QIj15281064764820_b.jpg",
-      "ts": 1797436841.3006504
-    },
     {
       "source_title": "Qarz undiruvçi notariuslar va öquvçilar haqini yegan kömirfuruşlar - mahalliy dayjest",
       "headline": "Notarius orqali qarzdorlikni undirish! 📜",
@@ -240,11 +234,17 @@
       "headline": "Far'gona viloyatida “O'zbekiston‑Turkiya” maxsus sanoat zonasi tashkil etiladi 🚀🏭",
       "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
       "ts": 1797606051.8967845
+    },
+    {
+      "source_title": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo‘sh ish o‘rinlari e’lon qilindi",
+      "headline": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo'sh ish o'rinlari! 🚗💶",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/74c20c82994094cc64a84a7c5f4a118ddc47b1fd456a33621f5c2df734aaf58b.webp",
+      "ts": 1797609647.4498208
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797607849.4377544,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 18
+    "count": 19
   }
 }

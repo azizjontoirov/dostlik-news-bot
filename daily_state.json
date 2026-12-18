@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797526832.8075464,
+  "last_post_ts": 1797561042.622098,
   "recent_posts": [
-    {
-      "source_title": "«Мен доим тайёрман». Синдаров Карлсен билан матч ўтказишга тайёрлигини айтди",
-      "headline": "Men doim tayyorman” – Sindarov Carlsen bilan o'yin o'tkazishga tayyor!",
-      "image": "https://www.gazeta.uz/media/img/2026/12/8lfct8uhv68g6Xq5xdl17973593769790_213293_og.webp?r=1797384653",
-      "ts": 1797388244.643075
-    },
     {
       "source_title": "Мирзиёев G20 мамлакатларига Марказий Осиёда тинч атом бўйича шерикликни таклиф қилди",
       "headline": "G20da Markaziy Osiyoda tinch atom hamkorligi taklifi",
@@ -240,11 +234,17 @@
       "headline": "Byudjet 2026: 61 trln so'mga oshirildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/17/0307567a117aec3daa40c3d2578b9d957354994b5daa142a3f85a8407500d495.webp",
       "ts": 1797525034.9906032
+    },
+    {
+      "source_title": "Ўзбекистон Хитойга газ экспортини тўхтатган. Мамлакат яна қанча вақт уни етказиб бериши керак?",
+      "headline": "Uzbekistan Xitoyga gaz eksportini to'xtatdi",
+      "image": "https://www.gazeta.uz/media/img/2023/01/52ekU516743288744755_b.jpg",
+      "ts": 1797561040.6180327
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797559238.4156733,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-17",
-    "count": 20
+    "day": "2026-12-18",
+    "count": 1
   }
 }

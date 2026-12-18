@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797564634.1506467,
+  "last_post_ts": 1797566446.272669,
   "recent_posts": [
-    {
-      "source_title": "Telefon raqami, GPS va bank hisobvaraği ham şaxsiy maʼlumot hisoblanişi mumkin",
-      "headline": "Shaxsiy ma'lumotlar ro'yxati tasdiqlandi",
-      "image": "https://storage.kun.uz/source/1/OXxO-3xcZbDju_7yP1U16EQIEtZsMOd1.jpg",
-      "ts": 1797393650.0229192
-    },
     {
       "source_title": "Maktab direktorlarini o‘quvchilarning OTMga kirish koʻrsatkichlari asosida rag‘batlantirish bekor qilindi",
       "headline": "Maktab direktorlarini rag'batlantirish bekor qilindi 📚🚫",
@@ -240,11 +234,17 @@
       "headline": "Bexzot Narmatov lavozimidan ozod etildi",
       "image": "https://www.gazeta.uz/media/img/2022/05/PzMRwR16528669410815_b.jpg",
       "ts": 1797562839.338358
+    },
+    {
+      "source_title": "Xitoy—Qirg‘iziston—O‘zbekiston temiryo‘li 2031-yilda ishga tushadi",
+      "headline": "Xitoy‑Qirg'iziston‑O'zbekiston temiryo'li 2031‑yilda ishga tushadi 🚂🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/959ab9ebf82525ca900d1700657b2724f8afc9983b478a15fe8bdabe3032ecbf.webp",
+      "ts": 1797566444.2685144
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797564634.1470919,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 2
+    "count": 3
   }
 }

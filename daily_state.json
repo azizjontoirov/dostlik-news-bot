@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797568254.1611412,
+  "last_post_ts": 1797570038.004252,
   "recent_posts": [
     {
       "source_title": "Шавкат Мирзиёев Meta президенти билан стартаплар ва Llama моделини ўзбек тилига мослаштиришни муҳокама қилди",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797564634.1470919,
+    "last_ad_ts": 1797570038.000062,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 200,
@@ -269,13 +269,14 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 5
+      "ad_house": 6
     },
     "permanent_index": 2,
     "day": "2026-12-18",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_house": 1
     },
     "last_shown": {
       "ad_flour": 1797510636.7078207,
@@ -298,7 +299,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797526832.8053865
+      "ad_house": 1797570038.0000591
     },
     "morning_ad_date": "2026-12-18"
   },

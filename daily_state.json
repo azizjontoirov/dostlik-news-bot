@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797602438.8217354,
+  "last_post_ts": 1797604249.3643532,
   "recent_posts": [
-    {
-      "source_title": "Uzbekistan Airways нега айнан Boeing 737 MAX самолётларини танлаганини тушунтирди",
-      "headline": "Uzbekistan Airways Boeing 737 MAX tanladi!",
-      "image": "https://www.gazeta.uz/media/img/2026/12/dcl85bc07tg87Nrz4t617974271004344_213363_og.webp?r=1797430627",
-      "ts": 1797431439.2954721
-    },
     {
       "source_title": "Isitish mavsumida davlatdan qanday yordam olish mumkin? Kompensatsiyalar, imtiyozlar va murojaat qilish tartibi",
       "headline": "Isitish mavsumida davlatdan qanday yordam olish mumkin? 🔥💡",
@@ -240,11 +234,17 @@
       "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi!⚔️",
       "image": "https://www.gazeta.uz/media/img/2026/12/h1gtnvkig9q43xVoVEA17975947921805_213536_og.webp?r=1797600199",
       "ts": 1797600640.3980255
+    },
+    {
+      "source_title": "AVO bank aksiya doirasida mijozlarning mikroqarzlarini toʻlab bermoqda",
+      "headline": "AVO bank mikroqarz aksiiyasi – yetti g'olib! 🎉💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/4dd7c0aed3726f9828d66547ad699f37799049f3320987470a4544f0d72bb8de.webp",
+      "ts": 1797604247.361215
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797602438.8163574,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 16
+    "count": 17
   }
 }

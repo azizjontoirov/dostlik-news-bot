@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797580834.750088,
+  "last_post_ts": 1797582645.84331,
   "recent_posts": [
-    {
-      "source_title": "“Elga kelgan osh-da endi”. Bekobod shahar hokimi metan shoxobchasida navbat kutayotgan haydovchilarni sabr qilishga chaqirdi",
-      "headline": "Bekobodda metan shoxobchasida navbat kutayotgan haydovchilarga sabr chaqirildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/acb9db0698eae9aa1b1f3850f0da731c30643252caf804e858eadebff535e2e5.webp",
-      "ts": 1797409836.1364393
-    },
     {
       "source_title": "Samarqandda yashirin bunker tashkil etib, 27 tonna gazni o‘zlashtirgan jinoiy guruh fosh etildi",
       "headline": "Samarqandda yashirin bunker fosh etildi! 🚨",
@@ -240,11 +234,17 @@
       "headline": "Samarqandda 75 km uzunlikdagi aylanma avtomobil yo'li qurilishi taklifi 🚧🛣️",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/10186c0d583c77cf2ba85d4c437c2593fd4970026547cab54a6eac1a279d98c3.webp",
       "ts": 1797579038.5423303
+    },
+    {
+      "source_title": "Мансурбек Қиличев Ўзбекистоннинг Марокашдаги элчиси бўлди",
+      "headline": "Mansurbek Qilichev O'zbekistonning Marokashdagi elchisi bo'ldi 🇺🇿🤝",
+      "image": "https://www.gazeta.uz/media/img/2026/12/b97tpo89cg9i92usQb017975820614053_213498_og.webp?r=1797582493",
+      "ts": 1797582643.829557
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797580834.7472293,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 8
+    "count": 9
   }
 }

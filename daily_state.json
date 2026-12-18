@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797571838.9927924,
+  "last_post_ts": 1797573660.682698,
   "recent_posts": [
-    {
-      "source_title": "Ehtiyojman oilaga yiğilgan 550 mln söm xayriya puli özlaştirilgani aniqlandi",
-      "headline": "Xayriya mablag'lari firibgarlikda ishlatilmoqda! 🚨",
-      "image": "https://storage.kun.uz/source/1/bmvFkBt3-70vFEzijmqX6XXskkcDCg0R.jpg",
-      "ts": 1797400845.1634738
-    },
     {
       "source_title": "«Карлсендек бўлишни — шахмат ва ҳаётдан завқланишни истайман». Жавоҳир Синдаров — ўз мақсадлари ҳақида",
       "headline": "Karlsendek bo'lishni – shaxmat va hayotdan zavqlanishni istayman”",
@@ -240,11 +234,17 @@
       "headline": "Жавоҳир Синдаров tasviridan ruxsatsiz foydalanish sudga yuborildi",
       "image": "https://www.gazeta.uz/media/img/2026/12/c0h8pdp3dj3p04GUFfh17975707573462_213476_og.webp?r=1797571598",
       "ts": 1797571836.9877608
+    },
+    {
+      "source_title": "Taʼtil uzaytirilgani sababli xususiy maktab va OTMlarda tölov özgaradimi?",
+      "headline": "Ta'til uzaytirilgani sababli o'qish to'lovlari qanday o'zgaradi? 📚⚖️",
+      "image": "https://storage.kun.uz/source/1/HKzZwd0g9UGxe9-hegsZylcAbkDlBhRi.jpg",
+      "ts": 1797573658.67971
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797570038.000062,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 5
+    "count": 6
   }
 }

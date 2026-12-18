@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797598856.016767,
+  "last_post_ts": 1797600642.402017,
   "recent_posts": [
-    {
-      "source_title": "“Bandit” laqabli jangçi: navoiylik yigit qanday qilib frontga borib qoldi?",
-      "headline": "Bandit” laqabli jangchi: Navoi yigitining frontga safariga sababi 🪖✨",
-      "image": "https://storage.kun.uz/source/1/oAqMf1jBgacTrwRJ-E5hYMb2K6r2OKfN.png",
-      "ts": 1797427840.8611605
-    },
     {
       "source_title": "Uzbekistan Airways нега айнан Boeing 737 MAX самолётларини танлаганини тушунтирди",
       "headline": "Uzbekistan Airways Boeing 737 MAX tanladi!",
@@ -240,11 +234,17 @@
       "headline": "Transport yo'nalishlarini diversifikatsiya qilish: “Trump marshruti”ga qo'shilish",
       "image": "https://www.gazeta.uz/media/img/2026/12/ctcrp613dv9uaQCtQsm17975919996040_213534_og.webp?r=1797598672",
       "ts": 1797598854.0111995
+    },
+    {
+      "source_title": "Нодирбек Абдусатторов Speed Chess Championship чорак финалига чиқди, энди у Карлсенга қарши ўйнайди",
+      "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi!⚔️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/h1gtnvkig9q43xVoVEA17975947921805_213536_og.webp?r=1797600199",
+      "ts": 1797600640.3980255
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797597039.5893626,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 15
+    "count": 16
   }
 }

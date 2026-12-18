@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797597039.5924797,
+  "last_post_ts": 1797598856.016767,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda dollar kursi o‘n kunlik o‘sishdan so‘ng pasaydi",
-      "headline": "Dollar kursi pasaydi – 17-dekabr yangiligi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/14/896d3f2cea8b2649d26b5716c667942013bd906d377ace835768aba6b5bcba74.webp",
-      "ts": 1797426040.8836784
-    },
     {
       "source_title": "“Bandit” laqabli jangçi: navoiylik yigit qanday qilib frontga borib qoldi?",
       "headline": "Bandit” laqabli jangchi: Navoi yigitining frontga safariga sababi 🪖✨",
@@ -240,11 +234,17 @@
       "headline": "Qashqadaryoda 2,5 ming kishilik to'yda 4,4 mln so'm jarima! 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/62bb29c65742dc4d517595ca9d7039fddfbba857f01b88d201cb7c6e22aeb24f.webp",
       "ts": 1797595262.7966557
+    },
+    {
+      "source_title": "«Транспорт йўналишларини диверсификация қилишнинг бир қисми». Экспертлар — Ўзбекистон ва Қозоғистоннинг «Трамп маршрути»га қўшилиши ҳақида",
+      "headline": "Transport yo'nalishlarini diversifikatsiya qilish: “Trump marshruti”ga qo'shilish",
+      "image": "https://www.gazeta.uz/media/img/2026/12/ctcrp613dv9uaQCtQsm17975919996040_213534_og.webp?r=1797598672",
+      "ts": 1797598854.0111995
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797597039.5893626,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 14
+    "count": 15
   }
 }

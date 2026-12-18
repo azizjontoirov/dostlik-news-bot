@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797588043.2165554,
+  "last_post_ts": 1797589840.9122722,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
-      "headline": "O'zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/11/16/9040921c7a0305c98617755b2f857f749bd0d64865651f80935f3194ff3aa692.webp",
-      "ts": 1797417042.9792187
-    },
     {
       "source_title": "GoInvest O‘zbekiston investorlariga AQSh fond bozoriga kirish imkoniyatini taqdim etmoqda",
       "headline": "GoInvest O'zbek investorlariga AQSh fond bozoriga kirish imkoniyati 🌐📈",
@@ -240,11 +234,17 @@
       "headline": "Dam olish kunida harorat pasayadi, qator hududlarda qor yog'ishi mumkin",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/1d54095679b362036ac814a72ccdb28e8c5ae8eb346c4afa25c88900078ad4df.webp",
       "ts": 1797588041.2118278
+    },
+    {
+      "source_title": "Toshkentda zavod seyfidan 1,2 mlrd so‘m o‘g‘irlagan santexnik 5,5 yilga qamaldi",
+      "headline": "Toshkentda zavod seyfidan 1,2 mlrd so'm o'g'irlagan santexnik 5,5 yilga qamaldi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/d3c0c50cb742e2403b033bc28f6cb761f651b9bc1c3071f829ac2c1971c8d3e8.webp",
+      "ts": 1797589838.908047
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797586235.399328,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 11
+    "count": 12
   }
 }

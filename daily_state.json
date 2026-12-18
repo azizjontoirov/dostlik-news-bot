@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797595264.800124,
+  "last_post_ts": 1797597039.5924797,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda dollar kursi o‘n kunlik o‘sishdan so‘ng pasaydi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797591638.9984827,
+    "last_ad_ts": 1797597039.5893626,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 202,
@@ -269,14 +269,14 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 6
+      "ad_house": 7
     },
     "permanent_index": 2,
     "day": "2026-12-18",
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_house": 1,
+      "ad_house": 2,
       "ad_flour": 2
     },
     "last_shown": {
@@ -300,7 +300,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797570038.0000591
+      "ad_house": 1797597039.5893607
     },
     "morning_ad_date": "2026-12-18"
   },

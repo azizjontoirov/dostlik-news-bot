@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797604249.3643532,
+  "last_post_ts": 1797606053.9000304,
   "recent_posts": [
-    {
-      "source_title": "Isitish mavsumida davlatdan qanday yordam olish mumkin? Kompensatsiyalar, imtiyozlar va murojaat qilish tartibi",
-      "headline": "Isitish mavsumida davlatdan qanday yordam olish mumkin? 🔥💡",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/ec26dbc745e8b68d191ce43e883f9584315b6363a79ce609e6ce83464f1025b7.webp",
-      "ts": 1797433270.3879402
-    },
     {
       "source_title": "Чиқиндидан қарздорлик учун электр энергиясига тўлов чекловлари 15 январгача тўхтатилди",
       "headline": "Чиқиндидан қарздорлик учун электр тўлов чекловлари тўхтатилди (15 янв.)",
@@ -240,11 +234,17 @@
       "headline": "AVO bank mikroqarz aksiiyasi – yetti g'olib! 🎉💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/4dd7c0aed3726f9828d66547ad699f37799049f3320987470a4544f0d72bb8de.webp",
       "ts": 1797604247.361215
+    },
+    {
+      "source_title": "Farğona viloyatida “Özbekiston – Turkiya” maxsus sanoat zonasi taşkil etiladi",
+      "headline": "Far'gona viloyatida “O'zbekiston‑Turkiya” maxsus sanoat zonasi tashkil etiladi 🚀🏭",
+      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
+      "ts": 1797606051.8967845
     }
   ],
   "morning_sent_date": "2026-12-18",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797602438.8163574,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-18",
-    "count": 17
+    "count": 18
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797651037.9605274,
+  "last_post_ts": 1797652841.5596702,
   "recent_posts": [
-    {
-      "source_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
-      "headline": "AQSHning to'rtta shtati OpenAI, Google, Anthropic va boshqalarni sudga berdi 🤖⚖️",
-      "image": "https://gocdn.daryo.uz/large/uploads/75/75d299b52a2adfbfad5f8306f62b25543ee61bac33856eb671a9a56a7588a17e.webp",
-      "ts": 1797480043.385196
-    },
     {
       "source_title": "Oʻzbekistonda AQSHning “Tinchlik korpusi” dasturi qayta tiklanishi mumkin",
       "headline": "Tinchlik korpusi” dasturi O'zbekistonda qayta tiklanadi",
@@ -240,11 +234,17 @@
       "headline": "Uzbekistan temiryo'llarining rivojlanishi: muammolar va yechimlar",
       "image": "https://www.gazeta.uz/media/img/2021/04/NMwEMq16195037613211_b.jpg",
       "ts": 1797649248.1600182
+    },
+    {
+      "source_title": "Bugun Toşkentdan Urgançga talabalar uçun qöşimça poyezd jönaydi",
+      "headline": "Talabalarga qo'shimcha poyezd!",
+      "image": "https://storage.kun.uz/source/1/nbUxeGiBuiBF5wmMH7QXLJ6sTKPuQ2vo.jpg",
+      "ts": 1797652839.5563054
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797651037.9577847,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 2
+    "count": 3
   }
 }

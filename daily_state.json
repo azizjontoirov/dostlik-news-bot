@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797696043.097319,
+  "last_post_ts": 1797697842.6581035,
   "recent_posts": [
-    {
-      "source_title": "Birorta qarshi ovoz berilmadi: 2026-yilgi byudjet xarajatlari 61 trln soʻmga oshiriladi",
-      "headline": "Byudjet 2026: 61 trln so'mga oshirildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/0307567a117aec3daa40c3d2578b9d957354994b5daa142a3f85a8407500d495.webp",
-      "ts": 1797525034.9906032
-    },
     {
       "source_title": "Ўзбекистон Хитойга газ экспортини тўхтатган. Мамлакат яна қанча вақт уни етказиб бериши керак?",
       "headline": "Uzbekistan Xitoyga gaz eksportini to'xtatdi",
@@ -240,11 +234,17 @@
       "headline": "Zomin tumanida 62 000+ noqonuniy pirotexnika vositalari aniqlandi ⚠️",
       "image": "https://storage.kun.uz/source/1/kEUK0c8phfItK9kweK_PF56K3ziSZS1c.jpg",
       "ts": 1797696041.0927653
+    },
+    {
+      "source_title": "Muzlatkichdagi mahsulotlar inson haqida nimalarni oshkor qiladi?",
+      "headline": "Muzlatkichdagi mahsulotlar yoshlar hayotini qanday ko'rsatadi? 🧊📊",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/47d01f15ce4840caff2fc112ed97b58e3d1818d7a2a9b39933d1acf7cf440d92.webp",
+      "ts": 1797697840.653748
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797694230.7670465,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 19
+    "count": 20
   }
 }

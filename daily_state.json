@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797665448.711293,
+  "last_post_ts": 1797667235.7355208,
   "recent_posts": [
     {
       "source_title": "Ўзбекистонда қишки таътил пайтида қўшимча поезд қатновлари йўлга қўйилади",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797661832.744209,
+    "last_ad_ts": 1797667235.732731,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 203,
@@ -269,13 +269,13 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 9
+      "ad_house": 10
     },
     "permanent_index": 2,
     "day": "2026-12-19",
     "today": {
       "ad_water": 1,
-      "ad_house": 1,
+      "ad_house": 2,
       "ad_jcb": 1,
       "ad_flour": 1
     },
@@ -300,7 +300,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797651037.9577827
+      "ad_house": 1797667235.7327282
     },
     "morning_ad_date": "2026-12-19"
   },

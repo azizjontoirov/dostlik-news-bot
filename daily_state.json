@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797679837.0980337,
+  "last_post_ts": 1797681647.0140343,
   "recent_posts": [
-    {
-      "source_title": "“Imron va Islom xuddi o‘zimga o‘xshaydi” — Yigitali Mamajonov egizak farzandlari va Instagram’dagi bachkana trendlar haqida",
-      "headline": "Yigitali Mamajonov: “Imron va Islom xuddi menga o'xshaydi” 🎭✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/0d905186c675a8472e163a3d2e6faf34c0fd612287d6da7eaf6398be7e8dc628.webp",
-      "ts": 1797508851.4455416
-    },
     {
       "source_title": "O‘zbekistonda dollar kursi yana tushdi",
       "headline": "Dollar kursi yana tushdi!",
@@ -240,11 +234,17 @@
       "headline": "Tokenlashtirilgan sukuk – nima? 📊💡",
       "image": "https://storage.kun.uz/source/1/tUNu1sLQsoHws06yCKFpZXNLEt4X0fkF.png",
       "ts": 1797679835.0940495
+    },
+    {
+      "source_title": "Farg‘onada tarix fani o‘qituvchisi oyiga 30 million so‘m maosh olayotgani ma’lum bo‘ldi",
+      "headline": "Farg'onada tarix o'qituvchisining oy maoshi 30 mln so'm! 📚💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/03e853153dbe265714018b521573d20b6f0eafd29a98d4fbb81244d723e32da5.webp",
+      "ts": 1797681645.010609
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797678052.855936,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 13
+    "count": 14
   }
 }

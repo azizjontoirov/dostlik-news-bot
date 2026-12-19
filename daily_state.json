@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797647440.914768,
+  "last_post_ts": 1797649250.170708,
   "recent_posts": [
-    {
-      "source_title": "Öquvçi va talabalar uçun qişki taʼtil 21-dekabrdan boşlanadi",
-      "headline": "Qishki ta'til boshlanadi – 21-dekabr!",
-      "image": "https://storage.kun.uz/source/1/1nSr9txPGWFRMxtBjNB3L3CHOnLmtgh6.webp",
-      "ts": 1797476440.705912
-    },
     {
       "source_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
       "headline": "AQSHning to'rtta shtati OpenAI, Google, Anthropic va boshqalarni sudga berdi 🤖⚖️",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan ustun!♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/18/c310ffaae637853ca3621ede86cadac22b616afa540a5d078ae6d6de9d5c3a54.webp",
       "ts": 1797647438.9103599
+    },
+    {
+      "source_title": "Ўзбекистон темирйўллари ривожланишини қандай муаммолар чекламоқда? ОТБ институти тадқиқоти",
+      "headline": "Uzbekistan temiryo'llarining rivojlanishi: muammolar va yechimlar",
+      "image": "https://www.gazeta.uz/media/img/2021/04/NMwEMq16195037613211_b.jpg",
+      "ts": 1797649248.1600182
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797645638.192515,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 1
+    "count": 2
   }
 }

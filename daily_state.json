@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797667235.7355208,
+  "last_post_ts": 1797669042.373386,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда қишки таътил пайтида қўшимча поезд қатновлари йўлга қўйилади",
-      "headline": "Qishki ta'tilda qo'shimcha poezd qatnovlari! 🚂",
-      "image": "https://www.gazeta.uz/media/img/2026/05/cpmk3t083nu4bOkxEUb17780598306541_213408_og.webp?r=1797496138",
-      "ts": 1797496239.9332323
-    },
     {
       "source_title": "Noqulay ob-havoda ko‘chaga chiqmasdan kuniga 10 ming qadam yurishning 10 ta oddiy usuli",
       "headline": "Noqulay ob-havoda ham 10 000 qadam – 10 ta oddiy usul 🚶‍♀️❄️",
@@ -240,11 +234,17 @@
       "headline": "Germaniyada o'zbek tili maktabi ochilishi mumkin 📚",
       "image": "https://storage.kun.uz/source/1/eCfymMIdX8_jmER4reBIcbiN3Xk7E1J0.webp",
       "ts": 1797665446.7063015
+    },
+    {
+      "source_title": "O‘zbekistonda AES qurilishini nazorat qilish uchun Germaniya kompaniyasi bilan qo‘shma korxona tashkil etiladi",
+      "headline": "O'zatom” va NUKEM qo'shma korxona tashkil etdi – AES qurilishini nazorat qiladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/bc6d0c07fdff8998638c8ccbd59771755191b1f43564eca426f6df1c7a90fe20.webp",
+      "ts": 1797669040.368763
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797667235.732731,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 8
+    "count": 9
   }
 }

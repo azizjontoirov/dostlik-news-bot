@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797649250.170708,
+  "last_post_ts": 1797651037.9605274,
   "recent_posts": [
     {
       "source_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797645638.192515,
+    "last_ad_ts": 1797651037.9577847,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 202,
@@ -269,12 +269,13 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 8
+      "ad_house": 9
     },
     "permanent_index": 2,
     "day": "2026-12-19",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_house": 1
     },
     "last_shown": {
       "ad_flour": 1797591638.9984806,
@@ -297,7 +298,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797607849.4377522
+      "ad_house": 1797651037.9577827
     },
     "morning_ad_date": "2026-12-19"
   },

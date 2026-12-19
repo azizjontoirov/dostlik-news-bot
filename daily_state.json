@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797694230.7689078,
+  "last_post_ts": 1797696043.097319,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
-      "headline": "Sun'iy intellekt bilan boshqariluvchi svetoforlar Toshkentda! 🤖",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/8f52ba39df5b5edaa0b6d48b9693c5df925dc8b0925dba9ae1a54b0ee60df089.webp",
-      "ts": 1797523240.5471048
-    },
     {
       "source_title": "Birorta qarshi ovoz berilmadi: 2026-yilgi byudjet xarajatlari 61 trln soʻmga oshiriladi",
       "headline": "Byudjet 2026: 61 trln so'mga oshirildi",
@@ -240,11 +234,17 @@
       "headline": "Buxoro va Farg'ona soliq boshqarmalarida korrupsiya ishi – mas'ul shaxslar ishdan olindi ⚖️",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/1a9df728a25adf80b9130d2a9bbfb7615efca856c2805356384b1125cf27354d.webp",
       "ts": 1797692463.4926443
+    },
+    {
+      "source_title": "Zomin tumanidagi xonadonlardan birida 62 mingdan ortiq noqonuniy pirotexnika vositalari borligi aniqlandi",
+      "headline": "Zomin tumanida 62 000+ noqonuniy pirotexnika vositalari aniqlandi ⚠️",
+      "image": "https://storage.kun.uz/source/1/kEUK0c8phfItK9kweK_PF56K3ziSZS1c.jpg",
+      "ts": 1797696041.0927653
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797694230.7670465,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 18
+    "count": 19
   }
 }

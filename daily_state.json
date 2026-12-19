@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797674440.6811547,
+  "last_post_ts": 1797676245.3627274,
   "recent_posts": [
-    {
-      "source_title": "“Kattalar zo‘ravonlikni tarbiya usuli deb biladi”. Bog‘chalarda bolalar nega zo‘ravonlikka uchraydi?",
-      "headline": "Kattalar zo'ravonlikni tarbiya usuli deb biladi? 🚸⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/d2d86fa20052644ef7eebf6ccce5dbba04c01adda97e307a9eeaf69a1b37198d.webp",
-      "ts": 1797503441.8340669
-    },
     {
       "source_title": "Гонконгдаги кўргазмада Ўзбекистоннинг учта археологик экспонати намойиш этилди",
       "headline": "Hong Kongda O'zbekiston arxeologik yodgorliklari namoyish etildi 🌏🗿",
@@ -240,11 +234,17 @@
       "headline": "Bozor nazorati to'g'risidagi qonun imzolandi",
       "image": "https://www.gazeta.uz/media/img/2021/12/OmulW116394706485554_b.jpg",
       "ts": 1797674438.408305
+    },
+    {
+      "source_title": "Toshkent tumanida bog‘cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqidagi xabarlar o‘rganilmoqda",
+      "headline": "Toshkent tumanida bog'cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqida da'vo o'rganilmoqda",
+      "image": "https://gocdn.daryo.uz/large/2026/11/30/6b13847ebbe7647a25b875abaa5785bdfe962d69b108d75e804e32b8d169696b.webp",
+      "ts": 1797676243.3585947
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797672634.8117259,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 11
+    "count": 12
   }
 }

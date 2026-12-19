@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797663649.40351,
+  "last_post_ts": 1797665448.711293,
   "recent_posts": [
-    {
-      "source_title": "Assaubayeva to‘rtinchi jahon chempionligi sari harakatni boshladi",
-      "headline": "Assaubayeva to'rtinchi jahon chempionligi sari harakatni boshladi 🏆♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/760ca361769aa58b14b635404471c6469de8b8ae222ecab671c644f525dd3dbe.webp",
-      "ts": 1797492638.5454738
-    },
     {
       "source_title": "Ўзбекистонда қишки таътил пайтида қўшимча поезд қатновлари йўлга қўйилади",
       "headline": "Qishki ta'tilda qo'shimcha poezd qatnovlari! 🚂",
@@ -240,11 +234,17 @@
       "headline": "Germaniyadagi qölyozmadan Lutfiyning 30+ yangi she'ri topildi 📜",
       "image": "https://storage.kun.uz/source/1/8GfPz7JOTSXC0LV2fL49i_c3DP4E-PUW.png",
       "ts": 1797663647.3988643
+    },
+    {
+      "source_title": "Germaniyada özbek tili maktabi oçilişi mumkin",
+      "headline": "Germaniyada o'zbek tili maktabi ochilishi mumkin 📚",
+      "image": "https://storage.kun.uz/source/1/eCfymMIdX8_jmER4reBIcbiN3Xk7E1J0.webp",
+      "ts": 1797665446.7063015
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797661832.744209,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 7
+    "count": 8
   }
 }

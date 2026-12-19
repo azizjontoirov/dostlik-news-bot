@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797656432.319901,
+  "last_post_ts": 1797658244.365125,
   "recent_posts": [
-    {
-      "source_title": "Jetour O‘zbekistonda Coca-Cola’ning Yangi yil kampaniyasi rasmiy hamkoriga aylandi",
-      "headline": "Jetour va Coca‑Cola “Bayram Coca‑Cola bilan boshlanadi” kampaniyasining rasmiy hamkoriga aylandi 🎉🚗",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/b3e40816ac4b5090bdcaf924e155b94c17cbb26cae5efe3b6ebb643eca7fb36e.webp",
-      "ts": 1797485437.4737806
-    },
     {
       "source_title": "SMS рекламага чеклов ва пуллик хизматни автоматик улашга тақиқ. Телекоммуникация қоидалари қандай ўзгармоқда?",
       "headline": "SMS reklama va pullik xizmatga avtomatik ulash taqiqi",
@@ -240,11 +234,17 @@
       "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi⚔️",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/c552ab4e96d4669a414968e312239f246dc5314e76bd540a8a171e3bcc945473.webp",
       "ts": 1797654636.0333107
+    },
+    {
+      "source_title": "Özbekiston maktablarida virtual öqituvçilar paydo böladi",
+      "headline": "Maktablarda virtual o'qituvchilar! 🤖",
+      "image": "https://storage.kun.uz/source/1/rehsN7MJIzsjk5X-kmqYcfyPkdG64VIp.jpg",
+      "ts": 1797658242.361142
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797656432.278043,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 4
+    "count": 5
   }
 }

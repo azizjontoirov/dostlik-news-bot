@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797652841.5596702,
+  "last_post_ts": 1797654638.037743,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda AQSHning “Tinchlik korpusi” dasturi qayta tiklanishi mumkin",
-      "headline": "Tinchlik korpusi” dasturi O'zbekistonda qayta tiklanadi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/d440ec3b560a2a2ee46b4986eca049bed212c7d6bdc431b2fa30f3b71b792b3b.webp",
-      "ts": 1797481836.0955687
-    },
     {
       "source_title": "Jetour O‘zbekistonda Coca-Cola’ning Yangi yil kampaniyasi rasmiy hamkoriga aylandi",
       "headline": "Jetour va Coca‑Cola “Bayram Coca‑Cola bilan boshlanadi” kampaniyasining rasmiy hamkoriga aylandi 🎉🚗",
@@ -240,11 +234,17 @@
       "headline": "Talabalarga qo'shimcha poyezd!",
       "image": "https://storage.kun.uz/source/1/nbUxeGiBuiBF5wmMH7QXLJ6sTKPuQ2vo.jpg",
       "ts": 1797652839.5563054
+    },
+    {
+      "source_title": "Speed Chess Championship. Nodirbek Abdusattorov Magnus Karlsenga mag‘lub bo‘ldi",
+      "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi⚔️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/c552ab4e96d4669a414968e312239f246dc5314e76bd540a8a171e3bcc945473.webp",
+      "ts": 1797654636.0333107
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797651037.9577847,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 3
+    "count": 4
   }
 }

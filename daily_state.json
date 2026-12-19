@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797690657.5887647,
+  "last_post_ts": 1797692465.495943,
   "recent_posts": [
-    {
-      "source_title": "Rossiyada mushkul ahvolda qolgan ayol va uning 8 oylik farzandi O‘zbekistonga qaytarildi",
-      "headline": "Rossiyada qiyin ahvolda qolgan o'zbek ayol va 8 oylik farzandi vatanga qaytarildi 🇺🇿✈️",
-      "image": "https://gocdn.daryo.uz/large/2026/10/09/c303254b6a8314a13c8b36aa78c20f38a708e5344a65bb897dedae9ee8bd0090.webp",
-      "ts": 1797519659.226545
-    },
     {
       "source_title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
       "headline": "Sun'iy intellekt bilan boshqariluvchi svetoforlar Toshkentda! 🤖",
@@ -240,11 +234,17 @@
       "headline": "Internet orqali savdo yangi talablar bilan! 📦🛒",
       "image": "https://storage.kun.uz/source/1/eWuw3PxpFU0gwl9wSOXOOXC-zVOlUTCa.webp",
       "ts": 1797690655.5850017
+    },
+    {
+      "source_title": "Buxoro va Farg‘ona Soliq boshqarmalarining mas’ul shaxslari korrupsiya holatlari ortidan ishdan olindi",
+      "headline": "Buxoro va Farg'ona soliq boshqarmalarida korrupsiya ishi – mas'ul shaxslar ishdan olindi ⚖️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/1a9df728a25adf80b9130d2a9bbfb7615efca856c2805356384b1125cf27354d.webp",
+      "ts": 1797692463.4926443
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797688837.8071818,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 17
+    "count": 18
   }
 }

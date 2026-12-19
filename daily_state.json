@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797672634.8143575,
+  "last_post_ts": 1797674440.6811547,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
-      "headline": "O'zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/75784775fc58ede8c6399652a74a706eefbd9f7c34d64cbdcb3b4563c7efc471.webp",
-      "ts": 1797501653.6838872
-    },
     {
       "source_title": "“Kattalar zo‘ravonlikni tarbiya usuli deb biladi”. Bog‘chalarda bolalar nega zo‘ravonlikka uchraydi?",
       "headline": "Kattalar zo'ravonlikni tarbiya usuli deb biladi? 🚸⚠️",
@@ -240,11 +234,17 @@
       "headline": "Mahsulotlarga davlat tilidagi yo'riqnoma qo'shilishi shart! 📄🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/2ac56fb0da14f61f9c82914057506b7e4b37a5ad198bb842ac4eef0ac1816ca6.webp",
       "ts": 1797670844.1268423
+    },
+    {
+      "source_title": "Бозор назорати тўғрисидаги қонун имзоланди. Асосий тафсилотлар",
+      "headline": "Bozor nazorati to'g'risidagi qonun imzolandi",
+      "image": "https://www.gazeta.uz/media/img/2021/12/OmulW116394706485554_b.jpg",
+      "ts": 1797674438.408305
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797672634.8117259,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 10
+    "count": 11
   }
 }

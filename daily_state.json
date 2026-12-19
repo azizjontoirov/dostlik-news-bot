@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797654638.037743,
+  "last_post_ts": 1797656432.319901,
   "recent_posts": [
     {
       "source_title": "Jetour O‘zbekistonda Coca-Cola’ning Yangi yil kampaniyasi rasmiy hamkoriga aylandi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797651037.9577847,
+    "last_ad_ts": 1797656432.278043,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 202,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 63,
+      "ad_jcb": 64,
       "ad_alfa_plus": 18,
       "ad_universal_usta": 10,
       "ad_kiyim_1": 2,
@@ -275,7 +275,8 @@
     "day": "2026-12-19",
     "today": {
       "ad_water": 1,
-      "ad_house": 1
+      "ad_house": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1797591638.9984806,
@@ -290,7 +291,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1797613234.690501,
+      "ad_jcb": 1797656432.2780411,
       "ad_alfa_plus": 1797354048.0556366,
       "ad_universal_usta": 1797516033.5455415,
       "ad_kiyim_1": 1797240641.1523497,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797613234.6920996,
+  "last_post_ts": 1797647440.914768,
   "recent_posts": [
-    {
-      "source_title": "Toshkent IIBB tergovchi tomonidan zo‘rlanganini aytgan ayolning murojaatiga munosabat bildirdi",
-      "headline": "Toshkent IIBB sobiq tergovchiga qarshi raddiya e'lon qildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/16/29b248107a54d8e9c5b5ef33a36d44134e82d111b1d203dbb4f1b08de1560d0d.webp",
-      "ts": 1797474638.6286786
-    },
     {
       "source_title": "Öquvçi va talabalar uçun qişki taʼtil 21-dekabrdan boşlanadi",
       "headline": "Qishki ta'til boshlanadi – 21-dekabr!",
@@ -240,11 +234,17 @@
       "headline": "Ўзатом\" va Nukem birlashdi – Yadro qurilishida yangi hamkorlik! ⚡️",
       "image": "https://www.gazeta.uz/media/img/2026/12/m470dc7ppb9pc1xKDKC17976041897167_213553_og.webp?r=1797611219",
       "ts": 1797611472.5227802
+    },
+    {
+      "source_title": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan yaxshiroq natija ko‘rsatdi",
+      "headline": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan ustun!♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/18/c310ffaae637853ca3621ede86cadac22b616afa540a5d078ae6d6de9d5c3a54.webp",
+      "ts": 1797647438.9103599
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797645638.192515,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-18",
-    "count": 20
+    "day": "2026-12-19",
+    "count": 1
   }
 }

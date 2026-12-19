@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797688837.809164,
+  "last_post_ts": 1797690657.5887647,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda bog‘chalar qishki ta’til davrida ham odatiy tartibda ishlaydi",
-      "headline": "Bog'chalarda qishki ta'tilda ham odatiy ish rejimi! ❄️📚",
-      "image": "https://gocdn.daryo.uz/large/2026/11/13/63992186dad45bf390bfb964574a971edcf526d5becee0fea5fcfcab204eeae8.webp",
-      "ts": 1797517832.6797593
-    },
     {
       "source_title": "Rossiyada mushkul ahvolda qolgan ayol va uning 8 oylik farzandi O‘zbekistonga qaytarildi",
       "headline": "Rossiyada qiyin ahvolda qolgan o'zbek ayol va 8 oylik farzandi vatanga qaytarildi 🇺🇿✈️",
@@ -240,11 +234,17 @@
       "headline": "Sindorov g'alabasi shaxmat ilovalariga qiziqishni yuksalttirdi! ♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/f73535520e1776768185e6aee25e3013c6569e0d2dba818972121242faef61d8.webp",
       "ts": 1797687040.171247
+    },
+    {
+      "source_title": "Internet orqali savdo qilişga doir yangi talablar joriy etildi",
+      "headline": "Internet orqali savdo yangi talablar bilan! 📦🛒",
+      "image": "https://storage.kun.uz/source/1/eWuw3PxpFU0gwl9wSOXOOXC-zVOlUTCa.webp",
+      "ts": 1797690655.5850017
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797688837.8071818,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 16
+    "count": 17
   }
 }

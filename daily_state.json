@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797661832.7494433,
+  "last_post_ts": 1797663649.40351,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда Чирчиқ дарёси бўйида 50 қаватли бинолар қуришга рухсат бериш таклиф қилинмоқда",
-      "headline": "Toshkentda Chirqich daryosi bo'yi 50 qavatli binolar qurilishi taklifi",
-      "image": "https://www.gazeta.uz/media/img/2024/05/0eLmv517154281683748_b.jpg",
-      "ts": 1797490854.6460726
-    },
     {
       "source_title": "Assaubayeva to‘rtinchi jahon chempionligi sari harakatni boshladi",
       "headline": "Assaubayeva to'rtinchi jahon chempionligi sari harakatni boshladi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Odamlar emlashdan nega qo'rqishadi?",
       "image": "https://storage.kun.uz/source/1/_xY8bi3MYML5HQp_5NDv86TAMVh8ErRW.webp",
       "ts": 1797660045.86307
+    },
+    {
+      "source_title": "Germaniyadagi qölyozmadan Lutfiyning 30 dan ortiq yangi şeʼri topildi",
+      "headline": "Germaniyadagi qölyozmadan Lutfiyning 30+ yangi she'ri topildi 📜",
+      "image": "https://storage.kun.uz/source/1/8GfPz7JOTSXC0LV2fL49i_c3DP4E-PUW.png",
+      "ts": 1797663647.3988643
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797661832.744209,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 6
+    "count": 7
   }
 }

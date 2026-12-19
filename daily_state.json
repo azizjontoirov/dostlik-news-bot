@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797669042.373386,
+  "last_post_ts": 1797670846.1310663,
   "recent_posts": [
-    {
-      "source_title": "Noqulay ob-havoda ko‘chaga chiqmasdan kuniga 10 ming qadam yurishning 10 ta oddiy usuli",
-      "headline": "Noqulay ob-havoda ham 10 000 qadam – 10 ta oddiy usul 🚶‍♀️❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/79226d9f0c1a8b1108d46e2880c83e16a4619d288d86e3408892ec6a86df1cd9.webp",
-      "ts": 1797498064.4477808
-    },
     {
       "source_title": "O‘zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etiladi",
       "headline": "O'zbekistonda Mental salomatlik milliy tibbiyot markazi tashkil etildi",
@@ -240,11 +234,17 @@
       "headline": "O'zatom” va NUKEM qo'shma korxona tashkil etdi – AES qurilishini nazorat qiladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/bc6d0c07fdff8998638c8ccbd59771755191b1f43564eca426f6df1c7a90fe20.webp",
       "ts": 1797669040.368763
+    },
+    {
+      "source_title": "O‘zbekistonda ishlab chiqaruvchilar mahsulotlarga davlat tilidagi yo‘riqnomani ilova qilishi shart bo‘ladi",
+      "headline": "Mahsulotlarga davlat tilidagi yo'riqnoma qo'shilishi shart! 📄🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/2ac56fb0da14f61f9c82914057506b7e4b37a5ad198bb842ac4eef0ac1816ca6.webp",
+      "ts": 1797670844.1268423
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797667235.732731,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 9
+    "count": 10
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797658244.365125,
+  "last_post_ts": 1797660047.8662748,
   "recent_posts": [
-    {
-      "source_title": "SMS рекламага чеклов ва пуллик хизматни автоматик улашга тақиқ. Телекоммуникация қоидалари қандай ўзгармоқда?",
-      "headline": "SMS reklama va pullik xizmatga avtomatik ulash taqiqi",
-      "image": "https://www.gazeta.uz/media/img/2025/09/LfOblj17573194312375_213384_og.webp?r=1797487122",
-      "ts": 1797487240.6273866
-    },
     {
       "source_title": "Тошкентда Чирчиқ дарёси бўйида 50 қаватли бинолар қуришга рухсат бериш таклиф қилинмоқда",
       "headline": "Toshkentda Chirqich daryosi bo'yi 50 qavatli binolar qurilishi taklifi",
@@ -240,11 +234,17 @@
       "headline": "Maktablarda virtual o'qituvchilar! 🤖",
       "image": "https://storage.kun.uz/source/1/rehsN7MJIzsjk5X-kmqYcfyPkdG64VIp.jpg",
       "ts": 1797658242.361142
+    },
+    {
+      "source_title": "Odamlar emlaşdan nega qörqişining sabablari oçiqlandi",
+      "headline": "Odamlar emlashdan nega qo'rqishadi?",
+      "image": "https://storage.kun.uz/source/1/_xY8bi3MYML5HQp_5NDv86TAMVh8ErRW.webp",
+      "ts": 1797660045.86307
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797656432.278043,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 5
+    "count": 6
   }
 }

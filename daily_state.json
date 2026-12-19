@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797660047.8662748,
+  "last_post_ts": 1797661832.7494433,
   "recent_posts": [
     {
       "source_title": "Тошкентда Чирчиқ дарёси бўйида 50 қаватли бинолар қуришга рухсат бериш таклиф қилинмоқда",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797656432.278043,
+    "last_ad_ts": 1797661832.744209,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 202,
+      "ad_flour": 203,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 201,
@@ -276,10 +276,11 @@
     "today": {
       "ad_water": 1,
       "ad_house": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797591638.9984806,
+      "ad_flour": 1797661832.7442067,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797645638.1925128,

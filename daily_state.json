@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797678052.8578703,
+  "last_post_ts": 1797679837.0980337,
   "recent_posts": [
-    {
-      "source_title": "Гонконгдаги кўргазмада Ўзбекистоннинг учта археологик экспонати намойиш этилди",
-      "headline": "Hong Kongda O'zbekiston arxeologik yodgorliklari namoyish etildi 🌏🗿",
-      "image": "https://www.gazeta.uz/media/img/2026/12/k0g10p4i9lch5kCnIw017975065935715_213431_og.webp?r=1797506880",
-      "ts": 1797507048.9387815
-    },
     {
       "source_title": "“Imron va Islom xuddi o‘zimga o‘xshaydi” — Yigitali Mamajonov egizak farzandlari va Instagram’dagi bachkana trendlar haqida",
       "headline": "Yigitali Mamajonov: “Imron va Islom xuddi menga o'xshaydi” 🎭✨",
@@ -240,11 +234,17 @@
       "headline": "Toshkent tumanida bog'cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqida da'vo o'rganilmoqda",
       "image": "https://gocdn.daryo.uz/large/2026/11/30/6b13847ebbe7647a25b875abaa5785bdfe962d69b108d75e804e32b8d169696b.webp",
       "ts": 1797676243.3585947
+    },
+    {
+      "source_title": "Tokenlaştirilgan sukuk – nima u?",
+      "headline": "Tokenlashtirilgan sukuk – nima? 📊💡",
+      "image": "https://storage.kun.uz/source/1/tUNu1sLQsoHws06yCKFpZXNLEt4X0fkF.png",
+      "ts": 1797679835.0940495
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797678052.855936,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 12
+    "count": 13
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797685256.04774,
+  "last_post_ts": 1797687042.1846638,
   "recent_posts": [
-    {
-      "source_title": "Energetika vazirligi Toshkent IESda mazutdan foydalanish jarayoni ekologik talablarga muvofiq tashkil etilganini bildirdi",
-      "headline": "Energetika vazirligi: Toshkent IESda mazutdan foydalanish ekologik filtrlar bilan ta'minlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/17/d9f9d955e69d22ee6021ddbaffe41601a5eedcedb39c766b7a9d70f2303a5db3.webp",
-      "ts": 1797514237.6775362
-    },
     {
       "source_title": "O‘zbekistonda bog‘chalar qishki ta’til davrida ham odatiy tartibda ishlaydi",
       "headline": "Bog'chalarda qishki ta'tilda ham odatiy ish rejimi! ❄️📚",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston‑Qozog'iston chegarasida navbatlarni qisqartirish rejasi 🚗⏱️",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/ac305acab2db615a1d4ad7556b1af2da460d3ea509c6d2ce608147adfbcea302.webp",
       "ts": 1797685254.0447757
+    },
+    {
+      "source_title": "Sindorovning g‘alabasidan keyin O‘zbekistonda shaxmat ilovalariga qiziqish keskin oshdi",
+      "headline": "Sindorov g'alabasi shaxmat ilovalariga qiziqishni yuksalttirdi! ♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/f73535520e1776768185e6aee25e3013c6569e0d2dba818972121242faef61d8.webp",
+      "ts": 1797687040.171247
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797683441.1272357,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 15
+    "count": 16
   }
 }

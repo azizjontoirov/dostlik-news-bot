@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797683441.128965,
+  "last_post_ts": 1797685256.04774,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda dollar kursi yana tushdi",
-      "headline": "Dollar kursi yana tushdi!",
-      "image": "https://gocdn.daryo.uz/large/2026/11/26/5f9a9b3299679200df9023d4c9b5cacbe67e1995a4dda7d95b9a0c282b3a933b.webp",
-      "ts": 1797512442.645859
-    },
     {
       "source_title": "Energetika vazirligi Toshkent IESda mazutdan foydalanish jarayoni ekologik talablarga muvofiq tashkil etilganini bildirdi",
       "headline": "Energetika vazirligi: Toshkent IESda mazutdan foydalanish ekologik filtrlar bilan ta'minlandi",
@@ -240,11 +234,17 @@
       "headline": "Farg'onada tarix o'qituvchisining oy maoshi 30 mln so'm! 📚💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/03e853153dbe265714018b521573d20b6f0eafd29a98d4fbb81244d723e32da5.webp",
       "ts": 1797681645.010609
+    },
+    {
+      "source_title": "O‘zbekiston va Qozog‘iston chegarasidagi o‘tkazish punktlarida navbatlarni qisqartirish bo‘yicha qo‘shma reja ishlab chiqiladi",
+      "headline": "O'zbekiston‑Qozog'iston chegarasida navbatlarni qisqartirish rejasi 🚗⏱️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/ac305acab2db615a1d4ad7556b1af2da460d3ea509c6d2ce608147adfbcea302.webp",
+      "ts": 1797685254.0447757
     }
   ],
   "morning_sent_date": "2026-12-19",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797683441.1272357,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-19",
-    "count": 14
+    "count": 15
   }
 }

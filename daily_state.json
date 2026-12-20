@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797750045.1970637,
+  "last_post_ts": 1797751840.1551986,
   "recent_posts": [
-    {
-      "source_title": "Samarqand shahrini aylanib oʻtuvchi 75 kilometrlik avtomobil yoʻli qurilishi mumkin",
-      "headline": "Samarqandda 75 km uzunlikdagi aylanma avtomobil yo'li qurilishi taklifi 🚧🛣️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/10186c0d583c77cf2ba85d4c437c2593fd4970026547cab54a6eac1a279d98c3.webp",
-      "ts": 1797579038.5423303
-    },
     {
       "source_title": "Мансурбек Қиличев Ўзбекистоннинг Марокашдаги элчиси бўлди",
       "headline": "Mansurbek Qilichev O'zbekistonning Marokashdagi elchisi bo'ldi 🇺🇿🤝",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonlik migrantlarga xostelda joy! 🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/989349eea3b53113188bcc067f76686133c2583dc977d8ff77f5b2fa8f2836f1.webp",
       "ts": 1797750043.1923058
+    },
+    {
+      "source_title": "Muzlatkichga magnit yopishtirish zararlimi? Ko‘pchilik bilmaydigan 5 ta xavf",
+      "headline": "Muzlatkichga magnit yopishtirish zararlimi? 🔧❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/4b47c64d30af17b1bce322a63099f80d85dfd733093b9a2f63c6075fb6a7322b.webp",
+      "ts": 1797751838.1510231
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797748234.2401762,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797699637.9790337,
+  "last_post_ts": 1797733839.426377,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон Хитойга газ экспортини тўхтатган. Мамлакат яна қанча вақт уни етказиб бериши керак?",
-      "headline": "Uzbekistan Xitoyga gaz eksportini to'xtatdi",
-      "image": "https://www.gazeta.uz/media/img/2023/01/52ekU516743288744755_b.jpg",
-      "ts": 1797561040.6180327
-    },
     {
       "source_title": "Бехзот Нарматов «жиддий камчиликлар» сабабли президент маслаҳатчиси лавозимидан озод этилди",
       "headline": "Bexzot Narmatov lavozimidan ozod etildi",
@@ -240,11 +234,17 @@
       "headline": "Muzlatkichdagi mahsulotlar yoshlar hayotini qanday ko'rsatadi? 🧊📊",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/47d01f15ce4840caff2fc112ed97b58e3d1818d7a2a9b39933d1acf7cf440d92.webp",
       "ts": 1797697840.653748
+    },
+    {
+      "source_title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
+      "headline": "Jizzaxdagi mehmonxonada 6,7 mlrd so'mlik tabiiy gazdan noqonuniy foydalanish aniqlandi ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/f66190bbe4ee77a084bbd0f88d3bc0d1194d2395ba8eabfb9a517c8e95eb794f.webp",
+      "ts": 1797733837.4228852
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797732034.7993627,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-19",
-    "count": 20
+    "day": "2026-12-20",
+    "count": 1
   }
 }

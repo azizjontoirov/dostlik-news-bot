@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797764436.6980736,
+  "last_post_ts": 1797766254.0319004,
   "recent_posts": [
-    {
-      "source_title": "Ташқи қарзга хизмат кўрсатиш харажатларининг ортиши жорий операциялар ҳисоби тақчиллиги қисқаришини чеклайди — Марказий банк",
-      "headline": "Tashqi qarzga xizmat ko'rsatish xarajatlari oshishi joriy operatsiyalar hisobi tаqchiligi qisqarishini cheklaydi 📈💰",
-      "image": "https://www.gazeta.uz/media/img/2026/04/s3iqh377t8673KmoYgE17769274960583_213523_og.webp?r=1797593226",
-      "ts": 1797593450.0118906
-    },
     {
       "source_title": "Qashqadaryoda 2,5 ming kishilik to‘y qilgan fuqaro 4,4 mln so‘m jarimaga tortildi",
       "headline": "Qashqadaryoda 2,5 ming kishilik to'yda 4,4 mln so'm jarima! 🚨",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston WTO a'zosi bo'lgach, telefonlar uchun boj bekor qilinadimi? 📱🛃",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/18cbaac9fc7b94ebe7ea36c157da6e61e1327e531b250cc6368594526a40bb9f.webp",
       "ts": 1797762637.6979573
+    },
+    {
+      "source_title": "Moskvada köçada qolgan 150 nafar özbekistonlik migrant hostelga joylaştirildi",
+      "headline": "Moskvada 150 nafar o'zbekistonlik migrant hostelga joylashtirildi 🏨🇺🇿",
+      "image": "https://storage.kun.uz/source/1/fmDp2ncs3HElUgwsHqwJbKdsq6Obhkv9.jpg",
+      "ts": 1797766252.0286522
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797764436.6941264,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 12
+    "count": 13
   }
 }

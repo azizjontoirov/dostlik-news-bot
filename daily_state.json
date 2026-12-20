@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797742881.41747,
+  "last_post_ts": 1797744460.8918488,
   "recent_posts": [
-    {
-      "source_title": "Жавоҳир Синдаровнинг тасвиридан рекламада рухсатсиз фойдаланган фуқаро иши судга юборилди",
-      "headline": "Жавоҳир Синдаров tasviridan ruxsatsiz foydalanish sudga yuborildi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/c0h8pdp3dj3p04GUFfh17975707573462_213476_og.webp?r=1797571598",
-      "ts": 1797571836.9877608
-    },
     {
       "source_title": "Taʼtil uzaytirilgani sababli xususiy maktab va OTMlarda tölov özgaradimi?",
       "headline": "Ta'til uzaytirilgani sababli o'qish to'lovlari qanday o'zgaradi? 📚⚖️",
@@ -240,11 +234,17 @@
       "headline": "108 mingdan ortiq talaba Toshkentdan hududlarga yetkazildi!",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/1382f5d3c1516588f824bb80168ec93a3012ae688577db3e275792aa5450b4db.webp",
       "ts": 1797741041.254624
+    },
+    {
+      "source_title": "Тошкентда бир гуруҳ ўсмирлар 14 ёшли болани калтаклагани бўйича жиноят иши очилди",
+      "headline": "Toshkentda 14 yoshli bolani kalta qilgan yoshlar jinoiy ishi ochildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/go8b6p3vt3248P8XlLC17977386216636_213587_og.webp?r=1797743158",
+      "ts": 1797744458.88749
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797742881.4149058,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 4
+    "count": 5
   }
 }

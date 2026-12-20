@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797741043.2600455,
+  "last_post_ts": 1797742881.41747,
   "recent_posts": [
     {
       "source_title": "Жавоҳир Синдаровнинг тасвиридан рекламада рухсатсиз фойдаланган фуқаро иши судга юборилди",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797737452.3486595,
+    "last_ad_ts": 1797742881.4149058,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 204,
@@ -269,13 +269,14 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 12
+      "ad_house": 13
     },
     "permanent_index": 2,
     "day": "2026-12-20",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_house": 1
     },
     "last_shown": {
       "ad_flour": 1797678052.8559337,
@@ -298,7 +299,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797699637.9759812
+      "ad_house": 1797742881.4149036
     },
     "morning_ad_date": "2026-12-20"
   },

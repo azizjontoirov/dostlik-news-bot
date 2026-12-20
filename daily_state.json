@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797778848.566153,
+  "last_post_ts": 1797780633.7081933,
   "recent_posts": [
     {
       "source_title": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo‘sh ish o‘rinlari e’lon qilindi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797775238.5469995,
+    "last_ad_ts": 1797780633.7056057,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 206,
@@ -269,14 +269,14 @@
       "ad_kiyim_3": 2,
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
-      "ad_house": 14
+      "ad_house": 15
     },
     "permanent_index": 2,
     "day": "2026-12-20",
     "today": {
       "ad_water": 2,
       "ad_jcb": 3,
-      "ad_house": 2,
+      "ad_house": 3,
       "ad_flour": 2
     },
     "last_shown": {
@@ -300,7 +300,7 @@
       "ad_kiyim_3": 1797251442.3728392,
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
-      "ad_house": 1797769830.7620866
+      "ad_house": 1797780633.7056034
     },
     "morning_ad_date": "2026-12-20"
   },

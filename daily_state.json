@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797737452.3504677,
+  "last_post_ts": 1797739237.0895724,
   "recent_posts": [
-    {
-      "source_title": "Xitoy—Qirg‘iziston—O‘zbekiston temiryo‘li 2031-yilda ishga tushadi",
-      "headline": "Xitoy‑Qirg'iziston‑O'zbekiston temiryo'li 2031‑yilda ishga tushadi 🚂🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/959ab9ebf82525ca900d1700657b2724f8afc9983b478a15fe8bdabe3032ecbf.webp",
-      "ts": 1797566444.2685144
-    },
     {
       "source_title": "Özbekistonda ov qilişning yangi qoidalari belgilandi",
       "headline": "Ov qilishning yangi qoidalari e'lon qilindi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda odam savdosi bo'yicha yangi ishga tushdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/19/f861c58d485f964c9469fca136805549a5d8227eac3f63783ff76e1ed65c6c0c.webp",
       "ts": 1797735661.2858303
+    },
+    {
+      "source_title": "Toshkentda uyidagi yashirin xonada 22 tup nasha yetishtirgan fuqaro aniqlandi",
+      "headline": "Toshkentda yashirin nasha xonasi aniqlandi 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/54551de8ecaf91b35262084a36579aa0630548829b7c61cba6343164950192b3.webp",
+      "ts": 1797739234.9643266
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797737452.3486595,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 2
+    "count": 3
   }
 }

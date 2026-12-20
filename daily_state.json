@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797760848.8712032,
+  "last_post_ts": 1797762639.701126,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda zavod seyfidan 1,2 mlrd so‘m o‘g‘irlagan santexnik 5,5 yilga qamaldi",
-      "headline": "Toshkentda zavod seyfidan 1,2 mlrd so'm o'g'irlagan santexnik 5,5 yilga qamaldi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/d3c0c50cb742e2403b033bc28f6cb761f651b9bc1c3071f829ac2c1971c8d3e8.webp",
-      "ts": 1797589838.908047
-    },
     {
       "source_title": "Ташқи қарзга хизмат кўрсатиш харажатларининг ортиши жорий операциялар ҳисоби тақчиллиги қисқаришини чеклайди — Марказий банк",
       "headline": "Tashqi qarzga xizmat ko'rsatish xarajatlari oshishi joriy operatsiyalar hisobi tаqchiligi qisqarishini cheklaydi 📈💰",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 4,6 ming kishi 6 yoki undan ortiq tilni biladi 🌍📚",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/cc5467fbaa3ca4da666056f77e26ae1e10ebbaae1865948157d51b0db0917804.webp",
       "ts": 1797760846.8668075
+    },
+    {
+      "source_title": "Oʻzbekiston JSTga a’zo bo‘lgach, telefonlar uchun boj bekor qilinadimi?",
+      "headline": "O'zbekiston WTO a'zosi bo'lgach, telefonlar uchun boj bekor qilinadimi? 📱🛃",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/18cbaac9fc7b94ebe7ea36c157da6e61e1327e531b250cc6368594526a40bb9f.webp",
+      "ts": 1797762637.6979573
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797759032.601189,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 11
+    "count": 12
   }
 }

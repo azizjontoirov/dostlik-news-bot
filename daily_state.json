@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797753637.4898202,
+  "last_post_ts": 1797755437.984857,
   "recent_posts": [
-    {
-      "source_title": "Мансурбек Қиличев Ўзбекистоннинг Марокашдаги элчиси бўлди",
-      "headline": "Mansurbek Qilichev O'zbekistonning Marokashdagi elchisi bo'ldi 🇺🇿🤝",
-      "image": "https://www.gazeta.uz/media/img/2026/12/b97tpo89cg9i92usQb017975820614053_213498_og.webp?r=1797582493",
-      "ts": 1797582643.829557
-    },
     {
       "source_title": "O‘qituvchilarga dekabr uchun avans kechikayotganiga munosabat bildirildi",
       "headline": "O'qituvchilarga dekabr avansi kechikmoqda!",
@@ -240,11 +234,17 @@
       "headline": "Muzlatkichga magnit yopishtirish zararlimi? 🔧❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/4b47c64d30af17b1bce322a63099f80d85dfd733093b9a2f63c6075fb6a7322b.webp",
       "ts": 1797751838.1510231
+    },
+    {
+      "source_title": "Oʻzbekistondagi maktablarda virtual o‘qituvchilar faoliyati yo‘lga qo‘yiladi",
+      "headline": "Virtual o'qituvchilar maktablarda yo'lga qo'yiladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/25735e7d254f9faca095f9f11145232aa84a1ae138c398b05130faf7857097cb.webp",
+      "ts": 1797755435.9809866
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797753637.4872353,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 8
+    "count": 9
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797735663.2897248,
+  "last_post_ts": 1797737452.3504677,
   "recent_posts": [
     {
       "source_title": "Xitoy—Qirg‘iziston—O‘zbekiston temiryo‘li 2031-yilda ishga tushadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797732034.7993627,
+    "last_ad_ts": 1797737452.3486595,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 204,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 66,
+      "ad_jcb": 67,
       "ad_alfa_plus": 18,
       "ad_universal_usta": 10,
       "ad_kiyim_1": 2,
@@ -274,7 +274,8 @@
     "permanent_index": 2,
     "day": "2026-12-20",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1797678052.8559337,
@@ -289,7 +290,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1797694230.7670436,
+      "ad_jcb": 1797737452.3486574,
       "ad_alfa_plus": 1797354048.0556366,
       "ad_universal_usta": 1797516033.5455415,
       "ad_kiyim_1": 1797240641.1523497,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797771650.5717995,
+  "last_post_ts": 1797773440.583764,
   "recent_posts": [
-    {
-      "source_title": "Нодирбек Абдусатторов Speed Chess Championship чорак финалига чиқди, энди у Карлсенга қарши ўйнайди",
-      "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi!⚔️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/h1gtnvkig9q43xVoVEA17975947921805_213536_og.webp?r=1797600199",
-      "ts": 1797600640.3980255
-    },
     {
       "source_title": "AVO bank aksiya doirasida mijozlarning mikroqarzlarini toʻlab bermoqda",
       "headline": "AVO bank mikroqarz aksiiyasi – yetti g'olib! 🎉💰",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 2025-yilda 45,5 mlrd m³ suv olindi 🌊",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/9a1ca00c86fffe4a99cdc0ac74cb12ace691503da6f03eec9f139c47cf89a646.webp",
       "ts": 1797771648.5686944
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev amaliy tashrif bilan Rossiyaga boradi",
+      "headline": "Shavkat Mirziyoyev Rossiyaga amaliy tashrif bilan boradi 🇷🇺",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/5f7431b279f3c8c61af1861f7006b845569ae22fe02c6bace65038047fe295a2.webp",
+      "ts": 1797773438.578842
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797769830.7620893,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 15
+    "count": 16
   }
 }

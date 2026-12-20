@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797744460.8918488,
+  "last_post_ts": 1797746441.1460364,
   "recent_posts": [
-    {
-      "source_title": "Taʼtil uzaytirilgani sababli xususiy maktab va OTMlarda tölov özgaradimi?",
-      "headline": "Ta'til uzaytirilgani sababli o'qish to'lovlari qanday o'zgaradi? 📚⚖️",
-      "image": "https://storage.kun.uz/source/1/HKzZwd0g9UGxe9-hegsZylcAbkDlBhRi.jpg",
-      "ts": 1797573658.67971
-    },
     {
       "source_title": "Bo‘stonliqning tog‘li hududlarida qor ko‘chish xavfi eʼlon qilindi",
       "headline": "Bo'stonliqda qor ko'chish xavfi e'lon qilindi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 14 yoshli bolani kalta qilgan yoshlar jinoiy ishi ochildi",
       "image": "https://www.gazeta.uz/media/img/2026/12/go8b6p3vt3248P8XlLC17977386216636_213587_og.webp?r=1797743158",
       "ts": 1797744458.88749
+    },
+    {
+      "source_title": "Ўзбекистон ва Қозоғистон ҳаво ифлосланишини камайтириш бўйича қўшма ҳаракатларни муҳокама қилди",
+      "headline": "Taza havo\" konsorsiyumi haqida muhim yangilik 🌍",
+      "image": "https://www.gazeta.uz/media/img/2026/12/nr043s9mdhbk9Xo8zBp17977452476673_213593_og.webp?r=1797746016",
+      "ts": 1797746439.1304903
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797742881.4149058,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 5
+    "count": 6
   }
 }

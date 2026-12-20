@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797739237.0895724,
+  "last_post_ts": 1797741043.2600455,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda ov qilişning yangi qoidalari belgilandi",
-      "headline": "Ov qilishning yangi qoidalari e'lon qilindi",
-      "image": "https://storage.kun.uz/source/1/5dOY1ljVZoeRvUaCjowo6L51kcnTEO4c.png",
-      "ts": 1797568252.1577332
-    },
     {
       "source_title": "Жавоҳир Синдаровнинг тасвиридан рекламада рухсатсиз фойдаланган фуқаро иши судга юборилди",
       "headline": "Жавоҳир Синдаров tasviridan ruxsatsiz foydalanish sudga yuborildi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda yashirin nasha xonasi aniqlandi 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/54551de8ecaf91b35262084a36579aa0630548829b7c61cba6343164950192b3.webp",
       "ts": 1797739234.9643266
+    },
+    {
+      "source_title": "Uch kunda Toshkentdan hududlarga 100 mingdan ortiq talaba yetkazildi",
+      "headline": "108 mingdan ortiq talaba Toshkentdan hududlarga yetkazildi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/1382f5d3c1516588f824bb80168ec93a3012ae688577db3e275792aa5450b4db.webp",
+      "ts": 1797741041.254624
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797737452.3486595,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 3
+    "count": 4
   }
 }

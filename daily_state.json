@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797759032.6059482,
+  "last_post_ts": 1797760848.8712032,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda dam olish kuni harorat yana pasayib, qator hududlarda qor yog‘ishi mumkin",
-      "headline": "Dam olish kunida harorat pasayadi, qator hududlarda qor yog'ishi mumkin",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/1d54095679b362036ac814a72ccdb28e8c5ae8eb346c4afa25c88900078ad4df.webp",
-      "ts": 1797588041.2118278
-    },
     {
       "source_title": "Toshkentda zavod seyfidan 1,2 mlrd so‘m o‘g‘irlagan santexnik 5,5 yilga qamaldi",
       "headline": "Toshkentda zavod seyfidan 1,2 mlrd so'm o'g'irlagan santexnik 5,5 yilga qamaldi",
@@ -240,11 +234,17 @@
       "headline": "Hafta boshida ko'p hududlarda qor yog'adi ❄️⛈️",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/48979005d2ebde49a1732adf6431eb0f35bac34c957d20dee18c51390bed1ca9.webp",
       "ts": 1797757255.4363136
+    },
+    {
+      "source_title": "O‘zbekistonda 4,6 ming kishi ona tilidan tashqari kamida 6 ta tilni biladi",
+      "headline": "O'zbekistonda 4,6 ming kishi 6 yoki undan ortiq tilni biladi 🌍📚",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/cc5467fbaa3ca4da666056f77e26ae1e10ebbaae1865948157d51b0db0917804.webp",
+      "ts": 1797760846.8668075
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797759032.601189,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 10
+    "count": 11
   }
 }

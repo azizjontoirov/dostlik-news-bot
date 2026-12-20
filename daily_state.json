@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797748234.2450507,
+  "last_post_ts": 1797750045.1970637,
   "recent_posts": [
-    {
-      "source_title": "Bo‘stonliqning tog‘li hududlarida qor ko‘chish xavfi eʼlon qilindi",
-      "headline": "Bo'stonliqda qor ko'chish xavfi e'lon qilindi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/9c75991cb35ea34cf8fb56cb90809f4c658e4b47d604a36c3434eb3766bf56a5.webp",
-      "ts": 1797577272.0243425
-    },
     {
       "source_title": "Samarqand shahrini aylanib oʻtuvchi 75 kilometrlik avtomobil yoʻli qurilishi mumkin",
       "headline": "Samarqandda 75 km uzunlikdagi aylanma avtomobil yo'li qurilishi taklifi 🚧🛣️",
@@ -240,11 +234,17 @@
       "headline": "Taza havo\" konsorsiyumi haqida muhim yangilik 🌍",
       "image": "https://www.gazeta.uz/media/img/2026/12/nr043s9mdhbk9Xo8zBp17977452476673_213593_og.webp?r=1797746016",
       "ts": 1797746439.1304903
+    },
+    {
+      "source_title": "Moskvada ko‘chada qolgan 150 nafar o‘zbekistonlik migrant xostelga joylashtirildi",
+      "headline": "O'zbekistonlik migrantlarga xostelda joy! 🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/989349eea3b53113188bcc067f76686133c2583dc977d8ff77f5b2fa8f2836f1.webp",
+      "ts": 1797750043.1923058
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797748234.2401762,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 6
+    "count": 7
   }
 }

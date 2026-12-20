@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797782445.9488993,
+  "last_post_ts": 1797784254.7684639,
   "recent_posts": [
-    {
-      "source_title": "«Ўзатом» ва Германиянинг Nukem компанияси АЭС қурилишини кузатиб бориш учун қўшма корхона ташкил этди",
-      "headline": "Ўзатом\" va Nukem birlashdi – Yadro qurilishida yangi hamkorlik! ⚡️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/m470dc7ppb9pc1xKDKC17976041897167_213553_og.webp?r=1797611219",
-      "ts": 1797611472.5227802
-    },
     {
       "source_title": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan yaxshiroq natija ko‘rsatdi",
       "headline": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan ustun!♟️",
@@ -240,11 +234,17 @@
       "headline": "Superliganing 2026-yilgi eng chiroyli goli aniqlandi!",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/f77c895f19c00d36793da548293bab17cf48cd7cfb333bbcf04a63e3e27ea5b4.webp",
       "ts": 1797782443.9453776
+    },
+    {
+      "source_title": "Xususiy maktablar qishki ta’tilni erta tugatib, dars boshlashi mumkinmi?",
+      "headline": "Xususiy maktablar qishki ta'tilni erta tugatib, dars boshlashi mumkinmi? 📚❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/446d3c27ade639009fec505ed598887864d836e941e7ad10fd710f54ba0ebff3.webp",
+      "ts": 1797784252.7653806
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797780633.7056057,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 19
+    "count": 20
   }
 }

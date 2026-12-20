@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797733839.426377,
+  "last_post_ts": 1797735663.2897248,
   "recent_posts": [
-    {
-      "source_title": "Бехзот Нарматов «жиддий камчиликлар» сабабли президент маслаҳатчиси лавозимидан озод этилди",
-      "headline": "Bexzot Narmatov lavozimidan ozod etildi",
-      "image": "https://www.gazeta.uz/media/img/2022/05/PzMRwR16528669410815_b.jpg",
-      "ts": 1797562839.338358
-    },
     {
       "source_title": "Xitoy—Qirg‘iziston—O‘zbekiston temiryo‘li 2031-yilda ishga tushadi",
       "headline": "Xitoy‑Qirg'iziston‑O'zbekiston temiryo'li 2031‑yilda ishga tushadi 🚂🌍",
@@ -240,11 +234,17 @@
       "headline": "Jizzaxdagi mehmonxonada 6,7 mlrd so'mlik tabiiy gazdan noqonuniy foydalanish aniqlandi ⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/f66190bbe4ee77a084bbd0f88d3bc0d1194d2395ba8eabfb9a517c8e95eb794f.webp",
       "ts": 1797733837.4228852
+    },
+    {
+      "source_title": "Toshkentda ikki ayolni Turkiyada fohishalikka jalb qilmoqchi bo‘lgan shaxslar ushlandi",
+      "headline": "Toshkentda odam savdosi bo'yicha yangi ishga tushdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/19/f861c58d485f964c9469fca136805549a5d8227eac3f63783ff76e1ed65c6c0c.webp",
+      "ts": 1797735661.2858303
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797732034.7993627,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 1
+    "count": 2
   }
 }

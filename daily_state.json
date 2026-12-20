@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797780633.7081933,
+  "last_post_ts": 1797782445.9488993,
   "recent_posts": [
-    {
-      "source_title": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo‘sh ish o‘rinlari e’lon qilindi",
-      "headline": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo'sh ish o'rinlari! 🚗💶",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/74c20c82994094cc64a84a7c5f4a118ddc47b1fd456a33621f5c2df734aaf58b.webp",
-      "ts": 1797609647.4498208
-    },
     {
       "source_title": "«Ўзатом» ва Германиянинг Nukem компанияси АЭС қурилишини кузатиб бориш учун қўшма корхона ташкил этди",
       "headline": "Ўзатом\" va Nukem birlashdi – Yadro qurilishida yangi hamkorlik! ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi 📹🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/65dd7f347ac4d86e62572b76ffbee8d2a308cfd00efe6a031932c618be594f3c.webp",
       "ts": 1797778846.5617905
+    },
+    {
+      "source_title": "Superliganing 2026-yilgi mavsumi eng chiroyli goli aniqlandi (video)",
+      "headline": "Superliganing 2026-yilgi eng chiroyli goli aniqlandi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/f77c895f19c00d36793da548293bab17cf48cd7cfb333bbcf04a63e3e27ea5b4.webp",
+      "ts": 1797782443.9453776
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797780633.7056057,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 18
+    "count": 19
   }
 }

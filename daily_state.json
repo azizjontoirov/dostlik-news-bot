@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797766254.0319004,
+  "last_post_ts": 1797768043.7878594,
   "recent_posts": [
-    {
-      "source_title": "Qashqadaryoda 2,5 ming kishilik to‘y qilgan fuqaro 4,4 mln so‘m jarimaga tortildi",
-      "headline": "Qashqadaryoda 2,5 ming kishilik to'yda 4,4 mln so'm jarima! 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/62bb29c65742dc4d517595ca9d7039fddfbba857f01b88d201cb7c6e22aeb24f.webp",
-      "ts": 1797595262.7966557
-    },
     {
       "source_title": "«Транспорт йўналишларини диверсификация қилишнинг бир қисми». Экспертлар — Ўзбекистон ва Қозоғистоннинг «Трамп маршрути»га қўшилиши ҳақида",
       "headline": "Transport yo'nalishlarini diversifikatsiya qilish: “Trump marshruti”ga qo'shilish",
@@ -240,11 +234,17 @@
       "headline": "Moskvada 150 nafar o'zbekistonlik migrant hostelga joylashtirildi 🏨🇺🇿",
       "image": "https://storage.kun.uz/source/1/fmDp2ncs3HElUgwsHqwJbKdsq6Obhkv9.jpg",
       "ts": 1797766252.0286522
+    },
+    {
+      "source_title": "Condor Energies ускунадаги носозлик сабабли Ўзбекистонда газ қазиб олишни вақтинча чеклади",
+      "headline": "Condor Energies uskunasidagi nosozlik tufayli gaz qazib olish vaqtincha to'xtadi ⚡️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/d7ueu7cin7f12XmvdmY17977618469647_213601_og.webp?r=1797765068",
+      "ts": 1797768041.7837696
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797764436.6941264,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 13
+    "count": 14
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797775238.5495105,
+  "last_post_ts": 1797777049.4934425,
   "recent_posts": [
-    {
-      "source_title": "AVO bank aksiya doirasida mijozlarning mikroqarzlarini toʻlab bermoqda",
-      "headline": "AVO bank mikroqarz aksiiyasi – yetti g'olib! 🎉💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/4dd7c0aed3726f9828d66547ad699f37799049f3320987470a4544f0d72bb8de.webp",
-      "ts": 1797604247.361215
-    },
     {
       "source_title": "Farğona viloyatida “Özbekiston – Turkiya” maxsus sanoat zonasi taşkil etiladi",
       "headline": "Far'gona viloyatida “O'zbekiston‑Turkiya” maxsus sanoat zonasi tashkil etiladi 🚀🏭",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Rossiyaga amaliy tashrif bilan boradi 🇷🇺",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/5f7431b279f3c8c61af1861f7006b845569ae22fe02c6bace65038047fe295a2.webp",
       "ts": 1797773438.578842
+    },
+    {
+      "source_title": "Şavkat Mirziyoyev amaliy taşrif bilan Sankt-Peterburgga boradi",
+      "headline": "Şavkat Mirziyoyev amaliy tashrif bilan Sankt‑Peterburgga boradi",
+      "image": "https://storage.kun.uz/source/1/QiE1cFQIOLtQt0S-f1ZK9XXNekSfs_yI.jpg",
+      "ts": 1797777047.4889545
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797775238.5469995,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 16
+    "count": 17
   }
 }

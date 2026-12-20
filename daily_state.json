@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797755437.984857,
+  "last_post_ts": 1797757257.514589,
   "recent_posts": [
-    {
-      "source_title": "O‘qituvchilarga dekabr uchun avans kechikayotganiga munosabat bildirildi",
-      "headline": "O'qituvchilarga dekabr avansi kechikmoqda!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/ef9f1d64928a5378eb06279065fa883c29e39f7d39968c6df4ff89893a1c680a.webp",
-      "ts": 1797584448.0868893
-    },
     {
       "source_title": "O‘zbekistonda dam olish kuni harorat yana pasayib, qator hududlarda qor yog‘ishi mumkin",
       "headline": "Dam olish kunida harorat pasayadi, qator hududlarda qor yog'ishi mumkin",
@@ -240,11 +234,17 @@
       "headline": "Virtual o'qituvchilar maktablarda yo'lga qo'yiladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/25735e7d254f9faca095f9f11145232aa84a1ae138c398b05130faf7857097cb.webp",
       "ts": 1797755435.9809866
+    },
+    {
+      "source_title": "Hafta boshida O‘zbekistonning aksariyat hududlarida qor yog‘adi",
+      "headline": "Hafta boshida ko'p hududlarda qor yog'adi ❄️⛈️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/48979005d2ebde49a1732adf6431eb0f35bac34c957d20dee18c51390bed1ca9.webp",
+      "ts": 1797757255.4363136
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797753637.4872353,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 9
+    "count": 10
   }
 }

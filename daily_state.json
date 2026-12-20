@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797777049.4934425,
+  "last_post_ts": 1797778848.566153,
   "recent_posts": [
-    {
-      "source_title": "Farğona viloyatida “Özbekiston – Turkiya” maxsus sanoat zonasi taşkil etiladi",
-      "headline": "Far'gona viloyatida “O'zbekiston‑Turkiya” maxsus sanoat zonasi tashkil etiladi 🚀🏭",
-      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
-      "ts": 1797606051.8967845
-    },
     {
       "source_title": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo‘sh ish o‘rinlari e’lon qilindi",
       "headline": "Maosh 1300 yevro: Slovakiyada avtotexniklar uchun bo'sh ish o'rinlari! 🚗💶",
@@ -240,11 +234,17 @@
       "headline": "Şavkat Mirziyoyev amaliy tashrif bilan Sankt‑Peterburgga boradi",
       "image": "https://storage.kun.uz/source/1/QiE1cFQIOLtQt0S-f1ZK9XXNekSfs_yI.jpg",
       "ts": 1797777047.4889545
+    },
+    {
+      "source_title": "“Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi",
+      "headline": "Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi 📹🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/65dd7f347ac4d86e62572b76ffbee8d2a308cfd00efe6a031932c618be594f3c.webp",
+      "ts": 1797778846.5617905
     }
   ],
   "morning_sent_date": "2026-12-20",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797775238.5469995,
@@ -307,6 +307,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-20",
-    "count": 17
+    "count": 18
   }
 }

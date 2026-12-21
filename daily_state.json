@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797843646.177802,
+  "last_post_ts": 1797845435.2817125,
   "recent_posts": [
     {
       "source_title": "Бозор назорати тўғрисидаги қонун имзоланди. Асосий тафсилотлар",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797840039.206535,
+    "last_ad_ts": 1797845435.2768915,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 207,
+      "ad_flour": 208,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 206,
@@ -276,10 +276,10 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1797829240.7105043,
+      "ad_flour": 1797845435.276889,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797834635.4945776,

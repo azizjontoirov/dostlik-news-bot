@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797820263.3952053,
+  "last_post_ts": 1797822044.496604,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон темирйўллари ривожланишини қандай муаммолар чекламоқда? ОТБ институти тадқиқоти",
-      "headline": "Uzbekistan temiryo'llarining rivojlanishi: muammolar va yechimlar",
-      "image": "https://www.gazeta.uz/media/img/2021/04/NMwEMq16195037613211_b.jpg",
-      "ts": 1797649248.1600182
-    },
     {
       "source_title": "Bugun Toşkentdan Urgançga talabalar uçun qöşimça poyezd jönaydi",
       "headline": "Talabalarga qo'shimcha poyezd!",
@@ -240,11 +234,17 @@
       "headline": "21‑27 dekabrda ob‑havo prognozi – Sibir anti tsikloni keladi",
       "image": "https://www.gazeta.uz/media/img/2025/12/tr8kj1ff4ruv7SYTf6r17660403049106_213606_og.webp?r=1797815243",
       "ts": 1797820261.3917072
+    },
+    {
+      "source_title": "Namanganda 89 mln so‘mdan ortiq qalbaki pul aniqlandi",
+      "headline": "Namanganda 89 mln so'mdan ortiq qalbaki pul aniqlandi 💰🚔",
+      "image": "https://gocdn.daryo.uz/large/2026/12/20/609a20dc22c94c92c8c94f9cb6a628d6eaefa3a27926ee38ee55b1138fa68793.webp",
+      "ts": 1797822042.4924855
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797818434.4215803,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 1
+    "count": 2
   }
 }

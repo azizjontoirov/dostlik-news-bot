@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797836465.07591,
+  "last_post_ts": 1797838239.8636134,
   "recent_posts": [
-    {
-      "source_title": "Germaniyada özbek tili maktabi oçilişi mumkin",
-      "headline": "Germaniyada o'zbek tili maktabi ochilishi mumkin 📚",
-      "image": "https://storage.kun.uz/source/1/eCfymMIdX8_jmER4reBIcbiN3Xk7E1J0.webp",
-      "ts": 1797665446.7063015
-    },
     {
       "source_title": "O‘zbekistonda AES qurilishini nazorat qilish uchun Germaniya kompaniyasi bilan qo‘shma korxona tashkil etiladi",
       "headline": "O'zatom” va NUKEM qo'shma korxona tashkil etdi – AES qurilishini nazorat qiladi",
@@ -240,11 +234,17 @@
       "headline": "Yangi yil oldi super arzon narxlar! 🎉🛒",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/004454223c949377ec788f12bc6b035ce5b2cdb5873a8d90fec1670b066bcc54.webp",
       "ts": 1797836463.0723164
+    },
+    {
+      "source_title": "Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi",
+      "headline": "Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi 🥊🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/81afc57549f1c052902c4855420b02543bb165ec3184ee0e32d0d7024fbf4052.webp",
+      "ts": 1797838237.858725
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797834635.4945807,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 7
+    "count": 8
   }
 }

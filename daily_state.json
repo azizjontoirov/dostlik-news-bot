@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797852642.5867002,
+  "last_post_ts": 1797854443.306868,
   "recent_posts": [
-    {
-      "source_title": "Farg‘onada tarix fani o‘qituvchisi oyiga 30 million so‘m maosh olayotgani ma’lum bo‘ldi",
-      "headline": "Farg'onada tarix o'qituvchisining oy maoshi 30 mln so'm! 📚💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/03e853153dbe265714018b521573d20b6f0eafd29a98d4fbb81244d723e32da5.webp",
-      "ts": 1797681645.010609
-    },
     {
       "source_title": "O‘zbekiston va Qozog‘iston chegarasidagi o‘tkazish punktlarida navbatlarni qisqartirish bo‘yicha qo‘shma reja ishlab chiqiladi",
       "headline": "O'zbekiston‑Qozog'iston chegarasida navbatlarni qisqartirish rejasi 🚗⏱️",
@@ -240,11 +234,17 @@
       "headline": "Uklon 2026‑yil yakunlari: 159 mln so'm choychaqa, 40 ming soatdan ortiq muloqot! 🚗💬",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/3501d183023b84cb58f400f3c90e99ad248e9565184138e27fe1bd8920b750e1.webp",
       "ts": 1797852640.582066
+    },
+    {
+      "source_title": "Noyabr oyida kiberfiribgarlik ortidan ko‘rilgan zarar 33,1 mlrd so‘mdan oshdi",
+      "headline": "Noyabr oyida kiberfiribgarlik zarar 33,1 mlrd so'mdan oshdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/9edf49a11090e28eba4b1cd96874e21deed9a1175bf53a54463c4cab7e52466e.webp",
+      "ts": 1797854441.2816527
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797850851.8594825,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 13
+    "count": 14
   }
 }

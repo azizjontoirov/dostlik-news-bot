@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797827449.7852519,
+  "last_post_ts": 1797829240.736688,
   "recent_posts": [
     {
       "source_title": "Özbekiston maktablarida virtual öqituvçilar paydo böladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797823834.109118,
+    "last_ad_ts": 1797829240.710507,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 206,
+      "ad_flour": 207,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 205,
@@ -275,10 +275,11 @@
     "day": "2026-12-21",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797764436.6941237,
+      "ad_flour": 1797829240.7105043,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797818434.4215777,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797834635.496861,
+  "last_post_ts": 1797836465.07591,
   "recent_posts": [
-    {
-      "source_title": "Germaniyadagi qölyozmadan Lutfiyning 30 dan ortiq yangi şeʼri topildi",
-      "headline": "Germaniyadagi qölyozmadan Lutfiyning 30+ yangi she'ri topildi 📜",
-      "image": "https://storage.kun.uz/source/1/8GfPz7JOTSXC0LV2fL49i_c3DP4E-PUW.png",
-      "ts": 1797663647.3988643
-    },
     {
       "source_title": "Germaniyada özbek tili maktabi oçilişi mumkin",
       "headline": "Germaniyada o'zbek tili maktabi ochilishi mumkin 📚",
@@ -240,11 +234,17 @@
       "headline": "Qirg'iziston prezidenti elektrni tejamagan amaldorlar haydalishi haqida ogohlantirdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/3781b4c0ca2f29eac1bbb6ec9abc8c06d6271ff4e1ae1ec7e93bbe58d6aea240.webp",
       "ts": 1797832842.5285857
+    },
+    {
+      "source_title": "Yangi yil oldi Super arzon narxlar: DISKONT’da 65 foizgacha chegirmalar va maxsus takliflar",
+      "headline": "Yangi yil oldi super arzon narxlar! 🎉🛒",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/004454223c949377ec788f12bc6b035ce5b2cdb5873a8d90fec1670b066bcc54.webp",
+      "ts": 1797836463.0723164
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797834635.4945807,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797841841.999041,
+  "last_post_ts": 1797843646.177802,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ishlab chiqaruvchilar mahsulotlarga davlat tilidagi yo‘riqnomani ilova qilishi shart bo‘ladi",
-      "headline": "Mahsulotlarga davlat tilidagi yo'riqnoma qo'shilishi shart! 📄🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/2ac56fb0da14f61f9c82914057506b7e4b37a5ad198bb842ac4eef0ac1816ca6.webp",
-      "ts": 1797670844.1268423
-    },
     {
       "source_title": "Бозор назорати тўғрисидаги қонун имзоланди. Асосий тафсилотлар",
       "headline": "Bozor nazorati to'g'risidagi qonun imzolandi",
@@ -240,11 +234,17 @@
       "headline": "Markaziy bank raqobat indeksini ishlab chiqadi",
       "image": "https://www.gazeta.uz/media/img/2025/11/48ByIB17627618548840_213637_og.webp?r=1797841394",
       "ts": 1797841839.9946854
+    },
+    {
+      "source_title": "Qimmatbaho kosmetikasiz ham terini parvarishlash mumkin: yosh ko‘rinishga yordam beradigan 6 ta odat",
+      "headline": "Qimmatbaho kosmetikasiz ham yosh ko'rinishga erishing ✨💧",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/f07ff957e99d2f200a2458cb5955d4cbc5018b6d1b1be42aee3a9e57f6cfcb4d.webp",
+      "ts": 1797843644.173742
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797840039.206535,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 9
+    "count": 10
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797825644.4644659,
+  "last_post_ts": 1797827449.7852519,
   "recent_posts": [
-    {
-      "source_title": "Speed Chess Championship. Nodirbek Abdusattorov Magnus Karlsenga mag‘lub bo‘ldi",
-      "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi⚔️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/c552ab4e96d4669a414968e312239f246dc5314e76bd540a8a171e3bcc945473.webp",
-      "ts": 1797654636.0333107
-    },
     {
       "source_title": "Özbekiston maktablarida virtual öqituvçilar paydo böladi",
       "headline": "Maktablarda virtual o'qituvchilar! 🤖",
@@ -240,11 +234,17 @@
       "headline": "Namangan aeroportida tuman sababli samolyotlar qabul qilinmaydi ✈️",
       "image": "https://storage.kun.uz/source/1/rKFAZEJe6SZ5Lp37woR6kg7RqeKXPbth.jpg",
       "ts": 1797825642.459741
+    },
+    {
+      "source_title": "Özbekiston Saudiya Arabistonida 3 600 kvadrat metrlik pavilon quradi",
+      "headline": "Özbekiston Saudiya Arabistonida 3 600 m² pavilon quradi 🌍",
+      "image": "https://storage.kun.uz/source/1/Lr36cJCoYb6juOimVbwGmHDR_QHSB8zq.jpg",
+      "ts": 1797827447.7825637
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797823834.109118,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 3
+    "count": 4
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797868845.2692592,
+  "last_post_ts": 1797870643.978753,
   "recent_posts": [
-    {
-      "source_title": "Muzlatkichdagi mahsulotlar inson haqida nimalarni oshkor qiladi?",
-      "headline": "Muzlatkichdagi mahsulotlar yoshlar hayotini qanday ko'rsatadi? 🧊📊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/47d01f15ce4840caff2fc112ed97b58e3d1818d7a2a9b39933d1acf7cf440d92.webp",
-      "ts": 1797697840.653748
-    },
     {
       "source_title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
       "headline": "Jizzaxdagi mehmonxonada 6,7 mlrd so'mlik tabiiy gazdan noqonuniy foydalanish aniqlandi ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Kuz mavsumida 26 ming gektar yangi bog'‑tokzor barpo etildi 🌱",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/ea8c6c36c3725740db7c850813cdc56afba748dc3e319ada4f26433b4f1a0548.webp",
       "ts": 1797868843.263705
+    },
+    {
+      "source_title": "Садир Жапаров Қирғизистон, Қозоғистон ва Ўзбекистонда электр танқислиги борлигини айтди",
+      "headline": "Sadír Japarov: Qirg'iziston, Qozog'iston va O'zbekistonda elektr tanqisligi bor",
+      "image": "https://www.gazeta.uz/media/img/2026/12/ruap3th8qv180zYxzRv17978688701154_213683_og.webp?r=1797870450",
+      "ts": 1797870641.9741158
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797867033.9743419,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 19
+    "count": 20
   }
 }

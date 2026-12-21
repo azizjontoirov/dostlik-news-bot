@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797847246.9176545,
+  "last_post_ts": 1797849041.905744,
   "recent_posts": [
-    {
-      "source_title": "Toshkent tumanida bog‘cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqidagi xabarlar o‘rganilmoqda",
-      "headline": "Toshkent tumanida bog'cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqida da'vo o'rganilmoqda",
-      "image": "https://gocdn.daryo.uz/large/2026/11/30/6b13847ebbe7647a25b875abaa5785bdfe962d69b108d75e804e32b8d169696b.webp",
-      "ts": 1797676243.3585947
-    },
     {
       "source_title": "Tokenlaştirilgan sukuk – nima u?",
       "headline": "Tokenlashtirilgan sukuk – nima? 📊💡",
@@ -240,11 +234,17 @@
       "headline": "Onkologiya markazida navbat muammosi hal qilindi 🏥✅",
       "image": "https://storage.kun.uz/source/1/u7AG5ow7P9CXlMZU4Ry0aex3ZC6cKuYp.jpg",
       "ts": 1797847244.9127684
+    },
+    {
+      "source_title": "Bolalar nafaqasi qisqarishi: tejamkorlikmi yoki mezonlardagi bosim?",
+      "headline": "Bolalar nafaqasining qisqarishi – tejamkorlikmi yoki mezonlardagi bosim? 📉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/5f01e30baa60bbc8dd9169765fcac6f346e6883b74e02401c5d89ffaff149571.webp",
+      "ts": 1797849039.889674
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797845435.2768915,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 11
+    "count": 12
   }
 }

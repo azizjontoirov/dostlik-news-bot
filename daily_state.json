@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797850851.861429,
+  "last_post_ts": 1797852642.5867002,
   "recent_posts": [
-    {
-      "source_title": "Tokenlaştirilgan sukuk – nima u?",
-      "headline": "Tokenlashtirilgan sukuk – nima? 📊💡",
-      "image": "https://storage.kun.uz/source/1/tUNu1sLQsoHws06yCKFpZXNLEt4X0fkF.png",
-      "ts": 1797679835.0940495
-    },
     {
       "source_title": "Farg‘onada tarix fani o‘qituvchisi oyiga 30 million so‘m maosh olayotgani ma’lum bo‘ldi",
       "headline": "Farg'onada tarix o'qituvchisining oy maoshi 30 mln so'm! 📚💰",
@@ -240,11 +234,17 @@
       "headline": "Bolalar nafaqasining qisqarishi – tejamkorlikmi yoki mezonlardagi bosim? 📉",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/5f01e30baa60bbc8dd9169765fcac6f346e6883b74e02401c5d89ffaff149571.webp",
       "ts": 1797849039.889674
+    },
+    {
+      "source_title": "159 mln so‘m choychaqa va 40 ming soatdan ortiq muloqot: Uklon 2026-yil yakunlarini sarhisob qildi",
+      "headline": "Uklon 2026‑yil yakunlari: 159 mln so'm choychaqa, 40 ming soatdan ortiq muloqot! 🚗💬",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/3501d183023b84cb58f400f3c90e99ad248e9565184138e27fe1bd8920b750e1.webp",
+      "ts": 1797852640.582066
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797850851.8594825,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 12
+    "count": 13
   }
 }

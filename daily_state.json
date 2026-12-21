@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797823834.1111758,
+  "last_post_ts": 1797825644.4644659,
   "recent_posts": [
-    {
-      "source_title": "Bugun Toşkentdan Urgançga talabalar uçun qöşimça poyezd jönaydi",
-      "headline": "Talabalarga qo'shimcha poyezd!",
-      "image": "https://storage.kun.uz/source/1/nbUxeGiBuiBF5wmMH7QXLJ6sTKPuQ2vo.jpg",
-      "ts": 1797652839.5563054
-    },
     {
       "source_title": "Speed Chess Championship. Nodirbek Abdusattorov Magnus Karlsenga mag‘lub bo‘ldi",
       "headline": "Nodirbek Abdusattorov Speed Chess Championshipda chorak finalga yetdi⚔️",
@@ -240,11 +234,17 @@
       "headline": "Namanganda 89 mln so'mdan ortiq qalbaki pul aniqlandi 💰🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/609a20dc22c94c92c8c94f9cb6a628d6eaefa3a27926ee38ee55b1138fa68793.webp",
       "ts": 1797822042.4924855
+    },
+    {
+      "source_title": "Tuman sababli Namangan aeroportida samolyotlarni qabul qiliş çeklandi",
+      "headline": "Namangan aeroportida tuman sababli samolyotlar qabul qilinmaydi ✈️",
+      "image": "https://storage.kun.uz/source/1/rKFAZEJe6SZ5Lp37woR6kg7RqeKXPbth.jpg",
+      "ts": 1797825642.459741
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797823834.109118,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 2
+    "count": 3
   }
 }

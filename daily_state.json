@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797840039.2097254,
+  "last_post_ts": 1797841841.999041,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda AES qurilishini nazorat qilish uchun Germaniya kompaniyasi bilan qo‘shma korxona tashkil etiladi",
-      "headline": "O'zatom” va NUKEM qo'shma korxona tashkil etdi – AES qurilishini nazorat qiladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/bc6d0c07fdff8998638c8ccbd59771755191b1f43564eca426f6df1c7a90fe20.webp",
-      "ts": 1797669040.368763
-    },
     {
       "source_title": "O‘zbekistonda ishlab chiqaruvchilar mahsulotlarga davlat tilidagi yo‘riqnomani ilova qilishi shart bo‘ladi",
       "headline": "Mahsulotlarga davlat tilidagi yo'riqnoma qo'shilishi shart! 📄🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi 🥊🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/81afc57549f1c052902c4855420b02543bb165ec3184ee0e32d0d7024fbf4052.webp",
       "ts": 1797838237.858725
+    },
+    {
+      "source_title": "Марказий банк Ўзбекистон товар бозорларидаги рақобат индексини ишлаб чиқади",
+      "headline": "Markaziy bank raqobat indeksini ishlab chiqadi",
+      "image": "https://www.gazeta.uz/media/img/2025/11/48ByIB17627618548840_213637_og.webp?r=1797841394",
+      "ts": 1797841839.9946854
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797840039.206535,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 8
+    "count": 9
   }
 }

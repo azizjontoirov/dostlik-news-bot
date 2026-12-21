@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797863446.6868494,
+  "last_post_ts": 1797865247.10038,
   "recent_posts": [
-    {
-      "source_title": "Buxoro va Farg‘ona Soliq boshqarmalarining mas’ul shaxslari korrupsiya holatlari ortidan ishdan olindi",
-      "headline": "Buxoro va Farg'ona soliq boshqarmalarida korrupsiya ishi – mas'ul shaxslar ishdan olindi ⚖️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/1a9df728a25adf80b9130d2a9bbfb7615efca856c2805356384b1125cf27354d.webp",
-      "ts": 1797692463.4926443
-    },
     {
       "source_title": "Zomin tumanidagi xonadonlardan birida 62 mingdan ortiq noqonuniy pirotexnika vositalari borligi aniqlandi",
       "headline": "Zomin tumanida 62 000+ noqonuniy pirotexnika vositalari aniqlandi ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda uylar yaxshi isimayaptimi? 📞",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/48109da6aeeb09666ac89d63e19d8e1703989d3f65fa2bed368eabc0effb8388.webp",
       "ts": 1797863444.682656
+    },
+    {
+      "source_title": "Samarqandga ko‘chalarni supuruvchi va yuvuvchi 10 ta maxsus texnika olib kelindi",
+      "headline": "Samarqandga 10 ta maxsus ko'cha supurish‑yuvish texnikasi keldi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/2fe77711e7b21ac625054af2a58814862426d7fa3a94859ecac3718df63c525a.webp",
+      "ts": 1797865245.096742
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797861638.9314423,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 17
+    "count": 18
   }
 }

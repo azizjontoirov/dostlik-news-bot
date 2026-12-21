@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797867033.9778714,
+  "last_post_ts": 1797868845.2692592,
   "recent_posts": [
-    {
-      "source_title": "Zomin tumanidagi xonadonlardan birida 62 mingdan ortiq noqonuniy pirotexnika vositalari borligi aniqlandi",
-      "headline": "Zomin tumanida 62 000+ noqonuniy pirotexnika vositalari aniqlandi ⚠️",
-      "image": "https://storage.kun.uz/source/1/kEUK0c8phfItK9kweK_PF56K3ziSZS1c.jpg",
-      "ts": 1797696041.0927653
-    },
     {
       "source_title": "Muzlatkichdagi mahsulotlar inson haqida nimalarni oshkor qiladi?",
       "headline": "Muzlatkichdagi mahsulotlar yoshlar hayotini qanday ko'rsatadi? 🧊📊",
@@ -240,11 +234,17 @@
       "headline": "Samarqandga 10 ta maxsus ko'cha supurish‑yuvish texnikasi keldi",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/2fe77711e7b21ac625054af2a58814862426d7fa3a94859ecac3718df63c525a.webp",
       "ts": 1797865245.096742
+    },
+    {
+      "source_title": "O‘zbekistonda kuz mavsumida 26 ming gektar yangi bog‘ va tokzor barpo etildi",
+      "headline": "Kuz mavsumida 26 ming gektar yangi bog'‑tokzor barpo etildi 🌱",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/ea8c6c36c3725740db7c850813cdc56afba748dc3e319ada4f26433b4f1a0548.webp",
+      "ts": 1797868843.263705
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797867033.9743419,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 18
+    "count": 19
   }
 }

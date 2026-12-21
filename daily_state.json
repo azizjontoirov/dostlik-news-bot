@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797856232.0935476,
+  "last_post_ts": 1797858044.9409518,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston va Qozog‘iston chegarasidagi o‘tkazish punktlarida navbatlarni qisqartirish bo‘yicha qo‘shma reja ishlab chiqiladi",
-      "headline": "O'zbekiston‑Qozog'iston chegarasida navbatlarni qisqartirish rejasi 🚗⏱️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/ac305acab2db615a1d4ad7556b1af2da460d3ea509c6d2ce608147adfbcea302.webp",
-      "ts": 1797685254.0447757
-    },
     {
       "source_title": "Sindorovning g‘alabasidan keyin O‘zbekistonda shaxmat ilovalariga qiziqish keskin oshdi",
       "headline": "Sindorov g'alabasi shaxmat ilovalariga qiziqishni yuksalttirdi! ♟️",
@@ -240,11 +234,17 @@
       "headline": "Noyabr oyida kiberfiribgarlik zarar 33,1 mlrd so'mdan oshdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/9edf49a11090e28eba4b1cd96874e21deed9a1175bf53a54463c4cab7e52466e.webp",
       "ts": 1797854441.2816527
+    },
+    {
+      "source_title": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni «qonundagi öğri» maqomiga kötardi - OAV",
+      "headline": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni “qonundagi o'g'ri” maqomiga ko'tarish 🕵️‍♂️⚖️",
+      "image": "https://storage.kun.uz/source/1/HY33-GcSOqDZmo726Lek6zrh9MfG4Jg4.jpg",
+      "ts": 1797858042.9366376
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797856232.0915632,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 14
+    "count": 15
   }
 }

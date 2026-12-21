@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797845435.2817125,
+  "last_post_ts": 1797847246.9176545,
   "recent_posts": [
-    {
-      "source_title": "Бозор назорати тўғрисидаги қонун имзоланди. Асосий тафсилотлар",
-      "headline": "Bozor nazorati to'g'risidagi qonun imzolandi",
-      "image": "https://www.gazeta.uz/media/img/2021/12/OmulW116394706485554_b.jpg",
-      "ts": 1797674438.408305
-    },
     {
       "source_title": "Toshkent tumanida bog‘cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqidagi xabarlar o‘rganilmoqda",
       "headline": "Toshkent tumanida bog'cha tarbiyachisi bolaga jismoniy kuch ishlatgani haqida da'vo o'rganilmoqda",
@@ -240,11 +234,17 @@
       "headline": "Qimmatbaho kosmetikasiz ham yosh ko'rinishga erishing ✨💧",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/f07ff957e99d2f200a2458cb5955d4cbc5018b6d1b1be42aee3a9e57f6cfcb4d.webp",
       "ts": 1797843644.173742
+    },
+    {
+      "source_title": "Onkologiya markazidagi navbatlarga texnik muammolar sabab bölgani aytildi",
+      "headline": "Onkologiya markazida navbat muammosi hal qilindi 🏥✅",
+      "image": "https://storage.kun.uz/source/1/u7AG5ow7P9CXlMZU4Ry0aex3ZC6cKuYp.jpg",
+      "ts": 1797847244.9127684
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797845435.2768915,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 10
+    "count": 11
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797861638.9343476,
+  "last_post_ts": 1797863446.6868494,
   "recent_posts": [
-    {
-      "source_title": "Internet orqali savdo qilişga doir yangi talablar joriy etildi",
-      "headline": "Internet orqali savdo yangi talablar bilan! 📦🛒",
-      "image": "https://storage.kun.uz/source/1/eWuw3PxpFU0gwl9wSOXOOXC-zVOlUTCa.webp",
-      "ts": 1797690655.5850017
-    },
     {
       "source_title": "Buxoro va Farg‘ona Soliq boshqarmalarining mas’ul shaxslari korrupsiya holatlari ortidan ishdan olindi",
       "headline": "Buxoro va Farg'ona soliq boshqarmalarida korrupsiya ishi – mas'ul shaxslar ishdan olindi ⚖️",
@@ -240,11 +234,17 @@
       "headline": "Göşt va çorva narxi oshdi 📈",
       "image": "https://storage.kun.uz/source/1/JVbh5wHvTzkBI7iuJUS-28vmDgdkvNRh.jpg",
       "ts": 1797859840.278507
+    },
+    {
+      "source_title": "Toshkentda uylar yaxshi isimayaptimi? Qayerga murojaat qilish mumkin — telefon raqamlari",
+      "headline": "Toshkentda uylar yaxshi isimayaptimi? 📞",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/48109da6aeeb09666ac89d63e19d8e1703989d3f65fa2bed368eabc0effb8388.webp",
+      "ts": 1797863444.682656
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797861638.9314423,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 16
+    "count": 17
   }
 }

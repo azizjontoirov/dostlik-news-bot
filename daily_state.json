@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797786044.3318784,
+  "last_post_ts": 1797820263.3952053,
   "recent_posts": [
-    {
-      "source_title": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan yaxshiroq natija ko‘rsatdi",
-      "headline": "Javohir Sindorov 21 yoshgacha Magnus Karlsendan ustun!♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/18/c310ffaae637853ca3621ede86cadac22b616afa540a5d078ae6d6de9d5c3a54.webp",
-      "ts": 1797647438.9103599
-    },
     {
       "source_title": "Ўзбекистон темирйўллари ривожланишини қандай муаммолар чекламоқда? ОТБ институти тадқиқоти",
       "headline": "Uzbekistan temiryo'llarining rivojlanishi: muammolar va yechimlar",
@@ -240,11 +234,17 @@
       "headline": "Xususiy maktablar qishki ta'tilni erta tugatib, dars boshlashi mumkinmi? 📚❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/20/446d3c27ade639009fec505ed598887864d836e941e7ad10fd710f54ba0ebff3.webp",
       "ts": 1797784252.7653806
+    },
+    {
+      "source_title": "Ўзбекистонда 21−27 декабрь кунлари об-ҳаво қандай бўлади? Gazeta шарҳи",
+      "headline": "21‑27 dekabrda ob‑havo prognozi – Sibir anti tsikloni keladi",
+      "image": "https://www.gazeta.uz/media/img/2025/12/tr8kj1ff4ruv7SYTf6r17660403049106_213606_og.webp?r=1797815243",
+      "ts": 1797820261.3917072
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797818434.4215803,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-20",
-    "count": 20
+    "day": "2026-12-21",
+    "count": 1
   }
 }

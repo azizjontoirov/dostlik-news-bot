@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797831037.4513881,
+  "last_post_ts": 1797832844.5323699,
   "recent_posts": [
-    {
-      "source_title": "Odamlar emlaşdan nega qörqişining sabablari oçiqlandi",
-      "headline": "Odamlar emlashdan nega qo'rqishadi?",
-      "image": "https://storage.kun.uz/source/1/_xY8bi3MYML5HQp_5NDv86TAMVh8ErRW.webp",
-      "ts": 1797660045.86307
-    },
     {
       "source_title": "Germaniyadagi qölyozmadan Lutfiyning 30 dan ortiq yangi şeʼri topildi",
       "headline": "Germaniyadagi qölyozmadan Lutfiyning 30+ yangi she'ri topildi 📜",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkentda U‑20 Jahon chempionati uchun zamonaviy stadion qurilmoqda",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/54d8611e4afce3f38549a2cee73e9afb949732bfa80cac1b904e30df56dfa778.webp",
       "ts": 1797831035.403334
+    },
+    {
+      "source_title": "Qirg‘iziston prezidenti elektrni tejamagan amaldorlar haydalishi haqida ogohlantirdi",
+      "headline": "Qirg'iziston prezidenti elektrni tejamagan amaldorlar haydalishi haqida ogohlantirdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/3781b4c0ca2f29eac1bbb6ec9abc8c06d6271ff4e1ae1ec7e93bbe58d6aea240.webp",
+      "ts": 1797832842.5285857
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797829240.710507,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 5
+    "count": 6
   }
 }

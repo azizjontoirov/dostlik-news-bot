@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797829240.736688,
+  "last_post_ts": 1797831037.4513881,
   "recent_posts": [
-    {
-      "source_title": "Özbekiston maktablarida virtual öqituvçilar paydo böladi",
-      "headline": "Maktablarda virtual o'qituvchilar! 🤖",
-      "image": "https://storage.kun.uz/source/1/rehsN7MJIzsjk5X-kmqYcfyPkdG64VIp.jpg",
-      "ts": 1797658242.361142
-    },
     {
       "source_title": "Odamlar emlaşdan nega qörqişining sabablari oçiqlandi",
       "headline": "Odamlar emlashdan nega qo'rqishadi?",
@@ -240,11 +234,17 @@
       "headline": "Özbekiston Saudiya Arabistonida 3 600 m² pavilon quradi 🌍",
       "image": "https://storage.kun.uz/source/1/Lr36cJCoYb6juOimVbwGmHDR_QHSB8zq.jpg",
       "ts": 1797827447.7825637
+    },
+    {
+      "source_title": "U-20 Jahon chempionati tashkiliy qoʻmitasi Yangi Toshkentda qurilayotgan stadionni ko‘zdan kechirdi",
+      "headline": "Yangi Toshkentda U‑20 Jahon chempionati uchun zamonaviy stadion qurilmoqda",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/54d8611e4afce3f38549a2cee73e9afb949732bfa80cac1b904e30df56dfa778.webp",
+      "ts": 1797831035.403334
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797829240.710507,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 4
+    "count": 5
   }
 }

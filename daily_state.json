@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797858044.9409518,
+  "last_post_ts": 1797859842.2831225,
   "recent_posts": [
-    {
-      "source_title": "Sindorovning g‘alabasidan keyin O‘zbekistonda shaxmat ilovalariga qiziqish keskin oshdi",
-      "headline": "Sindorov g'alabasi shaxmat ilovalariga qiziqishni yuksalttirdi! ♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/f73535520e1776768185e6aee25e3013c6569e0d2dba818972121242faef61d8.webp",
-      "ts": 1797687040.171247
-    },
     {
       "source_title": "Internet orqali savdo qilişga doir yangi talablar joriy etildi",
       "headline": "Internet orqali savdo yangi talablar bilan! 📦🛒",
@@ -240,11 +234,17 @@
       "headline": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni “qonundagi o'g'ri” maqomiga ko'tarish 🕵️‍♂️⚖️",
       "image": "https://storage.kun.uz/source/1/HY33-GcSOqDZmo726Lek6zrh9MfG4Jg4.jpg",
       "ts": 1797858042.9366376
+    },
+    {
+      "source_title": "Göşt va çorva narxi qança? Hayvonni qaçon sotib olgan yaxşi?",
+      "headline": "Göşt va çorva narxi oshdi 📈",
+      "image": "https://storage.kun.uz/source/1/JVbh5wHvTzkBI7iuJUS-28vmDgdkvNRh.jpg",
+      "ts": 1797859840.278507
     }
   ],
   "morning_sent_date": "2026-12-21",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797856232.0915632,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-21",
-    "count": 15
+    "count": 16
   }
 }

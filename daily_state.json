@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797939042.2729278,
+  "last_post_ts": 1797940852.1595,
   "recent_posts": [
-    {
-      "source_title": "Condor Energies ускунадаги носозлик сабабли Ўзбекистонда газ қазиб олишни вақтинча чеклади",
-      "headline": "Condor Energies uskunasidagi nosozlik tufayli gaz qazib olish vaqtincha to'xtadi ⚡️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/d7ueu7cin7f12XmvdmY17977618469647_213601_og.webp?r=1797765068",
-      "ts": 1797768041.7837696
-    },
     {
       "source_title": "O‘zbekistonda 2025-yilda 45,5 mlrd kub metr suv olindi",
       "headline": "O'zbekistonda 2025-yilda 45,5 mlrd m³ suv olindi 🌊",
@@ -240,11 +234,17 @@
       "headline": "Gripp va O'RVI epidemik darajasiga yaqinlashdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/42bc3d686dfc0bba3bc4fc87434aa92ba717d8504024a9eeb60aa17da8f95178.webp",
       "ts": 1797939040.2680154
+    },
+    {
+      "source_title": "Özbekistonda gripp va ÖRVI bilan kasallaniş holatlari oşdi",
+      "headline": "Gripp va ÖRVI holatlari oshdi",
+      "image": "https://storage.kun.uz/source/1/d0x2b5TGu8Y5e-AuVVzT1ZYlzROKigi4.jpg",
+      "ts": 1797940850.1545794
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797937238.969036,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 13
+    "count": 14
   }
 }

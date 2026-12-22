@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797937239.016648,
+  "last_post_ts": 1797939042.2729278,
   "recent_posts": [
-    {
-      "source_title": "Moskvada köçada qolgan 150 nafar özbekistonlik migrant hostelga joylaştirildi",
-      "headline": "Moskvada 150 nafar o'zbekistonlik migrant hostelga joylashtirildi 🏨🇺🇿",
-      "image": "https://storage.kun.uz/source/1/fmDp2ncs3HElUgwsHqwJbKdsq6Obhkv9.jpg",
-      "ts": 1797766252.0286522
-    },
     {
       "source_title": "Condor Energies ускунадаги носозлик сабабли Ўзбекистонда газ қазиб олишни вақтинча чеклади",
       "headline": "Condor Energies uskunasidagi nosozlik tufayli gaz qazib olish vaqtincha to'xtadi ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Iqtisodiyot va moliya vazirligida giyohvandlik holati ⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/7b9b9cccd4d8d62137b5b8e71e5cf7c1fa387f6719a37d26ebd7df9e8bf1e995.webp",
       "ts": 1797935439.5475912
+    },
+    {
+      "source_title": "Oʻzbekistonda gripp va O‘RVI bilan kasallanish epidemiya darajasiga yaqinlashdi",
+      "headline": "Gripp va O'RVI epidemik darajasiga yaqinlashdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/42bc3d686dfc0bba3bc4fc87434aa92ba717d8504024a9eeb60aa17da8f95178.webp",
+      "ts": 1797939040.2680154
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797937238.969036,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 12
+    "count": 13
   }
 }

@@ -136,6 +136,7 @@ CAPTION_SAFETY = 30            # emoji/entity hisobidagi farqlar uchun zaxira
 MESSAGE_LIMIT = 4096
 MIN_DETAIL_CHARS = 200         # RSS matni shundan qisqa bo'lsa, maqola sahifasidan to'ldiriladi
 MAX_IMAGE_BYTES = 9_000_000
+MAX_VIDEO_BYTES = 49_000_000
 GROQ_TIMEOUT = 20.0
 
 BROWSER_UA = (
@@ -804,7 +805,7 @@ class TelegramPublisher:
         data: dict[str, Any] = {}
         for attempt in range(1, attempts + 1):
             try:
-                res = self.session.post(url, data=payload, files=files, timeout=60 if files else 20)
+                res = self.session.post(url, data=payload, files=files, timeout=120 if files else 20)
             except requests.RequestException as exc:
                 LOG.warning("Telegram %s tarmoq xatosi (urinish %d/%d): %s",
                             method, attempt, attempts, self._redact(str(exc)))
@@ -889,6 +890,18 @@ class TelegramPublisher:
             ok, data = self._call("sendPhoto", payload, files=files)
         return ok, data
 
+    def _video_call(self, chat_id: str, files: dict[str, Any],
+                    caption_html: Optional[str]) -> tuple[bool, dict[str, Any]]:
+        payload: dict[str, Any] = {"chat_id": chat_id, "supports_streaming": "true"}
+        if caption_html:
+            payload.update(caption=caption_html, parse_mode="HTML")
+        ok, data = self._call("sendVideo", payload, files=files)
+        if not ok and caption_html and self._is_parse_error(data):
+            payload.pop("parse_mode", None)
+            payload["caption"] = strip_tags(caption_html)[:CAPTION_LIMIT]
+            ok, data = self._call("sendVideo", payload, files=files)
+        return ok, data
+
     def _send_photo(self, chat_id: str, image_url: Optional[str], caption_html: Optional[str],
                     local_image: Optional[tuple[str, bytes, str]] = None) -> SendResult:
         if local_image is not None:  # repo ichidagi fayl: havola ham, public repo ham kerak emas
@@ -914,7 +927,20 @@ class TelegramPublisher:
 
     def _send_to_chat(self, chat_id: str, html_text: str, image_url: Optional[str],
                       allow_text_fallback: bool,
-                      local_image: Optional[tuple[str, bytes, str]] = None) -> SendResult:
+                      local_image: Optional[tuple[str, bytes, str]] = None,
+                      local_video: Optional[tuple[str, bytes, str]] = None) -> SendResult:
+        if local_video:
+            fits = len(strip_tags(html_text)) <= CAPTION_LIMIT
+            ok, _ = self._video_call(chat_id, {"video": local_video}, html_text if fits else None)
+            if ok:
+                if fits:
+                    return SendResult.OK
+                return SendResult.OK if self._send_text(chat_id, html_text) else SendResult.FAILED
+            if allow_text_fallback:
+                LOG.warning("Video yuborilmadi — post videosiz yuboriladi.")
+                return SendResult.OK if self._send_text(chat_id, html_text) else SendResult.FAILED
+            return SendResult.FAILED
+
         if image_url or local_image:
             fits = len(strip_tags(html_text)) <= CAPTION_LIMIT
             result = self._send_photo(chat_id, image_url, html_text if fits else None, local_image)
@@ -943,11 +969,12 @@ class TelegramPublisher:
 
     def send(self, html_text: str, image_url: Optional[str] = None,
              allow_text_fallback: bool = True,
-             local_image: Optional[tuple[str, bytes, str]] = None) -> SendResult:
+             local_image: Optional[tuple[str, bytes, str]] = None,
+             local_video: Optional[tuple[str, bytes, str]] = None) -> SendResult:
         """Hech bo'lmaganda bitta kanalga yuborilsa OK (boshqa kanalda dublikat bo'lmasligi uchun)."""
         results = []
         for chat_id in self.chat_ids:
-            res = self._send_to_chat(chat_id, html_text, image_url, allow_text_fallback, local_image)
+            res = self._send_to_chat(chat_id, html_text, image_url, allow_text_fallback, local_image, local_video)
             LOG.info("%s Telegram [%s]", "✅ Joylandi" if res is SendResult.OK else f"❌ {res.value}", chat_id)
             results.append(res)
         if SendResult.OK in results:
@@ -1019,6 +1046,7 @@ def maybe_send_morning(publisher: TelegramPublisher, session: requests.Session,
 # Reklama maydonlari:
 #   id            — noyob nom (statistika uchun)
 #   text          — post matni (yangiliklar kabi: **qalin**; telefon va @username o'zi bosiladigan bo'ladi)
+#   video_file    — repo ichidagi video fayli, masalan "video1.mp4" (limit ~49 MB)
 #   image_file    — repo ichidagi rasm fayli, masalan "logoped.jpg" (private repo'da ham ishlaydi)  [tavsiya etiladi]
 #   image_url     — rasm havolasi (faqat image_file bo'lmasa; repo public bo'lishi kerak)
 #   active        — false bo'lsa vaqtincha o'chiriladi
@@ -1128,6 +1156,25 @@ def load_local_image(path: str) -> Optional[tuple[str, bytes, str]]:
                 return None
             return candidate.name, blob, mimetypes.guess_type(candidate.name)[0] or "image/jpeg"
     LOG.warning("Rasm fayli topilmadi: %s (repo ildizida bormi? nomi harfma-harf to'g'rimi?)", path)
+    return None
+
+
+def load_local_video(path: str) -> Optional[tuple[str, bytes, str]]:
+    """Repo ichidagi videoni o'qiydi (limit ~49 MB)."""
+    if not path:
+        return None
+    for candidate in (Path(path), Path(__file__).resolve().parent / path):
+        if candidate.is_file():
+            try:
+                blob = candidate.read_bytes()
+            except OSError as exc:
+                LOG.warning("Video o'qilmadi (%s): %s", candidate, exc)
+                return None
+            if len(blob) > MAX_VIDEO_BYTES:
+                LOG.warning("Video juda katta (%d bayt, limit ~49 MB): %s", len(blob), path)
+                return None
+            return candidate.name, blob, mimetypes.guess_type(candidate.name)[0] or "video/mp4"
+    LOG.warning("Video fayli topilmadi: %s (repo ildizida bormi? nomi harfma-harf to'g'rimi?)", path)
     return None
 
 
@@ -1278,13 +1325,14 @@ def _deliver_ad(publisher: TelegramPublisher, state: dict[str, Any], ad: dict[st
     ads_state = state.setdefault("ads_state", {})
     # Reklama matni yangiliklar bilan bir xil formatda: **qalin**, oddiy matn + pastki qism (kanallar, aloqa)
     ad_html = to_telegram_html(str(ad["text"])) + AD_FOOTER_HTML
-    local_image = load_local_image(str(ad.get("image_file") or "").strip())
-    ad_image = None if local_image else (str(ad.get("image_url") or "").strip() or None)
-    if (local_image or ad_image) and len(strip_tags(ad_html)) > CAPTION_LIMIT:
-        LOG.warning("Reklama matni %d belgi — rasm ostiga sig'maydi (limit %d), rasm va matn ALOHIDA chiqadi. "
+    local_video = load_local_video(str(ad.get("video_file") or "").strip())
+    local_image = None if local_video else load_local_image(str(ad.get("image_file") or "").strip())
+    ad_image = None if (local_video or local_image) else (str(ad.get("image_url") or "").strip() or None)
+    if (local_video or local_image or ad_image) and len(strip_tags(ad_html)) > CAPTION_LIMIT:
+        LOG.warning("Reklama matni %d belgi — media ostiga sig'maydi (limit %d), media va matn ALOHIDA chiqadi. "
                     "Bitta post bo'lishi uchun qisqartiring: %s", len(strip_tags(ad_html)), CAPTION_LIMIT, _ad_id(ad))
 
-    result = publisher.send(ad_html, ad_image, local_image=local_image)
+    result = publisher.send(ad_html, ad_image, local_image=local_image, local_video=local_video)
     if result is not SendResult.OK:
         LOG.warning("Reklama yuborilmadi (%s): %s", result.value, _ad_id(ad))
         return False

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797928267.0028555,
+  "last_post_ts": 1797930044.7345576,
   "recent_posts": [
-    {
-      "source_title": "Hafta boshida O‘zbekistonning aksariyat hududlarida qor yog‘adi",
-      "headline": "Hafta boshida ko'p hududlarda qor yog'adi ❄️⛈️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/48979005d2ebde49a1732adf6431eb0f35bac34c957d20dee18c51390bed1ca9.webp",
-      "ts": 1797757255.4363136
-    },
     {
       "source_title": "O‘zbekistonda 4,6 ming kishi ona tilidan tashqari kamida 6 ta tilni biladi",
       "headline": "O'zbekistonda 4,6 ming kishi 6 yoki undan ortiq tilni biladi 🌍📚",
@@ -240,11 +234,17 @@
       "headline": "UZCARD talaba kartalari: ISIC imtiyozlari kengaymoqda 🎓✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/60d5e520624a146b0ad0c19e3471ad4b1f6aec0228ecf18355bdcf91f6ca37b7.webp",
       "ts": 1797928264.9998217
+    },
+    {
+      "source_title": "Toşkent – Termiz avtomobil yölining Çinoz tumanidan ötgan qismida harakat çeklandi",
+      "headline": "Toşkent – Termiz avtomobil yo'lining Çinoz tumanida harakat vaqtincha to'xtatildi",
+      "image": "https://storage.kun.uz/source/1/1Yoowypy2lwPeOm3HoPMoYkMMvOoyCfg.jpg",
+      "ts": 1797930042.7301977
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797926261.8816214,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 9
+    "count": 10
   }
 }

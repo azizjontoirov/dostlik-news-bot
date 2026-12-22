@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797955256.2715814,
+  "last_post_ts": 1797957050.2259789,
   "recent_posts": [
-    {
-      "source_title": "Xususiy maktablar qishki ta’tilni erta tugatib, dars boshlashi mumkinmi?",
-      "headline": "Xususiy maktablar qishki ta'tilni erta tugatib, dars boshlashi mumkinmi? 📚❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/446d3c27ade639009fec505ed598887864d836e941e7ad10fd710f54ba0ebff3.webp",
-      "ts": 1797784252.7653806
-    },
     {
       "source_title": "Ўзбекистонда 21−27 декабрь кунлари об-ҳаво қандай бўлади? Gazeta шарҳи",
       "headline": "21‑27 dekabrda ob‑havo prognozi – Sibir anti tsikloni keladi",
@@ -240,11 +234,17 @@
       "headline": "Mandarin importi 10 oyda 40 %ga oshdi 🍊📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/33c98cc0f04262c835d3efaa6a60dba7b201c6df2fcfa4e143dc3e3b1a58cf31.webp",
       "ts": 1797955254.267763
+    },
+    {
+      "source_title": "Turkiya prokuraturasi Akrom Imomöğli uçun 377-yil qamoq jazosini söradi",
+      "headline": "Turkiyada Akrom Imomöğliga 377 yillik qamoq jazosi taklif etildi 🏛️⚖️",
+      "image": "https://storage.kun.uz/source/1/u2630KAlLnzJKaLHy6znsXozbDYQU4lc.jpg",
+      "ts": 1797957048.2204132
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797953444.81776,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 19
+    "count": 20
   }
 }

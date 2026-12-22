@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797942653.5150552,
+  "last_post_ts": 1797944445.9656632,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 2025-yilda 45,5 mlrd kub metr suv olindi",
-      "headline": "O'zbekistonda 2025-yilda 45,5 mlrd m³ suv olindi 🌊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/9a1ca00c86fffe4a99cdc0ac74cb12ace691503da6f03eec9f139c47cf89a646.webp",
-      "ts": 1797771648.5686944
-    },
     {
       "source_title": "Shavkat Mirziyoyev amaliy tashrif bilan Rossiyaga boradi",
       "headline": "Shavkat Mirziyoyev Rossiyaga amaliy tashrif bilan boradi 🇷🇺",
@@ -240,11 +234,17 @@
       "headline": "Gripp va ÖRVI holatlari oshdi",
       "image": "https://storage.kun.uz/source/1/d0x2b5TGu8Y5e-AuVVzT1ZYlzROKigi4.jpg",
       "ts": 1797940850.1545794
+    },
+    {
+      "source_title": "«Истеъмолчи корхонанинг самарасиз ишлагани учун пул тўламаслиги керак» — Умид Мамадаминов",
+      "headline": "Iste'molchi korxonaning samarasiz ishlashi uchun to'lov olinmasligi kerak",
+      "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
+      "ts": 1797944443.8123095
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797942653.5130424,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 14
+    "count": 15
   }
 }

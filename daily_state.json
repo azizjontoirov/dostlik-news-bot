@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797933647.5365834,
+  "last_post_ts": 1797935441.5522552,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekiston JSTga a’zo bo‘lgach, telefonlar uchun boj bekor qilinadimi?",
-      "headline": "O'zbekiston WTO a'zosi bo'lgach, telefonlar uchun boj bekor qilinadimi? 📱🛃",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/18cbaac9fc7b94ebe7ea36c157da6e61e1327e531b250cc6368594526a40bb9f.webp",
-      "ts": 1797762637.6979573
-    },
     {
       "source_title": "Moskvada köçada qolgan 150 nafar özbekistonlik migrant hostelga joylaştirildi",
       "headline": "Moskvada 150 nafar o'zbekistonlik migrant hostelga joylashtirildi 🏨🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "Uzum Market avtoparki DOST brendi avtomobillari bilan to'ldirildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/5d8aaea29bff8a080dbd6b9d3724f88267c86085120a8a1e6eb2375316d60b55.webp",
       "ts": 1797933645.5316384
+    },
+    {
+      "source_title": "Iqtisodiyot va moliya vazirligining yuqori lavozimli amaldori xizmat xonasida giyohvand modda bilan ushlangani aytilmoqda",
+      "headline": "Iqtisodiyot va moliya vazirligida giyohvandlik holati ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/7b9b9cccd4d8d62137b5b8e71e5cf7c1fa387f6719a37d26ebd7df9e8bf1e995.webp",
+      "ts": 1797935439.5475912
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797931834.3168926,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797912047.9244337,
+  "last_post_ts": 1797913858.9305415,
   "recent_posts": [
-    {
-      "source_title": "Uch kunda Toshkentdan hududlarga 100 mingdan ortiq talaba yetkazildi",
-      "headline": "108 mingdan ortiq talaba Toshkentdan hududlarga yetkazildi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/1382f5d3c1516588f824bb80168ec93a3012ae688577db3e275792aa5450b4db.webp",
-      "ts": 1797741041.254624
-    },
     {
       "source_title": "Тошкентда бир гуруҳ ўсмирлар 14 ёшли болани калтаклагани бўйича жиноят иши очилди",
       "headline": "Toshkentda 14 yoshli bolani kalta qilgan yoshlar jinoiy ishi ochildi",
@@ -240,11 +234,17 @@
       "headline": "Tataristonda O'zbekiston fuqarosi yo'l-transport hodisasida hibsga olindi 🚔",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/22f2779d8e16f6de8715ab6cbcf58761f093d4a8eb083aa1da637306c4cb3703.webp",
       "ts": 1797912045.9179955
+    },
+    {
+      "source_title": "Speed Chess Championship. Javohir Sindorov Firuzjani yengib, yarim finalga chiqdi",
+      "headline": "Speed Chess Championship – Javohir Sindorov yarim finalga chiqdi! ⚡️",
+      "image": "https://gocdn.daryo.uz/large/uploads/bd/bd3c4a50fd655bdde228f96b9b57d4f08b90e887f9c10aefaef3cde11e74a17c.webp",
+      "ts": 1797913856.925935
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797910232.5746145,
@@ -305,6 +305,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 3
+    "count": 4
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797953444.8194885,
+  "last_post_ts": 1797955256.2715814,
   "recent_posts": [
-    {
-      "source_title": "Superliganing 2026-yilgi mavsumi eng chiroyli goli aniqlandi (video)",
-      "headline": "Superliganing 2026-yilgi eng chiroyli goli aniqlandi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/f77c895f19c00d36793da548293bab17cf48cd7cfb333bbcf04a63e3e27ea5b4.webp",
-      "ts": 1797782443.9453776
-    },
     {
       "source_title": "Xususiy maktablar qishki ta’tilni erta tugatib, dars boshlashi mumkinmi?",
       "headline": "Xususiy maktablar qishki ta'tilni erta tugatib, dars boshlashi mumkinmi? 📚❄️",
@@ -240,11 +234,17 @@
       "headline": "1200 avariya brigadasi uzluksiz navbatchilikda!",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/e5ae28cbcbab02c7b2122e55d6b52d947021585622c77b9a920d5eaf66095f86.webp",
       "ts": 1797951654.9165366
+    },
+    {
+      "source_title": "O‘zbekistonga mandarin importi 10 oyda 40 foizga oshdi",
+      "headline": "Mandarin importi 10 oyda 40 %ga oshdi 🍊📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/33c98cc0f04262c835d3efaa6a60dba7b201c6df2fcfa4e143dc3e3b1a58cf31.webp",
+      "ts": 1797955254.267763
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797953444.81776,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 18
+    "count": 19
   }
 }

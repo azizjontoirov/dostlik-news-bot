@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797948039.6331985,
+  "last_post_ts": 1797949841.867059,
   "recent_posts": [
-    {
-      "source_title": "Şavkat Mirziyoyev amaliy taşrif bilan Sankt-Peterburgga boradi",
-      "headline": "Şavkat Mirziyoyev amaliy tashrif bilan Sankt‑Peterburgga boradi",
-      "image": "https://storage.kun.uz/source/1/QiE1cFQIOLtQt0S-f1ZK9XXNekSfs_yI.jpg",
-      "ts": 1797777047.4889545
-    },
     {
       "source_title": "“Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi",
       "headline": "Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi 📹🚔",
@@ -240,11 +234,17 @@
       "headline": "Chinozda ta'lim sohasida intizomiy jazolar",
       "image": "https://www.gazeta.uz/media/img/2025/12/q4qqdoniofoq0XCHzk217672038275930_213768_og.webp?r=1797945968",
       "ts": 1797946244.7705524
+    },
+    {
+      "source_title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
+      "headline": "Oshadigan soliqlar va 11 mlrd dollargacha qarz limiti ✅",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/4415366d482d0ee04612ef84c7d7c9356774a69e69110ae9c87be5b21c700b53.webp",
+      "ts": 1797949839.8630486
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797948039.6306262,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 16
+    "count": 17
   }
 }

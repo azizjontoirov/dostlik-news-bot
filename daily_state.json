@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797913858.9305415,
+  "last_post_ts": 1797915638.8541448,
   "recent_posts": [
     {
       "source_title": "Тошкентда бир гуруҳ ўсмирлар 14 ёшли болани калтаклагани бўйича жиноят иши очилди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797910232.5746145,
+    "last_ad_ts": 1797915638.8507462,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 208,
+      "ad_flour": 209,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 207,
@@ -275,10 +275,11 @@
     "day": "2026-12-22",
     "today": {
       "ad_water": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797845435.276889,
+      "ad_flour": 1797915638.8507442,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797904838.6670496,

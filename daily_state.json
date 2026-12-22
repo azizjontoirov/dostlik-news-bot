@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797915638.8541448,
+  "last_post_ts": 1797917460.0599804,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда бир гуруҳ ўсмирлар 14 ёшли болани калтаклагани бўйича жиноят иши очилди",
-      "headline": "Toshkentda 14 yoshli bolani kalta qilgan yoshlar jinoiy ishi ochildi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/go8b6p3vt3248P8XlLC17977386216636_213587_og.webp?r=1797743158",
-      "ts": 1797744458.88749
-    },
     {
       "source_title": "Ўзбекистон ва Қозоғистон ҳаво ифлосланишини камайтириш бўйича қўшма ҳаракатларни муҳокама қилди",
       "headline": "Taza havo\" konsorsiyumi haqida muhim yangilik 🌍",
@@ -240,11 +234,17 @@
       "headline": "Speed Chess Championship – Javohir Sindorov yarim finalga chiqdi! ⚡️",
       "image": "https://gocdn.daryo.uz/large/uploads/bd/bd3c4a50fd655bdde228f96b9b57d4f08b90e887f9c10aefaef3cde11e74a17c.webp",
       "ts": 1797913856.925935
+    },
+    {
+      "source_title": "Oʻzbekiston U-20 jamoasi Yaponiyadagi turnirda ishtirok etadi",
+      "headline": "O'zbekiston U‑20 Yaponiyada turnirda! 🇯🇵",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/1787a1a1af16d23cad84d21fd34d2ffba47237b5972d8415b9a960366516e76c.webp",
+      "ts": 1797917458.0568542
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797915638.8507462,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 4
+    "count": 5
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797906642.8716214,
+  "last_post_ts": 1797908448.3388293,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda ikki ayolni Turkiyada fohishalikka jalb qilmoqchi bo‘lgan shaxslar ushlandi",
-      "headline": "Toshkentda odam savdosi bo'yicha yangi ishga tushdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/19/f861c58d485f964c9469fca136805549a5d8227eac3f63783ff76e1ed65c6c0c.webp",
-      "ts": 1797735661.2858303
-    },
     {
       "source_title": "Toshkentda uyidagi yashirin xonada 22 tup nasha yetishtirgan fuqaro aniqlandi",
       "headline": "Toshkentda yashirin nasha xonasi aniqlandi 🚨",
@@ -240,11 +234,17 @@
       "headline": "O'zbekkonsert” salyut xaridi bekor qilindi",
       "image": "https://gocdn.daryo.uz/large/2026/12/21/04ac6db6b39a2b0b0cc946f2648b950a3bc05fc92e22a18bfdc0cbf2effb30f3.webp",
       "ts": 1797906640.828625
+    },
+    {
+      "source_title": "Мирзиёев ва Путин Санкт Петербургда учрашди",
+      "headline": "Mirziyoyev va Putin Sankt-Peterburgda uchrashdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/mo5tembjkmhmf3UY7Vm17978765213512_213685_og.webp?r=1797877087",
+      "ts": 1797908446.3345149
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797904838.667052,
@@ -304,6 +304,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 1
+    "count": 2
   }
 }

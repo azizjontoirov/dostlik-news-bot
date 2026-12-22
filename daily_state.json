@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797921036.088455,
+  "last_post_ts": 1797922847.5689178,
   "recent_posts": [
-    {
-      "source_title": "Moskvada ko‘chada qolgan 150 nafar o‘zbekistonlik migrant xostelga joylashtirildi",
-      "headline": "O'zbekistonlik migrantlarga xostelda joy! 🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/989349eea3b53113188bcc067f76686133c2583dc977d8ff77f5b2fa8f2836f1.webp",
-      "ts": 1797750043.1923058
-    },
     {
       "source_title": "Muzlatkichga magnit yopishtirish zararlimi? Ko‘pchilik bilmaydigan 5 ta xavf",
       "headline": "Muzlatkichga magnit yopishtirish zararlimi? 🔧❄️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda Cobalt ichida uyatsiz harakatlar sodir etgan haydovchi ushlanmoqda",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/572a34e62e423bc6de9070f5d792433ea59045d8f0524dc5808a7de94993deef.webp",
       "ts": 1797919248.06875
+    },
+    {
+      "source_title": "Ko‘mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so‘m kompensatsiya to‘lab berildi",
+      "headline": "Ko'mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so'm kompensatsiya berildi 🔥💰",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/08c18a02918946bf366d68d1d64600c6198b1ff7d4b76a9f35655444a469369c.webp",
+      "ts": 1797922845.5638895
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797921036.0858366,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 6
+    "count": 7
   }
 }

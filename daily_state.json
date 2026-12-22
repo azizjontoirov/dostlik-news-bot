@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797872439.761913,
+  "last_post_ts": 1797906642.8716214,
   "recent_posts": [
-    {
-      "source_title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
-      "headline": "Jizzaxdagi mehmonxonada 6,7 mlrd so'mlik tabiiy gazdan noqonuniy foydalanish aniqlandi ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/f66190bbe4ee77a084bbd0f88d3bc0d1194d2395ba8eabfb9a517c8e95eb794f.webp",
-      "ts": 1797733837.4228852
-    },
     {
       "source_title": "Toshkentda ikki ayolni Turkiyada fohishalikka jalb qilmoqchi bo‘lgan shaxslar ushlandi",
       "headline": "Toshkentda odam savdosi bo'yicha yangi ishga tushdi",
@@ -240,11 +234,17 @@
       "headline": "Sadír Japarov: Qirg'iziston, Qozog'iston va O'zbekistonda elektr tanqisligi bor",
       "image": "https://www.gazeta.uz/media/img/2026/12/ruap3th8qv180zYxzRv17978688701154_213683_og.webp?r=1797870450",
       "ts": 1797870641.9741158
+    },
+    {
+      "source_title": "“O‘zbekkonsert” Farg‘ona bo‘limining Mustaqillik bayrami uchun 550 mln so‘mlik salyut xaridi natijalari bekor qilindi",
+      "headline": "O'zbekkonsert” salyut xaridi bekor qilindi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/04ac6db6b39a2b0b0cc946f2648b950a3bc05fc92e22a18bfdc0cbf2effb30f3.webp",
+      "ts": 1797906640.828625
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797904838.667052,
@@ -303,7 +303,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-21",
-    "count": 20
+    "day": "2026-12-22",
+    "count": 1
   }
 }

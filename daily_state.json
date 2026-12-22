@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797931834.3197553,
+  "last_post_ts": 1797933647.5365834,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 4,6 ming kishi ona tilidan tashqari kamida 6 ta tilni biladi",
-      "headline": "O'zbekistonda 4,6 ming kishi 6 yoki undan ortiq tilni biladi 🌍📚",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/cc5467fbaa3ca4da666056f77e26ae1e10ebbaae1865948157d51b0db0917804.webp",
-      "ts": 1797760846.8668075
-    },
     {
       "source_title": "Oʻzbekiston JSTga a’zo bo‘lgach, telefonlar uchun boj bekor qilinadimi?",
       "headline": "O'zbekiston WTO a'zosi bo'lgach, telefonlar uchun boj bekor qilinadimi? 📱🛃",
@@ -240,11 +234,17 @@
       "headline": "Toşkent – Termiz avtomobil yo'lining Çinoz tumanida harakat vaqtincha to'xtatildi",
       "image": "https://storage.kun.uz/source/1/1Yoowypy2lwPeOm3HoPMoYkMMvOoyCfg.jpg",
       "ts": 1797930042.7301977
+    },
+    {
+      "source_title": "Uzum Market avtoparkini O‘zbekistonning DOST brendi avtomobillari bilan to‘ldirdi",
+      "headline": "Uzum Market avtoparki DOST brendi avtomobillari bilan to'ldirildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/21/5d8aaea29bff8a080dbd6b9d3724f88267c86085120a8a1e6eb2375316d60b55.webp",
+      "ts": 1797933645.5316384
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797931834.3168926,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 10
+    "count": 11
   }
 }

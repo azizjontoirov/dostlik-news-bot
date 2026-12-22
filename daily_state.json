@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797917460.0599804,
+  "last_post_ts": 1797919250.0731378,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон ва Қозоғистон ҳаво ифлосланишини камайтириш бўйича қўшма ҳаракатларни муҳокама қилди",
-      "headline": "Taza havo\" konsorsiyumi haqida muhim yangilik 🌍",
-      "image": "https://www.gazeta.uz/media/img/2026/12/nr043s9mdhbk9Xo8zBp17977452476673_213593_og.webp?r=1797746016",
-      "ts": 1797746439.1304903
-    },
     {
       "source_title": "Moskvada ko‘chada qolgan 150 nafar o‘zbekistonlik migrant xostelga joylashtirildi",
       "headline": "O'zbekistonlik migrantlarga xostelda joy! 🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston U‑20 Yaponiyada turnirda! 🇯🇵",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/1787a1a1af16d23cad84d21fd34d2ffba47237b5972d8415b9a960366516e76c.webp",
       "ts": 1797917458.0568542
+    },
+    {
+      "source_title": "Toshkentda mashina ichida uyatsiz-buzuq harakatlar sodir etgan shaxs ushlandi",
+      "headline": "Toshkentda Cobalt ichida uyatsiz harakatlar sodir etgan haydovchi ushlanmoqda",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/572a34e62e423bc6de9070f5d792433ea59045d8f0524dc5808a7de94993deef.webp",
+      "ts": 1797919248.06875
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797915638.8507462,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 5
+    "count": 6
   }
 }

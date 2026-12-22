@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797944445.9656632,
+  "last_post_ts": 1797946246.775511,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev amaliy tashrif bilan Rossiyaga boradi",
-      "headline": "Shavkat Mirziyoyev Rossiyaga amaliy tashrif bilan boradi 🇷🇺",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/5f7431b279f3c8c61af1861f7006b845569ae22fe02c6bace65038047fe295a2.webp",
-      "ts": 1797773438.578842
-    },
     {
       "source_title": "Şavkat Mirziyoyev amaliy taşrif bilan Sankt-Peterburgga boradi",
       "headline": "Şavkat Mirziyoyev amaliy tashrif bilan Sankt‑Peterburgga boradi",
@@ -240,11 +234,17 @@
       "headline": "Iste'molchi korxonaning samarasiz ishlashi uchun to'lov olinmasligi kerak",
       "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
       "ts": 1797944443.8123095
+    },
+    {
+      "source_title": "Чинозда ўқитувчи ва ўқувчиларни Янги йил тадбирларига жалб этишга уринган масъулга ҳайфсан берилди",
+      "headline": "Chinozda ta'lim sohasida intizomiy jazolar",
+      "image": "https://www.gazeta.uz/media/img/2025/12/q4qqdoniofoq0XCHzk217672038275930_213768_og.webp?r=1797945968",
+      "ts": 1797946244.7705524
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797942653.5130424,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 15
+    "count": 16
   }
 }

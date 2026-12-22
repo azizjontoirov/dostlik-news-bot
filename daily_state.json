@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797922847.5689178,
+  "last_post_ts": 1797924644.9519167,
   "recent_posts": [
-    {
-      "source_title": "Muzlatkichga magnit yopishtirish zararlimi? Ko‘pchilik bilmaydigan 5 ta xavf",
-      "headline": "Muzlatkichga magnit yopishtirish zararlimi? 🔧❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/4b47c64d30af17b1bce322a63099f80d85dfd733093b9a2f63c6075fb6a7322b.webp",
-      "ts": 1797751838.1510231
-    },
     {
       "source_title": "Oʻzbekistondagi maktablarda virtual o‘qituvchilar faoliyati yo‘lga qo‘yiladi",
       "headline": "Virtual o'qituvchilar maktablarda yo'lga qo'yiladi",
@@ -240,11 +234,17 @@
       "headline": "Ko'mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so'm kompensatsiya berildi 🔥💰",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/08c18a02918946bf366d68d1d64600c6198b1ff7d4b76a9f35655444a469369c.webp",
       "ts": 1797922845.5638895
+    },
+    {
+      "source_title": "11 ойда фуқаролар шикоятлари асосида 20 нафар судьянинг ваколати тугатилди",
+      "headline": "11 oyda fuqarolar shikoyatlari asosida 20 nafar sudyaning vakolati tugatildi",
+      "image": "https://www.gazeta.uz/media/img/2023/08/M6AzV116922524638180_b.jpg",
+      "ts": 1797924642.948168
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797921036.0858366,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 7
+    "count": 8
   }
 }

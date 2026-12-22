@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797949841.867059,
+  "last_post_ts": 1797951656.920644,
   "recent_posts": [
-    {
-      "source_title": "“Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi",
-      "headline": "Kontent uchun kiygan edik” — YPX formasida kafe reklama qilgan blogerlar jarimaga tortildi 📹🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/12/20/65dd7f347ac4d86e62572b76ffbee8d2a308cfd00efe6a031932c618be594f3c.webp",
-      "ts": 1797778846.5617905
-    },
     {
       "source_title": "Superliganing 2026-yilgi mavsumi eng chiroyli goli aniqlandi (video)",
       "headline": "Superliganing 2026-yilgi eng chiroyli goli aniqlandi!",
@@ -240,11 +234,17 @@
       "headline": "Oshadigan soliqlar va 11 mlrd dollargacha qarz limiti ✅",
       "image": "https://gocdn.daryo.uz/large/2026/12/22/4415366d482d0ee04612ef84c7d7c9356774a69e69110ae9c87be5b21c700b53.webp",
       "ts": 1797949839.8630486
+    },
+    {
+      "source_title": "O‘zbekistonda 6,6 mingdan ortiq xodimdan iborat 1200 ta avariya brigadasi uzluksiz navbatchilik qilmoqda",
+      "headline": "1200 avariya brigadasi uzluksiz navbatchilikda!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/e5ae28cbcbab02c7b2122e55d6b52d947021585622c77b9a920d5eaf66095f86.webp",
+      "ts": 1797951654.9165366
     }
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797948039.6306262,
@@ -306,6 +306,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-22",
-    "count": 17
+    "count": 18
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1797930044.7345576,
+  "last_post_ts": 1797931834.3197553,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda 4,6 ming kishi ona tilidan tashqari kamida 6 ta tilni biladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-22",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1797926261.8816214,
+    "last_ad_ts": 1797931834.3168926,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 209,
+      "ad_flour": 210,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 208,
@@ -276,10 +276,10 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1797915638.8507442,
+      "ad_flour": 1797931834.3168905,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797921036.0858343,

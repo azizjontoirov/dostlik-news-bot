@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798034439.3601413,
+  "last_post_ts": 1798036239.9872973,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda uylar yaxshi isimayaptimi? Qayerga murojaat qilish mumkin — telefon raqamlari",
-      "headline": "Toshkentda uylar yaxshi isimayaptimi? 📞",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/48109da6aeeb09666ac89d63e19d8e1703989d3f65fa2bed368eabc0effb8388.webp",
-      "ts": 1797863444.682656
-    },
     {
       "source_title": "Samarqandga ko‘chalarni supuruvchi va yuvuvchi 10 ta maxsus texnika olib kelindi",
       "headline": "Samarqandga 10 ta maxsus ko'cha supurish‑yuvish texnikasi keldi",
@@ -240,11 +234,17 @@
       "headline": "Moviy gumbazlar” kafesiga 2,250,000,000 so'm jarima!",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/eebdf3b2fb9c639349be82c3b7daf163e571f98a0656fac81042fbed1f91712e.webp",
       "ts": 1798032645.907778
+    },
+    {
+      "source_title": "Uzum Bank xorijda ishlayotgan o‘zbekistonliklarning oilalarini qo‘llab-quvvatlaydi",
+      "headline": "Uzum Bank xorijiy oila a'zolarini qo'llab-quvvatlaydi 🌍💳",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/4f7539e914d5e5b9f951cd039ea571487f35668e1f9dec86bf31d4aa2917dc2c.webp",
+      "ts": 1798036237.9841282
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798034439.3581357,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 16
+    "count": 17
   }
 }

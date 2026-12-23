@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798036239.9872973,
+  "last_post_ts": 1798038047.71605,
   "recent_posts": [
-    {
-      "source_title": "Samarqandga ko‘chalarni supuruvchi va yuvuvchi 10 ta maxsus texnika olib kelindi",
-      "headline": "Samarqandga 10 ta maxsus ko'cha supurish‑yuvish texnikasi keldi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/2fe77711e7b21ac625054af2a58814862426d7fa3a94859ecac3718df63c525a.webp",
-      "ts": 1797865245.096742
-    },
     {
       "source_title": "O‘zbekistonda kuz mavsumida 26 ming gektar yangi bog‘ va tokzor barpo etildi",
       "headline": "Kuz mavsumida 26 ming gektar yangi bog'‑tokzor barpo etildi 🌱",
@@ -240,11 +234,17 @@
       "headline": "Uzum Bank xorijiy oila a'zolarini qo'llab-quvvatlaydi 🌍💳",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/4f7539e914d5e5b9f951cd039ea571487f35668e1f9dec86bf31d4aa2917dc2c.webp",
       "ts": 1798036237.9841282
+    },
+    {
+      "source_title": "O‘zbekistonda mikromoliya tashkilotlarining jami aktivlari 24,6 trln so‘mga yetdi",
+      "headline": "O'zbekistonda mikromoliya aktivlari 24,6 trln so'mga yetdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/c5fca9ed666b7ff732a7624b1765310b38a28d1a729ec7175c29b72cf064f35c.webp",
+      "ts": 1798038045.7098508
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798034439.3581357,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 17
+    "count": 18
   }
 }

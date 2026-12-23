@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798005646.9764538,
+  "last_post_ts": 1798007456.0442567,
   "recent_posts": [
     {
       "source_title": "Yangi yil oldi Super arzon narxlar: DISKONT’da 65 foizgacha chegirmalar va maxsus takliflar",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798002035.2366936,
+    "last_ad_ts": 1798007456.0417645,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 210,
@@ -271,14 +271,15 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 2,
-      "ad_bino": 1
+      "ad_bino": 2
     },
     "permanent_index": 2,
     "day": "2026-12-23",
     "today": {
       "ad_water": 1,
       "ad_jcb": 1,
-      "ad_home_3": 1
+      "ad_home_3": 1,
+      "ad_bino": 1
     },
     "last_shown": {
       "ad_flour": 1797931834.3168905,
@@ -303,7 +304,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798002035.2366915,
-      "ad_bino": 1797958844.918776
+      "ad_bino": 1798007456.0417626
     },
     "morning_ad_date": "2026-12-23"
   },

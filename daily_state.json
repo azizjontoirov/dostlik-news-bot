@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798009256.2425745,
+  "last_post_ts": 1798011038.3454967,
   "recent_posts": [
-    {
-      "source_title": "Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi",
-      "headline": "Bahodir Jalolov fransiyalik olimpiada chempionini jangga chaqirdi 🥊🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/81afc57549f1c052902c4855420b02543bb165ec3184ee0e32d0d7024fbf4052.webp",
-      "ts": 1797838237.858725
-    },
     {
       "source_title": "Марказий банк Ўзбекистон товар бозорларидаги рақобат индексини ишлаб чиқади",
       "headline": "Markaziy bank raqobat indeksini ishlab chiqadi",
@@ -240,11 +234,17 @@
       "headline": "24-dekabr ob-havo: yog'ingarchilik yo'q",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/1f2c54e1900ecf8c7285b7357ad120f422537cb2035e5a724f0591e2f37528f0.webp",
       "ts": 1798009254.239359
+    },
+    {
+      "source_title": "Toshkentga 500 ta BYD elektrobusi olib kelinishi mumkin",
+      "headline": "Toshkentga 500 ta BYD elektrobusi kelishi mumkin 🚍⚡",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/fa71d1f2ea93e5afa5ca6df33257c0522ed4a6f3478a609df7823ec4e9af3b5e.webp",
+      "ts": 1798011036.3407435
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798007456.0417645,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 7
+    "count": 8
   }
 }

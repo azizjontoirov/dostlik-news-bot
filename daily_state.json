@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798030850.9515254,
+  "last_post_ts": 1798032647.9121182,
   "recent_posts": [
-    {
-      "source_title": "Göşt va çorva narxi qança? Hayvonni qaçon sotib olgan yaxşi?",
-      "headline": "Göşt va çorva narxi oshdi 📈",
-      "image": "https://storage.kun.uz/source/1/JVbh5wHvTzkBI7iuJUS-28vmDgdkvNRh.jpg",
-      "ts": 1797859840.278507
-    },
     {
       "source_title": "Toshkentda uylar yaxshi isimayaptimi? Qayerga murojaat qilish mumkin — telefon raqamlari",
       "headline": "Toshkentda uylar yaxshi isimayaptimi? 📞",
@@ -240,11 +234,17 @@
       "headline": "Behruz Karimov transfer narxi ikki barobar oshdi ⚽️📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/6a018525fe254e959cf9a5bdb5f372ac098fddce4c1e949b15992b33d417f72a.webp",
       "ts": 1798030848.9471598
+    },
+    {
+      "source_title": "“Moviy gumbazlar” kafesiga zarar yetkazilgani uchun 2 mlrd 250 mln soʻm jarima undirildi” — Elmurod Najimov",
+      "headline": "Moviy gumbazlar” kafesiga 2,250,000,000 so'm jarima!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/eebdf3b2fb9c639349be82c3b7daf163e571f98a0656fac81042fbed1f91712e.webp",
+      "ts": 1798032645.907778
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798029033.1614385,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 15
+    "count": 16
   }
 }

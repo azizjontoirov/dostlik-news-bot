@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798025452.6121378,
+  "last_post_ts": 1798027254.7724094,
   "recent_posts": [
-    {
-      "source_title": "Noyabr oyida kiberfiribgarlik ortidan ko‘rilgan zarar 33,1 mlrd so‘mdan oshdi",
-      "headline": "Noyabr oyida kiberfiribgarlik zarar 33,1 mlrd so'mdan oshdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/9edf49a11090e28eba4b1cd96874e21deed9a1175bf53a54463c4cab7e52466e.webp",
-      "ts": 1797854441.2816527
-    },
     {
       "source_title": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni «qonundagi öğri» maqomiga kötardi - OAV",
       "headline": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni “qonundagi o'g'ri” maqomiga ko'tarish 🕵️‍♂️⚖️",
@@ -240,11 +234,17 @@
       "headline": "TOSHKENTDA VFS GLOBAL VIZA MARKAZIY YANGI FILIALI OCHILADI",
       "image": "https://www.gazeta.uz/media/img/2026/12/kcimcbpjeu637NHdJ4I17980244955306_213839_og.webp?r=1798024852",
       "ts": 1798025450.6078088
+    },
+    {
+      "source_title": "Ўзбекистон парламенти 2027 йилги давлат бюджетини қабул қилди. Асосий параметрлар",
+      "headline": "2027‑yilgi davlat byudjeti tasdiqlandi 📊",
+      "image": "https://www.gazeta.uz/media/img/2026/12/asj7jgp5mk6718oLaQb17980080087232_213810_og.webp?r=1798025941",
+      "ts": 1798027252.7679317
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798023643.8414917,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 13
+    "count": 14
   }
 }

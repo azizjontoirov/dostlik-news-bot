@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798039836.9373956,
+  "last_post_ts": 1798041651.5992353,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda kuz mavsumida 26 ming gektar yangi bog‘ va tokzor barpo etildi",
-      "headline": "Kuz mavsumida 26 ming gektar yangi bog'‑tokzor barpo etildi 🌱",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/ea8c6c36c3725740db7c850813cdc56afba748dc3e319ada4f26433b4f1a0548.webp",
-      "ts": 1797868843.263705
-    },
     {
       "source_title": "Садир Жапаров Қирғизистон, Қозоғистон ва Ўзбекистонда электр танқислиги борлигини айтди",
       "headline": "Sadír Japarov: Qirg'iziston, Qozog'iston va O'zbekistonda elektr tanqisligi bor",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda mikromoliya aktivlari 24,6 trln so'mga yetdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/c5fca9ed666b7ff732a7624b1765310b38a28d1a729ec7175c29b72cf064f35c.webp",
       "ts": 1798038045.7098508
+    },
+    {
+      "source_title": "Qozog‘iston orqali O‘zbekistonga yoqilg‘i ortilgan 402 ta vagon yo‘lga chiqarildi",
+      "headline": "Qozog'iston temir yo'llari orqali O'zbekistonga 402 ta vagon yo'lga chiqarildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/2a2dafcafd30631d53ea7e785577033d929e20e0881caef3b4feab72956ea4a3.webp",
+      "ts": 1798041649.5956998
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798039836.9330413,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 18
+    "count": 19
   }
 }

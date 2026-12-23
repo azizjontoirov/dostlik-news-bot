@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798012844.0557535,
+  "last_post_ts": 1798014640.7468677,
   "recent_posts": [
-    {
-      "source_title": "Марказий банк Ўзбекистон товар бозорларидаги рақобат индексини ишлаб чиқади",
-      "headline": "Markaziy bank raqobat indeksini ishlab chiqadi",
-      "image": "https://www.gazeta.uz/media/img/2025/11/48ByIB17627618548840_213637_og.webp?r=1797841394",
-      "ts": 1797841839.9946854
-    },
     {
       "source_title": "Qimmatbaho kosmetikasiz ham terini parvarishlash mumkin: yosh ko‘rinishga yordam beradigan 6 ta odat",
       "headline": "Qimmatbaho kosmetikasiz ham yosh ko'rinishga erishing ✨💧",
@@ -240,11 +234,17 @@
       "headline": "Toshkentga 500 ta BYD elektrobusi kelishi mumkin 🚍⚡",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/fa71d1f2ea93e5afa5ca6df33257c0522ed4a6f3478a609df7823ec4e9af3b5e.webp",
       "ts": 1798011036.3407435
+    },
+    {
+      "source_title": "Toshkentdagi Bobur ko‘chasida chapga burilish uchun alohida tasmalar tashkil etildi",
+      "headline": "Bobur ko'chasida chapga burilish uchun alohida tasmalar tashkil etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/323350218a19849685e04a80fa3e09bb209ad81880862687b0372c068bb472b7.webp",
+      "ts": 1798014638.74287
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798012844.0537426,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 8
+    "count": 9
   }
 }

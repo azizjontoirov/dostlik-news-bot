@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797998443.9847538,
+  "last_post_ts": 1798000249.0437832,
   "recent_posts": [
-    {
-      "source_title": "Özbekiston Saudiya Arabistonida 3 600 kvadrat metrlik pavilon quradi",
-      "headline": "Özbekiston Saudiya Arabistonida 3 600 m² pavilon quradi 🌍",
-      "image": "https://storage.kun.uz/source/1/Lr36cJCoYb6juOimVbwGmHDR_QHSB8zq.jpg",
-      "ts": 1797827447.7825637
-    },
     {
       "source_title": "U-20 Jahon chempionati tashkiliy qoʻmitasi Yangi Toshkentda qurilayotgan stadionni ko‘zdan kechirdi",
       "headline": "Yangi Toshkentda U‑20 Jahon chempionati uchun zamonaviy stadion qurilmoqda",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonning noyob g'orlari YUNESKO merosiga kiritilishi mumkin",
       "image": "https://storage.kun.uz/source/1/71XDPimnuzjAiPRwFtyKE3isBgAUoL3K.jpg",
       "ts": 1797998441.9800563
+    },
+    {
+      "source_title": "“Vazifamni uddalay olmadim” — prezidentning sobiq maslahatchisi Behzod Normatov",
+      "headline": "Vazifamni uddalay olmadim” – Behzod Normatovning bayoni 🗣️📢",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/1b5d21eb0a34a54437d1706a1558a5e94fd95d485567efbd887b3ca7ddf0a4be.webp",
+      "ts": 1798000247.0406682
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797996631.8963041,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 3
+    "count": 4
   }
 }

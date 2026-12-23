@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798038047.71605,
+  "last_post_ts": 1798039836.9373956,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda kuz mavsumida 26 ming gektar yangi bog‘ va tokzor barpo etildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798034439.3581357,
+    "last_ad_ts": 1798039836.9330413,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 212,
@@ -271,7 +271,7 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 3,
-      "ad_bino": 2
+      "ad_bino": 3
     },
     "permanent_index": 2,
     "day": "2026-12-23",
@@ -279,7 +279,7 @@
       "ad_water": 2,
       "ad_jcb": 2,
       "ad_home_3": 2,
-      "ad_bino": 1,
+      "ad_bino": 2,
       "ad_flour": 2
     },
     "last_shown": {
@@ -305,7 +305,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798034439.3581324,
-      "ad_bino": 1798007456.0417626
+      "ad_bino": 1798039836.933039
     },
     "morning_ad_date": "2026-12-23"
   },

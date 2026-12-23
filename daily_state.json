@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798029033.163541,
+  "last_post_ts": 1798030850.9515254,
   "recent_posts": [
-    {
-      "source_title": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni «qonundagi öğri» maqomiga kötardi - OAV",
-      "headline": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni “qonundagi o'g'ri” maqomiga ko'tarish 🕵️‍♂️⚖️",
-      "image": "https://storage.kun.uz/source/1/HY33-GcSOqDZmo726Lek6zrh9MfG4Jg4.jpg",
-      "ts": 1797858042.9366376
-    },
     {
       "source_title": "Göşt va çorva narxi qança? Hayvonni qaçon sotib olgan yaxşi?",
       "headline": "Göşt va çorva narxi oshdi 📈",
@@ -240,11 +234,17 @@
       "headline": "2027‑yilgi davlat byudjeti tasdiqlandi 📊",
       "image": "https://www.gazeta.uz/media/img/2026/12/asj7jgp5mk6718oLaQb17980080087232_213810_og.webp?r=1798025941",
       "ts": 1798027252.7679317
+    },
+    {
+      "source_title": "Behruz Karimovning transfer narxi ikki barobar oshdi",
+      "headline": "Behruz Karimov transfer narxi ikki barobar oshdi ⚽️📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/6a018525fe254e959cf9a5bdb5f372ac098fddce4c1e949b15992b33d417f72a.webp",
+      "ts": 1798030848.9471598
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798029033.1614385,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 14
+    "count": 15
   }
 }

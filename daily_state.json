@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798032647.9121182,
+  "last_post_ts": 1798034439.3601413,
   "recent_posts": [
     {
       "source_title": "Toshkentda uylar yaxshi isimayaptimi? Qayerga murojaat qilish mumkin — telefon raqamlari",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798029033.1614385,
+    "last_ad_ts": 1798034439.3581357,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 212,
@@ -270,7 +270,7 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 2,
+      "ad_home_3": 3,
       "ad_bino": 2
     },
     "permanent_index": 2,
@@ -278,7 +278,7 @@
     "today": {
       "ad_water": 2,
       "ad_jcb": 2,
-      "ad_home_3": 1,
+      "ad_home_3": 2,
       "ad_bino": 1,
       "ad_flour": 2
     },
@@ -304,7 +304,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798002035.2366915,
+      "ad_home_3": 1798034439.3581324,
       "ad_bino": 1798007456.0417626
     },
     "morning_ad_date": "2026-12-23"

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798014640.7468677,
+  "last_post_ts": 1798016450.256171,
   "recent_posts": [
-    {
-      "source_title": "Qimmatbaho kosmetikasiz ham terini parvarishlash mumkin: yosh ko‘rinishga yordam beradigan 6 ta odat",
-      "headline": "Qimmatbaho kosmetikasiz ham yosh ko'rinishga erishing ✨💧",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/f07ff957e99d2f200a2458cb5955d4cbc5018b6d1b1be42aee3a9e57f6cfcb4d.webp",
-      "ts": 1797843644.173742
-    },
     {
       "source_title": "Onkologiya markazidagi navbatlarga texnik muammolar sabab bölgani aytildi",
       "headline": "Onkologiya markazida navbat muammosi hal qilindi 🏥✅",
@@ -240,11 +234,17 @@
       "headline": "Bobur ko'chasida chapga burilish uchun alohida tasmalar tashkil etildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/323350218a19849685e04a80fa3e09bb209ad81880862687b0372c068bb472b7.webp",
       "ts": 1798014638.74287
+    },
+    {
+      "source_title": "Навоийда ноқонуний олтин қазиб олиш билан шуғулланган икки киши ушланди",
+      "headline": "Navoi viloyatida noqonuniy oltin qazib olishga ikki kishi uslandi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/74kacraoutucbBYcGoT17980147348439_213819_og.webp?r=1798015688",
+      "ts": 1798016448.251792
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798012844.0537426,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 9
+    "count": 10
   }
 }

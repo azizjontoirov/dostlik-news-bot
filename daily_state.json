@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798041651.5992353,
+  "last_post_ts": 1798043439.6413403,
   "recent_posts": [
-    {
-      "source_title": "Садир Жапаров Қирғизистон, Қозоғистон ва Ўзбекистонда электр танқислиги борлигини айтди",
-      "headline": "Sadír Japarov: Qirg'iziston, Qozog'iston va O'zbekistonda elektr tanqisligi bor",
-      "image": "https://www.gazeta.uz/media/img/2026/12/ruap3th8qv180zYxzRv17978688701154_213683_og.webp?r=1797870450",
-      "ts": 1797870641.9741158
-    },
     {
       "source_title": "“O‘zbekkonsert” Farg‘ona bo‘limining Mustaqillik bayrami uchun 550 mln so‘mlik salyut xaridi natijalari bekor qilindi",
       "headline": "O'zbekkonsert” salyut xaridi bekor qilindi",
@@ -240,11 +234,17 @@
       "headline": "Qozog'iston temir yo'llari orqali O'zbekistonga 402 ta vagon yo'lga chiqarildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/2a2dafcafd30631d53ea7e785577033d929e20e0881caef3b4feab72956ea4a3.webp",
       "ts": 1798041649.5956998
+    },
+    {
+      "source_title": "Oʻzbekistonda 427 ta madaniy meros obyekti avariya holatida ekani aytildi",
+      "headline": "427 ta madaniy meros obyekti avariya holatida! ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/23/5c2eb1cb98590bfa949735aed6568477f773f75eb0e87639bfe1b4167818eee4.webp",
+      "ts": 1798043437.6380947
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798039836.9330413,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 19
+    "count": 20
   }
 }

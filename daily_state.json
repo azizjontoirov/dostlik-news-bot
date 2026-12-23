@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798018236.9499164,
+  "last_post_ts": 1798020044.8752525,
   "recent_posts": [
-    {
-      "source_title": "Onkologiya markazidagi navbatlarga texnik muammolar sabab bölgani aytildi",
-      "headline": "Onkologiya markazida navbat muammosi hal qilindi 🏥✅",
-      "image": "https://storage.kun.uz/source/1/u7AG5ow7P9CXlMZU4Ry0aex3ZC6cKuYp.jpg",
-      "ts": 1797847244.9127684
-    },
     {
       "source_title": "Bolalar nafaqasi qisqarishi: tejamkorlikmi yoki mezonlardagi bosim?",
       "headline": "Bolalar nafaqasining qisqarishi – tejamkorlikmi yoki mezonlardagi bosim? 📉",
@@ -240,11 +234,17 @@
       "headline": "Navoi viloyatida noqonuniy oltin qazib olishga ikki kishi uslandi",
       "image": "https://www.gazeta.uz/media/img/2026/12/74kacraoutucbBYcGoT17980147348439_213819_og.webp?r=1798015688",
       "ts": 1798016448.251792
+    },
+    {
+      "source_title": "Mobiuz cheksiz “Barakali yil” tarifi va “Yangi yil omadi” aksiyasini ishga tushirdi",
+      "headline": "Mobiuz “Barakali yil” tarifi va “Yangi yil omadi” aksiyasi 🚀📱",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/e048cc5d093db93293f0a76c643843897aea6ef266ace72ae889fa1f1a660947.webp",
+      "ts": 1798020042.870377
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798018236.9448771,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 10
+    "count": 11
   }
 }

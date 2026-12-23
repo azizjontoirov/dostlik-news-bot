@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798003842.3073792,
+  "last_post_ts": 1798005646.9764538,
   "recent_posts": [
-    {
-      "source_title": "Qirg‘iziston prezidenti elektrni tejamagan amaldorlar haydalishi haqida ogohlantirdi",
-      "headline": "Qirg'iziston prezidenti elektrni tejamagan amaldorlar haydalishi haqida ogohlantirdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/3781b4c0ca2f29eac1bbb6ec9abc8c06d6271ff4e1ae1ec7e93bbe58d6aea240.webp",
-      "ts": 1797832842.5285857
-    },
     {
       "source_title": "Yangi yil oldi Super arzon narxlar: DISKONT’da 65 foizgacha chegirmalar va maxsus takliflar",
       "headline": "Yangi yil oldi super arzon narxlar! 🎉🛒",
@@ -240,11 +234,17 @@
       "headline": "Taksi va kuryerlarga benzin‑propan soliği 12% qaytariladi",
       "image": "https://storage.kun.uz/source/1/oe7sQ81iGeYUfpVLZdlwYRCYLuLwT3Bv.png",
       "ts": 1798003840.3001974
+    },
+    {
+      "source_title": "Рақобат қўмитаси тадбиркорларни Янги йил олдидан ёлғон чегирмалар эълон қилмаслик ва акция шартларини яширмасликка чақирди",
+      "headline": "Raqobat qo'mitasi tadbirkorlarni chalg'ituvchi chegirmalardan saqlanishga chaqirdi",
+      "image": "https://www.gazeta.uz/media/img/2025/12/lud7o41lhbcm5p5rnDv17654344898455_213795_og.webp?r=1798004711",
+      "ts": 1798005644.969329
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798002035.2366936,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-23",
-    "count": 5
+    "count": 6
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798016450.256171,
+  "last_post_ts": 1798018236.9499164,
   "recent_posts": [
     {
       "source_title": "Onkologiya markazidagi navbatlarga texnik muammolar sabab bölgani aytildi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798012844.0537426,
+    "last_ad_ts": 1798018236.9448771,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 210,
+      "ad_flour": 211,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 209,
@@ -279,10 +279,11 @@
       "ad_water": 1,
       "ad_jcb": 2,
       "ad_home_3": 1,
-      "ad_bino": 1
+      "ad_bino": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1797931834.3168905,
+      "ad_flour": 1798018236.9448743,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1797991241.222072,

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798027254.7724094,
+  "last_post_ts": 1798029033.163541,
   "recent_posts": [
     {
       "source_title": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni «qonundagi öğri» maqomiga kötardi - OAV",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798023643.8414917,
+    "last_ad_ts": 1798029033.1614385,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 211,
+      "ad_flour": 212,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 210,
@@ -280,10 +280,10 @@
       "ad_jcb": 2,
       "ad_home_3": 1,
       "ad_bino": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798018236.9448743,
+      "ad_flour": 1798029033.161437,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798023643.8414888,

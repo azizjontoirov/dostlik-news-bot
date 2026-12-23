@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1797958844.923977,
+  "last_post_ts": 1797993059.8108194,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда 21−27 декабрь кунлари об-ҳаво қандай бўлади? Gazeta шарҳи",
-      "headline": "21‑27 dekabrda ob‑havo prognozi – Sibir anti tsikloni keladi",
-      "image": "https://www.gazeta.uz/media/img/2025/12/tr8kj1ff4ruv7SYTf6r17660403049106_213606_og.webp?r=1797815243",
-      "ts": 1797820261.3917072
-    },
     {
       "source_title": "Namanganda 89 mln so‘mdan ortiq qalbaki pul aniqlandi",
       "headline": "Namanganda 89 mln so'mdan ortiq qalbaki pul aniqlandi 💰🚔",
@@ -240,11 +234,17 @@
       "headline": "Turkiyada Akrom Imomöğliga 377 yillik qamoq jazosi taklif etildi 🏛️⚖️",
       "image": "https://storage.kun.uz/source/1/u2630KAlLnzJKaLHy6znsXozbDYQU4lc.jpg",
       "ts": 1797957048.2204132
+    },
+    {
+      "source_title": "Eron o‘zbekistonlik yuk tashuvchilar uchun yonilg‘i tafovuti yig‘imini ikki barobarga kamaytirdi",
+      "headline": "Eron yo'llarida yonilg'i tariflari yarmiga kamaydi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/22/37e1d2577949699c7669980e0e84528f1684a8483db01e292ed4284dd28816ef.webp",
+      "ts": 1797993057.8075912
     }
   ],
   "morning_sent_date": "2026-12-23",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1797991241.2220738,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-22",
-    "count": 20
+    "day": "2026-12-23",
+    "count": 1
   }
 }

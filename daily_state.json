@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798093833.8752532,
+  "last_post_ts": 1798095442.0856998,
   "recent_posts": [
-    {
-      "source_title": "Ko‘mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so‘m kompensatsiya to‘lab berildi",
-      "headline": "Ko'mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so'm kompensatsiya berildi 🔥💰",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/08c18a02918946bf366d68d1d64600c6198b1ff7d4b76a9f35655444a469369c.webp",
-      "ts": 1797922845.5638895
-    },
     {
       "source_title": "11 ойда фуқаролар шикоятлари асосида 20 нафар судьянинг ваколати тугатилди",
       "headline": "11 oyda fuqarolar shikoyatlari asosida 20 nafar sudyaning vakolati tugatildi",
@@ -240,11 +234,17 @@
       "headline": "CHANGAN 300 mln so'mlik selfi sovrini! 🎉",
       "image": "https://storage.kun.uz/source/1/ocQHkgvTAhyEyjuhKc9p7TRqqqbw02Bv.jpg",
       "ts": 1798092046.1001027
+    },
+    {
+      "source_title": "O‘zbekistonda 25-dekabr kuni qanday ob-havo kutilayotgani ma’lum qilindi",
+      "headline": "25-dekabrda sovuq va quruq ob-havo kutilmoqda",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/3bad8a1649cdf7b26f7558642514b76bac413eb5f3efc3bf09cf035878549606.webp",
+      "ts": 1798095440.0809329
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798093833.8722384,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 6
+    "count": 7
   }
 }

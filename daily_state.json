@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798117247.6924882,
+  "last_post_ts": 1798119045.1745517,
   "recent_posts": [
-    {
-      "source_title": "Чинозда ўқитувчи ва ўқувчиларни Янги йил тадбирларига жалб этишга уринган масъулга ҳайфсан берилди",
-      "headline": "Chinozda ta'lim sohasida intizomiy jazolar",
-      "image": "https://www.gazeta.uz/media/img/2025/12/q4qqdoniofoq0XCHzk217672038275930_213768_og.webp?r=1797945968",
-      "ts": 1797946244.7705524
-    },
     {
       "source_title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
       "headline": "Oshadigan soliqlar va 11 mlrd dollargacha qarz limiti ✅",
@@ -240,11 +234,17 @@
       "headline": "Unieq Energy — uzluksiz energiya! ⚡️",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/809fcb6940781d0f12c8d2320e71fa7077d10033962a48281e7d25f4a8987012.webp",
       "ts": 1798117245.687831
+    },
+    {
+      "source_title": "Saida Mirziyoyeva Umra amallarini bajardi (foto)",
+      "headline": "Saida Mirziyoyeva Umra amallarini bajardi 🙏📸",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/6395b3945dcac431f4a1a4383b2c5e23ca7f9dee316b4feb4e99d36c5762c771.webp",
+      "ts": 1798119043.1701066
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798115438.066468,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 15
+    "count": 16
   }
 }

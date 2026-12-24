@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798079445.2436476,
+  "last_post_ts": 1798081260.3751392,
   "recent_posts": [
-    {
-      "source_title": "Мирзиёев ва Путин Санкт Петербургда учрашди",
-      "headline": "Mirziyoyev va Putin Sankt-Peterburgda uchrashdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/mo5tembjkmhmf3UY7Vm17978765213512_213685_og.webp?r=1797877087",
-      "ts": 1797908446.3345149
-    },
     {
       "source_title": "Tataristonda o‘zbekistonlik erkak YTHdan so‘ng qo‘lga olindi",
       "headline": "Tataristonda O'zbekiston fuqarosi yo'l-transport hodisasida hibsga olindi 🚔",
@@ -240,11 +234,17 @@
       "headline": "Mavsumiy infektsiyalar vaziyati barqaror",
       "image": "https://www.gazeta.uz/media/img/2025/07/9puxO617532596944496_213897_og.webp?r=1798062919",
       "ts": 1798079443.1733875
+    },
+    {
+      "source_title": "Тошкентдан Истанбулга учган ўзбекистонлик йўловчи шифохонада вафот этди",
+      "headline": "Toshkentdan Istanbulga uchgan yo'lovchi vafot etdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/l3ms868k6rb76fE73a117980620104591_213895_og.webp?r=1798062172",
+      "ts": 1798081258.3704758
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798077633.7523067,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 1
+    "count": 2
   }
 }

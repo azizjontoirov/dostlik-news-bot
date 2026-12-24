@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798111842.1833656,
+  "last_post_ts": 1798113647.103422,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda gripp va ÖRVI bilan kasallaniş holatlari oşdi",
-      "headline": "Gripp va ÖRVI holatlari oshdi",
-      "image": "https://storage.kun.uz/source/1/d0x2b5TGu8Y5e-AuVVzT1ZYlzROKigi4.jpg",
-      "ts": 1797940850.1545794
-    },
     {
       "source_title": "«Истеъмолчи корхонанинг самарасиз ишлагани учун пул тўламаслиги керак» — Умид Мамадаминов",
       "headline": "Iste'molchi korxonaning samarasiz ishlashi uchun to'lov olinmasligi kerak",
@@ -240,11 +234,17 @@
       "headline": "Namanganda Telegram firibgarliklari sodir etgan shaxs ushladi 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
       "ts": 1798111840.1797483
+    },
+    {
+      "source_title": "“Bora-bora hokim bo‘lib ketmasam bo‘ldi”. Shukurullo Isroilov davlat xizmatiga o‘tgani, tanqidlar va bezorilardan kaltak yegani haqida",
+      "headline": "Bora-bora hokim bo'lib ketmasam bo'ldi 🎭🗣️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/dbc7a330ea2901a6ad4188f6b572c9546f0ace2c5b90ca8ebefb4b88d3d24dcc.webp",
+      "ts": 1798113645.0981827
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798110044.8322432,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 13
+    "count": 14
   }
 }

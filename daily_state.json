@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798083033.642703,
+  "last_post_ts": 1798084844.781397,
   "recent_posts": [
-    {
-      "source_title": "Tataristonda o‘zbekistonlik erkak YTHdan so‘ng qo‘lga olindi",
-      "headline": "Tataristonda O'zbekiston fuqarosi yo'l-transport hodisasida hibsga olindi 🚔",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/22f2779d8e16f6de8715ab6cbcf58761f093d4a8eb083aa1da637306c4cb3703.webp",
-      "ts": 1797912045.9179955
-    },
     {
       "source_title": "Speed Chess Championship. Javohir Sindorov Firuzjani yengib, yarim finalga chiqdi",
       "headline": "Speed Chess Championship – Javohir Sindorov yarim finalga chiqdi! ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentdan Istanbulga uchgan yo'lovchi vafot etdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/l3ms868k6rb76fE73a117980620104591_213895_og.webp?r=1798062172",
       "ts": 1798081258.3704758
+    },
+    {
+      "source_title": "Oʻzbekiston energetika vaziriga ikki yangi o‘rinbosar tayinlandi",
+      "headline": "Energetika vaziriga ikki yangi o'rinbosar tayinlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/03282d34637bf1c5d8745c58a6728205a19cdae94f2634bb8cad79392346eb97.webp",
+      "ts": 1798084842.7768588
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798083033.6403897,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 2
+    "count": 3
   }
 }

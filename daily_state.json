@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798095442.0856998,
+  "last_post_ts": 1798097442.2141721,
   "recent_posts": [
-    {
-      "source_title": "11 ойда фуқаролар шикоятлари асосида 20 нафар судьянинг ваколати тугатилди",
-      "headline": "11 oyda fuqarolar shikoyatlari asosida 20 nafar sudyaning vakolati tugatildi",
-      "image": "https://www.gazeta.uz/media/img/2023/08/M6AzV116922524638180_b.jpg",
-      "ts": 1797924642.948168
-    },
     {
       "source_title": "UZCARD talaba kartalari: ISIC bilan koʻproq imkoniyatlar",
       "headline": "UZCARD talaba kartalari: ISIC imtiyozlari kengaymoqda 🎓✨",
@@ -240,11 +234,17 @@
       "headline": "25-dekabrda sovuq va quruq ob-havo kutilmoqda",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/3bad8a1649cdf7b26f7558642514b76bac413eb5f3efc3bf09cf035878549606.webp",
       "ts": 1798095440.0809329
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi",
+      "headline": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi 🎉🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/1430c38f2e527fd709e1deed618a6237d925d75d1a72375005c7397c70bc5d6d.webp",
+      "ts": 1798097440.2103739
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798093833.8722384,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 7
+    "count": 8
   }
 }

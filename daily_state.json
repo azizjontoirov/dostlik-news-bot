@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798113647.103422,
+  "last_post_ts": 1798115438.0724752,
   "recent_posts": [
     {
       "source_title": "«Истеъмолчи корхонанинг самарасиз ишлагани учун пул тўламаслиги керак» — Умид Мамадаминов",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798110044.8322432,
+    "last_ad_ts": 1798115438.066468,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 213,
+      "ad_flour": 214,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 212,
@@ -280,10 +280,10 @@
       "ad_home_3": 2,
       "ad_bino": 1,
       "ad_jcb": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798104631.5258453,
+      "ad_flour": 1798115438.0664659,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798110044.8322408,

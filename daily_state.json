@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798084844.781397,
+  "last_post_ts": 1798086649.0040326,
   "recent_posts": [
-    {
-      "source_title": "Speed Chess Championship. Javohir Sindorov Firuzjani yengib, yarim finalga chiqdi",
-      "headline": "Speed Chess Championship – Javohir Sindorov yarim finalga chiqdi! ⚡️",
-      "image": "https://gocdn.daryo.uz/large/uploads/bd/bd3c4a50fd655bdde228f96b9b57d4f08b90e887f9c10aefaef3cde11e74a17c.webp",
-      "ts": 1797913856.925935
-    },
     {
       "source_title": "Oʻzbekiston U-20 jamoasi Yaponiyadagi turnirda ishtirok etadi",
       "headline": "O'zbekiston U‑20 Yaponiyada turnirda! 🇯🇵",
@@ -240,11 +234,17 @@
       "headline": "Energetika vaziriga ikki yangi o'rinbosar tayinlandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/03282d34637bf1c5d8745c58a6728205a19cdae94f2634bb8cad79392346eb97.webp",
       "ts": 1798084842.7768588
+    },
+    {
+      "source_title": "BMTni 81 yil içida ilk bor ayol boşqaradi",
+      "headline": "BMT tarixida birinchi ayol rahbar! 👩‍💼",
+      "image": "https://storage.kun.uz/source/1/FMka5mDnkNPlWPh6xfuDqKmZ-zYnVqlZ.webp",
+      "ts": 1798086646.9994977
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798083033.6403897,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 3
+    "count": 4
   }
 }

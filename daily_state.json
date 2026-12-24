@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798115438.0724752,
+  "last_post_ts": 1798117247.6924882,
   "recent_posts": [
-    {
-      "source_title": "«Истеъмолчи корхонанинг самарасиз ишлагани учун пул тўламаслиги керак» — Умид Мамадаминов",
-      "headline": "Iste'molchi korxonaning samarasiz ishlashi uchun to'lov olinmasligi kerak",
-      "image": "https://www.gazeta.uz/media/img/2023/10/Xtc3ZF16965113132801_b.jpg",
-      "ts": 1797944443.8123095
-    },
     {
       "source_title": "Чинозда ўқитувчи ва ўқувчиларни Янги йил тадбирларига жалб этишга уринган масъулга ҳайфсан берилди",
       "headline": "Chinozda ta'lim sohasida intizomiy jazolar",
@@ -240,11 +234,17 @@
       "headline": "Bora-bora hokim bo'lib ketmasam bo'ldi 🎭🗣️",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/dbc7a330ea2901a6ad4188f6b572c9546f0ace2c5b90ca8ebefb4b88d3d24dcc.webp",
       "ts": 1798113645.0981827
+    },
+    {
+      "source_title": "Unieq Energy — uzluksiz energiya!",
+      "headline": "Unieq Energy — uzluksiz energiya! ⚡️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/809fcb6940781d0f12c8d2320e71fa7077d10033962a48281e7d25f4a8987012.webp",
+      "ts": 1798117245.687831
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798115438.066468,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 14
+    "count": 15
   }
 }

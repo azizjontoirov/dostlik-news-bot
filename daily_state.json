@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798102853.6841905,
+  "last_post_ts": 1798104631.5319707,
   "recent_posts": [
     {
       "source_title": "Uzum Market avtoparkini O‘zbekistonning DOST brendi avtomobillari bilan to‘ldirdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798099239.2020535,
+    "last_ad_ts": 1798104631.5258474,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 212,
+      "ad_flour": 213,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 211,
@@ -279,10 +279,11 @@
       "ad_water": 1,
       "ad_home_3": 2,
       "ad_bino": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798029033.161437,
+      "ad_flour": 1798104631.5258453,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798077633.7523043,

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798101060.6122549,
+  "last_post_ts": 1798102853.6841905,
   "recent_posts": [
-    {
-      "source_title": "Toşkent – Termiz avtomobil yölining Çinoz tumanidan ötgan qismida harakat çeklandi",
-      "headline": "Toşkent – Termiz avtomobil yo'lining Çinoz tumanida harakat vaqtincha to'xtatildi",
-      "image": "https://storage.kun.uz/source/1/1Yoowypy2lwPeOm3HoPMoYkMMvOoyCfg.jpg",
-      "ts": 1797930042.7301977
-    },
     {
       "source_title": "Uzum Market avtoparkini O‘zbekistonning DOST brendi avtomobillari bilan to‘ldirdi",
       "headline": "Uzum Market avtoparki DOST brendi avtomobillari bilan to'ldirildi",
@@ -240,11 +234,17 @@
       "headline": "UZCARD “Omad mavsumi 2.0” – Yangi yil arafasida yana 5 ta g'olib! 🎉📱",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/42d5963bbfd15bc39733edc6c37dc220d01286bffbcd939d359582ee7631f54d.webp",
       "ts": 1798101058.6072748
+    },
+    {
+      "source_title": "Botir Parpiyevga faxriy unvon berildi",
+      "headline": "Botir Parpiyevga faxriy “yoshlar murabbiysi” unvoni berildi 🎖️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/42961a5f8d904c699e15f9e2f58004f8b6c42ac6d07f3cef3290db8c30277b75.webp",
+      "ts": 1798102851.680894
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798099239.2020535,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 9
+    "count": 10
   }
 }

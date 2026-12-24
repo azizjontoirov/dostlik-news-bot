@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798122648.259833,
+  "last_post_ts": 1798124447.1685336,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 6,6 mingdan ortiq xodimdan iborat 1200 ta avariya brigadasi uzluksiz navbatchilik qilmoqda",
-      "headline": "1200 avariya brigadasi uzluksiz navbatchilikda!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/e5ae28cbcbab02c7b2122e55d6b52d947021585622c77b9a920d5eaf66095f86.webp",
-      "ts": 1797951654.9165366
-    },
     {
       "source_title": "O‘zbekistonga mandarin importi 10 oyda 40 foizga oshdi",
       "headline": "Mandarin importi 10 oyda 40 %ga oshdi 🍊📈",
@@ -240,11 +234,17 @@
       "headline": "Taksi narxlari 20‑30% oshdi!",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/6c44bbd64c2970185eb790e49f0de13f0fc290bb7d4e2b90f251638bca3b3f76.webp",
       "ts": 1798122646.2562387
+    },
+    {
+      "source_title": "Шавкат Мирзиёев Эрон ташқи ишлар вазири Аббос Аракчини қабул қилди",
+      "headline": "Шавкат Мирзиёев Эрон tashqi ishlar vaziri Abbos Arakchini qabul qildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/94p7vr80rd4lciSmkN217981241121124_213969_og.webp?r=1798124329",
+      "ts": 1798124445.1640923
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798120842.9905033,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 17
+    "count": 18
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798099239.204239,
+  "last_post_ts": 1798101060.6122549,
   "recent_posts": [
-    {
-      "source_title": "UZCARD talaba kartalari: ISIC bilan koʻproq imkoniyatlar",
-      "headline": "UZCARD talaba kartalari: ISIC imtiyozlari kengaymoqda 🎓✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/60d5e520624a146b0ad0c19e3471ad4b1f6aec0228ecf18355bdcf91f6ca37b7.webp",
-      "ts": 1797928264.9998217
-    },
     {
       "source_title": "Toşkent – Termiz avtomobil yölining Çinoz tumanidan ötgan qismida harakat çeklandi",
       "headline": "Toşkent – Termiz avtomobil yo'lining Çinoz tumanida harakat vaqtincha to'xtatildi",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi 🎉🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/1430c38f2e527fd709e1deed618a6237d925d75d1a72375005c7397c70bc5d6d.webp",
       "ts": 1798097440.2103739
+    },
+    {
+      "source_title": "UZCARDʼdan \"Omad mavsumi 2.0\": Yangi yil arafasida yana beshta gʻolib",
+      "headline": "UZCARD “Omad mavsumi 2.0” – Yangi yil arafasida yana 5 ta g'olib! 🎉📱",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/42d5963bbfd15bc39733edc6c37dc220d01286bffbcd939d359582ee7631f54d.webp",
+      "ts": 1798101058.6072748
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798099239.2020535,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 8
+    "count": 9
   }
 }

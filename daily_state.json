@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798110044.8347287,
+  "last_post_ts": 1798111842.1833656,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda gripp va O‘RVI bilan kasallanish epidemiya darajasiga yaqinlashdi",
-      "headline": "Gripp va O'RVI epidemik darajasiga yaqinlashdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/42bc3d686dfc0bba3bc4fc87434aa92ba717d8504024a9eeb60aa17da8f95178.webp",
-      "ts": 1797939040.2680154
-    },
     {
       "source_title": "Özbekistonda gripp va ÖRVI bilan kasallaniş holatlari oşdi",
       "headline": "Gripp va ÖRVI holatlari oshdi",
@@ -240,11 +234,17 @@
       "headline": "G'alina Melnikova “Mehnat shuhrati” ordeni bilan taqdirlandi",
       "image": "https://www.gazeta.uz/media/img/2026/12/qs8uklpmt24ufsCFQNm17981073942923_213931_og.webp?r=1798107490",
       "ts": 1798108240.9286544
+    },
+    {
+      "source_title": "Namanganda Telegram orqali 30 dan ortiq firibgarlik sodir etganlikda gumonlanayotgan shaxs ushlandi",
+      "headline": "Namanganda Telegram firibgarliklari sodir etgan shaxs ushladi 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
+      "ts": 1798111840.1797483
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798110044.8322432,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 12
+    "count": 13
   }
 }

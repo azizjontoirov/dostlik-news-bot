@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798128043.3254545,
+  "last_post_ts": 1798129842.2242887,
   "recent_posts": [
-    {
-      "source_title": "Turkiya prokuraturasi Akrom Imomöğli uçun 377-yil qamoq jazosini söradi",
-      "headline": "Turkiyada Akrom Imomöğliga 377 yillik qamoq jazosi taklif etildi 🏛️⚖️",
-      "image": "https://storage.kun.uz/source/1/u2630KAlLnzJKaLHy6znsXozbDYQU4lc.jpg",
-      "ts": 1797957048.2204132
-    },
     {
       "source_title": "Eron o‘zbekistonlik yuk tashuvchilar uchun yonilg‘i tafovuti yig‘imini ikki barobarga kamaytirdi",
       "headline": "Eron yo'llarida yonilg'i tariflari yarmiga kamaydi!",
@@ -240,11 +234,17 @@
       "headline": "Iqtisodiyot‑moliyaviy vazirlik energiya taqchilligiga shaxsan javobgar!",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/a1bffd6513d01ba708ecc795fa374d1a5a44cdf22017e8a0e7c8b5a605882d6f.webp",
       "ts": 1798128041.3214395
+    },
+    {
+      "source_title": "Энергетика вазирининг ваколатлари кенгайтирилди. Иқтисодиёт вазирлиги жавобгарлик тўғрисида огоҳлантирилди",
+      "headline": "Energetika vazirining vakolatlari kengaytirildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/d9ee4ltbvekuegQBycn17981282791897_213981_og.webp?r=1798129603",
+      "ts": 1798129840.21649
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798126238.129587,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 19
+    "count": 20
   }
 }

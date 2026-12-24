@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798106446.2575996,
+  "last_post_ts": 1798108242.9328787,
   "recent_posts": [
-    {
-      "source_title": "Iqtisodiyot va moliya vazirligining yuqori lavozimli amaldori xizmat xonasida giyohvand modda bilan ushlangani aytilmoqda",
-      "headline": "Iqtisodiyot va moliya vazirligida giyohvandlik holati ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/7b9b9cccd4d8d62137b5b8e71e5cf7c1fa387f6719a37d26ebd7df9e8bf1e995.webp",
-      "ts": 1797935439.5475912
-    },
     {
       "source_title": "Oʻzbekistonda gripp va O‘RVI bilan kasallanish epidemiya darajasiga yaqinlashdi",
       "headline": "Gripp va O'RVI epidemik darajasiga yaqinlashdi",
@@ -240,11 +234,17 @@
       "headline": "Yangi yil menyusi – majburiy buyurtma! 🍽️⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/237e4c6878656a14c5240966074e40b6c4a23254fbd91b53fb2ff520c691a566.webp",
       "ts": 1798106444.2545576
+    },
+    {
+      "source_title": "Галина Мельникова «Меҳнат шуҳрати» ордени билан мукофотланди",
+      "headline": "G'alina Melnikova “Mehnat shuhrati” ordeni bilan taqdirlandi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/qs8uklpmt24ufsCFQNm17981073942923_213931_og.webp?r=1798107490",
+      "ts": 1798108240.9286544
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798104631.5258474,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 11
+    "count": 12
   }
 }

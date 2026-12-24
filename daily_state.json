@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798086649.0040326,
+  "last_post_ts": 1798088440.3930998,
   "recent_posts": [
     {
       "source_title": "Oʻzbekiston U-20 jamoasi Yaponiyadagi turnirda ishtirok etadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798083033.6403897,
+    "last_ad_ts": 1798088440.3891597,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 212,
@@ -271,13 +271,14 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 4,
-      "ad_bino": 3
+      "ad_bino": 4
     },
     "permanent_index": 2,
     "day": "2026-12-24",
     "today": {
       "ad_water": 1,
-      "ad_home_3": 1
+      "ad_home_3": 1,
+      "ad_bino": 1
     },
     "last_shown": {
       "ad_flour": 1798029033.161437,
@@ -302,7 +303,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798083033.6403873,
-      "ad_bino": 1798039836.933039
+      "ad_bino": 1798088440.3891573
     },
     "morning_ad_date": "2026-12-24"
   },

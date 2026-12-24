@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798092048.1036782,
+  "last_post_ts": 1798093833.8752532,
   "recent_posts": [
     {
       "source_title": "Ko‘mir sotib olgan ehtiyojmand oilalarga 15,2 mlrd so‘m kompensatsiya to‘lab berildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798088440.3891597,
+    "last_ad_ts": 1798093833.8722384,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 212,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 85,
+      "ad_jcb": 86,
       "ad_alfa_plus": 18,
       "ad_universal_usta": 10,
       "ad_kiyim_1": 2,
@@ -278,7 +278,8 @@
     "today": {
       "ad_water": 1,
       "ad_home_3": 1,
-      "ad_bino": 1
+      "ad_bino": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1798029033.161437,
@@ -293,7 +294,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1798045266.631355,
+      "ad_jcb": 1798093833.8722358,
       "ad_alfa_plus": 1797354048.0556366,
       "ad_universal_usta": 1797516033.5455415,
       "ad_kiyim_1": 1797240641.1523497,

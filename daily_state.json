@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798120842.9950528,
+  "last_post_ts": 1798122648.259833,
   "recent_posts": [
-    {
-      "source_title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
-      "headline": "Oshadigan soliqlar va 11 mlrd dollargacha qarz limiti ✅",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/4415366d482d0ee04612ef84c7d7c9356774a69e69110ae9c87be5b21c700b53.webp",
-      "ts": 1797949839.8630486
-    },
     {
       "source_title": "O‘zbekistonda 6,6 mingdan ortiq xodimdan iborat 1200 ta avariya brigadasi uzluksiz navbatchilik qilmoqda",
       "headline": "1200 avariya brigadasi uzluksiz navbatchilikda!",
@@ -240,11 +234,17 @@
       "headline": "Saida Mirziyoyeva Umra amallarini bajardi 🙏📸",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/6395b3945dcac431f4a1a4383b2c5e23ca7f9dee316b4feb4e99d36c5762c771.webp",
       "ts": 1798119043.1701066
+    },
+    {
+      "source_title": "O‘zbekistonda so‘nggi kunlarda taksi xizmatlari narxi 20–30 foizga oshgani aniqlandi",
+      "headline": "Taksi narxlari 20‑30% oshdi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/6c44bbd64c2970185eb790e49f0de13f0fc290bb7d4e2b90f251638bca3b3f76.webp",
+      "ts": 1798122646.2562387
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798120842.9905033,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 16
+    "count": 17
   }
 }

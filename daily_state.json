@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798045266.6333303,
+  "last_post_ts": 1798079445.2436476,
   "recent_posts": [
-    {
-      "source_title": "“O‘zbekkonsert” Farg‘ona bo‘limining Mustaqillik bayrami uchun 550 mln so‘mlik salyut xaridi natijalari bekor qilindi",
-      "headline": "O'zbekkonsert” salyut xaridi bekor qilindi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/04ac6db6b39a2b0b0cc946f2648b950a3bc05fc92e22a18bfdc0cbf2effb30f3.webp",
-      "ts": 1797906640.828625
-    },
     {
       "source_title": "Мирзиёев ва Путин Санкт Петербургда учрашди",
       "headline": "Mirziyoyev va Putin Sankt-Peterburgda uchrashdi",
@@ -240,11 +234,17 @@
       "headline": "427 ta madaniy meros obyekti avariya holatida! ⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/23/5c2eb1cb98590bfa949735aed6568477f773f75eb0e87639bfe1b4167818eee4.webp",
       "ts": 1798043437.6380947
+    },
+    {
+      "source_title": "«Мавсумий инфекциялар билан боғлиқ вазият барқарор» — ССВ",
+      "headline": "Mavsumiy infektsiyalar vaziyati barqaror",
+      "image": "https://www.gazeta.uz/media/img/2025/07/9puxO617532596944496_213897_og.webp?r=1798062919",
+      "ts": 1798079443.1733875
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798077633.7523067,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-23",
-    "count": 20
+    "day": "2026-12-24",
+    "count": 1
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798104631.5319707,
+  "last_post_ts": 1798106446.2575996,
   "recent_posts": [
-    {
-      "source_title": "Uzum Market avtoparkini O‘zbekistonning DOST brendi avtomobillari bilan to‘ldirdi",
-      "headline": "Uzum Market avtoparki DOST brendi avtomobillari bilan to'ldirildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/21/5d8aaea29bff8a080dbd6b9d3724f88267c86085120a8a1e6eb2375316d60b55.webp",
-      "ts": 1797933645.5316384
-    },
     {
       "source_title": "Iqtisodiyot va moliya vazirligining yuqori lavozimli amaldori xizmat xonasida giyohvand modda bilan ushlangani aytilmoqda",
       "headline": "Iqtisodiyot va moliya vazirligida giyohvandlik holati ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Botir Parpiyevga faxriy “yoshlar murabbiysi” unvoni berildi 🎖️",
       "image": "https://gocdn.daryo.uz/large/2026/12/24/42961a5f8d904c699e15f9e2f58004f8b6c42ac6d07f3cef3290db8c30277b75.webp",
       "ts": 1798102851.680894
+    },
+    {
+      "source_title": "“Yangi yil menyusi”: Toshkentdagi ba’zi restoranlarda ayrim taomlarni buyurtma qilish majburiyligi aniqlandi",
+      "headline": "Yangi yil menyusi – majburiy buyurtma! 🍽️⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/24/237e4c6878656a14c5240966074e40b6c4a23254fbd91b53fb2ff520c691a566.webp",
+      "ts": 1798106444.2545576
     }
   ],
   "morning_sent_date": "2026-12-24",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798104631.5258474,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-24",
-    "count": 10
+    "count": 11
   }
 }

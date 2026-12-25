@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798192848.991938,
+  "last_post_ts": 1798194656.811505,
   "recent_posts": [
-    {
-      "source_title": "Жорий ҳисоб тақчиллиги, рақамли сўм ва исломий банклар. МБ пул-кредит сиёсатининг якуний матнида нималар ўзгарди?",
-      "headline": "Pul‑kredit siyosatida yangilik! 📈",
-      "image": "https://www.gazeta.uz/media/img/2018/07/OpPb6V15326055580465_b.jpg",
-      "ts": 1798021846.359182
-    },
     {
       "source_title": "Тошкентда VFS Global виза марказининг янги филиали очилади",
       "headline": "TOSHKENTDA VFS GLOBAL VIZA MARKAZIY YANGI FILIALI OCHILADI",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda Lipton “Qishki xursandchiliklar” hududi ochiladi 🎉❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/aa963cdfeef3642163b212fe538158d8d0195f02cc7eed4a9c939db8b28636f0.webp",
       "ts": 1798192846.9879758
+    },
+    {
+      "source_title": "«15 йил фақат қўл кўтаришни ўрганганмиз». Президент парламент назорати кучайтирилишини эълон қилди",
+      "headline": "Parlament nazorati kuchaytirildi – Prezident e'lon qildi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/hkb1vjkbqjj684wwJy517981885456059_214094_og.webp?r=1798194037",
+      "ts": 1798194654.80878
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798191035.7783763,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 11
+    "count": 12
   }
 }

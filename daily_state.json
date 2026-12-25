@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798187453.6988158,
+  "last_post_ts": 1798189247.2031174,
   "recent_posts": [
-    {
-      "source_title": "Навоийда ноқонуний олтин қазиб олиш билан шуғулланган икки киши ушланди",
-      "headline": "Navoi viloyatida noqonuniy oltin qazib olishga ikki kishi uslandi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/74kacraoutucbBYcGoT17980147348439_213819_og.webp?r=1798015688",
-      "ts": 1798016448.251792
-    },
     {
       "source_title": "Mobiuz cheksiz “Barakali yil” tarifi va “Yangi yil omadi” aksiyasini ishga tushirdi",
       "headline": "Mobiuz “Barakali yil” tarifi va “Yangi yil omadi” aksiyasi 🚀📱",
@@ -240,11 +234,17 @@
       "headline": "Uchta yirik bank xususiylashtiriladi, yana uchta bank xalqaro fond bozoriga chiqariladi 🏦🌍",
       "image": "https://storage.kun.uz/source/1/JWrMAsTzNBA9V2hRmXbZWu6sIHEk8vaw.jpg",
       "ts": 1798187451.695572
+    },
+    {
+      "source_title": "“Tashabbusli byudjet”da ovoz yig‘masdan moliyalashtiriladigan loyihalarda aholi ulushi kamaytiriladi",
+      "headline": "Tashabbusli byudjet”da loyiha moliyalashtirishda aholi ulushi kamaytiriladi ⚡️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/cd8d940858c48a93a1479f16a0fb89bac0eb74bf424f2804ee578dcf084d7212.webp",
+      "ts": 1798189245.1986973
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798185636.0062451,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 9
+    "count": 10
   }
 }

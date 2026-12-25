@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798176639.774012,
+  "last_post_ts": 1798178447.484428,
   "recent_posts": [
-    {
-      "source_title": "Рақобат қўмитаси тадбиркорларни Янги йил олдидан ёлғон чегирмалар эълон қилмаслик ва акция шартларини яширмасликка чақирди",
-      "headline": "Raqobat qo'mitasi tadbirkorlarni chalg'ituvchi chegirmalardan saqlanishga chaqirdi",
-      "image": "https://www.gazeta.uz/media/img/2025/12/lud7o41lhbcm5p5rnDv17654344898455_213795_og.webp?r=1798004711",
-      "ts": 1798005644.969329
-    },
     {
       "source_title": "O‘zbekistonda 24-dekabr ham yog‘ingarchiliksiz o‘tadi",
       "headline": "24-dekabr ob-havo: yog'ingarchilik yo'q",
@@ -240,11 +234,17 @@
       "headline": "Yangi virus xabarlari rad etildi",
       "image": "https://storage.kun.uz/source/1/dLNqGDqe1DvdU7lVsFQfEmXExpo-G5El.png",
       "ts": 1798176637.7690618
+    },
+    {
+      "source_title": "Qozogʻiston Oʻzbekistonga benzin eksportini ikki baravar qisqartirdi",
+      "headline": "Qozog'iston benzini eksportini 50% ga qisqartirdi ⛽️📉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/e4adc418291f63f1ca5c3c8062657f361af41be04a674e67020d554d0b8fd485.webp",
+      "ts": 1798178445.4796731
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798174836.1170576,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 5
+    "count": 6
   }
 }

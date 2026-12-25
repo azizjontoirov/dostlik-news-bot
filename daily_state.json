@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798207237.8267605,
+  "last_post_ts": 1798209040.037139,
   "recent_posts": [
-    {
-      "source_title": "Uzum Bank xorijda ishlayotgan o‘zbekistonliklarning oilalarini qo‘llab-quvvatlaydi",
-      "headline": "Uzum Bank xorijiy oila a'zolarini qo'llab-quvvatlaydi 🌍💳",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/4f7539e914d5e5b9f951cd039ea571487f35668e1f9dec86bf31d4aa2917dc2c.webp",
-      "ts": 1798036237.9841282
-    },
     {
       "source_title": "O‘zbekistonda mikromoliya tashkilotlarining jami aktivlari 24,6 trln so‘mga yetdi",
       "headline": "O'zbekistonda mikromoliya aktivlari 24,6 trln so'mga yetdi",
@@ -240,11 +234,17 @@
       "headline": "Hozir birovga ishonadigan zamon emas ⚔️💰",
       "image": "https://storage.kun.uz/source/1/dwQ6QBLc9kM9xiTBEHzncSuJwNps3NVK.jpg",
       "ts": 1798205439.7215936
+    },
+    {
+      "source_title": "Qashqadaryo va Samarqandga 50 ta yangi avtobus olib kelindi",
+      "headline": "Qashqadaryo va Samarqandga 50 ta yangi avtobus kelib qo'shildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/9c30a68c7f026f361276cd5dc16ddf0338b6c66bc36505ae5162f48f9083ae8b.webp",
+      "ts": 1798209038.0325618
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798207237.8215885,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 16
+    "count": 17
   }
 }

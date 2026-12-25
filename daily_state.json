@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798167645.5152268,
+  "last_post_ts": 1798169433.5599852,
   "recent_posts": [
     {
       "source_title": "Özbekistonning noyob ğorlari YUNESKO merosi röyxatiga kiritilişi mumkin",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798164043.02581,
+    "last_ad_ts": 1798169433.5564961,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 214,
@@ -271,12 +271,13 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 6,
-      "ad_bino": 5
+      "ad_bino": 6
     },
     "permanent_index": 2,
     "day": "2026-12-25",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_bino": 1
     },
     "last_shown": {
       "ad_flour": 1798115438.0664659,
@@ -301,7 +302,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798131637.5793912,
-      "ad_bino": 1798120842.9905014
+      "ad_bino": 1798169433.5564938
     },
     "morning_ad_date": "2026-12-25"
   },

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798174836.1204393,
+  "last_post_ts": 1798176639.774012,
   "recent_posts": [
-    {
-      "source_title": "Taksiçilar va kuryerlarga benzin va propan xarajatining 12 foizi qaytarib beriladi",
-      "headline": "Taksi va kuryerlarga benzin‑propan soliği 12% qaytariladi",
-      "image": "https://storage.kun.uz/source/1/oe7sQ81iGeYUfpVLZdlwYRCYLuLwT3Bv.png",
-      "ts": 1798003840.3001974
-    },
     {
       "source_title": "Рақобат қўмитаси тадбиркорларни Янги йил олдидан ёлғон чегирмалар эълон қилмаслик ва акция шартларини яширмасликка чақирди",
       "headline": "Raqobat qo'mitasi tadbirkorlarni chalg'ituvchi chegirmalardan saqlanishga chaqirdi",
@@ -240,11 +234,17 @@
       "headline": "Tashkent aeroportida xodim ishidan ajratildi",
       "image": "https://storage.kun.uz/source/1/lRHplnlSw_YXQCvpcGRfwB0P7DRgfJtk.webp",
       "ts": 1798173036.1661956
+    },
+    {
+      "source_title": "SSV Özbekistonda yangi xavfli virus paydo bölgani haqidagi xabarlarni rad etdi",
+      "headline": "Yangi virus xabarlari rad etildi",
+      "image": "https://storage.kun.uz/source/1/dLNqGDqe1DvdU7lVsFQfEmXExpo-G5El.png",
+      "ts": 1798176637.7690618
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798174836.1170576,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 4
+    "count": 5
   }
 }

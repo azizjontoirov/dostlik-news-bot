@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798209040.037139,
+  "last_post_ts": 1798210855.2913446,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda mikromoliya tashkilotlarining jami aktivlari 24,6 trln so‘mga yetdi",
-      "headline": "O'zbekistonda mikromoliya aktivlari 24,6 trln so'mga yetdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/c5fca9ed666b7ff732a7624b1765310b38a28d1a729ec7175c29b72cf064f35c.webp",
-      "ts": 1798038045.7098508
-    },
     {
       "source_title": "Qozog‘iston orqali O‘zbekistonga yoqilg‘i ortilgan 402 ta vagon yo‘lga chiqarildi",
       "headline": "Qozog'iston temir yo'llari orqali O'zbekistonga 402 ta vagon yo'lga chiqarildi",
@@ -240,11 +234,17 @@
       "headline": "Qashqadaryo va Samarqandga 50 ta yangi avtobus kelib qo'shildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/9c30a68c7f026f361276cd5dc16ddf0338b6c66bc36505ae5162f48f9083ae8b.webp",
       "ts": 1798209038.0325618
+    },
+    {
+      "source_title": "O‘zbekiston dekabr va yanvar oylarida to‘rt davlatdan benzin import qiladi",
+      "headline": "O'zbekiston dekabr‑yanvar oylarida to'rt davlatdan benzin import qiladi ⛽️🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/11/c5896dc4fd3ac286d01232700ce501ddc31a2733b26939bbe4b19c5902fd829c.webp",
+      "ts": 1798210853.2880363
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798207237.8215885,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 17
+    "count": 18
   }
 }

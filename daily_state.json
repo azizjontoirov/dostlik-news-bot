@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798203649.8936527,
+  "last_post_ts": 1798205441.7251368,
   "recent_posts": [
-    {
-      "source_title": "“Moviy gumbazlar” kafesiga zarar yetkazilgani uchun 2 mlrd 250 mln soʻm jarima undirildi” — Elmurod Najimov",
-      "headline": "Moviy gumbazlar” kafesiga 2,250,000,000 so'm jarima!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/eebdf3b2fb9c639349be82c3b7daf163e571f98a0656fac81042fbed1f91712e.webp",
-      "ts": 1798032645.907778
-    },
     {
       "source_title": "Uzum Bank xorijda ishlayotgan o‘zbekistonliklarning oilalarini qo‘llab-quvvatlaydi",
       "headline": "Uzum Bank xorijiy oila a'zolarini qo'llab-quvvatlaydi 🌍💳",
@@ -240,11 +234,17 @@
       "headline": "Turkiyada vafot etgan 4 nafar O'zbekistonlikning jasadi vatanga yuborilmoqda",
       "image": "https://www.gazeta.uz/media/img/2026/12/failq474rm5vbL4vHRt17982023977567_214114_og.webp?r=1798202477",
       "ts": 1798203647.8894622
+    },
+    {
+      "source_title": "“Hozir birovga işonadigan zamon emas”. Prezident 2026-yilda armiya uçun $1,2 mlrd pul sarflanganini aytdi",
+      "headline": "Hozir birovga ishonadigan zamon emas ⚔️💰",
+      "image": "https://storage.kun.uz/source/1/dwQ6QBLc9kM9xiTBEHzncSuJwNps3NVK.jpg",
+      "ts": 1798205439.7215936
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798201858.0238,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 15
+    "count": 16
   }
 }

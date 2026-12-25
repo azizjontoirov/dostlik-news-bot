@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798185636.008994,
+  "last_post_ts": 1798187453.6988158,
   "recent_posts": [
-    {
-      "source_title": "Toshkentdagi Bobur ko‘chasida chapga burilish uchun alohida tasmalar tashkil etildi",
-      "headline": "Bobur ko'chasida chapga burilish uchun alohida tasmalar tashkil etildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/323350218a19849685e04a80fa3e09bb209ad81880862687b0372c068bb472b7.webp",
-      "ts": 1798014638.74287
-    },
     {
       "source_title": "Навоийда ноқонуний олтин қазиб олиш билан шуғулланган икки киши ушланди",
       "headline": "Navoi viloyatida noqonuniy oltin qazib olishga ikki kishi uslandi",
@@ -240,11 +234,17 @@
       "headline": "Şavkat Mirziyoyev 2017‑yilgi valyuta islohoti haqida esladi",
       "image": "https://storage.kun.uz/source/1/wOmankoh6d-i3knkV1zOjQpY1mgQccVN.jpg",
       "ts": 1798183839.052695
+    },
+    {
+      "source_title": "Uçta bank xususiylaştirilib, yana uçtasi xalqaro IPÖga çiqariladi",
+      "headline": "Uchta yirik bank xususiylashtiriladi, yana uchta bank xalqaro fond bozoriga chiqariladi 🏦🌍",
+      "image": "https://storage.kun.uz/source/1/JWrMAsTzNBA9V2hRmXbZWu6sIHEk8vaw.jpg",
+      "ts": 1798187451.695572
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798185636.0062451,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 8
+    "count": 9
   }
 }

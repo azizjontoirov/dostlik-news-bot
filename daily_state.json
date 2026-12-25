@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798183841.0563726,
+  "last_post_ts": 1798185636.008994,
   "recent_posts": [
     {
       "source_title": "Toshkentdagi Bobur ko‘chasida chapga burilish uchun alohida tasmalar tashkil etildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798180235.1853144,
+    "last_ad_ts": 1798185636.0062451,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 214,
@@ -271,13 +271,13 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 7,
-      "ad_bino": 6
+      "ad_bino": 7
     },
     "permanent_index": 2,
     "day": "2026-12-25",
     "today": {
       "ad_water": 1,
-      "ad_bino": 1,
+      "ad_bino": 2,
       "ad_jcb": 1,
       "ad_home_3": 1
     },
@@ -304,7 +304,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798180235.185312,
-      "ad_bino": 1798169433.5564938
+      "ad_bino": 1798185636.0062425
     },
     "morning_ad_date": "2026-12-25"
   },

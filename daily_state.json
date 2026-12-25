@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798212635.7975721,
+  "last_post_ts": 1798214448.9994557,
   "recent_posts": [
-    {
-      "source_title": "Qozog‘iston orqali O‘zbekistonga yoqilg‘i ortilgan 402 ta vagon yo‘lga chiqarildi",
-      "headline": "Qozog'iston temir yo'llari orqali O'zbekistonga 402 ta vagon yo'lga chiqarildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/2a2dafcafd30631d53ea7e785577033d929e20e0881caef3b4feab72956ea4a3.webp",
-      "ts": 1798041649.5956998
-    },
     {
       "source_title": "Oʻzbekistonda 427 ta madaniy meros obyekti avariya holatida ekani aytildi",
       "headline": "427 ta madaniy meros obyekti avariya holatida! ⚠️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston dekabr‑yanvar oylarida to'rt davlatdan benzin import qiladi ⛽️🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/11/c5896dc4fd3ac286d01232700ce501ddc31a2733b26939bbe4b19c5902fd829c.webp",
       "ts": 1798210853.2880363
+    },
+    {
+      "source_title": "Prezident ACWA kompaniyasi boshqaruvi raisini qabul qildi",
+      "headline": "Prezident ACWA kompaniyasi boshqaruvi raisini qabul qildi 🤝🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/d8a4e050a86cf05cf471ffcb7882abb5eb29e90ca8e821de209996551f80351b.webp",
+      "ts": 1798214446.872592
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798212635.793018,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 18
+    "count": 19
   }
 }

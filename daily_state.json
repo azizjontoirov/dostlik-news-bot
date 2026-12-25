@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798171246.6257908,
+  "last_post_ts": 1798173038.170473,
   "recent_posts": [
-    {
-      "source_title": "“Vazifamni uddalay olmadim” — prezidentning sobiq maslahatchisi Behzod Normatov",
-      "headline": "Vazifamni uddalay olmadim” – Behzod Normatovning bayoni 🗣️📢",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/1b5d21eb0a34a54437d1706a1558a5e94fd95d485567efbd887b3ca7ddf0a4be.webp",
-      "ts": 1798000247.0406682
-    },
     {
       "source_title": "Taksiçilar va kuryerlarga benzin va propan xarajatining 12 foizi qaytarib beriladi",
       "headline": "Taksi va kuryerlarga benzin‑propan soliği 12% qaytariladi",
@@ -240,11 +234,17 @@
       "headline": "Janubiy Koreyada E‑9 vizasi bilan ishga joylashish 5 baravar arzonlashdi 🌏💼",
       "image": "https://storage.kun.uz/source/1/S2nnnBk2skVWGdrE3LEMT1wH0X2mZLW5.jpg",
       "ts": 1798171244.6197097
+    },
+    {
+      "source_title": "Toşkent aeroportida çamadonlarni uloqtirgan xodim işidan ayrildi",
+      "headline": "Tashkent aeroportida xodim ishidan ajratildi",
+      "image": "https://storage.kun.uz/source/1/lRHplnlSw_YXQCvpcGRfwB0P7DRgfJtk.webp",
+      "ts": 1798173036.1661956
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798169433.5564961,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 3
+    "count": 4
   }
 }

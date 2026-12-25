@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798210855.2913446,
+  "last_post_ts": 1798212635.7975721,
   "recent_posts": [
     {
       "source_title": "Qozog‘iston orqali O‘zbekistonga yoqilg‘i ortilgan 402 ta vagon yo‘lga chiqarildi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798207237.8215885,
+    "last_ad_ts": 1798212635.793018,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 216,
@@ -270,7 +270,7 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 7,
+      "ad_home_3": 8,
       "ad_bino": 7
     },
     "permanent_index": 2,
@@ -279,7 +279,7 @@
       "ad_water": 2,
       "ad_bino": 2,
       "ad_jcb": 2,
-      "ad_home_3": 1,
+      "ad_home_3": 2,
       "ad_flour": 2
     },
     "last_shown": {
@@ -304,7 +304,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798180235.185312,
+      "ad_home_3": 1798212635.793016,
       "ad_bino": 1798185636.0062425
     },
     "morning_ad_date": "2026-12-25"

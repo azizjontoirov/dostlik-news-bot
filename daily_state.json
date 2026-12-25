@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798201858.0259278,
+  "last_post_ts": 1798203649.8936527,
   "recent_posts": [
-    {
-      "source_title": "Behruz Karimovning transfer narxi ikki barobar oshdi",
-      "headline": "Behruz Karimov transfer narxi ikki barobar oshdi ⚽️📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/6a018525fe254e959cf9a5bdb5f372ac098fddce4c1e949b15992b33d417f72a.webp",
-      "ts": 1798030848.9471598
-    },
     {
       "source_title": "“Moviy gumbazlar” kafesiga zarar yetkazilgani uchun 2 mlrd 250 mln soʻm jarima undirildi” — Elmurod Najimov",
       "headline": "Moviy gumbazlar” kafesiga 2,250,000,000 so'm jarima!",
@@ -240,11 +234,17 @@
       "headline": "Yandex Lavka robotlari Toshkentda yetkazib beradi 🤖🚚",
       "image": "https://www.gazeta.uz/media/img/2026/12/hq6lrrfs2oqk4oVphn117981982580914_214109_og.webp?r=1798199747",
       "ts": 1798200047.5047843
+    },
+    {
+      "source_title": "Туркияда турли ҳолатларда вафот этган 4 нафар ўзбекистонликнинг жасади ватанга юборилмоқда",
+      "headline": "Turkiyada vafot etgan 4 nafar O'zbekistonlikning jasadi vatanga yuborilmoqda",
+      "image": "https://www.gazeta.uz/media/img/2026/12/failq474rm5vbL4vHRt17982023977567_214114_og.webp?r=1798202477",
+      "ts": 1798203647.8894622
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798201858.0238,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 14
+    "count": 15
   }
 }

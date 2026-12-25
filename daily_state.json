@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798131637.639878,
+  "last_post_ts": 1798165854.0989435,
   "recent_posts": [
-    {
-      "source_title": "Eron o‘zbekistonlik yuk tashuvchilar uchun yonilg‘i tafovuti yig‘imini ikki barobarga kamaytirdi",
-      "headline": "Eron yo'llarida yonilg'i tariflari yarmiga kamaydi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/37e1d2577949699c7669980e0e84528f1684a8483db01e292ed4284dd28816ef.webp",
-      "ts": 1797993057.8075912
-    },
     {
       "source_title": "Turkiya Kubogi. Eldor Shomurodov gol urgan bahsda “Bashakshehir” “Bursaspor”ni mag‘lub etdi",
       "headline": "Turkiya Kubogida Eldor Shomurodovning g'alabali goli! 🏆",
@@ -240,11 +234,17 @@
       "headline": "Energetika vazirining vakolatlari kengaytirildi",
       "image": "https://www.gazeta.uz/media/img/2026/12/d9ee4ltbvekuegQBycn17981282791897_213981_og.webp?r=1798129603",
       "ts": 1798129840.21649
+    },
+    {
+      "source_title": "Energetika sohasida boşqaruv tizimi özgartirildi - prezident qarori",
+      "headline": "Energetika boshqaruv tizimida yangi tuzilma – prezident farmoni ⚡️🖋️",
+      "image": "https://storage.kun.uz/source/1/dSpl5rODcU21iThqYxTPGZsqb9S3C_Y0.png",
+      "ts": 1798165852.0959105
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798164043.02581,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-24",
-    "count": 20
+    "day": "2026-12-25",
+    "count": 1
   }
 }

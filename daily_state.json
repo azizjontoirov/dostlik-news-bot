@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798214448.9994557,
+  "last_post_ts": 1798216241.9446616,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda 427 ta madaniy meros obyekti avariya holatida ekani aytildi",
-      "headline": "427 ta madaniy meros obyekti avariya holatida! ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/5c2eb1cb98590bfa949735aed6568477f773f75eb0e87639bfe1b4167818eee4.webp",
-      "ts": 1798043437.6380947
-    },
     {
       "source_title": "«Мавсумий инфекциялар билан боғлиқ вазият барқарор» — ССВ",
       "headline": "Mavsumiy infektsiyalar vaziyati barqaror",
@@ -240,11 +234,17 @@
       "headline": "Prezident ACWA kompaniyasi boshqaruvi raisini qabul qildi 🤝🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/d8a4e050a86cf05cf471ffcb7882abb5eb29e90ca8e821de209996551f80351b.webp",
       "ts": 1798214446.872592
+    },
+    {
+      "source_title": "Дам олиш кунлари Тошкентда қаерларга бориш мумкин? (26 ва 27 декабрь)",
+      "headline": "Dam olish kunlari Toshkentda qaerga borish mumkin? 🎉🗓️",
+      "image": "https://www.gazeta.uz/sp/500458303/img/tila3235-3232-4737-b439-663833326262________1.png",
+      "ts": 1798216239.941607
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798212635.793018,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 19
+    "count": 20
   }
 }

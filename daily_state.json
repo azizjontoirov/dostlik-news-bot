@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798182046.704491,
+  "last_post_ts": 1798183841.0563726,
   "recent_posts": [
-    {
-      "source_title": "Toshkentga 500 ta BYD elektrobusi olib kelinishi mumkin",
-      "headline": "Toshkentga 500 ta BYD elektrobusi kelishi mumkin 🚍⚡",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/fa71d1f2ea93e5afa5ca6df33257c0522ed4a6f3478a609df7823ec4e9af3b5e.webp",
-      "ts": 1798011036.3407435
-    },
     {
       "source_title": "Toshkentdagi Bobur ko‘chasida chapga burilish uchun alohida tasmalar tashkil etildi",
       "headline": "Bobur ko'chasida chapga burilish uchun alohida tasmalar tashkil etildi",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorov nomidagi shaxmat maktabi Toshkentda barpo etiladi ♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/33553b0e957bc544da6902bfff845d3a7430132d519f3fc2556090cab0f49eb5.webp",
       "ts": 1798182044.6995068
+    },
+    {
+      "source_title": "Şavkat Mirziyoyev 2017-yildagi valyuta islohoti bilan boğliq voqeani esladi",
+      "headline": "Şavkat Mirziyoyev 2017‑yilgi valyuta islohoti haqida esladi",
+      "image": "https://storage.kun.uz/source/1/wOmankoh6d-i3knkV1zOjQpY1mgQccVN.jpg",
+      "ts": 1798183839.052695
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798180235.1853144,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 7
+    "count": 8
   }
 }

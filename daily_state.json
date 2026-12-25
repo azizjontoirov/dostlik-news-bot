@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798173038.170473,
+  "last_post_ts": 1798174836.1204393,
   "recent_posts": [
     {
       "source_title": "Taksiçilar va kuryerlarga benzin va propan xarajatining 12 foizi qaytarib beriladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798169433.5564961,
+    "last_ad_ts": 1798174836.1170576,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 214,
@@ -261,7 +261,7 @@
       "ad_moto": 1,
       "ad_home2": 4,
       "ad_chinor_job": 25,
-      "ad_jcb": 87,
+      "ad_jcb": 88,
       "ad_alfa_plus": 18,
       "ad_universal_usta": 10,
       "ad_kiyim_1": 2,
@@ -277,7 +277,8 @@
     "day": "2026-12-25",
     "today": {
       "ad_water": 1,
-      "ad_bino": 1
+      "ad_bino": 1,
+      "ad_jcb": 1
     },
     "last_shown": {
       "ad_flour": 1798115438.0664659,
@@ -292,7 +293,7 @@
       "ad_moto": 1794328239.7406266,
       "ad_home2": 1794492045.8405488,
       "ad_chinor_job": 1795534237.2364988,
-      "ad_jcb": 1798126238.1295848,
+      "ad_jcb": 1798174836.1170552,
       "ad_alfa_plus": 1797354048.0556366,
       "ad_universal_usta": 1797516033.5455415,
       "ad_kiyim_1": 1797240641.1523497,

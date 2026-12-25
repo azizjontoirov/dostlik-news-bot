@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798196440.3323052,
+  "last_post_ts": 1798198240.4314446,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда VFS Global виза марказининг янги филиали очилади",
-      "headline": "TOSHKENTDA VFS GLOBAL VIZA MARKAZIY YANGI FILIALI OCHILADI",
-      "image": "https://www.gazeta.uz/media/img/2026/12/kcimcbpjeu637NHdJ4I17980244955306_213839_og.webp?r=1798024852",
-      "ts": 1798025450.6078088
-    },
     {
       "source_title": "Ўзбекистон парламенти 2027 йилги давлат бюджетини қабул қилди. Асосий параметрлар",
       "headline": "2027‑yilgi davlat byudjeti tasdiqlandi 📊",
@@ -240,11 +234,17 @@
       "headline": "Parlament nazorati kuchaytirildi – Prezident e'lon qildi",
       "image": "https://www.gazeta.uz/media/img/2026/12/hkb1vjkbqjj684wwJy517981885456059_214094_og.webp?r=1798194037",
       "ts": 1798194654.80878
+    },
+    {
+      "source_title": "Ўзбекистон бир йилда армияни жиҳозлашга мустақилликнинг дастлабки 25 йилидагидан кўпроқ маблағ ажратди — президент",
+      "headline": "O'zbekiston armiyasini jihozlashga yangi daraja! 💰",
+      "image": "https://www.gazeta.uz/media/img/2026/12/6gmma51urv8qczZ2Cra17981933328688_214101_og.webp?r=1798197953",
+      "ts": 1798198238.4133987
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798196440.329169,
@@ -312,6 +312,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 12
+    "count": 13
   }
 }

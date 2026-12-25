@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798180235.1874,
+  "last_post_ts": 1798182046.704491,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 24-dekabr ham yog‘ingarchiliksiz o‘tadi",
-      "headline": "24-dekabr ob-havo: yog'ingarchilik yo'q",
-      "image": "https://gocdn.daryo.uz/large/2026/12/23/1f2c54e1900ecf8c7285b7357ad120f422537cb2035e5a724f0591e2f37528f0.webp",
-      "ts": 1798009254.239359
-    },
     {
       "source_title": "Toshkentga 500 ta BYD elektrobusi olib kelinishi mumkin",
       "headline": "Toshkentga 500 ta BYD elektrobusi kelishi mumkin 🚍⚡",
@@ -240,11 +234,17 @@
       "headline": "Qozog'iston benzini eksportini 50% ga qisqartirdi ⛽️📉",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/e4adc418291f63f1ca5c3c8062657f361af41be04a674e67020d554d0b8fd485.webp",
       "ts": 1798178445.4796731
+    },
+    {
+      "source_title": "Yangi Toshkentda Javohir Sindorov nomidagi shaxmat maktabi barpo etiladi",
+      "headline": "Javohir Sindorov nomidagi shaxmat maktabi Toshkentda barpo etiladi ♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/33553b0e957bc544da6902bfff845d3a7430132d519f3fc2556090cab0f49eb5.webp",
+      "ts": 1798182044.6995068
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798180235.1853144,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 6
+    "count": 7
   }
 }

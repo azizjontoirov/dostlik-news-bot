@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798165854.0989435,
+  "last_post_ts": 1798167645.5152268,
   "recent_posts": [
-    {
-      "source_title": "Turkiya Kubogi. Eldor Shomurodov gol urgan bahsda “Bashakshehir” “Bursaspor”ni mag‘lub etdi",
-      "headline": "Turkiya Kubogida Eldor Shomurodovning g'alabali goli! 🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/22/df83dfa9e19ef48253421a84770b249b74cbaae1a0f28b3f53736c47aa31f31e.webp",
-      "ts": 1797994848.2570317
-    },
     {
       "source_title": "Özbekistonning noyob ğorlari YUNESKO merosi röyxatiga kiritilişi mumkin",
       "headline": "O'zbekistonning noyob g'orlari YUNESKO merosiga kiritilishi mumkin",
@@ -240,11 +234,17 @@
       "headline": "Energetika boshqaruv tizimida yangi tuzilma – prezident farmoni ⚡️🖋️",
       "image": "https://storage.kun.uz/source/1/dSpl5rODcU21iThqYxTPGZsqb9S3C_Y0.png",
       "ts": 1798165852.0959105
+    },
+    {
+      "source_title": "Olmaotada qişki havo yozdagidan 5,5 baravar iflosroq böldi",
+      "headline": "Olmaotada havoning iflosligi 5,5 baravar oshdi 🌫️⚠️",
+      "image": "https://storage.kun.uz/source/1/JPR9FjyyiH9_36Ep63OeNJdC4osFSmrE.jpg",
+      "ts": 1798167643.5107899
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798164043.02581,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 1
+    "count": 2
   }
 }

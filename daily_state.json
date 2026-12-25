@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798169433.5599852,
+  "last_post_ts": 1798171246.6257908,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonning noyob ğorlari YUNESKO merosi röyxatiga kiritilişi mumkin",
-      "headline": "O'zbekistonning noyob g'orlari YUNESKO merosiga kiritilishi mumkin",
-      "image": "https://storage.kun.uz/source/1/71XDPimnuzjAiPRwFtyKE3isBgAUoL3K.jpg",
-      "ts": 1797998441.9800563
-    },
     {
       "source_title": "“Vazifamni uddalay olmadim” — prezidentning sobiq maslahatchisi Behzod Normatov",
       "headline": "Vazifamni uddalay olmadim” – Behzod Normatovning bayoni 🗣️📢",
@@ -240,11 +234,17 @@
       "headline": "Olmaotada havoning iflosligi 5,5 baravar oshdi 🌫️⚠️",
       "image": "https://storage.kun.uz/source/1/JPR9FjyyiH9_36Ep63OeNJdC4osFSmrE.jpg",
       "ts": 1798167643.5107899
+    },
+    {
+      "source_title": "Janubiy Koreyaga E-9 vizasi bilan işga joylaştiriş xizmati 5 baravar arzonlaşdi",
+      "headline": "Janubiy Koreyada E‑9 vizasi bilan ishga joylashish 5 baravar arzonlashdi 🌏💼",
+      "image": "https://storage.kun.uz/source/1/S2nnnBk2skVWGdrE3LEMT1wH0X2mZLW5.jpg",
+      "ts": 1798171244.6197097
     }
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798169433.5564961,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-25",
-    "count": 2
+    "count": 3
   }
 }

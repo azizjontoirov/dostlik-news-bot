@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798178447.484428,
+  "last_post_ts": 1798180235.1874,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda 24-dekabr ham yog‘ingarchiliksiz o‘tadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-25",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798174836.1170576,
+    "last_ad_ts": 1798180235.1853144,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 214,
@@ -270,7 +270,7 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 6,
+      "ad_home_3": 7,
       "ad_bino": 6
     },
     "permanent_index": 2,
@@ -278,7 +278,8 @@
     "today": {
       "ad_water": 1,
       "ad_bino": 1,
-      "ad_jcb": 1
+      "ad_jcb": 1,
+      "ad_home_3": 1
     },
     "last_shown": {
       "ad_flour": 1798115438.0664659,
@@ -302,7 +303,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798131637.5793912,
+      "ad_home_3": 1798180235.185312,
       "ad_bino": 1798169433.5564938
     },
     "morning_ad_date": "2026-12-25"

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798286455.3077679,
+  "last_post_ts": 1798288240.4741173,
   "recent_posts": [
     {
       "source_title": "Unieq Energy — uzluksiz energiya!",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798282626.7489789,
+    "last_ad_ts": 1798288240.4701703,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 218,
@@ -271,14 +271,14 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 10,
-      "ad_bino": 9
+      "ad_bino": 10
     },
     "permanent_index": 2,
     "day": "2026-12-26",
     "today": {
       "ad_water": 2,
       "ad_home_3": 2,
-      "ad_bino": 1,
+      "ad_bino": 2,
       "ad_flour": 2
     },
     "last_shown": {
@@ -304,7 +304,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798272037.792125,
-      "ad_bino": 1798261238.1083207
+      "ad_bino": 1798288240.4701679
     },
     "morning_ad_date": "2026-12-26"
   },

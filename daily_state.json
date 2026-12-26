@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798218038.9810236,
+  "last_post_ts": 1798252241.8763247,
   "recent_posts": [
-    {
-      "source_title": "«Мавсумий инфекциялар билан боғлиқ вазият барқарор» — ССВ",
-      "headline": "Mavsumiy infektsiyalar vaziyati barqaror",
-      "image": "https://www.gazeta.uz/media/img/2025/07/9puxO617532596944496_213897_og.webp?r=1798062919",
-      "ts": 1798079443.1733875
-    },
     {
       "source_title": "Тошкентдан Истанбулга учган ўзбекистонлик йўловчи шифохонада вафот этди",
       "headline": "Toshkentdan Istanbulga uchgan yo'lovchi vafot etdi",
@@ -240,11 +234,17 @@
       "headline": "Dam olish kunlari Toshkentda qaerga borish mumkin? 🎉🗓️",
       "image": "https://www.gazeta.uz/sp/500458303/img/tila3235-3232-4737-b439-663833326262________1.png",
       "ts": 1798216239.941607
+    },
+    {
+      "source_title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
+      "headline": "Sun'iy intellekt tibbiy maslahatda xavfli o'zgarishlar! 🤖",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/a90ff76fe61961493e592ae797f122ca5c7f7221f45e5afa1947b59813b45182.webp",
+      "ts": 1798252239.872017
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798250436.2216094,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-25",
-    "count": 20
+    "day": "2026-12-26",
+    "count": 1
   }
 }

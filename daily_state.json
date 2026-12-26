@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798284656.9419007,
+  "last_post_ts": 1798286455.3077679,
   "recent_posts": [
-    {
-      "source_title": "“Bora-bora hokim bo‘lib ketmasam bo‘ldi”. Shukurullo Isroilov davlat xizmatiga o‘tgani, tanqidlar va bezorilardan kaltak yegani haqida",
-      "headline": "Bora-bora hokim bo'lib ketmasam bo'ldi 🎭🗣️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/dbc7a330ea2901a6ad4188f6b572c9546f0ace2c5b90ca8ebefb4b88d3d24dcc.webp",
-      "ts": 1798113645.0981827
-    },
     {
       "source_title": "Unieq Energy — uzluksiz energiya!",
       "headline": "Unieq Energy — uzluksiz energiya! ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Dekabr oyida tez tibbiy yordam chaqiruvlari 3‑4% ga kamaydi",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/af6a6999d4674d5353efd3e9d7b30ff39ac4476a174065571bf022de1e2559ee.webp",
       "ts": 1798284654.939299
+    },
+    {
+      "source_title": "Фарғонада 250 млн долларлик ноқонуний криптоактивлар айланмасини амалга оширган шахслар аниқланди",
+      "headline": "Фарғонада 250 mln dollarlik noqoniy kriptoaktiv aylanishi aniqlandi 💰",
+      "image": "https://www.gazeta.uz/media/img/2026/12/t6l1b5chra92aeDvgeE17982844318429_214163_og.webp?r=1798284593",
+      "ts": 1798286453.3045077
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798282626.7489789,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 13
+    "count": 14
   }
 }

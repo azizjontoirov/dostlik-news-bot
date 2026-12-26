@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798300867.0329857,
+  "last_post_ts": 1798302643.4599009,
   "recent_posts": [
-    {
-      "source_title": "Энергетика вазирининг ваколатлари кенгайтирилди. Иқтисодиёт вазирлиги жавобгарлик тўғрисида огоҳлантирилди",
-      "headline": "Energetika vazirining vakolatlari kengaytirildi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/d9ee4ltbvekuegQBycn17981282791897_213981_og.webp?r=1798129603",
-      "ts": 1798129840.21649
-    },
     {
       "source_title": "Energetika sohasida boşqaruv tizimi özgartirildi - prezident qarori",
       "headline": "Energetika boshqaruv tizimida yangi tuzilma – prezident farmoni ⚡️🖋️",
@@ -240,11 +234,17 @@
       "headline": "Eronning neft eksporti, yadro quroliga taqiq va Makka alyansi – Abbos Aroqçi bilan suhbat",
       "image": "https://storage.kun.uz/source/1/X9M1h0esXXD9fwMY5aoUYVf9joq_-_dE.jpg",
       "ts": 1798300865.0286112
+    },
+    {
+      "source_title": "Namanganda jarima qo‘llamaslik evaziga 8,5 mln so‘m olgan suv ta’minoti korxonasi xodimi ushlandi",
+      "headline": "Namangan suv korxonasi xodimi pora evaziga ushlandi 💧🚓",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/a157c6e15b4d86aa259a6a62fad917f9c2266cfd9b4d66a00a7c3cf03ab2cdbb.webp",
+      "ts": 1798302641.4540098
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798299033.4776144,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 19
+    "count": 20
   }
 }

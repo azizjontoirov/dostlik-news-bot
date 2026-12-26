@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798282626.7528505,
+  "last_post_ts": 1798284656.9419007,
   "recent_posts": [
-    {
-      "source_title": "Namanganda Telegram orqali 30 dan ortiq firibgarlik sodir etganlikda gumonlanayotgan shaxs ushlandi",
-      "headline": "Namanganda Telegram firibgarliklari sodir etgan shaxs ushladi 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
-      "ts": 1798111840.1797483
-    },
     {
       "source_title": "“Bora-bora hokim bo‘lib ketmasam bo‘ldi”. Shukurullo Isroilov davlat xizmatiga o‘tgani, tanqidlar va bezorilardan kaltak yegani haqida",
       "headline": "Bora-bora hokim bo'lib ketmasam bo'ldi 🎭🗣️",
@@ -240,11 +234,17 @@
       "headline": "Davlat organlarida korruptsiya xavfi xaritalari yaratiladi 📊",
       "image": "https://www.gazeta.uz/media/img/2026/12/l4jsidgumvs8cGIYYur17981854909681_214154_og.webp?r=1798279591",
       "ts": 1798281035.7146988
+    },
+    {
+      "source_title": "O‘zbekistonda dekabr oyida tez tibbiy yordamga chaqiruvlar soni 3–4 foizga kamaydi",
+      "headline": "Dekabr oyida tez tibbiy yordam chaqiruvlari 3‑4% ga kamaydi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/af6a6999d4674d5353efd3e9d7b30ff39ac4476a174065571bf022de1e2559ee.webp",
+      "ts": 1798284654.939299
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798282626.7489789,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 12
+    "count": 13
   }
 }

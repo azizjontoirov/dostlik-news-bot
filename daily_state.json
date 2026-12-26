@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798273843.4451642,
+  "last_post_ts": 1798275645.9743884,
   "recent_posts": [
-    {
-      "source_title": "Botir Parpiyevga faxriy unvon berildi",
-      "headline": "Botir Parpiyevga faxriy “yoshlar murabbiysi” unvoni berildi 🎖️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/42961a5f8d904c699e15f9e2f58004f8b6c42ac6d07f3cef3290db8c30277b75.webp",
-      "ts": 1798102851.680894
-    },
     {
       "source_title": "“Yangi yil menyusi”: Toshkentdagi ba’zi restoranlarda ayrim taomlarni buyurtma qilish majburiyligi aniqlandi",
       "headline": "Yangi yil menyusi – majburiy buyurtma! 🍽️⚠️",
@@ -240,11 +234,17 @@
       "headline": "Суд блогerni ayolga nisbatan nojo'ya tavsiyalar uchun jazoladi",
       "image": "https://www.gazeta.uz/media/img/2026/12/973dg2ihojt75bJ0MeG17982687829050_214152_og.webp?r=1798273734",
       "ts": 1798273841.4411917
+    },
+    {
+      "source_title": "Qandli diabet haqida eng ko‘p uchraydigan savollarga shifokor javob beradi",
+      "headline": "Qandli diabet: eng ko'p so'raladigan savollarga shifokor javob berdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/e1fc784bc8be1545c5867b581df730d9170adcfce769024c2b548daf9d365451.webp",
+      "ts": 1798275643.9702466
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798272037.7921271,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 9
+    "count": 10
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798266643.709602,
+  "last_post_ts": 1798268452.4789696,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 25-dekabr kuni qanday ob-havo kutilayotgani ma’lum qilindi",
-      "headline": "25-dekabrda sovuq va quruq ob-havo kutilmoqda",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/3bad8a1649cdf7b26f7558642514b76bac413eb5f3efc3bf09cf035878549606.webp",
-      "ts": 1798095440.0809329
-    },
     {
       "source_title": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi",
       "headline": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi 🎉🤝",
@@ -240,11 +234,17 @@
       "headline": "Fermerlarga subsidiya berish tartibi yangilandi",
       "image": "https://storage.kun.uz/source/1/LrwkjOlfPiV4J6Yq0wl2etOKemFFRXR3.jpg",
       "ts": 1798264846.6986344
+    },
+    {
+      "source_title": "«Яшил» иситиш ва махсус қопламали иссиқхоналарга электр харажатининг ярмини қоплаш тартиби тасдиқланди",
+      "headline": "Yashil» isitish tizimiga 50% elektr energiyasi subsidiyasi tasdiqlandi",
+      "image": "https://www.gazeta.uz/media/img/2026/11/9kktlfa0oku17nV1Fhc17955157376727_214145_og.webp?r=1798266919",
+      "ts": 1798268450.4733155
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798266643.7067149,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798261238.11149,
+  "last_post_ts": 1798263053.388051,
   "recent_posts": [
-    {
-      "source_title": "«Özbekneftgaz»ga yangi rahbar tayinlandi",
-      "headline": "Özbekneftgaz\"ga yangi rahbar tayinlandi",
-      "image": "https://storage.kun.uz/source/1/Zcv0i4bU4-h2k4zXtvcEso_SKSCKGzrM.jpg",
-      "ts": 1798090236.0092697
-    },
     {
       "source_title": "Qiymati 300 million bölgan selfi: CHANGAN sovrin sifatida avtomobil bölgan keng kölamli yutuqli öyinini eʼlon qildi",
       "headline": "CHANGAN 300 mln so'mlik selfi sovrini! 🎉",
@@ -240,11 +234,17 @@
       "headline": "Import qilingan sovitilgan mol va qo'y go'shti uchun 2,5 ming so'm subsidiya 🐄❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/015fda9a31a8846d6fb5643c02ca551e07d7a5898a986e816976c71ce2bdcc95.webp",
       "ts": 1798259436.5024638
+    },
+    {
+      "source_title": "Yaponlar Özbekistonda losos yetiştirmoqçi",
+      "headline": "Yaponlar O'zbekistonda losos yetishtirish loyihasini boshladi 🐟🌍",
+      "image": "https://storage.kun.uz/source/1/vFx6rkBfd6ZyehhQo0IdOclSCg9OnVTq.jpg",
+      "ts": 1798263051.3829827
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798261238.1083243,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 4
+    "count": 5
   }
 }

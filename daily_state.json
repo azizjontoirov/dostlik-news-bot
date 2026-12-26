@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798299033.481443,
+  "last_post_ts": 1798300867.0329857,
   "recent_posts": [
-    {
-      "source_title": "Iqtisodiyot va moliya vazirligi rahbariyati energiya taqchilligi uchun shaxsan javobgarligi haqida ogohlantirildi",
-      "headline": "Iqtisodiyot‑moliyaviy vazirlik energiya taqchilligiga shaxsan javobgar!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/a1bffd6513d01ba708ecc795fa374d1a5a44cdf22017e8a0e7c8b5a605882d6f.webp",
-      "ts": 1798128041.3214395
-    },
     {
       "source_title": "Энергетика вазирининг ваколатлари кенгайтирилди. Иқтисодиёт вазирлиги жавобгарлик тўғрисида огоҳлантирилди",
       "headline": "Energetika vazirining vakolatlari kengaytirildi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonlik migrantlar foydasiga 857,5 ming dollar undirildi 💸",
       "image": "https://storage.kun.uz/source/1/YlQ3bWEG6qW8dFPoo07eaVhSJHI7sjlO.webp",
       "ts": 1798297244.3407125
+    },
+    {
+      "source_title": "Özbekistonga yoqilği eksporti, yadro quroliga taqiq va Makka alyansi - Abbos Aroqçi bilan suhbat",
+      "headline": "Eronning neft eksporti, yadro quroliga taqiq va Makka alyansi – Abbos Aroqçi bilan suhbat",
+      "image": "https://storage.kun.uz/source/1/X9M1h0esXXD9fwMY5aoUYVf9joq_-_dE.jpg",
+      "ts": 1798300865.0286112
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798299033.4776144,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 18
+    "count": 19
   }
 }

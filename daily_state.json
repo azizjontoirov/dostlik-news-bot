@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798264848.7025955,
+  "last_post_ts": 1798266643.709602,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda 25-dekabr kuni qanday ob-havo kutilayotgani ma’lum qilindi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798261238.1083243,
+    "last_ad_ts": 1798266643.7067149,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 216,
+      "ad_flour": 217,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 215,
@@ -278,10 +278,11 @@
     "today": {
       "ad_water": 1,
       "ad_home_3": 1,
-      "ad_bino": 1
+      "ad_bino": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798201858.023797,
+      "ad_flour": 1798266643.7067113,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798250436.221607,

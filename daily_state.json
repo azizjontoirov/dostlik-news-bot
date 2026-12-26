@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798293637.070606,
+  "last_post_ts": 1798295446.821355,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda so‘nggi kunlarda taksi xizmatlari narxi 20–30 foizga oshgani aniqlandi",
-      "headline": "Taksi narxlari 20‑30% oshdi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/6c44bbd64c2970185eb790e49f0de13f0fc290bb7d4e2b90f251638bca3b3f76.webp",
-      "ts": 1798122646.2562387
-    },
     {
       "source_title": "Шавкат Мирзиёев Эрон ташқи ишлар вазири Аббос Аракчини қабул қилди",
       "headline": "Шавкат Мирзиёев Эрон tashqi ishlar vaziri Abbos Arakchini qabul qildi",
@@ -240,11 +234,17 @@
       "headline": "Farg'onada 250 mln $ kriptoaktivlar aylanmasiga aloqador jinoiy uyushma fosh etildi 🕵️‍♂️💰",
       "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
       "ts": 1798291838.6822584
+    },
+    {
+      "source_title": "«Бу бизнинг урушимиз эмас» — Аббос Аракчи Тошкентда Ўзбекистон билан алоқалар, Ҳурмуз бўғози ва «Трамп маршрути» ҳақида гапирди",
+      "headline": "Bu bizning urushimiz emas» – Abbos Arakchi Toshkentda O'zbekiston bilan aloqalar, Xurmuz bo'g'zi va “Tramp marshruti” haqida gapirdi 🌐🗣️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/lnt7jhc1r5pjdMo5ONy17982159777311_214131_og.webp?r=1798294910",
+      "ts": 1798295444.8164868
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798293637.0482123,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 16
+    "count": 17
   }
 }

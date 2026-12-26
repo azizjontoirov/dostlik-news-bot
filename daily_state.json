@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798255835.3340797,
+  "last_post_ts": 1798257661.8813007,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekiston energetika vaziriga ikki yangi o‘rinbosar tayinlandi",
-      "headline": "Energetika vaziriga ikki yangi o'rinbosar tayinlandi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/03282d34637bf1c5d8745c58a6728205a19cdae94f2634bb8cad79392346eb97.webp",
-      "ts": 1798084842.7768588
-    },
     {
       "source_title": "BMTni 81 yil içida ilk bor ayol boşqaradi",
       "headline": "BMT tarixida birinchi ayol rahbar! 👩‍💼",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev Turkiyadagi ilmiy simpoziumga murojaat yo'lladi 🌍📜",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/a4190557340128c5efc3b280e0c0c844f5c87ea769dfbe7abbea539fbd82c124.webp",
       "ts": 1798254056.631553
+    },
+    {
+      "source_title": "O‘zbekistonda farmatsevtika mahsulotlari ishlab chiqarish hajmi 10 oyda 24,4 foizga oshdi",
+      "headline": "O'zbekistonda farmatsevtika ishlab chiqarish 24,4% o'sdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/c3c2ea5400dda98e4a5a4fd7484cee73801a5bbc2c9158949a1793231a3e187d.webp",
+      "ts": 1798257659.8783998
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798255835.331422,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 2
+    "count": 3
   }
 }

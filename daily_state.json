@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798288240.4741173,
+  "last_post_ts": 1798290041.7127507,
   "recent_posts": [
-    {
-      "source_title": "Unieq Energy — uzluksiz energiya!",
-      "headline": "Unieq Energy — uzluksiz energiya! ⚡️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/809fcb6940781d0f12c8d2320e71fa7077d10033962a48281e7d25f4a8987012.webp",
-      "ts": 1798117245.687831
-    },
     {
       "source_title": "Saida Mirziyoyeva Umra amallarini bajardi (foto)",
       "headline": "Saida Mirziyoyeva Umra amallarini bajardi 🙏📸",
@@ -240,11 +234,17 @@
       "headline": "Фарғонада 250 mln dollarlik noqoniy kriptoaktiv aylanishi aniqlandi 💰",
       "image": "https://www.gazeta.uz/media/img/2026/12/t6l1b5chra92aeDvgeE17982844318429_214163_og.webp?r=1798284593",
       "ts": 1798286453.3045077
+    },
+    {
+      "source_title": "O‘zbekistonda aholidan quyosh energiyasini sotib olish tarifi bosqichma-bosqich o‘zgartiriladi",
+      "headline": "O'zbekistonda quyosh energiyasi tariflari yangilanadi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/3837657054226ae9e98497805fa57cd00499de57108e7cbd0d9110638e5532e8.webp",
+      "ts": 1798290039.7091625
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798288240.4701703,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 14
+    "count": 15
   }
 }

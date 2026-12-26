@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798277434.1874096,
+  "last_post_ts": 1798279247.0153236,
   "recent_posts": [
-    {
-      "source_title": "“Yangi yil menyusi”: Toshkentdagi ba’zi restoranlarda ayrim taomlarni buyurtma qilish majburiyligi aniqlandi",
-      "headline": "Yangi yil menyusi – majburiy buyurtma! 🍽️⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/237e4c6878656a14c5240966074e40b6c4a23254fbd91b53fb2ff520c691a566.webp",
-      "ts": 1798106444.2545576
-    },
     {
       "source_title": "Галина Мельникова «Меҳнат шуҳрати» ордени билан мукофотланди",
       "headline": "G'alina Melnikova “Mehnat shuhrati” ordeni bilan taqdirlandi",
@@ -240,11 +234,17 @@
       "headline": "Qandli diabet: eng ko'p so'raladigan savollarga shifokor javob berdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/e1fc784bc8be1545c5867b581df730d9170adcfce769024c2b548daf9d365451.webp",
       "ts": 1798275643.9702466
+    },
+    {
+      "source_title": "O‘zbekistonda ichimliklar ishlab chiqarish hajmi 10 oyda 8,9 foizga oshdi",
+      "headline": "Ichimlik ishlab chiqarish hajmi 10 oyda 8,9% ga oshdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/ade43c13fac2e4a6d2610034e36f16c45552b63a7cf2bd23ba0e24bdb007d227.webp",
+      "ts": 1798279245.0116527
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798277434.184426,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 10
+    "count": 11
   }
 }

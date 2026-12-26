@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798279247.0153236,
+  "last_post_ts": 1798281037.718021,
   "recent_posts": [
-    {
-      "source_title": "Галина Мельникова «Меҳнат шуҳрати» ордени билан мукофотланди",
-      "headline": "G'alina Melnikova “Mehnat shuhrati” ordeni bilan taqdirlandi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/qs8uklpmt24ufsCFQNm17981073942923_213931_og.webp?r=1798107490",
-      "ts": 1798108240.9286544
-    },
     {
       "source_title": "Namanganda Telegram orqali 30 dan ortiq firibgarlik sodir etganlikda gumonlanayotgan shaxs ushlandi",
       "headline": "Namanganda Telegram firibgarliklari sodir etgan shaxs ushladi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Ichimlik ishlab chiqarish hajmi 10 oyda 8,9% ga oshdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/ade43c13fac2e4a6d2610034e36f16c45552b63a7cf2bd23ba0e24bdb007d227.webp",
       "ts": 1798279245.0116527
+    },
+    {
+      "source_title": "Ўзбекистонда давлат органларининг коррупциявий хавф-хатарлар хариталари яратилади",
+      "headline": "Davlat organlarida korruptsiya xavfi xaritalari yaratiladi 📊",
+      "image": "https://www.gazeta.uz/media/img/2026/12/l4jsidgumvs8cGIYYur17981854909681_214154_og.webp?r=1798279591",
+      "ts": 1798281035.7146988
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798277434.184426,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 11
+    "count": 12
   }
 }

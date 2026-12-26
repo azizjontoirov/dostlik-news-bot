@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798257661.8813007,
+  "last_post_ts": 1798259438.5065799,
   "recent_posts": [
-    {
-      "source_title": "BMTni 81 yil içida ilk bor ayol boşqaradi",
-      "headline": "BMT tarixida birinchi ayol rahbar! 👩‍💼",
-      "image": "https://storage.kun.uz/source/1/FMka5mDnkNPlWPh6xfuDqKmZ-zYnVqlZ.webp",
-      "ts": 1798086646.9994977
-    },
     {
       "source_title": "«Özbekneftgaz»ga yangi rahbar tayinlandi",
       "headline": "Özbekneftgaz\"ga yangi rahbar tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda farmatsevtika ishlab chiqarish 24,4% o'sdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/c3c2ea5400dda98e4a5a4fd7484cee73801a5bbc2c9158949a1793231a3e187d.webp",
       "ts": 1798257659.8783998
+    },
+    {
+      "source_title": "O‘zbekistonda import qilingan har bir kilo sovitilgan mol va qo‘y go‘shti uchun 2,5 ming so‘m subsidiya ajratiladi",
+      "headline": "Import qilingan sovitilgan mol va qo'y go'shti uchun 2,5 ming so'm subsidiya 🐄❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/015fda9a31a8846d6fb5643c02ca551e07d7a5898a986e816976c71ce2bdcc95.webp",
+      "ts": 1798259436.5024638
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798255835.331422,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 3
+    "count": 4
   }
 }

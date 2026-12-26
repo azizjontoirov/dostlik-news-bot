@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798290041.7127507,
+  "last_post_ts": 1798291840.704583,
   "recent_posts": [
-    {
-      "source_title": "Saida Mirziyoyeva Umra amallarini bajardi (foto)",
-      "headline": "Saida Mirziyoyeva Umra amallarini bajardi 🙏📸",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/6395b3945dcac431f4a1a4383b2c5e23ca7f9dee316b4feb4e99d36c5762c771.webp",
-      "ts": 1798119043.1701066
-    },
     {
       "source_title": "O‘zbekistonda so‘nggi kunlarda taksi xizmatlari narxi 20–30 foizga oshgani aniqlandi",
       "headline": "Taksi narxlari 20‑30% oshdi!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda quyosh energiyasi tariflari yangilanadi",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/3837657054226ae9e98497805fa57cd00499de57108e7cbd0d9110638e5532e8.webp",
       "ts": 1798290039.7091625
+    },
+    {
+      "source_title": "Farg‘onada 250 mln dollarlik kriptoaktivlar aylanmasiga aloqador jinoiy uyushma fosh etildi",
+      "headline": "Farg'onada 250 mln $ kriptoaktivlar aylanmasiga aloqador jinoiy uyushma fosh etildi 🕵️‍♂️💰",
+      "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
+      "ts": 1798291838.6822584
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798288240.4701703,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 15
+    "count": 16
   }
 }

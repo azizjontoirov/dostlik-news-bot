@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798268452.4789696,
+  "last_post_ts": 1798270240.3205972,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi",
-      "headline": "Shavkat Mirziyoyev Ilhom Aliyevni tavallud kuni bilan tabrikladi 🎉🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/24/1430c38f2e527fd709e1deed618a6237d925d75d1a72375005c7397c70bc5d6d.webp",
-      "ts": 1798097440.2103739
-    },
     {
       "source_title": "UZCARDʼdan \"Omad mavsumi 2.0\": Yangi yil arafasida yana beshta gʻolib",
       "headline": "UZCARD “Omad mavsumi 2.0” – Yangi yil arafasida yana 5 ta g'olib! 🎉📱",
@@ -240,11 +234,17 @@
       "headline": "Yashil» isitish tizimiga 50% elektr energiyasi subsidiyasi tasdiqlandi",
       "image": "https://www.gazeta.uz/media/img/2026/11/9kktlfa0oku17nV1Fhc17955157376727_214145_og.webp?r=1798266919",
       "ts": 1798268450.4733155
+    },
+    {
+      "source_title": "O‘zbekistonda Yangi yil bayrami kunlari issiqlik ta’minotidagi uzilishlarni bartaraf etish uchun 105 ta brigada navbatchilik qiladi",
+      "headline": "Yangi yil kunlarida issiqlik ta'minoti mustahkam! ❄️🚒",
+      "image": "https://gocdn.daryo.uz/large/2026/10/09/5de55d19aec6a415f7f99b3f8b1d9ec24ce3a5abb71594943ae71b0482c0a2d4.webp",
+      "ts": 1798270238.3170369
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798266643.7067149,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798252241.8763247,
+  "last_post_ts": 1798254058.6375825,
   "recent_posts": [
-    {
-      "source_title": "Тошкентдан Истанбулга учган ўзбекистонлик йўловчи шифохонада вафот этди",
-      "headline": "Toshkentdan Istanbulga uchgan yo'lovchi vafot etdi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/l3ms868k6rb76fE73a117980620104591_213895_og.webp?r=1798062172",
-      "ts": 1798081258.3704758
-    },
     {
       "source_title": "Oʻzbekiston energetika vaziriga ikki yangi o‘rinbosar tayinlandi",
       "headline": "Energetika vaziriga ikki yangi o'rinbosar tayinlandi",
@@ -240,11 +234,17 @@
       "headline": "Sun'iy intellekt tibbiy maslahatda xavfli o'zgarishlar! 🤖",
       "image": "https://gocdn.daryo.uz/large/2026/12/25/a90ff76fe61961493e592ae797f122ca5c7f7221f45e5afa1947b59813b45182.webp",
       "ts": 1798252239.872017
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev Turkiyadagi xalqaro Moturidiy ilohiyot tadqiqotlari simpoziumi ishtirokchilariga murojaat yo‘lladi",
+      "headline": "Shavkat Mirziyoyev Turkiyadagi ilmiy simpoziumga murojaat yo'lladi 🌍📜",
+      "image": "https://gocdn.daryo.uz/large/2026/12/25/a4190557340128c5efc3b280e0c0c844f5c87ea769dfbe7abbea539fbd82c124.webp",
+      "ts": 1798254056.631553
     }
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798250436.2216094,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-26",
-    "count": 1
+    "count": 2
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798254058.6375825,
+  "last_post_ts": 1798255835.3340797,
   "recent_posts": [
     {
       "source_title": "Oʻzbekiston energetika vaziriga ikki yangi o‘rinbosar tayinlandi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-26",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798250436.2216094,
+    "last_ad_ts": 1798255835.331422,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 216,
@@ -270,13 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 8,
+      "ad_home_3": 9,
       "ad_bino": 8
     },
     "permanent_index": 2,
     "day": "2026-12-26",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_home_3": 1
     },
     "last_shown": {
       "ad_flour": 1798201858.023797,
@@ -300,7 +301,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798212635.793016,
+      "ad_home_3": 1798255835.331419,
       "ad_bino": 1798218038.9765217
     },
     "morning_ad_date": "2026-12-26"

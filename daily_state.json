@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798367453.694093,
+  "last_post_ts": 1798369240.1342297,
   "recent_posts": [
     {
       "source_title": "Ўзбекистон бир йилда армияни жиҳозлашга мустақилликнинг дастлабки 25 йилидагидан кўпроқ маблағ ажратди — президент",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798363837.8291585,
+    "last_ad_ts": 1798369240.131822,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 219,
+      "ad_flour": 220,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 218,
@@ -279,10 +279,10 @@
       "ad_water": 2,
       "ad_bino": 2,
       "ad_home_3": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798353034.9849916,
+      "ad_flour": 1798369240.1318197,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798363837.8291564,

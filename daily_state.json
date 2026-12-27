@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798353034.98889,
+  "last_post_ts": 1798354849.756732,
   "recent_posts": [
-    {
-      "source_title": "Yangi Toshkentda Javohir Sindorov nomidagi shaxmat maktabi barpo etiladi",
-      "headline": "Javohir Sindorov nomidagi shaxmat maktabi Toshkentda barpo etiladi ♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/33553b0e957bc544da6902bfff845d3a7430132d519f3fc2556090cab0f49eb5.webp",
-      "ts": 1798182044.6995068
-    },
     {
       "source_title": "Şavkat Mirziyoyev 2017-yildagi valyuta islohoti bilan boğliq voqeani esladi",
       "headline": "Şavkat Mirziyoyev 2017‑yilgi valyuta islohoti haqida esladi",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda pora olgan bog'cha direktori 30,9 mln so'm jarimaga tortildi 💰🚓",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/1db7144c337a4e2ca6834373a6b24cf61a57f549744693237d99b8d212fafabb.webp",
       "ts": 1798351246.0800366
+    },
+    {
+      "source_title": "Sirdaryodagi texnikumda og‘ir jarohatlangan 15 yoshli talaba vafot etdi",
+      "headline": "Sirdaryodagi texnikumda 15‑yoshli talaba vafot etdi ⚠️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/7828e4ef941ab9e771f9e43e0e8e34b06751c542a7758e4d9101c96ab82e0690.webp",
+      "ts": 1798354847.7519443
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798353034.9849932,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798381844.1927147,
+  "last_post_ts": 1798383649.5468278,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston dekabr va yanvar oylarida to‘rt davlatdan benzin import qiladi",
-      "headline": "O'zbekiston dekabr‑yanvar oylarida to'rt davlatdan benzin import qiladi ⛽️🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/11/c5896dc4fd3ac286d01232700ce501ddc31a2733b26939bbe4b19c5902fd829c.webp",
-      "ts": 1798210853.2880363
-    },
     {
       "source_title": "Prezident ACWA kompaniyasi boshqaruvi raisini qabul qildi",
       "headline": "Prezident ACWA kompaniyasi boshqaruvi raisini qabul qildi 🤝🌍",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindarov: Gukeshga bo'lgan munosabatini o'zgartirdi",
       "image": "https://www.gazeta.uz/media/img/2026/12/pvoc5dohr09e3MURJV417983720869216_214188_og.webp?r=1798380004",
       "ts": 1798381842.1875262
+    },
+    {
+      "source_title": "“Qörqib yutqazgandan köra, tavakkal qilib mağlub bölgan yaxşiroq” - Temurxöja Abduxoliqov bilan katta intervyu",
+      "headline": "Qörqib yutqazgandan köra, tavakkal qilib mağlub bölgan yaxşiroq” – Temurxöja Abduxoliqov bilan intervyu ⚽️🗣️",
+      "image": "https://storage.kun.uz/source/1/2OeQ0zVPcyKMqO5SCUUYSpBRe_n8-uYG.jpg",
+      "ts": 1798383647.5235262
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798380044.7581265,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 17
+    "count": 18
   }
 }

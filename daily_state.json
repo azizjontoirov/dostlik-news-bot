@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798338639.923003,
+  "last_post_ts": 1798340446.59007,
   "recent_posts": [
-    {
-      "source_title": "Olmaotada qişki havo yozdagidan 5,5 baravar iflosroq böldi",
-      "headline": "Olmaotada havoning iflosligi 5,5 baravar oshdi 🌫️⚠️",
-      "image": "https://storage.kun.uz/source/1/JPR9FjyyiH9_36Ep63OeNJdC4osFSmrE.jpg",
-      "ts": 1798167643.5107899
-    },
     {
       "source_title": "Janubiy Koreyaga E-9 vizasi bilan işga joylaştiriş xizmati 5 baravar arzonlaşdi",
       "headline": "Janubiy Koreyada E‑9 vizasi bilan ishga joylashish 5 baravar arzonlashdi 🌏💼",
@@ -240,11 +234,17 @@
       "headline": "MERS‑CoV virusi Xitoyga tuya orqali o'tganini rad etdi",
       "image": "https://storage.kun.uz/source/1/8B2ZT-dPsV1XYvQITvwMQFuYJvmVNQtG.webp",
       "ts": 1798338637.9187407
+    },
+    {
+      "source_title": "O‘zbekistonda reysi kechikkan yoki bekor qilingan yo‘lovchilar uchun yengilliklar joriy etilishi mumkin",
+      "headline": "Reysi kechikkan yoki bekor qilingan yo'lovchilarga yengilliklar joriy etiladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/7d8e5302f90bcaf76bd20ecc4e6faf4c8f0369586eda0d99f60060c13b4aa44a.webp",
+      "ts": 1798340444.5865765
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798336836.5436647,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 1
+    "count": 2
   }
 }

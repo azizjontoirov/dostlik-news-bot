@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798380044.7608538,
+  "last_post_ts": 1798381844.1927147,
   "recent_posts": [
-    {
-      "source_title": "Qashqadaryo va Samarqandga 50 ta yangi avtobus olib kelindi",
-      "headline": "Qashqadaryo va Samarqandga 50 ta yangi avtobus kelib qo'shildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/9c30a68c7f026f361276cd5dc16ddf0338b6c66bc36505ae5162f48f9083ae8b.webp",
-      "ts": 1798209038.0325618
-    },
     {
       "source_title": "O‘zbekiston dekabr va yanvar oylarida to‘rt davlatdan benzin import qiladi",
       "headline": "O'zbekiston dekabr‑yanvar oylarida to'rt davlatdan benzin import qiladi ⛽️🌍",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindarov 2027‑yilda Magnus Carlsen bilan o'yin o'tkazishi mumkin! ♟️🤝",
       "image": "https://www.gazeta.uz/media/img/2025/12/0b785d18lo372Y5Qczz17652613078794_214186_og.webp?r=1798378194",
       "ts": 1798378238.6979704
+    },
+    {
+      "source_title": "«Унга нисбатан ҳурматим жуда ошди». Синдаров — чемпионлик учрашуви Гукешга бўлган муносабатини қандай ўзгартиргани ҳақида",
+      "headline": "Javohir Sindarov: Gukeshga bo'lgan munosabatini o'zgartirdi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/pvoc5dohr09e3MURJV417983720869216_214188_og.webp?r=1798380004",
+      "ts": 1798381842.1875262
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798380044.7581265,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 16
+    "count": 17
   }
 }

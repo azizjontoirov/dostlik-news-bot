@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798360262.7956583,
+  "last_post_ts": 1798362054.3665814,
   "recent_posts": [
-    {
-      "source_title": "“Tashabbusli byudjet”da ovoz yig‘masdan moliyalashtiriladigan loyihalarda aholi ulushi kamaytiriladi",
-      "headline": "Tashabbusli byudjet”da loyiha moliyalashtirishda aholi ulushi kamaytiriladi ⚡️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/cd8d940858c48a93a1479f16a0fb89bac0eb74bf424f2804ee578dcf084d7212.webp",
-      "ts": 1798189245.1986973
-    },
     {
       "source_title": "Toshkentda Lipton qishki xursandchiliklar hududi ochiladi",
       "headline": "Toshkentda Lipton “Qishki xursandchiliklar” hududi ochiladi 🎉❄️",
@@ -240,11 +234,17 @@
       "headline": "Bензин importi kengaymoqda!",
       "image": "https://www.gazeta.uz/media/img/2026/08/d44pcnee5mp84ZoKYzU17869667208042_214169_og.webp?r=1798360097",
       "ts": 1798360260.792258
+    },
+    {
+      "source_title": "Жавоҳир Синдаров 2027 йилда Бибисара Асаубаевага уйланиш режаси борлигини маълум қилди",
+      "headline": "Javohir Sindarov 2027 yilda Bibi Sara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/boh6ed2q3he2c4OYdJp17983592528265_214174_og.webp?r=1798361773",
+      "ts": 1798362052.3636744
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798358438.3006866,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 9
+    "count": 10
   }
 }

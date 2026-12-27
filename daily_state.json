@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798371044.1915276,
+  "last_post_ts": 1798372848.393651,
   "recent_posts": [
-    {
-      "source_title": "Yandex Lavka Тошкент марказида роботлар орқали етказиб беришни бошлади",
-      "headline": "Yandex Lavka robotlari Toshkentda yetkazib beradi 🤖🚚",
-      "image": "https://www.gazeta.uz/media/img/2026/12/hq6lrrfs2oqk4oVphn117981982580914_214109_og.webp?r=1798199747",
-      "ts": 1798200047.5047843
-    },
     {
       "source_title": "Туркияда турли ҳолатларда вафот этган 4 нафар ўзбекистонликнинг жасади ватанга юборилмоқда",
       "headline": "Turkiyada vafot etgan 4 nafar O'zbekistonlikning jasadi vatanga yuborilmoqda",
@@ -240,11 +234,17 @@
       "headline": "Urganchda tungi klub yerto'lasiga yashiringan 4 nafar o'smir qizning ota‑onasi va kafe rahbari javobgarlikka tortildi 🚨",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/9d506f3378d3324ebae16b00c1cf3bd55515ecf18ca2c6e0556669a592d5fcb0.webp",
       "ts": 1798371042.1863832
+    },
+    {
+      "source_title": "“Imkoniyatim 30 foizdan yuqori emas” — Sindorov Karlsenga qarshi ehtimoliy o‘yin haqida",
+      "headline": "Magnus Karlsen bilan ehtimoliy uchrashuv! ♟️🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/f4d4b812306c821caef5cf3e8495276303d94731c0e3d0d7c8b768ccc676386d.webp",
+      "ts": 1798372846.3880801
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798369240.131822,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 13
+    "count": 14
   }
 }

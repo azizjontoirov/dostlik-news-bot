@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798358438.3039842,
+  "last_post_ts": 1798360262.7956583,
   "recent_posts": [
-    {
-      "source_title": "Uçta bank xususiylaştirilib, yana uçtasi xalqaro IPÖga çiqariladi",
-      "headline": "Uchta yirik bank xususiylashtiriladi, yana uchta bank xalqaro fond bozoriga chiqariladi 🏦🌍",
-      "image": "https://storage.kun.uz/source/1/JWrMAsTzNBA9V2hRmXbZWu6sIHEk8vaw.jpg",
-      "ts": 1798187451.695572
-    },
     {
       "source_title": "“Tashabbusli byudjet”da ovoz yig‘masdan moliyalashtiriladigan loyihalarda aholi ulushi kamaytiriladi",
       "headline": "Tashabbusli byudjet”da loyiha moliyalashtirishda aholi ulushi kamaytiriladi ⚡️",
@@ -240,11 +234,17 @@
       "headline": "Xiyonatdan qotillikka: Qamaşi tumani jinoyati",
       "image": "https://storage.kun.uz/source/1/zzW6Zk5PDwIKMBMA5CSLVFBEG_jatuP1.jpg",
       "ts": 1798356641.3386633
+    },
+    {
+      "source_title": "Ўзбекистон Қозоғистон, Хитой, Озарбайжон ва Туркманистондан бензин импортини оширади",
+      "headline": "Bензин importi kengaymoqda!",
+      "image": "https://www.gazeta.uz/media/img/2026/08/d44pcnee5mp84ZoKYzU17869667208042_214169_og.webp?r=1798360097",
+      "ts": 1798360260.792258
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798358438.3006866,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 8
+    "count": 9
   }
 }

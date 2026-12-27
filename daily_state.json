@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798365647.8568616,
+  "last_post_ts": 1798367453.694093,
   "recent_posts": [
-    {
-      "source_title": "«15 йил фақат қўл кўтаришни ўрганганмиз». Президент парламент назорати кучайтирилишини эълон қилди",
-      "headline": "Parlament nazorati kuchaytirildi – Prezident e'lon qildi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/hkb1vjkbqjj684wwJy517981885456059_214094_og.webp?r=1798194037",
-      "ts": 1798194654.80878
-    },
     {
       "source_title": "Ўзбекистон бир йилда армияни жиҳозлашга мустақилликнинг дастлабки 25 йилидагидан кўпроқ маблағ ажратди — президент",
       "headline": "O'zbekiston armiyasini jihozlashga yangi daraja! 💰",
@@ -240,11 +234,17 @@
       "headline": "Texnikum va akademik litseylarda ish haqi tartibi o'zgardi",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/d6f8700b4de3e0d6160d1f6d9c8d6f468564e2839d45418ae8f87152c54e76f6.webp",
       "ts": 1798365645.8513165
+    },
+    {
+      "source_title": "Жавоҳир Синдаров Шахмат федерацияси билан низо ва АҚШга кўчиб ўтиш таклифи ҳақида гапирди",
+      "headline": "Javohir Sindarov shaxmat federatsiyasi bilan nizolar va AQShga ko'chib o'tish takliflari haqida gapirdi ♟️🗣️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/rk3jgmk0ai1u82SDfyA17983615102437_214177_og.webp?r=1798363403",
+      "ts": 1798367451.6909595
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798363837.8291585,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 11
+    "count": 12
   }
 }

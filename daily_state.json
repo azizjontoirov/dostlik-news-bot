@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798349439.318493,
+  "last_post_ts": 1798351248.0849605,
   "recent_posts": [
-    {
-      "source_title": "Qozogʻiston Oʻzbekistonga benzin eksportini ikki baravar qisqartirdi",
-      "headline": "Qozog'iston benzini eksportini 50% ga qisqartirdi ⛽️📉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/e4adc418291f63f1ca5c3c8062657f361af41be04a674e67020d554d0b8fd485.webp",
-      "ts": 1798178445.4796731
-    },
     {
       "source_title": "Yangi Toshkentda Javohir Sindorov nomidagi shaxmat maktabi barpo etiladi",
       "headline": "Javohir Sindorov nomidagi shaxmat maktabi Toshkentda barpo etiladi ♟️",
@@ -240,11 +234,17 @@
       "headline": "Istanbul shaxmat chempionati: O'zbek ayollaridan yirik g'alaba!",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/db38b5945464c1c5365a3f16299e0d6d014a76e310a81ac0fd7e0f7a2c6a625d.webp",
       "ts": 1798349437.3141253
+    },
+    {
+      "source_title": "Toshkentda 500 dollar pora olgan bog‘cha direktori 30,9 million so‘m jarimaga tortildi",
+      "headline": "Toshkentda pora olgan bog'cha direktori 30,9 mln so'm jarimaga tortildi 💰🚓",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/1db7144c337a4e2ca6834373a6b24cf61a57f549744693237d99b8d212fafabb.webp",
+      "ts": 1798351246.0800366
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798347656.8037825,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 5
+    "count": 6
   }
 }

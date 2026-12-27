@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798340446.59007,
+  "last_post_ts": 1798342232.5877597,
   "recent_posts": [
     {
       "source_title": "Janubiy Koreyaga E-9 vizasi bilan işga joylaştiriş xizmati 5 baravar arzonlaşdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798336836.5436647,
+    "last_ad_ts": 1798342232.5842957,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 218,
@@ -271,12 +271,13 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 12,
-      "ad_bino": 11
+      "ad_bino": 12
     },
     "permanent_index": 2,
     "day": "2026-12-27",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_bino": 1
     },
     "last_shown": {
       "ad_flour": 1798282626.7489767,
@@ -301,7 +302,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798304437.987267,
-      "ad_bino": 1798299033.4776118
+      "ad_bino": 1798342232.5842931
     },
     "morning_ad_date": "2026-12-27"
   },

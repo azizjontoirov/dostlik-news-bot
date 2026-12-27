@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798351248.0849605,
+  "last_post_ts": 1798353034.98889,
   "recent_posts": [
     {
       "source_title": "Yangi Toshkentda Javohir Sindorov nomidagi shaxmat maktabi barpo etiladi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798347656.8037825,
+    "last_ad_ts": 1798353034.9849932,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 218,
+      "ad_flour": 219,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 217,
@@ -278,10 +278,11 @@
     "today": {
       "ad_water": 1,
       "ad_bino": 1,
-      "ad_home_3": 1
+      "ad_home_3": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798282626.7489767,
+      "ad_flour": 1798353034.9849916,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798336836.5436623,

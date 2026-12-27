@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798304437.9911263,
+  "last_post_ts": 1798338639.923003,
   "recent_posts": [
-    {
-      "source_title": "Energetika sohasida boşqaruv tizimi özgartirildi - prezident qarori",
-      "headline": "Energetika boshqaruv tizimida yangi tuzilma – prezident farmoni ⚡️🖋️",
-      "image": "https://storage.kun.uz/source/1/dSpl5rODcU21iThqYxTPGZsqb9S3C_Y0.png",
-      "ts": 1798165852.0959105
-    },
     {
       "source_title": "Olmaotada qişki havo yozdagidan 5,5 baravar iflosroq böldi",
       "headline": "Olmaotada havoning iflosligi 5,5 baravar oshdi 🌫️⚠️",
@@ -240,11 +234,17 @@
       "headline": "Namangan suv korxonasi xodimi pora evaziga ushlandi 💧🚓",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/a157c6e15b4d86aa259a6a62fad917f9c2266cfd9b4d66a00a7c3cf03ab2cdbb.webp",
       "ts": 1798302641.4540098
+    },
+    {
+      "source_title": "Qozoğiston MERS-CoV virusi Xitoyga tuyalar orqali ötganini rad etdi",
+      "headline": "MERS‑CoV virusi Xitoyga tuya orqali o'tganini rad etdi",
+      "image": "https://storage.kun.uz/source/1/8B2ZT-dPsV1XYvQITvwMQFuYJvmVNQtG.webp",
+      "ts": 1798338637.9187407
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798336836.5436647,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-26",
-    "count": 20
+    "day": "2026-12-27",
+    "count": 1
   }
 }

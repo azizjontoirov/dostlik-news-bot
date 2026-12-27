@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798354849.756732,
+  "last_post_ts": 1798356643.3427022,
   "recent_posts": [
-    {
-      "source_title": "Şavkat Mirziyoyev 2017-yildagi valyuta islohoti bilan boğliq voqeani esladi",
-      "headline": "Şavkat Mirziyoyev 2017‑yilgi valyuta islohoti haqida esladi",
-      "image": "https://storage.kun.uz/source/1/wOmankoh6d-i3knkV1zOjQpY1mgQccVN.jpg",
-      "ts": 1798183839.052695
-    },
     {
       "source_title": "Uçta bank xususiylaştirilib, yana uçtasi xalqaro IPÖga çiqariladi",
       "headline": "Uchta yirik bank xususiylashtiriladi, yana uchta bank xalqaro fond bozoriga chiqariladi 🏦🌍",
@@ -240,11 +234,17 @@
       "headline": "Sirdaryodagi texnikumda 15‑yoshli talaba vafot etdi ⚠️",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/7828e4ef941ab9e771f9e43e0e8e34b06751c542a7758e4d9101c96ab82e0690.webp",
       "ts": 1798354847.7519443
+    },
+    {
+      "source_title": "Xiyonatdan qotillikka: Qamaşidagi bir jinoyat tafsiloti",
+      "headline": "Xiyonatdan qotillikka: Qamaşi tumani jinoyati",
+      "image": "https://storage.kun.uz/source/1/zzW6Zk5PDwIKMBMA5CSLVFBEG_jatuP1.jpg",
+      "ts": 1798356641.3386633
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798353034.9849932,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 7
+    "count": 8
   }
 }

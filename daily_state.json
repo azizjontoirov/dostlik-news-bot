@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798378240.7036602,
+  "last_post_ts": 1798380044.7608538,
   "recent_posts": [
     {
       "source_title": "Qashqadaryo va Samarqandga 50 ta yangi avtobus olib kelindi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798374631.1451755,
+    "last_ad_ts": 1798380044.7581265,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 220,
@@ -271,13 +271,13 @@
       "ad_kiyim_5": 2,
       "ad_house": 15,
       "ad_home_3": 14,
-      "ad_bino": 13
+      "ad_bino": 14
     },
     "permanent_index": 2,
     "day": "2026-12-27",
     "today": {
       "ad_water": 2,
-      "ad_bino": 2,
+      "ad_bino": 3,
       "ad_home_3": 2,
       "ad_flour": 2
     },
@@ -304,7 +304,7 @@
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
       "ad_home_3": 1798374631.1451738,
-      "ad_bino": 1798358438.300684
+      "ad_bino": 1798380044.758124
     },
     "morning_ad_date": "2026-12-27"
   },

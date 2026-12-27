@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798344064.920197,
+  "last_post_ts": 1798345848.2839885,
   "recent_posts": [
-    {
-      "source_title": "Toşkent aeroportida çamadonlarni uloqtirgan xodim işidan ayrildi",
-      "headline": "Tashkent aeroportida xodim ishidan ajratildi",
-      "image": "https://storage.kun.uz/source/1/lRHplnlSw_YXQCvpcGRfwB0P7DRgfJtk.webp",
-      "ts": 1798173036.1661956
-    },
     {
       "source_title": "SSV Özbekistonda yangi xavfli virus paydo bölgani haqidagi xabarlarni rad etdi",
       "headline": "Yangi virus xabarlari rad etildi",
@@ -240,11 +234,17 @@
       "headline": "Energetikadagi “xiyonat”, arzonlashadigan elektromobillar va DXX sobiq raisiga hukm",
       "image": "https://storage.kun.uz/source/1/5WL1boyd3tiEQEci_qeDUyU_5PVBeHA1.jpg",
       "ts": 1798344062.9170961
+    },
+    {
+      "source_title": "O‘zbekiston aeroportlarida yo‘lovchilarni rasmiylashtirishni soddalashtirish taklif etildi",
+      "headline": "O'zbekiston aeroportlarida yo'lovchilarni rasmiylashtirish soddalashtirildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/26/60cd31d97d412de48e3ce3a6c24a76b541bf6c21b0a343aeb4e911751d8dbe87.webp",
+      "ts": 1798345846.2800071
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798342232.5842957,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 3
+    "count": 4
   }
 }

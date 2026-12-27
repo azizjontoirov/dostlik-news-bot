@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798363837.8322294,
+  "last_post_ts": 1798365647.8568616,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda Lipton qishki xursandchiliklar hududi ochiladi",
-      "headline": "Toshkentda Lipton “Qishki xursandchiliklar” hududi ochiladi 🎉❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/aa963cdfeef3642163b212fe538158d8d0195f02cc7eed4a9c939db8b28636f0.webp",
-      "ts": 1798192846.9879758
-    },
     {
       "source_title": "«15 йил фақат қўл кўтаришни ўрганганмиз». Президент парламент назорати кучайтирилишини эълон қилди",
       "headline": "Parlament nazorati kuchaytirildi – Prezident e'lon qildi",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindarov 2027 yilda Bibi Sara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️",
       "image": "https://www.gazeta.uz/media/img/2026/12/boh6ed2q3he2c4OYdJp17983592528265_214174_og.webp?r=1798361773",
       "ts": 1798362052.3636744
+    },
+    {
+      "source_title": "Oʻzbekistonda texnikum va akademik litseylarda ish haqini hisoblash tartibi o‘zgaradi",
+      "headline": "Texnikum va akademik litseylarda ish haqi tartibi o'zgardi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/d6f8700b4de3e0d6160d1f6d9c8d6f468564e2839d45418ae8f87152c54e76f6.webp",
+      "ts": 1798365645.8513165
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798363837.8291585,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 10
+    "count": 11
   }
 }

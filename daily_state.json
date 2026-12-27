@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798369240.1342297,
+  "last_post_ts": 1798371044.1915276,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон бир йилда армияни жиҳозлашга мустақилликнинг дастлабки 25 йилидагидан кўпроқ маблағ ажратди — президент",
-      "headline": "O'zbekiston armiyasini jihozlashga yangi daraja! 💰",
-      "image": "https://www.gazeta.uz/media/img/2026/12/6gmma51urv8qczZ2Cra17981933328688_214101_og.webp?r=1798197953",
-      "ts": 1798198238.4133987
-    },
     {
       "source_title": "Yandex Lavka Тошкент марказида роботлар орқали етказиб беришни бошлади",
       "headline": "Yandex Lavka robotlari Toshkentda yetkazib beradi 🤖🚚",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindarov shaxmat federatsiyasi bilan nizolar va AQShga ko'chib o'tish takliflari haqida gapirdi ♟️🗣️",
       "image": "https://www.gazeta.uz/media/img/2026/12/rk3jgmk0ai1u82SDfyA17983615102437_214177_og.webp?r=1798363403",
       "ts": 1798367451.6909595
+    },
+    {
+      "source_title": "Urganchda tungi klub yertoʻlasiga yashiringan 4 nafar oʻsmir qizning ota-onasi javobgarlikka tortildi",
+      "headline": "Urganchda tungi klub yerto'lasiga yashiringan 4 nafar o'smir qizning ota‑onasi va kafe rahbari javobgarlikka tortildi 🚨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/9d506f3378d3324ebae16b00c1cf3bd55515ecf18ca2c6e0556669a592d5fcb0.webp",
+      "ts": 1798371042.1863832
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798369240.131822,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 12
+    "count": 13
   }
 }

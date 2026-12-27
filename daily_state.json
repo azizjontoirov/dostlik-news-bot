@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798374631.1470542,
+  "last_post_ts": 1798376446.9070258,
   "recent_posts": [
-    {
-      "source_title": "Туркияда турли ҳолатларда вафот этган 4 нафар ўзбекистонликнинг жасади ватанга юборилмоқда",
-      "headline": "Turkiyada vafot etgan 4 nafar O'zbekistonlikning jasadi vatanga yuborilmoqda",
-      "image": "https://www.gazeta.uz/media/img/2026/12/failq474rm5vbL4vHRt17982023977567_214114_og.webp?r=1798202477",
-      "ts": 1798203647.8894622
-    },
     {
       "source_title": "“Hozir birovga işonadigan zamon emas”. Prezident 2026-yilda armiya uçun $1,2 mlrd pul sarflanganini aytdi",
       "headline": "Hozir birovga ishonadigan zamon emas ⚔️💰",
@@ -240,11 +234,17 @@
       "headline": "Magnus Karlsen bilan ehtimoliy uchrashuv! ♟️🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/27/f4d4b812306c821caef5cf3e8495276303d94731c0e3d0d7c8b768ccc676386d.webp",
       "ts": 1798372846.3880801
+    },
+    {
+      "source_title": "“Tashmore” loyqa va choʻkindilardan tozalanadi",
+      "headline": "Tashmore” loyqa va cho'kindilardan tozalanadi 🌊🏞️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/27/c73cd9cc32e33e7c9e6de6dcc761ba36e1b0cc9b1c93bf57f71bbdb9072532df.webp",
+      "ts": 1798376444.8905437
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798374631.1451755,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 14
+    "count": 15
   }
 }

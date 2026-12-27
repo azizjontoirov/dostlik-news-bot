@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798342232.5877597,
+  "last_post_ts": 1798344064.920197,
   "recent_posts": [
-    {
-      "source_title": "Janubiy Koreyaga E-9 vizasi bilan işga joylaştiriş xizmati 5 baravar arzonlaşdi",
-      "headline": "Janubiy Koreyada E‑9 vizasi bilan ishga joylashish 5 baravar arzonlashdi 🌏💼",
-      "image": "https://storage.kun.uz/source/1/S2nnnBk2skVWGdrE3LEMT1wH0X2mZLW5.jpg",
-      "ts": 1798171244.6197097
-    },
     {
       "source_title": "Toşkent aeroportida çamadonlarni uloqtirgan xodim işidan ayrildi",
       "headline": "Tashkent aeroportida xodim ishidan ajratildi",
@@ -240,11 +234,17 @@
       "headline": "Reysi kechikkan yoki bekor qilingan yo'lovchilarga yengilliklar joriy etiladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/26/7d8e5302f90bcaf76bd20ecc4e6faf4c8f0369586eda0d99f60060c13b4aa44a.webp",
       "ts": 1798340444.5865765
+    },
+    {
+      "source_title": "Energetikadagi “xiyonat”, arzonlaşadigan elektromobillar va DXX sobiq raisiga hukm - hafta dayjesti",
+      "headline": "Energetikadagi “xiyonat”, arzonlashadigan elektromobillar va DXX sobiq raisiga hukm",
+      "image": "https://storage.kun.uz/source/1/5WL1boyd3tiEQEci_qeDUyU_5PVBeHA1.jpg",
+      "ts": 1798344062.9170961
     }
   ],
   "morning_sent_date": "2026-12-27",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798342232.5842957,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-27",
-    "count": 2
+    "count": 3
   }
 }

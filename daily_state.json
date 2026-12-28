@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798441246.1745563,
+  "last_post_ts": 1798443042.3158023,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda Yangi yil bayrami kunlari issiqlik ta’minotidagi uzilishlarni bartaraf etish uchun 105 ta brigada navbatchilik qiladi",
-      "headline": "Yangi yil kunlarida issiqlik ta'minoti mustahkam! ❄️🚒",
-      "image": "https://gocdn.daryo.uz/large/2026/10/09/5de55d19aec6a415f7f99b3f8b1d9ec24ce3a5abb71594943ae71b0482c0a2d4.webp",
-      "ts": 1798270238.3170369
-    },
     {
       "source_title": "Суд аёллар уйда ўтириши кераклиги ҳақидаги видео учун блогерни жаримага тортди",
       "headline": "Суд блогerni ayolga nisbatan nojo'ya tavsiyalar uchun jazoladi",
@@ -240,11 +234,17 @@
       "headline": "Ucell “Omadli yil” aksiyasi g'olibi Zeekr 001 Ultra Plus elektromobilini qo'lga kiritdi 🚗⚡",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/ce6718912d935744a2522eb4640253905d99b785475bc0d48ef5a86ffdef8d00.webp",
       "ts": 1798441244.1694186
+    },
+    {
+      "source_title": "Ўзбекистонда фандоматлар тизимини кенгайтириш режалаштирилмоқда",
+      "headline": "Ўзбекистонда фандоматлар tizimi kengaymoqda 🚀🛒",
+      "image": "https://www.gazeta.uz/media/img/2026/11/qq958fdvj11b3iQHUKt17942460073278_214226_og.webp?r=1798442677",
+      "ts": 1798443040.3125286
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798439436.8759887,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 7
+    "count": 8
   }
 }

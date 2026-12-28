@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798435844.6208944,
+  "last_post_ts": 1798437651.700638,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda fermerlarga subsidiya beriş tartibi özgardi",
-      "headline": "Fermerlarga subsidiya berish tartibi yangilandi",
-      "image": "https://storage.kun.uz/source/1/LrwkjOlfPiV4J6Yq0wl2etOKemFFRXR3.jpg",
-      "ts": 1798264846.6986344
-    },
     {
       "source_title": "«Яшил» иситиш ва махсус қопламали иссиқхоналарга электр харажатининг ярмини қоплаш тартиби тасдиқланди",
       "headline": "Yashil» isitish tizimiga 50% elektr energiyasi subsidiyasi tasdiqlandi",
@@ -240,11 +234,17 @@
       "headline": "Migratsiya agentligi ogohlantirdi: xorijdagi “oson iş” takliflari xavfli! ⚠️",
       "image": "https://storage.kun.uz/source/1/xqFfX_nLXeXClefmyXOtghfSvNi5EKDN.jpg",
       "ts": 1798435842.616679
+    },
+    {
+      "source_title": "Samarqandda maxsus batalon taşkil etiladi",
+      "headline": "Samarqandda maxsus batalon tashkil etildi 🚓🛡️",
+      "image": "https://storage.kun.uz/source/1/aFHO4bUqUw-QiiTqoRyd2NkroS_cyANM.jpg",
+      "ts": 1798437649.6964276
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798434036.5152075,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 5
+    "count": 6
   }
 }

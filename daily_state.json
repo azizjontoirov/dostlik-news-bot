@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798437651.700638,
+  "last_post_ts": 1798439436.8793411,
   "recent_posts": [
     {
       "source_title": "«Яшил» иситиш ва махсус қопламали иссиқхоналарга электр харажатининг ярмини қоплаш тартиби тасдиқланди",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798434036.5152075,
+    "last_ad_ts": 1798439436.8759887,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 220,
+      "ad_flour": 221,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 219,
@@ -278,10 +278,11 @@
     "today": {
       "ad_water": 1,
       "ad_home_3": 1,
-      "ad_bino": 1
+      "ad_bino": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798369240.1318197,
+      "ad_flour": 1798439436.8759866,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798423236.0379345,

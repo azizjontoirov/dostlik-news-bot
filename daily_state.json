@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798434036.517995,
+  "last_post_ts": 1798435844.6208944,
   "recent_posts": [
-    {
-      "source_title": "Yaponlar Özbekistonda losos yetiştirmoqçi",
-      "headline": "Yaponlar O'zbekistonda losos yetishtirish loyihasini boshladi 🐟🌍",
-      "image": "https://storage.kun.uz/source/1/vFx6rkBfd6ZyehhQo0IdOclSCg9OnVTq.jpg",
-      "ts": 1798263051.3829827
-    },
     {
       "source_title": "Özbekistonda fermerlarga subsidiya beriş tartibi özgardi",
       "headline": "Fermerlarga subsidiya berish tartibi yangilandi",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkentda buyurtmalar dronlar orqali yetkaziladi 🚁",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/4d3f71e266562b501e26e110e85f7ca2a9f00f6fee90abe6e065a71a80cc2d9d.webp",
       "ts": 1798432242.4236753
+    },
+    {
+      "source_title": "Migratsiya agentligi xorijdagi «oson iş» takliflaridan ogohlantirdi",
+      "headline": "Migratsiya agentligi ogohlantirdi: xorijdagi “oson iş” takliflari xavfli! ⚠️",
+      "image": "https://storage.kun.uz/source/1/xqFfX_nLXeXClefmyXOtghfSvNi5EKDN.jpg",
+      "ts": 1798435842.616679
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798434036.5152075,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 4
+    "count": 5
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798466439.2921307,
+  "last_post_ts": 1798468241.8821292,
   "recent_posts": [
-    {
-      "source_title": "«Бу бизнинг урушимиз эмас» — Аббос Аракчи Тошкентда Ўзбекистон билан алоқалар, Ҳурмуз бўғози ва «Трамп маршрути» ҳақида гапирди",
-      "headline": "Bu bizning urushimiz emas» – Abbos Arakchi Toshkentda O'zbekiston bilan aloqalar, Xurmuz bo'g'zi va “Tramp marshruti” haqida gapirdi 🌐🗣️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/lnt7jhc1r5pjdMo5ONy17982159777311_214131_og.webp?r=1798294910",
-      "ts": 1798295444.8164868
-    },
     {
       "source_title": "Ötgan 11 oyda özbekistonlik migrantlar foydasiga 857,5 ming dollar undirib berildi",
       "headline": "O'zbekistonlik migrantlar foydasiga 857,5 ming dollar undirildi 💸",
@@ -240,11 +234,17 @@
       "headline": "Markaziy Osiyo hamkorligi To'shkentdan boshlangan 🌍🤝",
       "image": "https://storage.kun.uz/source/1/HSoEioJuePlsJtfmtNqt6ty4QugVvVRH.webp",
       "ts": 1798464645.8997762
+    },
+    {
+      "source_title": "Shahar chegaralarisiz bozor: O‘zbekistonda yangi savdo madaniyati",
+      "headline": "Shahar chegaralarisiz bozor: yangi savdo madaniyati 🛍️🚚",
+      "image": "https://gocdn.daryo.uz/large/2026/12/28/c78de3c0304650f3572d4abbcef6fe81ee2bc989e1ccbe793d4c71cb3d1ee6e3.webp",
+      "ts": 1798468239.877279
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798466439.2901466,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 16
+    "count": 17
   }
 }

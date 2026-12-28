@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798390856.605576,
+  "last_post_ts": 1798425062.0686603,
   "recent_posts": [
-    {
-      "source_title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
-      "headline": "Sun'iy intellekt tibbiy maslahatda xavfli o'zgarishlar! 🤖",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/a90ff76fe61961493e592ae797f122ca5c7f7221f45e5afa1947b59813b45182.webp",
-      "ts": 1798252239.872017
-    },
     {
       "source_title": "Shavkat Mirziyoyev Turkiyadagi xalqaro Moturidiy ilohiyot tadqiqotlari simpoziumi ishtirokchilariga murojaat yo‘lladi",
       "headline": "Shavkat Mirziyoyev Turkiyadagi ilmiy simpoziumga murojaat yo'lladi 🌍📜",
@@ -240,11 +234,17 @@
       "headline": "Javohir Sindorov 2027-yilda Bibisara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️💍",
       "image": "https://storage.kun.uz/source/1/EYEKsKehEzUx60s_XpcSR8MGdGzSEuIM.jpg",
       "ts": 1798389074.6328752
+    },
+    {
+      "source_title": "Ўзбекистонда электрга талаб 2050 йилга бориб 3,8 баравар ошади, «яшил» энергиянинг жами қувватдаги улуши қарийб 70 фоизга етади",
+      "headline": "2050 yilda elektr talab 3,8 baravar oshadi, “yashil” energiya 70% ga yetadi",
+      "image": "https://www.gazeta.uz/media/img/2026/07/g5791ug9rf8mbBtxyiO17852188710161_213997_og.webp?r=1798395306",
+      "ts": 1798425060.065627
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798423236.0379367,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-27",
-    "count": 20
+    "day": "2026-12-28",
+    "count": 1
   }
 }

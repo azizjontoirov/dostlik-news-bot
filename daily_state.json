@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798473650.0132575,
+  "last_post_ts": 1798475443.16715,
   "recent_posts": [
-    {
-      "source_title": "Namanganda jarima qo‘llamaslik evaziga 8,5 mln so‘m olgan suv ta’minoti korxonasi xodimi ushlandi",
-      "headline": "Namangan suv korxonasi xodimi pora evaziga ushlandi 💧🚓",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/a157c6e15b4d86aa259a6a62fad917f9c2266cfd9b4d66a00a7c3cf03ab2cdbb.webp",
-      "ts": 1798302641.4540098
-    },
     {
       "source_title": "Qozoğiston MERS-CoV virusi Xitoyga tuyalar orqali ötganini rad etdi",
       "headline": "MERS‑CoV virusi Xitoyga tuya orqali o'tganini rad etdi",
@@ -240,11 +234,17 @@
       "headline": "Davlat texnikumlarini ishonchli boshqaruvga berish taklifi",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/dc0712f261d3645447d7d9fde3a3e064e67e4b99dfa3a2fea8dc28db9cd1b087.webp",
       "ts": 1798473648.0018399
+    },
+    {
+      "source_title": "O‘zbekistonda zargarlik buyumlari ishlab chiqarish hajmi 11 oyda deyarli ikki baravar oshdi",
+      "headline": "O'zbekistonda zargarlik sanoati ikki baravar o'sdi! 📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/28/a4d3370824a0e80a2415a5577df191ea4401e40020c62515a1d8bf12615ef143.webp",
+      "ts": 1798475441.1452882
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798471834.2021656,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 19
+    "count": 20
   }
 }

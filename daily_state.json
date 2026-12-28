@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798468241.8821292,
+  "last_post_ts": 1798470052.8493032,
   "recent_posts": [
-    {
-      "source_title": "Ötgan 11 oyda özbekistonlik migrantlar foydasiga 857,5 ming dollar undirib berildi",
-      "headline": "O'zbekistonlik migrantlar foydasiga 857,5 ming dollar undirildi 💸",
-      "image": "https://storage.kun.uz/source/1/YlQ3bWEG6qW8dFPoo07eaVhSJHI7sjlO.webp",
-      "ts": 1798297244.3407125
-    },
     {
       "source_title": "Özbekistonga yoqilği eksporti, yadro quroliga taqiq va Makka alyansi - Abbos Aroqçi bilan suhbat",
       "headline": "Eronning neft eksporti, yadro quroliga taqiq va Makka alyansi – Abbos Aroqçi bilan suhbat",
@@ -240,11 +234,17 @@
       "headline": "Shahar chegaralarisiz bozor: yangi savdo madaniyati 🛍️🚚",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/c78de3c0304650f3572d4abbcef6fe81ee2bc989e1ccbe793d4c71cb3d1ee6e3.webp",
       "ts": 1798468239.877279
+    },
+    {
+      "source_title": "Yangi Toşkentda Özbekistonda ilk bor qöllanilayotgan «aqlli» texnologiyalardan foydalaniladi",
+      "headline": "Yangi Toshkentda “aqlli” svetoforlar va energiya ustunlari 🚦⚡",
+      "image": "https://storage.kun.uz/source/1/4Dfia8oLNQZ9g1Dic1zSmJ_ZvapROqLX.jpg",
+      "ts": 1798470050.8429244
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798466439.2901466,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 17
+    "count": 18
   }
 }

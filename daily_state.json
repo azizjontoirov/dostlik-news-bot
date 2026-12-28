@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798425062.0686603,
+  "last_post_ts": 1798426846.5684187,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyev Turkiyadagi xalqaro Moturidiy ilohiyot tadqiqotlari simpoziumi ishtirokchilariga murojaat yo‘lladi",
-      "headline": "Shavkat Mirziyoyev Turkiyadagi ilmiy simpoziumga murojaat yo'lladi 🌍📜",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/a4190557340128c5efc3b280e0c0c844f5c87ea769dfbe7abbea539fbd82c124.webp",
-      "ts": 1798254056.631553
-    },
     {
       "source_title": "O‘zbekistonda farmatsevtika mahsulotlari ishlab chiqarish hajmi 10 oyda 24,4 foizga oshdi",
       "headline": "O'zbekistonda farmatsevtika ishlab chiqarish 24,4% o'sdi",
@@ -240,11 +234,17 @@
       "headline": "2050 yilda elektr talab 3,8 baravar oshadi, “yashil” energiya 70% ga yetadi",
       "image": "https://www.gazeta.uz/media/img/2026/07/g5791ug9rf8mbBtxyiO17852188710161_213997_og.webp?r=1798395306",
       "ts": 1798425060.065627
+    },
+    {
+      "source_title": "Қарз ва харажатлар кўп, лекин шаффофлик кам. Ўзбекистоннинг давлат қарзи билан боғлиқ вазият қандай?",
+      "headline": "O'zbekiston davlat qarzi va xarajatlar shaffofligi",
+      "image": "https://www.gazeta.uz/media/img/2026/04/7c7kbt1i2a4c8i3OqTW17769275457476_213827_og.webp?r=1798394726",
+      "ts": 1798426844.5639493
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798423236.0379367,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 1
+    "count": 2
   }
 }

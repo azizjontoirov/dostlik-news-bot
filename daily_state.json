@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798446652.5604813,
+  "last_post_ts": 1798448447.9904842,
   "recent_posts": [
-    {
-      "source_title": "Qandli diabet haqida eng ko‘p uchraydigan savollarga shifokor javob beradi",
-      "headline": "Qandli diabet: eng ko'p so'raladigan savollarga shifokor javob berdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/e1fc784bc8be1545c5867b581df730d9170adcfce769024c2b548daf9d365451.webp",
-      "ts": 1798275643.9702466
-    },
     {
       "source_title": "O‘zbekistonda ichimliklar ishlab chiqarish hajmi 10 oyda 8,9 foizga oshdi",
       "headline": "Ichimlik ishlab chiqarish hajmi 10 oyda 8,9% ga oshdi",
@@ -240,11 +234,17 @@
       "headline": "Hafta davomida havo iliqlashadi 🌡️☀️",
       "image": "https://storage.kun.uz/source/1/PaG-P8ZpsAY5wpPIThpRR0LvkW0GqzXk.jpg",
       "ts": 1798446650.5573654
+    },
+    {
+      "source_title": "Тошкентда рақамли тизим орқали газ ва электрдан ноқонуний фойдаланиш ҳолатларини аниқлаш бошланди",
+      "headline": "Tashkentda raqamli nazorat boshlangan! ⚡️",
+      "image": "https://www.gazeta.uz/media/img/2026/12/sbc51q018f0cei3J8QN17984479626275_214238_og.webp?r=1798448123",
+      "ts": 1798448445.9874897
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798444840.1176336,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 9
+    "count": 10
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798444840.1205726,
+  "last_post_ts": 1798446652.5604813,
   "recent_posts": [
-    {
-      "source_title": "Суд аёллар уйда ўтириши кераклиги ҳақидаги видео учун блогерни жаримага тортди",
-      "headline": "Суд блогerni ayolga nisbatan nojo'ya tavsiyalar uchun jazoladi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/973dg2ihojt75bJ0MeG17982687829050_214152_og.webp?r=1798273734",
-      "ts": 1798273841.4411917
-    },
     {
       "source_title": "Qandli diabet haqida eng ko‘p uchraydigan savollarga shifokor javob beradi",
       "headline": "Qandli diabet: eng ko'p so'raladigan savollarga shifokor javob berdi",
@@ -240,11 +234,17 @@
       "headline": "Ўзбекистонда фандоматлар tizimi kengaymoqda 🚀🛒",
       "image": "https://www.gazeta.uz/media/img/2026/11/qq958fdvj11b3iQHUKt17942460073278_214226_og.webp?r=1798442677",
       "ts": 1798443040.3125286
+    },
+    {
+      "source_title": "Hafta davomida havo iliqlaşişi kutilmoqda",
+      "headline": "Hafta davomida havo iliqlashadi 🌡️☀️",
+      "image": "https://storage.kun.uz/source/1/PaG-P8ZpsAY5wpPIThpRR0LvkW0GqzXk.jpg",
+      "ts": 1798446650.5573654
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798444840.1176336,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 8
+    "count": 9
   }
 }

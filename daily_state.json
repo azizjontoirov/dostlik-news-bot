@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798475443.16715,
+  "last_post_ts": 1798477241.4223468,
   "recent_posts": [
     {
       "source_title": "Qozoğiston MERS-CoV virusi Xitoyga tuyalar orqali ötganini rad etdi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798471834.2021656,
+    "last_ad_ts": 1798477241.4205093,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 222,
@@ -270,14 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 18,
+      "ad_home_3": 19,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2026-12-28",
     "today": {
       "ad_water": 2,
-      "ad_home_3": 3,
+      "ad_home_3": 4,
       "ad_bino": 3,
       "ad_flour": 2
     },
@@ -303,7 +303,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798466439.2901444,
+      "ad_home_3": 1798477241.420507,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2026-12-28"

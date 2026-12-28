@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798450254.0891259,
+  "last_post_ts": 1798452048.4533107,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ichimliklar ishlab chiqarish hajmi 10 oyda 8,9 foizga oshdi",
-      "headline": "Ichimlik ishlab chiqarish hajmi 10 oyda 8,9% ga oshdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/ade43c13fac2e4a6d2610034e36f16c45552b63a7cf2bd23ba0e24bdb007d227.webp",
-      "ts": 1798279245.0116527
-    },
     {
       "source_title": "Ўзбекистонда давлат органларининг коррупциявий хавф-хатарлар хариталари яратилади",
       "headline": "Davlat organlarida korruptsiya xavfi xaritalari yaratiladi 📊",
@@ -240,11 +234,17 @@
       "headline": "Tashkentda raqamli nazorat boshlangan! ⚡️",
       "image": "https://www.gazeta.uz/media/img/2026/12/sbc51q018f0cei3J8QN17984479626275_214238_og.webp?r=1798448123",
       "ts": 1798448445.9874897
+    },
+    {
+      "source_title": "Avtobusda çiptasiz yurganlik uçun jarima 5 baravarga oşirilişi mumkin",
+      "headline": "Avtobusda chiptasiz yurish jarimasi 5 baravarga oshadi!",
+      "image": "https://storage.kun.uz/source/1/SmlMqdmRZSwUWZA3KYEgmyoS5Xj4Nl5-.webp",
+      "ts": 1798452046.4166343
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798450254.0875669,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 10
+    "count": 11
   }
 }

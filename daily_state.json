@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798453842.848944,
+  "last_post_ts": 1798455638.5146334,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda dekabr oyida tez tibbiy yordamga chaqiruvlar soni 3–4 foizga kamaydi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798450254.0875669,
+    "last_ad_ts": 1798455638.5121331,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 221,
+      "ad_flour": 222,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 220,
@@ -279,10 +279,10 @@
       "ad_water": 2,
       "ad_home_3": 2,
       "ad_bino": 1,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798439436.8759866,
+      "ad_flour": 1798455638.5121307,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798450254.0875657,

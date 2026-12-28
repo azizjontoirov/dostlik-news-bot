@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798462853.0553164,
+  "last_post_ts": 1798464647.9040353,
   "recent_posts": [
-    {
-      "source_title": "Farg‘onada 250 mln dollarlik kriptoaktivlar aylanmasiga aloqador jinoiy uyushma fosh etildi",
-      "headline": "Farg'onada 250 mln $ kriptoaktivlar aylanmasiga aloqador jinoiy uyushma fosh etildi 🕵️‍♂️💰",
-      "image": "https://gocdn.daryo.uz/large/2026/10/09/04ad7e2a3459635dcce3c5fa30e1bb23258dd5d0a3cd71810f9216ae79c1ef68.webp",
-      "ts": 1798291838.6822584
-    },
     {
       "source_title": "«Бу бизнинг урушимиз эмас» — Аббос Аракчи Тошкентда Ўзбекистон билан алоқалар, Ҳурмуз бўғози ва «Трамп маршрути» ҳақида гапирди",
       "headline": "Bu bizning urushimiz emas» – Abbos Arakchi Toshkentda O'zbekiston bilan aloqalar, Xurmuz bo'g'zi va “Tramp marshruti” haqida gapirdi 🌐🗣️",
@@ -240,11 +234,17 @@
       "headline": "2027 yilda mahallalar infratuzilmasiga 42 trln so'm yo'naladi 🚀🏗️",
       "image": "https://www.gazeta.uz/media/img/2026/06/kpkkk556o8cd6YwrXXX17820539691433_214262_og.webp?r=1798462712",
       "ts": 1798462851.0507534
+    },
+    {
+      "source_title": "Markaziy Osiyodagi hamkorlik Toşkentdan boşlandi - Deutsche Welle",
+      "headline": "Markaziy Osiyo hamkorligi To'shkentdan boshlangan 🌍🤝",
+      "image": "https://storage.kun.uz/source/1/HSoEioJuePlsJtfmtNqt6ty4QugVvVRH.webp",
+      "ts": 1798464645.8997762
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798461050.6717257,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 15
+    "count": 16
   }
 }

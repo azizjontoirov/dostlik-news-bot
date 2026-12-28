@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798430442.974029,
+  "last_post_ts": 1798432244.4288108,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda import qilingan har bir kilo sovitilgan mol va qo‘y go‘shti uchun 2,5 ming so‘m subsidiya ajratiladi",
-      "headline": "Import qilingan sovitilgan mol va qo'y go'shti uchun 2,5 ming so'm subsidiya 🐄❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/015fda9a31a8846d6fb5643c02ca551e07d7a5898a986e816976c71ce2bdcc95.webp",
-      "ts": 1798259436.5024638
-    },
     {
       "source_title": "Yaponlar Özbekistonda losos yetiştirmoqçi",
       "headline": "Yaponlar O'zbekistonda losos yetishtirish loyihasini boshladi 🐟🌍",
@@ -240,11 +234,17 @@
       "headline": "Tashkentda kontrabanda sodir bo'ldi – 40 ming dollarni 20 ming dollarga sotgan shaxs ushladi",
       "image": "https://www.gazeta.uz/media/img/2026/12/5ng50pq2rta1a5niHQY17984301091869_214198_og.webp?r=1798430212",
       "ts": 1798430440.968946
+    },
+    {
+      "source_title": "Yangi Toshkentda buyurtmalarni dronlar yetkazishi mumkin",
+      "headline": "Yangi Toshkentda buyurtmalar dronlar orqali yetkaziladi 🚁",
+      "image": "https://gocdn.daryo.uz/large/2026/12/28/4d3f71e266562b501e26e110e85f7ca2a9f00f6fee90abe6e065a71a80cc2d9d.webp",
+      "ts": 1798432242.4236753
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798428637.2444086,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 3
+    "count": 4
   }
 }

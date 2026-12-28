@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798428637.2469943,
+  "last_post_ts": 1798430442.974029,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda farmatsevtika mahsulotlari ishlab chiqarish hajmi 10 oyda 24,4 foizga oshdi",
-      "headline": "O'zbekistonda farmatsevtika ishlab chiqarish 24,4% o'sdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/25/c3c2ea5400dda98e4a5a4fd7484cee73801a5bbc2c9158949a1793231a3e187d.webp",
-      "ts": 1798257659.8783998
-    },
     {
       "source_title": "O‘zbekistonda import qilingan har bir kilo sovitilgan mol va qo‘y go‘shti uchun 2,5 ming so‘m subsidiya ajratiladi",
       "headline": "Import qilingan sovitilgan mol va qo'y go'shti uchun 2,5 ming so'm subsidiya 🐄❄️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston davlat qarzi va xarajatlar shaffofligi",
       "image": "https://www.gazeta.uz/media/img/2026/04/7c7kbt1i2a4c8i3OqTW17769275457476_213827_og.webp?r=1798394726",
       "ts": 1798426844.5639493
+    },
+    {
+      "source_title": "Тошкентда қалбаки 40 минг долларни $20 мингга сотаётган шахс ушланди",
+      "headline": "Tashkentda kontrabanda sodir bo'ldi – 40 ming dollarni 20 ming dollarga sotgan shaxs ushladi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/5ng50pq2rta1a5niHQY17984301091869_214198_og.webp?r=1798430212",
+      "ts": 1798430440.968946
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798428637.2444086,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 2
+    "count": 3
   }
 }

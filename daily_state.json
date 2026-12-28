@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798457441.4221816,
+  "last_post_ts": 1798459247.7911904,
   "recent_posts": [
-    {
-      "source_title": "Фарғонада 250 млн долларлик ноқонуний криптоактивлар айланмасини амалга оширган шахслар аниқланди",
-      "headline": "Фарғонада 250 mln dollarlik noqoniy kriptoaktiv aylanishi aniqlandi 💰",
-      "image": "https://www.gazeta.uz/media/img/2026/12/t6l1b5chra92aeDvgeE17982844318429_214163_og.webp?r=1798284593",
-      "ts": 1798286453.3045077
-    },
     {
       "source_title": "O‘zbekistonda aholidan quyosh energiyasini sotib olish tarifi bosqichma-bosqich o‘zgartiriladi",
       "headline": "O'zbekistonda quyosh energiyasi tariflari yangilanadi",
@@ -240,11 +234,17 @@
       "headline": "Taniqli kardiolog Ravshanbek Qurbonov vafot etdi",
       "image": "https://storage.kun.uz/source/1/AcUrraVyg534lCJN4GXwFuTeoaWR3l9d.jpg",
       "ts": 1798457439.4181325
+    },
+    {
+      "source_title": "Ўзбекистонда январда об-ҳаво қандай бўлади?",
+      "headline": "Январда ob‑havo qanday bo'ladi? 🌡️",
+      "image": "https://www.gazeta.uz/media/img/2024/01/mpRIDr17042638770586_b.jpg",
+      "ts": 1798459245.7857947
     }
   ],
   "morning_sent_date": "2026-12-28",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798455638.5121331,
@@ -311,6 +311,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-28",
-    "count": 13
+    "count": 14
   }
 }

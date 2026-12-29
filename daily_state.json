@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798538445.5834947,
+  "last_post_ts": 1798540257.9411645,
   "recent_posts": [
-    {
-      "source_title": "“Imkoniyatim 30 foizdan yuqori emas” — Sindorov Karlsenga qarshi ehtimoliy o‘yin haqida",
-      "headline": "Magnus Karlsen bilan ehtimoliy uchrashuv! ♟️🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/f4d4b812306c821caef5cf3e8495276303d94731c0e3d0d7c8b768ccc676386d.webp",
-      "ts": 1798372846.3880801
-    },
     {
       "source_title": "“Tashmore” loyqa va choʻkindilardan tozalanadi",
       "headline": "Tashmore” loyqa va cho'kindilardan tozalanadi 🌊🏞️",
@@ -240,11 +234,17 @@
       "headline": "IS​HONCH YouTube'da kumush mukofotga erishdi! 🎉📹",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/0af98910ca4297ffd398899fb237e0f7b186213d9d10b2db45c8e974741959e3.webp",
       "ts": 1798538443.5772254
+    },
+    {
+      "source_title": "Samarqandda hammom tabiiy gazdan noqonuniy foydalanib, 20 mlrd so‘mdan ortiq zarar yetkazdi",
+      "headline": "Samarqandda hammomda tabiiy gazdan noqonuniy foydalanish – 20 mlrd so'm zarar",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/a789d3ee1e069c4ce335964d5cdce60d91f06f9d3c4c24d57fe38a708fbec58d.webp",
+      "ts": 1798540255.9380639
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 7,
+    "posts_since_ad": 8,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 13
+    "count": 14
   }
 }

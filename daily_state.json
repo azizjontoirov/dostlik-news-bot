@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798527649.246608,
+  "last_post_ts": 1798529443.497052,
   "recent_posts": [
-    {
-      "source_title": "Xiyonatdan qotillikka: Qamaşidagi bir jinoyat tafsiloti",
-      "headline": "Xiyonatdan qotillikka: Qamaşi tumani jinoyati",
-      "image": "https://storage.kun.uz/source/1/zzW6Zk5PDwIKMBMA5CSLVFBEG_jatuP1.jpg",
-      "ts": 1798356641.3386633
-    },
     {
       "source_title": "Ўзбекистон Қозоғистон, Хитой, Озарбайжон ва Туркманистондан бензин импортини оширади",
       "headline": "Bензин importi kengaymoqda!",
@@ -240,11 +234,17 @@
       "headline": "2026‑yilda Mobiuz abonentlari oyiga o'rtacha 39 GB internet ishlatdi 📊",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/64e4fc5eebbdfa5b88881e26a307bef10083c3e297ded2fba497e83d90e0bdac.webp",
       "ts": 1798527647.2144456
+    },
+    {
+      "source_title": "Xususiy bandlik agentliklariga xorijga ishga yuborgan har bir o‘zbekistonlik uchun pul mukofoti beriladi",
+      "headline": "Xususiy bandlik agentliklariga xorijga ishga yuborish uchun mukofot! 💰🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/8716817c95a141141426c9758e0e04dd6c5e5c26755caad285fd1085dee453c3.webp",
+      "ts": 1798529441.4830105
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 7
+    "count": 8
   }
 }

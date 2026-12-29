@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798534850.6200683,
+  "last_post_ts": 1798536560.6750653,
   "recent_posts": [
-    {
-      "source_title": "Жавоҳир Синдаров Шахмат федерацияси билан низо ва АҚШга кўчиб ўтиш таклифи ҳақида гапирди",
-      "headline": "Javohir Sindarov shaxmat federatsiyasi bilan nizolar va AQShga ko'chib o'tish takliflari haqida gapirdi ♟️🗣️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/rk3jgmk0ai1u82SDfyA17983615102437_214177_og.webp?r=1798363403",
-      "ts": 1798367451.6909595
-    },
     {
       "source_title": "Urganchda tungi klub yertoʻlasiga yashiringan 4 nafar oʻsmir qizning ota-onasi javobgarlikka tortildi",
       "headline": "Urganchda tungi klub yerto'lasiga yashiringan 4 nafar o'smir qizning ota‑onasi va kafe rahbari javobgarlikka tortildi 🚨",
@@ -240,11 +234,17 @@
       "headline": "Frank nashri Qozog'iston matbuotini tanqid qildi 🗞️❗",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/0d580efbc00755e5902b81496e26bcdff07dfe59e931eb18f519371d445baf47.webp",
       "ts": 1798534848.6147287
+    },
+    {
+      "source_title": "Андижон вилоятида 2,8 магнитудали зилзила содир бўлди",
+      "headline": "Andijonda 2,8 magnitudali zilzila sodir bo'ldi",
+      "image": "https://www.gazeta.uz/media/img/2026/12/4j0bo0nsrpeeclOSAX917985360735537_214318_og.webp?r=1798536177",
+      "ts": 1798536558.6583307
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 5,
+    "posts_since_ad": 6,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 11
+    "count": 12
   }
 }

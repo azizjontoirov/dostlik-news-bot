@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798542066.0532646,
+  "last_post_ts": 1798543851.4216852,
   "recent_posts": [
-    {
-      "source_title": "Жавоҳир Синдаров 2027 йилда Магнус Карлсен билан матч ўтказилиши мумкинлигини айтди",
-      "headline": "Javohir Sindarov 2027‑yilda Magnus Carlsen bilan o'yin o'tkazishi mumkin! ♟️🤝",
-      "image": "https://www.gazeta.uz/media/img/2025/12/0b785d18lo372Y5Qczz17652613078794_214186_og.webp?r=1798378194",
-      "ts": 1798378238.6979704
-    },
     {
       "source_title": "«Унга нисбатан ҳурматим жуда ошди». Синдаров — чемпионлик учрашуви Гукешга бўлган муносабатини қандай ўзгартиргани ҳақида",
       "headline": "Javohir Sindarov: Gukeshga bo'lgan munosabatini o'zgartirdi",
@@ -240,11 +234,17 @@
       "headline": "Shaxmat blitz jahon chempionati start oladi 🏆♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/d3e2cd4bbd26f554ff7bf4c460007d97135d0ea246591252eaeee88c2881281e.webp",
       "ts": 1798542064.0499823
+    },
+    {
+      "source_title": "Xotirjam nonushta uchun ishonchli tanlov",
+      "headline": "Xotirjam nonushta uchun ishonchli tanlov 🥐✅",
+      "image": "https://gocdn.daryo.uz/large/2026/12/28/9be78f4eab599042df220780b55c412fea22d1883063686acdf5cf84907af955.webp",
+      "ts": 1798543849.4119012
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 9,
+    "posts_since_ad": 10,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 15
+    "count": 16
   }
 }

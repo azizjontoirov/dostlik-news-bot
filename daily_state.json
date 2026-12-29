@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798513249.6539366,
+  "last_post_ts": 1798515047.223953,
   "recent_posts": [
     {
       "source_title": "Energetikadagi “xiyonat”, arzonlaşadigan elektromobillar va DXX sobiq raisiga hukm - hafta dayjesti",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798509637.0496044,
+    "last_ad_ts": 1798515047.2220125,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 222,
+      "ad_flour": 223,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 221,
@@ -276,10 +276,11 @@
     "permanent_index": 2,
     "day": "2026-12-29",
     "today": {
-      "ad_water": 1
+      "ad_water": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798455638.5121307,
+      "ad_flour": 1798515047.2220092,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798509637.0496018,

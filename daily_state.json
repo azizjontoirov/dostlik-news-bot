@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798525834.6721132,
+  "last_post_ts": 1798527649.246608,
   "recent_posts": [
-    {
-      "source_title": "Sirdaryodagi texnikumda og‘ir jarohatlangan 15 yoshli talaba vafot etdi",
-      "headline": "Sirdaryodagi texnikumda 15‑yoshli talaba vafot etdi ⚠️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/7828e4ef941ab9e771f9e43e0e8e34b06751c542a7758e4d9101c96ab82e0690.webp",
-      "ts": 1798354847.7519443
-    },
     {
       "source_title": "Xiyonatdan qotillikka: Qamaşidagi bir jinoyat tafsiloti",
       "headline": "Xiyonatdan qotillikka: Qamaşi tumani jinoyati",
@@ -240,11 +234,17 @@
       "headline": "Harbiy xizmatchilarga umrbod pensiya! 🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/b572d93f17bb72b46752c20dcef9efd381d3c59d0b7183ce47d51736e72d2c91.webp",
       "ts": 1798524048.010252
+    },
+    {
+      "source_title": "2026-yilda Mobiuz abonentlari oyiga oʻrtacha 39 gigabaytdan internet ishlatdi",
+      "headline": "2026‑yilda Mobiuz abonentlari oyiga o'rtacha 39 GB internet ishlatdi 📊",
+      "image": "https://gocdn.daryo.uz/large/2026/12/28/64e4fc5eebbdfa5b88881e26a307bef10083c3e297ded2fba497e83d90e0bdac.webp",
+      "ts": 1798527647.2144456
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 6
+    "count": 7
   }
 }

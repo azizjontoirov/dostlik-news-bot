@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798516842.958621,
+  "last_post_ts": 1798518659.0695417,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston aeroportlarida yo‘lovchilarni rasmiylashtirishni soddalashtirish taklif etildi",
-      "headline": "O'zbekiston aeroportlarida yo'lovchilarni rasmiylashtirish soddalashtirildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/60cd31d97d412de48e3ce3a6c24a76b541bf6c21b0a343aeb4e911751d8dbe87.webp",
-      "ts": 1798345846.2800071
-    },
     {
       "source_title": "Million dollarlik turnirda o‘zbekistonlik shaxmatchi qiz Bibisora Assaubayevani mag‘lub etdi",
       "headline": "Istanbul shaxmat chempionati: O'zbek ayollaridan yirik g'alaba!",
@@ -240,11 +234,17 @@
       "headline": "Nodirbek Abdusattorov rapid bo'yicha jahon chempionatida 4‑inchi o'rinni egalladi 🏆♟️",
       "image": "https://storage.kun.uz/source/1/Rgo8L8dI-RRsVcYPK0I2O6LWqqwTuo9_.jpg",
       "ts": 1798516840.9546742
+    },
+    {
+      "source_title": "Sindorov va Karlsen Barselonadagi turnirda o‘zaro to‘qnash kelishi mumkin",
+      "headline": "MOVE Cup 2027: Barselonada shaxmat turniri! ♟️🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/ac91552c380d3d917ba3eadbfba448472f11e4faed0bdaf39e06073f3174589f.webp",
+      "ts": 1798518657.0662935
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798515047.2220125,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 3
+    "count": 4
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798561842.8293557,
+  "last_post_ts": 1798563670.1262999,
   "recent_posts": [
-    {
-      "source_title": "Migratsiya agentligi xorijdagi «oson iş» takliflaridan ogohlantirdi",
-      "headline": "Migratsiya agentligi ogohlantirdi: xorijdagi “oson iş” takliflari xavfli! ⚠️",
-      "image": "https://storage.kun.uz/source/1/xqFfX_nLXeXClefmyXOtghfSvNi5EKDN.jpg",
-      "ts": 1798435842.616679
-    },
     {
       "source_title": "Samarqandda maxsus batalon taşkil etiladi",
       "headline": "Samarqandda maxsus batalon tashkil etildi 🚓🛡️",
@@ -240,11 +234,17 @@
       "headline": "Ilmiy ishlar va ball to'plash: savollar va yangi tartib? 🎓🤔",
       "image": "https://storage.kun.uz/source/1/fihhV_bZhNyNrbZNXikOdFIJp7ceyzB_.jpg",
       "ts": 1798561840.82501
+    },
+    {
+      "source_title": "Termizdagi novvoyxonada yuz bergan yong‘in vaqtida gaz balloni portladi",
+      "headline": "Termizdagi novvoyxonada gaz balloni portladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/b296f025329e8cf45e8a1af8a52b68b835f0c606b95c3a2e3c74fc510a897329.webp",
+      "ts": 1798563668.1226063
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798560040.2117088,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 24
+    "count": 25
   }
 }

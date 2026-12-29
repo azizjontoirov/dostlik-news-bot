@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798556451.575131,
+  "last_post_ts": 1798558245.6154144,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда қалбаки 40 минг долларни $20 мингга сотаётган шахс ушланди",
-      "headline": "Tashkentda kontrabanda sodir bo'ldi – 40 ming dollarni 20 ming dollarga sotgan shaxs ushladi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/5ng50pq2rta1a5niHQY17984301091869_214198_og.webp?r=1798430212",
-      "ts": 1798430440.968946
-    },
     {
       "source_title": "Yangi Toshkentda buyurtmalarni dronlar yetkazishi mumkin",
       "headline": "Yangi Toshkentda buyurtmalar dronlar orqali yetkaziladi 🚁",
@@ -240,11 +234,17 @@
       "headline": "Bank aksiyalarini sotib oluvchilardan nazorat paketini olish uchun biznes‑reja topshirish talab qilinadi 📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/a53492f3e492810dd1eb8ab6017f5b94b60397404589199bf2c66bde9b2ba23c.webp",
       "ts": 1798556449.5714796
+    },
+    {
+      "source_title": "O‘zbekistonda 2027-yildan ilmiy daraja olishning yangi tartibi joriy etiladi",
+      "headline": "O'zbekistonda 2027‑yildan ilmiy daraja olishning yangi tartibi joriy etiladi 📚✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/174e773c479359bf022a108fc0be8756cfc38fb8e6b6242d0e9815d30b97e62a.webp",
+      "ts": 1798558243.6114779
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798554632.8851757,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 22
+    "count": 23
   }
 }

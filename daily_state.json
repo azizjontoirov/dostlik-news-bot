@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798511438.6853626,
+  "last_post_ts": 1798513249.6539366,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda reysi kechikkan yoki bekor qilingan yo‘lovchilar uchun yengilliklar joriy etilishi mumkin",
-      "headline": "Reysi kechikkan yoki bekor qilingan yo'lovchilarga yengilliklar joriy etiladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/26/7d8e5302f90bcaf76bd20ecc4e6faf4c8f0369586eda0d99f60060c13b4aa44a.webp",
-      "ts": 1798340444.5865765
-    },
     {
       "source_title": "Energetikadagi “xiyonat”, arzonlaşadigan elektromobillar va DXX sobiq raisiga hukm - hafta dayjesti",
       "headline": "Energetikadagi “xiyonat”, arzonlashadigan elektromobillar va DXX sobiq raisiga hukm",
@@ -240,11 +234,17 @@
       "headline": "Andijonda hokimlikdan tarqalgan yolg'on xabarlar rad etildi 🚫🗣️",
       "image": "https://storage.kun.uz/source/1/odqnT2Q3gS4Me0BAL2rV8jlXHCkPCC8V.webp",
       "ts": 1798511436.6808994
+    },
+    {
+      "source_title": "Özbekistondan Qirğizistonga ötgan qişloqlar aholisiga Qirğiziston pasportlari topşirildi",
+      "headline": "Qirg'iziston pasportlari Qishloqlarga topshiriildi 🛂✨",
+      "image": "https://storage.kun.uz/source/1/eNjGNS3EWHtt65R8L1ZwqKSjLQoulqv2.webp",
+      "ts": 1798513247.6488712
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798509637.0496044,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 1
+    "count": 2
   }
 }

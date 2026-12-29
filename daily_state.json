@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798515047.223953,
+  "last_post_ts": 1798516842.958621,
   "recent_posts": [
-    {
-      "source_title": "Energetikadagi “xiyonat”, arzonlaşadigan elektromobillar va DXX sobiq raisiga hukm - hafta dayjesti",
-      "headline": "Energetikadagi “xiyonat”, arzonlashadigan elektromobillar va DXX sobiq raisiga hukm",
-      "image": "https://storage.kun.uz/source/1/5WL1boyd3tiEQEci_qeDUyU_5PVBeHA1.jpg",
-      "ts": 1798344062.9170961
-    },
     {
       "source_title": "O‘zbekiston aeroportlarida yo‘lovchilarni rasmiylashtirishni soddalashtirish taklif etildi",
       "headline": "O'zbekiston aeroportlarida yo'lovchilarni rasmiylashtirish soddalashtirildi",
@@ -240,11 +234,17 @@
       "headline": "Qirg'iziston pasportlari Qishloqlarga topshiriildi 🛂✨",
       "image": "https://storage.kun.uz/source/1/eNjGNS3EWHtt65R8L1ZwqKSjLQoulqv2.webp",
       "ts": 1798513247.6488712
+    },
+    {
+      "source_title": "Nodirbek Abdusattorov rapid böyiça jahon çempionatida törtinçi örinni egalladi",
+      "headline": "Nodirbek Abdusattorov rapid bo'yicha jahon chempionatida 4‑inchi o'rinni egalladi 🏆♟️",
+      "image": "https://storage.kun.uz/source/1/Rgo8L8dI-RRsVcYPK0I2O6LWqqwTuo9_.jpg",
+      "ts": 1798516840.9546742
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798515047.2220125,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 2
+    "count": 3
   }
 }

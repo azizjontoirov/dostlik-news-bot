@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798560040.2188444,
+  "last_post_ts": 1798561842.8293557,
   "recent_posts": [
-    {
-      "source_title": "Yangi Toshkentda buyurtmalarni dronlar yetkazishi mumkin",
-      "headline": "Yangi Toshkentda buyurtmalar dronlar orqali yetkaziladi 🚁",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/4d3f71e266562b501e26e110e85f7ca2a9f00f6fee90abe6e065a71a80cc2d9d.webp",
-      "ts": 1798432242.4236753
-    },
     {
       "source_title": "Migratsiya agentligi xorijdagi «oson iş» takliflaridan ogohlantirdi",
       "headline": "Migratsiya agentligi ogohlantirdi: xorijdagi “oson iş” takliflari xavfli! ⚠️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 2027‑yildan ilmiy daraja olishning yangi tartibi joriy etiladi 📚✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/174e773c479359bf022a108fc0be8756cfc38fb8e6b6242d0e9815d30b97e62a.webp",
       "ts": 1798558243.6114779
+    },
+    {
+      "source_title": "Ilmiy işlarga oid loyihaga savollar bor: Olimlar ilm bilan şuğullanadimi yoki ball töplaş bilan?",
+      "headline": "Ilmiy ishlar va ball to'plash: savollar va yangi tartib? 🎓🤔",
+      "image": "https://storage.kun.uz/source/1/fihhV_bZhNyNrbZNXikOdFIJp7ceyzB_.jpg",
+      "ts": 1798561840.82501
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798560040.2117088,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 23
+    "count": 24
   }
 }

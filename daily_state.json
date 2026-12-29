@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798529443.497052,
+  "last_post_ts": 1798531265.4260316,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон Қозоғистон, Хитой, Озарбайжон ва Туркманистондан бензин импортини оширади",
-      "headline": "Bензин importi kengaymoqda!",
-      "image": "https://www.gazeta.uz/media/img/2026/08/d44pcnee5mp84ZoKYzU17869667208042_214169_og.webp?r=1798360097",
-      "ts": 1798360260.792258
-    },
     {
       "source_title": "Жавоҳир Синдаров 2027 йилда Бибисара Асаубаевага уйланиш режаси борлигини маълум қилди",
       "headline": "Javohir Sindarov 2027 yilda Bibi Sara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️",
@@ -240,11 +234,17 @@
       "headline": "Xususiy bandlik agentliklariga xorijga ishga yuborish uchun mukofot! 💰🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/8716817c95a141141426c9758e0e04dd6c5e5c26755caad285fd1085dee453c3.webp",
       "ts": 1798529441.4830105
+    },
+    {
+      "source_title": "Хорижга ишга жойлаштириш хусусий агентликларга ўтказилади, фуқароларнинг ўқиш харажатлари қопланади — президент фармони",
+      "headline": "Xorijga ishga joylashtirish maxsus agentliklarga o'tkaziladi 🇺🇿✈️",
+      "image": "https://www.gazeta.uz/media/img/2024/01/8m4iqs17053900138582_b.jpg",
+      "ts": 1798531263.4228337
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 3,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 8
+    "count": 9
   }
 }

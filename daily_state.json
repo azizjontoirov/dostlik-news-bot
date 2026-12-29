@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798551045.3879058,
+  "last_post_ts": 1798552848.7007556,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда электрга талаб 2050 йилга бориб 3,8 баравар ошади, «яшил» энергиянинг жами қувватдаги улуши қарийб 70 фоизга етади",
-      "headline": "2050 yilda elektr talab 3,8 baravar oshadi, “yashil” energiya 70% ga yetadi",
-      "image": "https://www.gazeta.uz/media/img/2026/07/g5791ug9rf8mbBtxyiO17852188710161_213997_og.webp?r=1798395306",
-      "ts": 1798425060.065627
-    },
     {
       "source_title": "Қарз ва харажатлар кўп, лекин шаффофлик кам. Ўзбекистоннинг давлат қарзи билан боғлиқ вазият қандай?",
       "headline": "O'zbekiston davlat qarzi va xarajatlar shaffofligi",
@@ -240,11 +234,17 @@
       "headline": "Yuridik shaxslar to'lovga qobiliyatsizlik jarayonlari raqamlashtirildi 📊",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/d16e6967037861ec2300154506f9921580c631682cd86fb2e10e9f500182688c.webp",
       "ts": 1798551043.3846273
+    },
+    {
+      "source_title": "Ўзбекистон олтин экспортини тиклади — ноябрда етказиб бериш ҳажми 1,24 млрд долларни ташкил этди",
+      "headline": "Oltin eksporti yana o'sdi – noyabrda 1,24 mlrd dollar!",
+      "image": "https://www.gazeta.uz/media/img/2025/06/CORMXC17504259984207_214342_og.webp?r=1798552393",
+      "ts": 1798552846.696769
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 14,
+    "posts_since_ad": 15,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 20
+    "count": 21
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798531265.4260316,
+  "last_post_ts": 1798533043.1681702,
   "recent_posts": [
-    {
-      "source_title": "Жавоҳир Синдаров 2027 йилда Бибисара Асаубаевага уйланиш режаси борлигини маълум қилди",
-      "headline": "Javohir Sindarov 2027 yilda Bibi Sara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️",
-      "image": "https://www.gazeta.uz/media/img/2026/12/boh6ed2q3he2c4OYdJp17983592528265_214174_og.webp?r=1798361773",
-      "ts": 1798362052.3636744
-    },
     {
       "source_title": "Oʻzbekistonda texnikum va akademik litseylarda ish haqini hisoblash tartibi o‘zgaradi",
       "headline": "Texnikum va akademik litseylarda ish haqi tartibi o'zgardi",
@@ -240,11 +234,17 @@
       "headline": "Xorijga ishga joylashtirish maxsus agentliklarga o'tkaziladi 🇺🇿✈️",
       "image": "https://www.gazeta.uz/media/img/2024/01/8m4iqs17053900138582_b.jpg",
       "ts": 1798531263.4228337
+    },
+    {
+      "source_title": "Qishda ham qora ko‘zoynak taqish kerakmi? Oftalmolog tushuntirish berdi",
+      "headline": "Qishda ham qora ko'zoynak – zarurmi? 🕶️❄️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/eaafe879abd41fe0b1aedc44b4b83cf05007bceced6c3360fa5f1b3d54676936.webp",
+      "ts": 1798533041.1627274
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 3,
+    "posts_since_ad": 4,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 9
+    "count": 10
   }
 }

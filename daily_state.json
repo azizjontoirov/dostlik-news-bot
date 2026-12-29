@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798545647.783133,
+  "last_post_ts": 1798547443.9174953,
   "recent_posts": [
-    {
-      "source_title": "“Qörqib yutqazgandan köra, tavakkal qilib mağlub bölgan yaxşiroq” - Temurxöja Abduxoliqov bilan katta intervyu",
-      "headline": "Qörqib yutqazgandan köra, tavakkal qilib mağlub bölgan yaxşiroq” – Temurxöja Abduxoliqov bilan intervyu ⚽️🗣️",
-      "image": "https://storage.kun.uz/source/1/2OeQ0zVPcyKMqO5SCUUYSpBRe_n8-uYG.jpg",
-      "ts": 1798383647.5235262
-    },
     {
       "source_title": "Yangi Toshkent qurilishida Polsha kompaniyalari ishtirok etishi mumkin",
       "headline": "Yangi Toshkent qurilishida Polsha kompaniyalari ishtirok etishi mumkin 🏗️🇵🇱",
@@ -240,11 +234,17 @@
       "headline": "Uztelecom yangi data‑markazi – raqamli kelajak uchun 3,2 MWt ⚡️🏢",
       "image": "https://storage.kun.uz/source/1/bVHp1NaDBEjpwMcNMlAYc_twg-_vEiNY.jpg",
       "ts": 1798545645.7788045
+    },
+    {
+      "source_title": "Uch yoshgacha bo‘lgan bolalarning burni va tomog‘ini yuvish taqiqlangani haqida xabar tarqaldi. LOR shifokori izoh berdi",
+      "headline": "Uch yoshgacha bolalarning burni va tomog'ini yuvish taqiqlanadimi? 🤔🩺",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/fc471628495f8a419f6b4cb90432dc17b719aa445d8a9d8db4bfcfe7a02dcab0.webp",
+      "ts": 1798547441.9133008
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 11,
+    "posts_since_ad": 12,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 17
+    "count": 18
   }
 }

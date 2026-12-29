@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798520436.3056233,
+  "last_post_ts": 1798522240.5088942,
   "recent_posts": [
-    {
-      "source_title": "Million dollarlik turnirda o‘zbekistonlik shaxmatchi qiz Bibisora Assaubayevani mag‘lub etdi",
-      "headline": "Istanbul shaxmat chempionati: O'zbek ayollaridan yirik g'alaba!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/db38b5945464c1c5365a3f16299e0d6d014a76e310a81ac0fd7e0f7a2c6a625d.webp",
-      "ts": 1798349437.3141253
-    },
     {
       "source_title": "Toshkentda 500 dollar pora olgan bog‘cha direktori 30,9 million so‘m jarimaga tortildi",
       "headline": "Toshkentda pora olgan bog'cha direktori 30,9 mln so'm jarimaga tortildi 💰🚓",
@@ -240,11 +234,17 @@
       "headline": "MOVE Cup 2027: Barselonada shaxmat turniri! ♟️🌍",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/ac91552c380d3d917ba3eadbfba448472f11e4faed0bdaf39e06073f3174589f.webp",
       "ts": 1798518657.0662935
+    },
+    {
+      "source_title": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi",
+      "headline": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi 🎉",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/97a80921932d6e8cb14466868b48e47b7424b09d148593d47be47a24daa95159.webp",
+      "ts": 1798522238.503625
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798520436.3037488,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 4
+    "count": 5
   }
 }

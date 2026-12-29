@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798477241.4223468,
+  "last_post_ts": 1798511438.6853626,
   "recent_posts": [
-    {
-      "source_title": "Qozoğiston MERS-CoV virusi Xitoyga tuyalar orqali ötganini rad etdi",
-      "headline": "MERS‑CoV virusi Xitoyga tuya orqali o'tganini rad etdi",
-      "image": "https://storage.kun.uz/source/1/8B2ZT-dPsV1XYvQITvwMQFuYJvmVNQtG.webp",
-      "ts": 1798338637.9187407
-    },
     {
       "source_title": "O‘zbekistonda reysi kechikkan yoki bekor qilingan yo‘lovchilar uchun yengilliklar joriy etilishi mumkin",
       "headline": "Reysi kechikkan yoki bekor qilingan yo'lovchilarga yengilliklar joriy etiladi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda zargarlik sanoati ikki baravar o'sdi! 📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/28/a4d3370824a0e80a2415a5577df191ea4401e40020c62515a1d8bf12615ef143.webp",
       "ts": 1798475441.1452882
+    },
+    {
+      "source_title": "Andijon viloyati hokimi işdan olingani haqidagi xabarlar asossiz ekani maʼlum qilindi",
+      "headline": "Andijonda hokimlikdan tarqalgan yolg'on xabarlar rad etildi 🚫🗣️",
+      "image": "https://storage.kun.uz/source/1/odqnT2Q3gS4Me0BAL2rV8jlXHCkPCC8V.webp",
+      "ts": 1798511436.6808994
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798509637.0496044,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-28",
-    "count": 20
+    "day": "2026-12-29",
+    "count": 1
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798533043.1681702,
+  "last_post_ts": 1798534850.6200683,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekistonda texnikum va akademik litseylarda ish haqini hisoblash tartibi o‘zgaradi",
-      "headline": "Texnikum va akademik litseylarda ish haqi tartibi o'zgardi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/d6f8700b4de3e0d6160d1f6d9c8d6f468564e2839d45418ae8f87152c54e76f6.webp",
-      "ts": 1798365645.8513165
-    },
     {
       "source_title": "Жавоҳир Синдаров Шахмат федерацияси билан низо ва АҚШга кўчиб ўтиш таклифи ҳақида гапирди",
       "headline": "Javohir Sindarov shaxmat federatsiyasi bilan nizolar va AQShga ko'chib o'tish takliflari haqida gapirdi ♟️🗣️",
@@ -240,11 +234,17 @@
       "headline": "Qishda ham qora ko'zoynak – zarurmi? 🕶️❄️",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/eaafe879abd41fe0b1aedc44b4b83cf05007bceced6c3360fa5f1b3d54676936.webp",
       "ts": 1798533041.1627274
+    },
+    {
+      "source_title": "“Hatto xatolarigacha bir xil”. Frank nashri Qozog‘iston matbuotining O‘zbekistonga qaratilgan maqolalarini jurnalistlik standartlarga rioya qilmaslik deb baholadi",
+      "headline": "Frank nashri Qozog'iston matbuotini tanqid qildi 🗞️❗",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/0d580efbc00755e5902b81496e26bcdff07dfe59e931eb18f519371d445baf47.webp",
+      "ts": 1798534848.6147287
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 4,
+    "posts_since_ad": 5,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 10
+    "count": 11
   }
 }

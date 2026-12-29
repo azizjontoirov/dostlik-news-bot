@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798552848.7007556,
+  "last_post_ts": 1798554633.0440009,
   "recent_posts": [
     {
       "source_title": "Қарз ва харажатлар кўп, лекин шаффофлик кам. Ўзбекистоннинг давлат қарзи билан боғлиқ вазият қандай?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 15,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798525834.669062,
+    "last_ad_ts": 1798554632.8851757,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 224,
@@ -270,14 +270,15 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 19,
+      "ad_home_3": 20,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2026-12-29",
     "today": {
       "ad_water": 2,
-      "ad_flour": 2
+      "ad_flour": 2,
+      "ad_home_3": 1
     },
     "last_shown": {
       "ad_flour": 1798525834.6690595,
@@ -301,7 +302,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798477241.420507,
+      "ad_home_3": 1798554632.8851724,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2026-12-29"

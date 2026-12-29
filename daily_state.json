@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798524050.0150542,
+  "last_post_ts": 1798525834.6721132,
   "recent_posts": [
     {
       "source_title": "Sirdaryodagi texnikumda og‘ir jarohatlangan 15 yoshli talaba vafot etdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798520436.3037488,
+    "last_ad_ts": 1798525834.669062,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 223,
+      "ad_flour": 224,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 222,
@@ -277,10 +277,10 @@
     "day": "2026-12-29",
     "today": {
       "ad_water": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798515047.2220092,
+      "ad_flour": 1798525834.6690595,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798520436.3037462,

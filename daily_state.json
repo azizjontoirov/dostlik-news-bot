@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798547443.9174953,
+  "last_post_ts": 1798549249.791493,
   "recent_posts": [
-    {
-      "source_title": "Yangi Toshkent qurilishida Polsha kompaniyalari ishtirok etishi mumkin",
-      "headline": "Yangi Toshkent qurilishida Polsha kompaniyalari ishtirok etishi mumkin 🏗️🇵🇱",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/16553a39b7382d9b5e55c79cfddebd92db7afc859f92e05ac76b4631d8472bbb.webp",
-      "ts": 1798387250.7130537
-    },
     {
       "source_title": "«Keyingi yil töy». Sindorov Bibisara bilan munosabatlari haqida gapirdi",
       "headline": "Javohir Sindorov 2027-yilda Bibisara Asaubayeva bilan turmushga chiqish rejasini e'lon qildi ♟️💍",
@@ -240,11 +234,17 @@
       "headline": "Uch yoshgacha bolalarning burni va tomog'ini yuvish taqiqlanadimi? 🤔🩺",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/fc471628495f8a419f6b4cb90432dc17b719aa445d8a9d8db4bfcfe7a02dcab0.webp",
       "ts": 1798547441.9133008
+    },
+    {
+      "source_title": "Urush bo‘lsa qayerga qochish kerak? Eng xavfsiz davlatlar ro‘yxati e’lon qilindi",
+      "headline": "Eng xavfsiz davlatlar ro'yxati e'lon qilindi 🌍",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/fc16f89d1c946ffc684d94d656d93c7163bc12db594d6c8e623470d1379f3f4d.webp",
+      "ts": 1798549247.7864766
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 12,
+    "posts_since_ad": 13,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 18
+    "count": 19
   }
 }

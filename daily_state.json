@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798522240.5088942,
+  "last_post_ts": 1798524050.0150542,
   "recent_posts": [
-    {
-      "source_title": "Toshkentda 500 dollar pora olgan bog‘cha direktori 30,9 million so‘m jarimaga tortildi",
-      "headline": "Toshkentda pora olgan bog'cha direktori 30,9 mln so'm jarimaga tortildi 💰🚓",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/1db7144c337a4e2ca6834373a6b24cf61a57f549744693237d99b8d212fafabb.webp",
-      "ts": 1798351246.0800366
-    },
     {
       "source_title": "Sirdaryodagi texnikumda og‘ir jarohatlangan 15 yoshli talaba vafot etdi",
       "headline": "Sirdaryodagi texnikumda 15‑yoshli talaba vafot etdi ⚠️",
@@ -240,11 +234,17 @@
       "headline": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi 🎉",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/97a80921932d6e8cb14466868b48e47b7424b09d148593d47be47a24daa95159.webp",
       "ts": 1798522238.503625
+    },
+    {
+      "source_title": "O‘zbekistonda ayrim harbiy xizmatchilar umrbod pensiya olish huquqiga ega boʻladi",
+      "headline": "Harbiy xizmatchilarga umrbod pensiya! 🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/b572d93f17bb72b46752c20dcef9efd381d3c59d0b7183ce47d51736e72d2c91.webp",
+      "ts": 1798524048.010252
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798520436.3037488,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 5
+    "count": 6
   }
 }

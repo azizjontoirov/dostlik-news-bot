@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798540257.9411645,
+  "last_post_ts": 1798542066.0532646,
   "recent_posts": [
-    {
-      "source_title": "“Tashmore” loyqa va choʻkindilardan tozalanadi",
-      "headline": "Tashmore” loyqa va cho'kindilardan tozalanadi 🌊🏞️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/c73cd9cc32e33e7c9e6de6dcc761ba36e1b0cc9b1c93bf57f71bbdb9072532df.webp",
-      "ts": 1798376444.8905437
-    },
     {
       "source_title": "Жавоҳир Синдаров 2027 йилда Магнус Карлсен билан матч ўтказилиши мумкинлигини айтди",
       "headline": "Javohir Sindarov 2027‑yilda Magnus Carlsen bilan o'yin o'tkazishi mumkin! ♟️🤝",
@@ -240,11 +234,17 @@
       "headline": "Samarqandda hammomda tabiiy gazdan noqonuniy foydalanish – 20 mlrd so'm zarar",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/a789d3ee1e069c4ce335964d5cdce60d91f06f9d3c4c24d57fe38a708fbec58d.webp",
       "ts": 1798540255.9380639
+    },
+    {
+      "source_title": "Shaxmat. Bugun blits boʻyicha jahon chempionati start oladi",
+      "headline": "Shaxmat blitz jahon chempionati start oladi 🏆♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/d3e2cd4bbd26f554ff7bf4c460007d97135d0ea246591252eaeee88c2881281e.webp",
+      "ts": 1798542064.0499823
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 8,
+    "posts_since_ad": 9,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 14
+    "count": 15
   }
 }

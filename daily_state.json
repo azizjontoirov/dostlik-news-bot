@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798536560.6750653,
+  "last_post_ts": 1798538445.5834947,
   "recent_posts": [
-    {
-      "source_title": "Urganchda tungi klub yertoʻlasiga yashiringan 4 nafar oʻsmir qizning ota-onasi javobgarlikka tortildi",
-      "headline": "Urganchda tungi klub yerto'lasiga yashiringan 4 nafar o'smir qizning ota‑onasi va kafe rahbari javobgarlikka tortildi 🚨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/27/9d506f3378d3324ebae16b00c1cf3bd55515ecf18ca2c6e0556669a592d5fcb0.webp",
-      "ts": 1798371042.1863832
-    },
     {
       "source_title": "“Imkoniyatim 30 foizdan yuqori emas” — Sindorov Karlsenga qarshi ehtimoliy o‘yin haqida",
       "headline": "Magnus Karlsen bilan ehtimoliy uchrashuv! ♟️🤝",
@@ -240,11 +234,17 @@
       "headline": "Andijonda 2,8 magnitudali zilzila sodir bo'ldi",
       "image": "https://www.gazeta.uz/media/img/2026/12/4j0bo0nsrpeeclOSAX917985360735537_214318_og.webp?r=1798536177",
       "ts": 1798536558.6583307
+    },
+    {
+      "source_title": "ISHONCH YouTube platformasining kumush mukofotiga sazovor bo‘ldi!",
+      "headline": "IS​HONCH YouTube'da kumush mukofotga erishdi! 🎉📹",
+      "image": "https://gocdn.daryo.uz/large/2026/12/29/0af98910ca4297ffd398899fb237e0f7b186213d9d10b2db45c8e974741959e3.webp",
+      "ts": 1798538443.5772254
     }
   ],
   "morning_sent_date": "2026-12-29",
   "ads_state": {
-    "posts_since_ad": 6,
+    "posts_since_ad": 7,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798525834.669062,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-29",
-    "count": 12
+    "count": 13
   }
 }

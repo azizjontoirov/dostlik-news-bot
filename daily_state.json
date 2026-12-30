@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798624847.1739213,
+  "last_post_ts": 1798626640.518527,
   "recent_posts": [
-    {
-      "source_title": "Shahar chegaralarisiz bozor: O‘zbekistonda yangi savdo madaniyati",
-      "headline": "Shahar chegaralarisiz bozor: yangi savdo madaniyati 🛍️🚚",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/c78de3c0304650f3572d4abbcef6fe81ee2bc989e1ccbe793d4c71cb3d1ee6e3.webp",
-      "ts": 1798468239.877279
-    },
     {
       "source_title": "Yangi Toşkentda Özbekistonda ilk bor qöllanilayotgan «aqlli» texnologiyalardan foydalaniladi",
       "headline": "Yangi Toshkentda “aqlli” svetoforlar va energiya ustunlari 🚦⚡",
@@ -240,11 +234,17 @@
       "headline": "Rixsi Ibrohimova 89 yoshda – “Hayot sahnasida bir ertak» 🎭✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/3b6d30fd9f061b73677d7acd6abf2f1ca6dc8042ac1f44841047f195217f0ba0.webp",
       "ts": 1798624845.170239
+    },
+    {
+      "source_title": "Hokimlarning migratsiya masalalari bo‘yicha maslahatchisi lavozimi joriy etiladi",
+      "headline": "Hokimlarning migratsiya masalalari bo'yicha maslahatchisi lavozimi joriy etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/ade995d89c1f661db219558f77fa5b2914c65850c63a1da2ba3a6581d9c4d327.webp",
+      "ts": 1798626638.5156617
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798623072.689983,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 11
+    "count": 12
   }
 }

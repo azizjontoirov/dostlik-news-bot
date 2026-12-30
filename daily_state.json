@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798617640.185889,
+  "last_post_ts": 1798619446.410364,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда январда об-ҳаво қандай бўлади?",
-      "headline": "Январда ob‑havo qanday bo'ladi? 🌡️",
-      "image": "https://www.gazeta.uz/media/img/2024/01/mpRIDr17042638770586_b.jpg",
-      "ts": 1798459245.7857947
-    },
     {
       "source_title": "2027 йилда Ўзбекистонда маҳаллалар инфратузилмасини ривожлантиришга 42 трлн сўм йўналтирилади",
       "headline": "2027 yilda mahallalar infratuzilmasiga 42 trln so'm yo'naladi 🚀🏗️",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet” 31-dekabr ob‑havo prognozi ❄️☀️",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/daedd934025bcc54f2e6c8c1703dca40dd72a3c7c100cc7f7c7bb375d48e764a.webp",
       "ts": 1798615840.6468337
+    },
+    {
+      "source_title": "Gidroenergetika sohasida barqaror oʻsish: yangi quvvatlar, yuqori natijalar va tarixiy rekord",
+      "headline": "Gidroenergetika sohasida barqaror o'sish: yangi quvvatlar, yuqori natijalar ⚡",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/7ac1f6bee5bf8c103b42be26b15250c7ced49ee5e6e8e384b8cace2199c34b1d.webp",
+      "ts": 1798619444.4054766
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798617640.1834805,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 8
+    "count": 9
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798639236.999156,
+  "last_post_ts": 1798641038.3455517,
   "recent_posts": [
-    {
-      "source_title": "Özbekistondan Qirğizistonga ötgan qişloqlar aholisiga Qirğiziston pasportlari topşirildi",
-      "headline": "Qirg'iziston pasportlari Qishloqlarga topshiriildi 🛂✨",
-      "image": "https://storage.kun.uz/source/1/eNjGNS3EWHtt65R8L1ZwqKSjLQoulqv2.webp",
-      "ts": 1798513247.6488712
-    },
     {
       "source_title": "Nodirbek Abdusattorov rapid böyiça jahon çempionatida törtinçi örinni egalladi",
       "headline": "Nodirbek Abdusattorov rapid bo'yicha jahon chempionatida 4‑inchi o'rinni egalladi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentdagi Romanovlar saroyini muzeyga aylantirish uchun restavratsiya ishlari boshlandi",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/33c710e0f47e6e016889ad4fdaa65cfdbf7470ae2645e673763d1baf923e5d65.webp",
       "ts": 1798637445.4798687
+    },
+    {
+      "source_title": "UZEX – 2026-yilning top 10 muhim voqeasi",
+      "headline": "UZEX – 2026‑yilning top 10 muhim voqeasi 📈✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/17f2db3920b31694bd6e05009488744b2ecce7a441f5aca9005bd9c44af93f05.webp",
+      "ts": 1798641036.329329
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798639236.9769855,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 16
+    "count": 17
   }
 }

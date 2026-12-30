@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798623072.6922834,
+  "last_post_ts": 1798624847.1739213,
   "recent_posts": [
-    {
-      "source_title": "Markaziy Osiyodagi hamkorlik Toşkentdan boşlandi - Deutsche Welle",
-      "headline": "Markaziy Osiyo hamkorligi To'shkentdan boshlangan 🌍🤝",
-      "image": "https://storage.kun.uz/source/1/HSoEioJuePlsJtfmtNqt6ty4QugVvVRH.webp",
-      "ts": 1798464645.8997762
-    },
     {
       "source_title": "Shahar chegaralarisiz bozor: O‘zbekistonda yangi savdo madaniyati",
       "headline": "Shahar chegaralarisiz bozor: yangi savdo madaniyati 🛍️🚚",
@@ -240,11 +234,17 @@
       "headline": "1 trln so'm hukumat organlariga yo'naltirildi",
       "image": "https://www.gazeta.uz/media/img/2026/09/14sthjkqudof2iJsuQG17885991336082_214388_og.webp?r=1798620806",
       "ts": 1798621244.8484201
+    },
+    {
+      "source_title": "Rixsi Ibrohimova 89 yoshda: Chernobil fojiasini ko‘rgan, mashhur boshlovchini kelin qilgan va deputatlikka saylangan aktrisa haqida (foto, video)",
+      "headline": "Rixsi Ibrohimova 89 yoshda – “Hayot sahnasida bir ertak» 🎭✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/3b6d30fd9f061b73677d7acd6abf2f1ca6dc8042ac1f44841047f195217f0ba0.webp",
+      "ts": 1798624845.170239
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798623072.689983,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 10
+    "count": 11
   }
 }

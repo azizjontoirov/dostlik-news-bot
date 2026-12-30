@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798641038.3455517,
+  "last_post_ts": 1798642851.1687026,
   "recent_posts": [
-    {
-      "source_title": "Nodirbek Abdusattorov rapid böyiça jahon çempionatida törtinçi örinni egalladi",
-      "headline": "Nodirbek Abdusattorov rapid bo'yicha jahon chempionatida 4‑inchi o'rinni egalladi 🏆♟️",
-      "image": "https://storage.kun.uz/source/1/Rgo8L8dI-RRsVcYPK0I2O6LWqqwTuo9_.jpg",
-      "ts": 1798516840.9546742
-    },
     {
       "source_title": "Sindorov va Karlsen Barselonadagi turnirda o‘zaro to‘qnash kelishi mumkin",
       "headline": "MOVE Cup 2027: Barselonada shaxmat turniri! ♟️🌍",
@@ -240,11 +234,17 @@
       "headline": "UZEX – 2026‑yilning top 10 muhim voqeasi 📈✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/17f2db3920b31694bd6e05009488744b2ecce7a441f5aca9005bd9c44af93f05.webp",
       "ts": 1798641036.329329
+    },
+    {
+      "source_title": "O‘zbekistonda benzin ishlab chiqarish hajmi 11 oyda 5,4 foizga oshdi",
+      "headline": "O'zbekistonda benzin ishlab chiqarish 5,4% oshdi! 📈",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/30eb574a2f6fbed70ccc66b08f227839e8f81b800fd5b1ba524faa0848b4ca70.webp",
+      "ts": 1798642849.164241
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798639236.9769855,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 17
+    "count": 18
   }
 }

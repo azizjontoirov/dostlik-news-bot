@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798601433.7361784,
+  "last_post_ts": 1798603247.455779,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда фандоматлар тизимини кенгайтириш режалаштирилмоқда",
-      "headline": "Ўзбекистонда фандоматлар tizimi kengaymoqda 🚀🛒",
-      "image": "https://www.gazeta.uz/media/img/2026/11/qq958fdvj11b3iQHUKt17942460073278_214226_og.webp?r=1798442677",
-      "ts": 1798443040.3125286
-    },
     {
       "source_title": "Hafta davomida havo iliqlaşişi kutilmoqda",
       "headline": "Hafta davomida havo iliqlashadi 🌡️☀️",
@@ -240,11 +234,17 @@
       "headline": "Prezident Toshkent shahrini rivojlantirish bo'yicha yangi vazifalarni belgiladi 🏙️🚀",
       "image": "https://storage.kun.uz/source/1/OBtxuObuYxjhKpLi7WitjgENYcNvzz47.jpg",
       "ts": 1798599650.3043854
+    },
+    {
+      "source_title": "Ўзбекистонда ишсизлик нафақалари ва бошқа тўловлар харажатлари икки баравардан кўпроққа қисқартирилади",
+      "headline": "Ishsizlik nafaqalari qisqartiriladi – 2027 yilda yirik o'zgarish!",
+      "image": "https://www.gazeta.uz/media/img/2025/07/QuKyPO17514373953864_214356_og.webp?r=1798603225",
+      "ts": 1798603245.4510286
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798601433.7332697,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 2
+    "count": 3
   }
 }

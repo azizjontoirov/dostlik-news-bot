@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798612236.2798553,
+  "last_post_ts": 1798614047.0252492,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonlik o‘quvchilar shaxmatda qozog‘istonlik raqiblarini yengib, jahon chempionati yarim finaliga chiqdi",
-      "headline": "O'zbekistonlik o'quvchilar shaxmatda yarim finalga chiqdi 🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/0c421c764e8a24efc76a80e85f7f4278e989f9b9a27e61adc368540ef80820fc.webp",
-      "ts": 1798453840.845049
-    },
     {
       "source_title": "Taniqli kardiolog Ravşanbek Qurbonov vafot etdi",
       "headline": "Taniqli kardiolog Ravshanbek Qurbonov vafot etdi",
@@ -240,11 +234,17 @@
       "headline": "Matbuotga bosim: qamoq, taqiq va senzura 📢🗞️",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/8ebed38b4de9e72e4cd32d959e526d610b9fcac4003a94814b735c958990ab34.webp",
       "ts": 1798610443.4744172
+    },
+    {
+      "source_title": "Derazalarga naqsh chizishdan fizika qonunlarini buzishgacha: nega Qorboboni hamma yaxshi koʻradi?",
+      "headline": "Derazalarga naqsh, fizika qonunlari va Qorboboni – nega hamma uni yaxshi ko'radi? 🎄✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/46827b0dbd398dcc5bb70ce5bc2b54f4a080b7dfb4df3cfe11df643978a9ee0f.webp",
+      "ts": 1798614045.019989
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798612236.2759957,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 6
+    "count": 7
   }
 }

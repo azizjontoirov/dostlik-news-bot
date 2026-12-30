@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798619446.410364,
+  "last_post_ts": 1798621246.8536665,
   "recent_posts": [
-    {
-      "source_title": "2027 йилда Ўзбекистонда маҳаллалар инфратузилмасини ривожлантиришга 42 трлн сўм йўналтирилади",
-      "headline": "2027 yilda mahallalar infratuzilmasiga 42 trln so'm yo'naladi 🚀🏗️",
-      "image": "https://www.gazeta.uz/media/img/2026/06/kpkkk556o8cd6YwrXXX17820539691433_214262_og.webp?r=1798462712",
-      "ts": 1798462851.0507534
-    },
     {
       "source_title": "Markaziy Osiyodagi hamkorlik Toşkentdan boşlandi - Deutsche Welle",
       "headline": "Markaziy Osiyo hamkorligi To'shkentdan boshlangan 🌍🤝",
@@ -240,11 +234,17 @@
       "headline": "Gidroenergetika sohasida barqaror o'sish: yangi quvvatlar, yuqori natijalar ⚡",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/7ac1f6bee5bf8c103b42be26b15250c7ced49ee5e6e8e384b8cace2199c34b1d.webp",
       "ts": 1798619444.4054766
+    },
+    {
+      "source_title": "Ўзбекистонда ҳокимликлар ва бошқа давлат органларини мукофотлаш ва жиҳозлашга қарийб 1 трлн сўм йўналтирилди",
+      "headline": "1 trln so'm hukumat organlariga yo'naltirildi",
+      "image": "https://www.gazeta.uz/media/img/2026/09/14sthjkqudof2iJsuQG17885991336082_214388_og.webp?r=1798620806",
+      "ts": 1798621244.8484201
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798617640.1834805,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 9
+    "count": 10
   }
 }

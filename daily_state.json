@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798628449.3365552,
+  "last_post_ts": 1798630246.1835413,
   "recent_posts": [
-    {
-      "source_title": "Yangi Toşkentda Özbekistonda ilk bor qöllanilayotgan «aqlli» texnologiyalardan foydalaniladi",
-      "headline": "Yangi Toshkentda “aqlli” svetoforlar va energiya ustunlari 🚦⚡",
-      "image": "https://storage.kun.uz/source/1/4Dfia8oLNQZ9g1Dic1zSmJ_ZvapROqLX.jpg",
-      "ts": 1798470050.8429244
-    },
     {
       "source_title": "Ayrim davlat texnikumlarini besh yilgacha ishonchli boshqaruvga berish taklif qilindi",
       "headline": "Davlat texnikumlarini ishonchli boshqaruvga berish taklifi",
@@ -240,11 +234,17 @@
       "headline": "Hokimlarning migratsiya masalalari bo'yicha maslahatchisi lavozimi joriy etildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/ade995d89c1f661db219558f77fa5b2914c65850c63a1da2ba3a6581d9c4d327.webp",
       "ts": 1798626638.5156617
+    },
+    {
+      "source_title": "Ruli o‘ng tomonda bo‘lgan avtomobillarni O‘zbekistonga olib kirishga ruxsat beriladi",
+      "headline": "Ruli o'ng tomonda bo'lgan avtomobillar O'zbekistonga ruxsat etiladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/978aa0b64fe4c37f1f2f8767739a4f606f48fa70dee97f0769792992e96ec424.webp",
+      "ts": 1798630244.1792707
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798628449.3347235,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 12
+    "count": 13
   }
 }

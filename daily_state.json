@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798646460.4180737,
+  "last_post_ts": 1798648243.6305172,
   "recent_posts": [
-    {
-      "source_title": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi",
-      "headline": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi 🎉",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/97a80921932d6e8cb14466868b48e47b7424b09d148593d47be47a24daa95159.webp",
-      "ts": 1798522238.503625
-    },
     {
       "source_title": "O‘zbekistonda ayrim harbiy xizmatchilar umrbod pensiya olish huquqiga ega boʻladi",
       "headline": "Harbiy xizmatchilarga umrbod pensiya! 🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "Bank mobil ilovalarida vaqtincha cheklovlar joriy etildi",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/0b25a8c26a5fd8978d7fabde61429c34f62bc2da21a1ab8bb689bbf87387901f.webp",
       "ts": 1798646458.4146862
+    },
+    {
+      "source_title": "Nursulton Ro‘ziboyev UFC’dagi navbatdagi jangini qachon o‘tkazishi ma’lum bo‘ldi",
+      "headline": "Nursulton Ro'ziboyevning navbatdagi UFC jangi – 2027‑yil mart oyida! 🥊🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/94564ae7552572107d60f63021a8a9705dfed6b2a1e9a0c7d891aa79daf08b1c.webp",
+      "ts": 1798648241.6269457
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798644633.770498,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 19
+    "count": 20
   }
 }

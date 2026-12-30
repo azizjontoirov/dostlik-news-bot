@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798633833.4883506,
+  "last_post_ts": 1798635652.2039976,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda zargarlik buyumlari ishlab chiqarish hajmi 11 oyda deyarli ikki baravar oshdi",
-      "headline": "O'zbekistonda zargarlik sanoati ikki baravar o'sdi! 📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/a4d3370824a0e80a2415a5577df191ea4401e40020c62515a1d8bf12615ef143.webp",
-      "ts": 1798475441.1452882
-    },
     {
       "source_title": "Andijon viloyati hokimi işdan olingani haqidagi xabarlar asossiz ekani maʼlum qilindi",
       "headline": "Andijonda hokimlikdan tarqalgan yolg'on xabarlar rad etildi 🚫🗣️",
@@ -240,11 +234,17 @@
       "headline": "2027‑yil 1-yanvardan O'zbekistonda nimalar o'zgaradi? 📅✨",
       "image": "https://www.gazeta.uz/media/img/2025/02/Ghs9Rl17407232818525_213968_og.webp?r=1798631847",
       "ts": 1798632043.0568464
+    },
+    {
+      "source_title": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovgʻa qilmoqda",
+      "headline": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovg'a qilmoqda 🐾",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/8c6d7f53e645501d2df8ebb2a477e5036bb202802a938d03a7ba2519c8ea2d6b.webp",
+      "ts": 1798635650.1987052
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798633833.4862962,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 14
+    "count": 15
   }
 }

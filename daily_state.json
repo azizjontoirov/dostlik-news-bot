@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798597841.0456882,
+  "last_post_ts": 1798599652.3076289,
   "recent_posts": [
-    {
-      "source_title": "Ucell “Omadli yil” aksiyasi gʻolibiga Zeekr avtomobilini topshirdi",
-      "headline": "Ucell “Omadli yil” aksiyasi g'olibi Zeekr 001 Ultra Plus elektromobilini qo'lga kiritdi 🚗⚡",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/ce6718912d935744a2522eb4640253905d99b785475bc0d48ef5a86ffdef8d00.webp",
-      "ts": 1798441244.1694186
-    },
     {
       "source_title": "Ўзбекистонда фандоматлар тизимини кенгайтириш режалаштирилмоқда",
       "headline": "Ўзбекистонда фандоматлар tizimi kengaymoqda 🚀🛒",
@@ -240,11 +234,17 @@
       "headline": "Bolalar oromgohlari holati – 60% faoliyat to'xtadi",
       "image": "https://www.gazeta.uz/media/img/2018/05/DVsMOs15271475197613_b.jpg",
       "ts": 1798597839.012999
+    },
+    {
+      "source_title": "Prezident Toşkent şahrini rivojlantiriş böyiça vazifalarni belgiladi",
+      "headline": "Prezident Toshkent shahrini rivojlantirish bo'yicha yangi vazifalarni belgiladi 🏙️🚀",
+      "image": "https://storage.kun.uz/source/1/OBtxuObuYxjhKpLi7WitjgENYcNvzz47.jpg",
+      "ts": 1798599650.3043854
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798596036.3841784,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 1
+    "count": 2
   }
 }

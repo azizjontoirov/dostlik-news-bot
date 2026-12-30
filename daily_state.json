@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798644633.7732015,
+  "last_post_ts": 1798646460.4180737,
   "recent_posts": [
-    {
-      "source_title": "Sindorov va Karlsen Barselonadagi turnirda o‘zaro to‘qnash kelishi mumkin",
-      "headline": "MOVE Cup 2027: Barselonada shaxmat turniri! ♟️🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/ac91552c380d3d917ba3eadbfba448472f11e4faed0bdaf39e06073f3174589f.webp",
-      "ts": 1798518657.0662935
-    },
     {
       "source_title": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi",
       "headline": "Toshkent metrosi Yangi yil kechasi soat 1 gacha ishlaydi 🎉",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda benzin ishlab chiqarish 5,4% oshdi! 📈",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/30eb574a2f6fbed70ccc66b08f227839e8f81b800fd5b1ba524faa0848b4ca70.webp",
       "ts": 1798642849.164241
+    },
+    {
+      "source_title": "O‘zbekistonda banklarning mobil ilovalaridagi ayrim funksiyalar vaqtincha cheklanishi mumkin",
+      "headline": "Bank mobil ilovalarida vaqtincha cheklovlar joriy etildi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/0b25a8c26a5fd8978d7fabde61429c34f62bc2da21a1ab8bb689bbf87387901f.webp",
+      "ts": 1798646458.4146862
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798644633.770498,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 18
+    "count": 19
   }
 }

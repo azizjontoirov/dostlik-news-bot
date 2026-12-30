@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798608649.536172,
+  "last_post_ts": 1798610445.4775672,
   "recent_posts": [
-    {
-      "source_title": "Avtobusda çiptasiz yurganlik uçun jarima 5 baravarga oşirilişi mumkin",
-      "headline": "Avtobusda chiptasiz yurish jarimasi 5 baravarga oshadi!",
-      "image": "https://storage.kun.uz/source/1/SmlMqdmRZSwUWZA3KYEgmyoS5Xj4Nl5-.webp",
-      "ts": 1798452046.4166343
-    },
     {
       "source_title": "O‘zbekistonlik o‘quvchilar shaxmatda qozog‘istonlik raqiblarini yengib, jahon chempionati yarim finaliga chiqdi",
       "headline": "O'zbekistonlik o'quvchilar shaxmatda yarim finalga chiqdi 🏆",
@@ -240,11 +234,17 @@
       "headline": "Bank ochish uchun “salbiy ssenariy” ham talab qilinadi 🏦⚠️",
       "image": "https://storage.kun.uz/source/1/iZzZwGYtZ29797pncEEWlevRt3rkRnJb.jpg",
       "ts": 1798608647.5330236
+    },
+    {
+      "source_title": "Matbuotga bosim: qamoq, taqiq va senzura. Qozogʻistonda axborotni kim cheklayapti?",
+      "headline": "Matbuotga bosim: qamoq, taqiq va senzura 📢🗞️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/8ebed38b4de9e72e4cd32d959e526d610b9fcac4003a94814b735c958990ab34.webp",
+      "ts": 1798610443.4744172
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798606847.3479426,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 5
+    "count": 6
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798615842.6499834,
+  "last_post_ts": 1798617640.185889,
   "recent_posts": [
     {
       "source_title": "Ўзбекистонда январда об-ҳаво қандай бўлади?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798612236.2759957,
+    "last_ad_ts": 1798617640.1834805,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 225,
@@ -270,14 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 22,
+      "ad_home_3": 23,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2026-12-30",
     "today": {
       "ad_water": 2,
-      "ad_home_3": 1,
+      "ad_home_3": 2,
       "ad_flour": 1
     },
     "last_shown": {
@@ -302,7 +302,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798601433.7332678,
+      "ad_home_3": 1798617640.1834784,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2026-12-30"

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798563670.1262999,
+  "last_post_ts": 1798597841.0456882,
   "recent_posts": [
-    {
-      "source_title": "Samarqandda maxsus batalon taşkil etiladi",
-      "headline": "Samarqandda maxsus batalon tashkil etildi 🚓🛡️",
-      "image": "https://storage.kun.uz/source/1/aFHO4bUqUw-QiiTqoRyd2NkroS_cyANM.jpg",
-      "ts": 1798437649.6964276
-    },
     {
       "source_title": "Ucell “Omadli yil” aksiyasi gʻolibiga Zeekr avtomobilini topshirdi",
       "headline": "Ucell “Omadli yil” aksiyasi g'olibi Zeekr 001 Ultra Plus elektromobilini qo'lga kiritdi 🚗⚡",
@@ -240,11 +234,17 @@
       "headline": "Termizdagi novvoyxonada gaz balloni portladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/29/b296f025329e8cf45e8a1af8a52b68b835f0c606b95c3a2e3c74fc510a897329.webp",
       "ts": 1798563668.1226063
+    },
+    {
+      "source_title": "«Кимдир лагерни чойхонага, кимдир дачага айлантирган». Ўзбекистондаги болалар оромгоҳларининг қарийб 60 фоизи 2022 йилга келиб фаолиятини тўхтатган",
+      "headline": "Bolalar oromgohlari holati – 60% faoliyat to'xtadi",
+      "image": "https://www.gazeta.uz/media/img/2018/05/DVsMOs15271475197613_b.jpg",
+      "ts": 1798597839.012999
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798596036.3841784,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-29",
-    "count": 25
+    "day": "2026-12-30",
+    "count": 1
   }
 }

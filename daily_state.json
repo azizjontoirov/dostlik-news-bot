@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798630246.1835413,
+  "last_post_ts": 1798632045.0600066,
   "recent_posts": [
-    {
-      "source_title": "Ayrim davlat texnikumlarini besh yilgacha ishonchli boshqaruvga berish taklif qilindi",
-      "headline": "Davlat texnikumlarini ishonchli boshqaruvga berish taklifi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/dc0712f261d3645447d7d9fde3a3e064e67e4b99dfa3a2fea8dc28db9cd1b087.webp",
-      "ts": 1798473648.0018399
-    },
     {
       "source_title": "O‘zbekistonda zargarlik buyumlari ishlab chiqarish hajmi 11 oyda deyarli ikki baravar oshdi",
       "headline": "O'zbekistonda zargarlik sanoati ikki baravar o'sdi! 📈",
@@ -240,11 +234,17 @@
       "headline": "Ruli o'ng tomonda bo'lgan avtomobillar O'zbekistonga ruxsat etiladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/978aa0b64fe4c37f1f2f8767739a4f606f48fa70dee97f0769792992e96ec424.webp",
       "ts": 1798630244.1792707
+    },
+    {
+      "source_title": "2027 йил 1 январдан Ўзбекистонда нималар ўзгаради?",
+      "headline": "2027‑yil 1-yanvardan O'zbekistonda nimalar o'zgaradi? 📅✨",
+      "image": "https://www.gazeta.uz/media/img/2025/02/Ghs9Rl17407232818525_213968_og.webp?r=1798631847",
+      "ts": 1798632043.0568464
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798628449.3347235,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 13
+    "count": 14
   }
 }

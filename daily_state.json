@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798614047.0252492,
+  "last_post_ts": 1798615842.6499834,
   "recent_posts": [
-    {
-      "source_title": "Taniqli kardiolog Ravşanbek Qurbonov vafot etdi",
-      "headline": "Taniqli kardiolog Ravshanbek Qurbonov vafot etdi",
-      "image": "https://storage.kun.uz/source/1/AcUrraVyg534lCJN4GXwFuTeoaWR3l9d.jpg",
-      "ts": 1798457439.4181325
-    },
     {
       "source_title": "Ўзбекистонда январда об-ҳаво қандай бўлади?",
       "headline": "Январда ob‑havo qanday bo'ladi? 🌡️",
@@ -240,11 +234,17 @@
       "headline": "Derazalarga naqsh, fizika qonunlari va Qorboboni – nega hamma uni yaxshi ko'radi? 🎄✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/46827b0dbd398dcc5bb70ce5bc2b54f4a080b7dfb4df3cfe11df643978a9ee0f.webp",
       "ts": 1798614045.019989
+    },
+    {
+      "source_title": "“O‘zgidromet” 31-dekabrda qanday ob-havo bo‘lishini ma’lum qildi",
+      "headline": "O'zgidromet” 31-dekabr ob‑havo prognozi ❄️☀️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/daedd934025bcc54f2e6c8c1703dca40dd72a3c7c100cc7f7c7bb375d48e764a.webp",
+      "ts": 1798615840.6468337
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798612236.2759957,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 7
+    "count": 8
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798635652.2039976,
+  "last_post_ts": 1798637447.4830194,
   "recent_posts": [
-    {
-      "source_title": "Andijon viloyati hokimi işdan olingani haqidagi xabarlar asossiz ekani maʼlum qilindi",
-      "headline": "Andijonda hokimlikdan tarqalgan yolg'on xabarlar rad etildi 🚫🗣️",
-      "image": "https://storage.kun.uz/source/1/odqnT2Q3gS4Me0BAL2rV8jlXHCkPCC8V.webp",
-      "ts": 1798511436.6808994
-    },
     {
       "source_title": "Özbekistondan Qirğizistonga ötgan qişloqlar aholisiga Qirğiziston pasportlari topşirildi",
       "headline": "Qirg'iziston pasportlari Qishloqlarga topshiriildi 🛂✨",
@@ -240,11 +234,17 @@
       "headline": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovg'a qilmoqda 🐾",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/8c6d7f53e645501d2df8ebb2a477e5036bb202802a938d03a7ba2519c8ea2d6b.webp",
       "ts": 1798635650.1987052
+    },
+    {
+      "source_title": "Toshkentdagi Romanovlar saroyini muzeyga aylantirish uchun restavratsiya ishlari boshlandi",
+      "headline": "Toshkentdagi Romanovlar saroyini muzeyga aylantirish uchun restavratsiya ishlari boshlandi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/33c710e0f47e6e016889ad4fdaa65cfdbf7470ae2645e673763d1baf923e5d65.webp",
+      "ts": 1798637445.4798687
     }
   ],
   "morning_sent_date": "2026-12-30",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798633833.4862962,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-30",
-    "count": 15
+    "count": 16
   }
 }

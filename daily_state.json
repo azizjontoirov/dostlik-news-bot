@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798705849.1598647,
+  "last_post_ts": 1798707647.4784255,
   "recent_posts": [
-    {
-      "source_title": "Shaxmat. Bugun blits boʻyicha jahon chempionati start oladi",
-      "headline": "Shaxmat blitz jahon chempionati start oladi 🏆♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/d3e2cd4bbd26f554ff7bf4c460007d97135d0ea246591252eaeee88c2881281e.webp",
-      "ts": 1798542064.0499823
-    },
     {
       "source_title": "Xotirjam nonushta uchun ishonchli tanlov",
       "headline": "Xotirjam nonushta uchun ishonchli tanlov 🥐✅",
@@ -240,11 +234,17 @@
       "headline": "Nodavlat kasbiy ta'limda 25 000 $ depozit talabi bekor qilindi 💼✨",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/2b391069e493ff1cdf66f34d5ab335e702c1a3661d8879632f9b8fe66adaf03c.webp",
       "ts": 1798705847.1547728
+    },
+    {
+      "source_title": "2027 йилдан давлат органларида 2347 та бошқарув штат бирлиги мақбуллаштирилади",
+      "headline": "2027‑yildan davlat organlarida 2347 ta boshqaruv shtat birligi tasdiqlanadi 📊",
+      "image": "https://www.gazeta.uz/media/img/2024/06/k3W7RA17173284212890_b.jpg",
+      "ts": 1798707645.4719784
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798704034.7889264,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 9
+    "count": 10
   }
 }

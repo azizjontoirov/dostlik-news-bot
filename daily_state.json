@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798684241.2654614,
+  "last_post_ts": 1798686043.5835464,
   "recent_posts": [
-    {
-      "source_title": "2026-yilda Mobiuz abonentlari oyiga oʻrtacha 39 gigabaytdan internet ishlatdi",
-      "headline": "2026‑yilda Mobiuz abonentlari oyiga o'rtacha 39 GB internet ishlatdi 📊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/64e4fc5eebbdfa5b88881e26a307bef10083c3e297ded2fba497e83d90e0bdac.webp",
-      "ts": 1798527647.2144456
-    },
     {
       "source_title": "Xususiy bandlik agentliklariga xorijga ishga yuborgan har bir o‘zbekistonlik uchun pul mukofoti beriladi",
       "headline": "Xususiy bandlik agentliklariga xorijga ishga yuborish uchun mukofot! 💰🌍",
@@ -240,11 +234,17 @@
       "headline": "Germaniya uchun haydovchilar tayyorlanadi, o'qish xarajatlari ssuda!",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/c21246f67b873268f97751f702cd070054d293a49e24be6171988d5227dd2fed.webp",
       "ts": 1798684239.2612672
+    },
+    {
+      "source_title": "O‘zbekistonda Yangi yil bayramida muzey va tarixiy obidalarga kirish chiptalariga 50 foizgacha chegirma beriladi",
+      "headline": "Yangi yilda muzeyga 50% chegirma! 🎉🏛️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/3383f61ed8bdb9e416557992e7c4060d436d7c7b2a35711bda23bd77aa328992.webp",
+      "ts": 1798686041.5330215
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798682437.431359,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 1
+    "count": 2
   }
 }

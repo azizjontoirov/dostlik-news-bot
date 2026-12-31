@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798731033.6423435,
+  "last_post_ts": 1798732841.8625598,
   "recent_posts": [
-    {
-      "source_title": "Ilmiy işlarga oid loyihaga savollar bor: Olimlar ilm bilan şuğullanadimi yoki ball töplaş bilan?",
-      "headline": "Ilmiy ishlar va ball to'plash: savollar va yangi tartib? 🎓🤔",
-      "image": "https://storage.kun.uz/source/1/fihhV_bZhNyNrbZNXikOdFIJp7ceyzB_.jpg",
-      "ts": 1798561840.82501
-    },
     {
       "source_title": "Termizdagi novvoyxonada yuz bergan yong‘in vaqtida gaz balloni portladi",
       "headline": "Termizdagi novvoyxonada gaz balloni portladi",
@@ -240,11 +234,17 @@
       "headline": "Eldor Shomurodovning JCHda urgan goli The Guardian tomonidan e'tirof etildi ⚽🏆",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/92fc87f772529823c768c783404f4fcc0bbb3f6339f0b1c63f1028d80e21287e.webp",
       "ts": 1798729246.152563
+    },
+    {
+      "source_title": "Özbekiston prezidenti va xalqiga xorijiy hamkorlardan qutlovlar kelmoqda",
+      "headline": "Xorijiy hamkorlardan O'zbekiston prezidenti va xalqiga qutlovlar 🇺🇿🤝",
+      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
+      "ts": 1798732839.8582306
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798731033.6397517,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 18
+    "count": 19
   }
 }

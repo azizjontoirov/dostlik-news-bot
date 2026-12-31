@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798727440.6890066,
+  "last_post_ts": 1798729248.173311,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 2027-yildan ilmiy daraja olishning yangi tartibi joriy etiladi",
-      "headline": "O'zbekistonda 2027‑yildan ilmiy daraja olishning yangi tartibi joriy etiladi 📚✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/174e773c479359bf022a108fc0be8756cfc38fb8e6b6242d0e9815d30b97e62a.webp",
-      "ts": 1798558243.6114779
-    },
     {
       "source_title": "Ilmiy işlarga oid loyihaga savollar bor: Olimlar ilm bilan şuğullanadimi yoki ball töplaş bilan?",
       "headline": "Ilmiy ishlar va ball to'plash: savollar va yangi tartib? 🎓🤔",
@@ -240,11 +234,17 @@
       "headline": "2026‑yilda temiryo'lda 12 million yo'lovchi!",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/514a119de74c03fa7318ae27701e9a8b993b7fe0dc5eb5a9bac4fa59e112af01.webp",
       "ts": 1798727438.6697001
+    },
+    {
+      "source_title": "Eldor Shomurodovning JCHda urgan goli e’tirof etildi",
+      "headline": "Eldor Shomurodovning JCHda urgan goli The Guardian tomonidan e'tirof etildi ⚽🏆",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/92fc87f772529823c768c783404f4fcc0bbb3f6339f0b1c63f1028d80e21287e.webp",
+      "ts": 1798729246.152563
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798725636.8759506,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 17
+    "count": 18
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798704034.791619,
+  "last_post_ts": 1798705849.1598647,
   "recent_posts": [
-    {
-      "source_title": "Samarqandda hammom tabiiy gazdan noqonuniy foydalanib, 20 mlrd so‘mdan ortiq zarar yetkazdi",
-      "headline": "Samarqandda hammomda tabiiy gazdan noqonuniy foydalanish – 20 mlrd so'm zarar",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/a789d3ee1e069c4ce335964d5cdce60d91f06f9d3c4c24d57fe38a708fbec58d.webp",
-      "ts": 1798540255.9380639
-    },
     {
       "source_title": "Shaxmat. Bugun blits boʻyicha jahon chempionati start oladi",
       "headline": "Shaxmat blitz jahon chempionati start oladi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Davlat organlarida shtat birliklari qisqartiriladi",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/b2a47e48a9dac3dd22409cd8ce5487635cb360ab190d91d6d6a52ab70534273a.webp",
       "ts": 1798702240.8300748
+    },
+    {
+      "source_title": "O‘zbekistonda nodavlat kasbiy ta’limda 25 ming dollarlik depozit talabi bekor qilinadi",
+      "headline": "Nodavlat kasbiy ta'limda 25 000 $ depozit talabi bekor qilindi 💼✨",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/2b391069e493ff1cdf66f34d5ab335e702c1a3661d8879632f9b8fe66adaf03c.webp",
+      "ts": 1798705847.1547728
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798704034.7889264,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 8
+    "count": 9
   }
 }

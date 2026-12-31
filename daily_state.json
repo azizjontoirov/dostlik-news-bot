@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798707647.4784255,
+  "last_post_ts": 1798709450.9516997,
   "recent_posts": [
     {
       "source_title": "Xotirjam nonushta uchun ishonchli tanlov",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798704034.7889264,
+    "last_ad_ts": 1798709450.9492636,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 227,
+      "ad_flour": 228,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 226,
@@ -278,10 +278,10 @@
     "today": {
       "ad_water": 2,
       "ad_home_3": 2,
-      "ad_flour": 1
+      "ad_flour": 2
     },
     "last_shown": {
-      "ad_flour": 1798693238.019985,
+      "ad_flour": 1798709450.9492614,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798698633.9082818,

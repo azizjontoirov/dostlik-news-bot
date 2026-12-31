@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798695041.1198452,
+  "last_post_ts": 1798696839.3794243,
   "recent_posts": [
-    {
-      "source_title": "“Hatto xatolarigacha bir xil”. Frank nashri Qozog‘iston matbuotining O‘zbekistonga qaratilgan maqolalarini jurnalistlik standartlarga rioya qilmaslik deb baholadi",
-      "headline": "Frank nashri Qozog'iston matbuotini tanqid qildi 🗞️❗",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/0d580efbc00755e5902b81496e26bcdff07dfe59e931eb18f519371d445baf47.webp",
-      "ts": 1798534848.6147287
-    },
     {
       "source_title": "Андижон вилоятида 2,8 магнитудали зилзила содир бўлди",
       "headline": "Andijonda 2,8 magnitudali zilzila sodir bo'ldi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston banklarida muammoli kreditlar 27 trln so'mga yaqinlashdi",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/4f3c08598b01b02c664cdda9a40e0b4253bfe67b422c2c0024eee213ef2c3b7b.webp",
       "ts": 1798695039.1159842
+    },
+    {
+      "source_title": "Magnus Karlsen blits boʻyicha jahon chempioni bo‘ldi",
+      "headline": "Magnus Karlsen blits jahon chempioni bo'ldi 🏆♟️",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/48291033206ed262983bcb129fb0e46acf3d7f0db121c33cc0c5676c36b15014.webp",
+      "ts": 1798696837.3754861
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798693238.0199869,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 5
+    "count": 6
   }
 }

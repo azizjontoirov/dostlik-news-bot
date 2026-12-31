@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798698633.9128482,
+  "last_post_ts": 1798700445.6137424,
   "recent_posts": [
-    {
-      "source_title": "Андижон вилоятида 2,8 магнитудали зилзила содир бўлди",
-      "headline": "Andijonda 2,8 magnitudali zilzila sodir bo'ldi",
-      "image": "https://www.gazeta.uz/media/img/2026/12/4j0bo0nsrpeeclOSAX917985360735537_214318_og.webp?r=1798536177",
-      "ts": 1798536558.6583307
-    },
     {
       "source_title": "ISHONCH YouTube platformasining kumush mukofotiga sazovor bo‘ldi!",
       "headline": "IS​HONCH YouTube'da kumush mukofotga erishdi! 🎉📹",
@@ -240,11 +234,17 @@
       "headline": "Magnus Karlsen blits jahon chempioni bo'ldi 🏆♟️",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/48291033206ed262983bcb129fb0e46acf3d7f0db121c33cc0c5676c36b15014.webp",
       "ts": 1798696837.3754861
+    },
+    {
+      "source_title": "2026-yil O‘zbek futboli tarixida: eng muhim 10 voqea",
+      "headline": "2026‑yil O'zbek futboli tarixida: eng muhim 10 voqea",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/7f4dc9e2d8fcbc20cf8a0c3a073cda44f7cce22810caa07a72447ec156869a97.webp",
+      "ts": 1798700443.5902498
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798698633.9082842,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 6
+    "count": 7
   }
 }

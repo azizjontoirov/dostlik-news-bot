@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798650042.4211366,
+  "last_post_ts": 1798684241.2654614,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ayrim harbiy xizmatchilar umrbod pensiya olish huquqiga ega boʻladi",
-      "headline": "Harbiy xizmatchilarga umrbod pensiya! 🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/b572d93f17bb72b46752c20dcef9efd381d3c59d0b7183ce47d51736e72d2c91.webp",
-      "ts": 1798524048.010252
-    },
     {
       "source_title": "2026-yilda Mobiuz abonentlari oyiga oʻrtacha 39 gigabaytdan internet ishlatdi",
       "headline": "2026‑yilda Mobiuz abonentlari oyiga o'rtacha 39 GB internet ishlatdi 📊",
@@ -240,11 +234,17 @@
       "headline": "Nursulton Ro'ziboyevning navbatdagi UFC jangi – 2027‑yil mart oyida! 🥊🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/94564ae7552572107d60f63021a8a9705dfed6b2a1e9a0c7d891aa79daf08b1c.webp",
       "ts": 1798648241.6269457
+    },
+    {
+      "source_title": "O‘zbekistonda Germaniya uchun haydovchilar tayyorlanadi, o‘qish xarajatlariga foizsiz ssuda ajratiladi",
+      "headline": "Germaniya uchun haydovchilar tayyorlanadi, o'qish xarajatlari ssuda!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/30/c21246f67b873268f97751f702cd070054d293a49e24be6171988d5227dd2fed.webp",
+      "ts": 1798684239.2612672
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798682437.431359,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-30",
-    "count": 20
+    "day": "2026-12-31",
+    "count": 1
   }
 }

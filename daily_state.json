@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798732841.8625598,
+  "last_post_ts": 1798734641.5157874,
   "recent_posts": [
-    {
-      "source_title": "Termizdagi novvoyxonada yuz bergan yong‘in vaqtida gaz balloni portladi",
-      "headline": "Termizdagi novvoyxonada gaz balloni portladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/b296f025329e8cf45e8a1af8a52b68b835f0c606b95c3a2e3c74fc510a897329.webp",
-      "ts": 1798563668.1226063
-    },
     {
       "source_title": "«Кимдир лагерни чойхонага, кимдир дачага айлантирган». Ўзбекистондаги болалар оромгоҳларининг қарийб 60 фоизи 2022 йилга келиб фаолиятини тўхтатган",
       "headline": "Bolalar oromgohlari holati – 60% faoliyat to'xtadi",
@@ -240,11 +234,17 @@
       "headline": "Xorijiy hamkorlardan O'zbekiston prezidenti va xalqiga qutlovlar 🇺🇿🤝",
       "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
       "ts": 1798732839.8582306
+    },
+    {
+      "source_title": "Shavkat Mirziyoyevni bir necha davlat rahbarlari Yangi yil munosabati bilan tabrikladi",
+      "headline": "Yangi yil muborak! 🎉🤝",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/57aab3a3a0874f323d2a0e0ced240e1dd5da67bf80df2460651f302f57c21cc0.webp",
+      "ts": 1798734639.5125697
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798731033.6397517,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 19
+    "count": 20
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798709450.9516997,
+  "last_post_ts": 1798711241.7954628,
   "recent_posts": [
-    {
-      "source_title": "Xotirjam nonushta uchun ishonchli tanlov",
-      "headline": "Xotirjam nonushta uchun ishonchli tanlov 🥐✅",
-      "image": "https://gocdn.daryo.uz/large/2026/12/28/9be78f4eab599042df220780b55c412fea22d1883063686acdf5cf84907af955.webp",
-      "ts": 1798543849.4119012
-    },
     {
       "source_title": "Uztelecom kompaniyasining Toşkent data-markazi: raqamli kelajak uçun 3,2 megavatt",
       "headline": "Uztelecom yangi data‑markazi – raqamli kelajak uchun 3,2 MWt ⚡️🏢",
@@ -240,11 +234,17 @@
       "headline": "2027‑yildan davlat organlarida 2347 ta boshqaruv shtat birligi tasdiqlanadi 📊",
       "image": "https://www.gazeta.uz/media/img/2024/06/k3W7RA17173284212890_b.jpg",
       "ts": 1798707645.4719784
+    },
+    {
+      "source_title": "2026-yilda turmush qurgan o‘zbek shou-biznesi vakillari (foto, video)",
+      "headline": "Toshkentda yulduzlar nikohi – Yulduz Rajabova va Emre Kiviljim 💫",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/835fe01a200fe1f103311f8e156a61b00a20e52a823c69dc6d2e613de54537e6.webp",
+      "ts": 1798711239.7906864
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798709450.9492636,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 10
+    "count": 11
   }
 }

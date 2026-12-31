@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798693238.036223,
+  "last_post_ts": 1798695041.1198452,
   "recent_posts": [
-    {
-      "source_title": "Qishda ham qora ko‘zoynak taqish kerakmi? Oftalmolog tushuntirish berdi",
-      "headline": "Qishda ham qora ko'zoynak – zarurmi? 🕶️❄️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/eaafe879abd41fe0b1aedc44b4b83cf05007bceced6c3360fa5f1b3d54676936.webp",
-      "ts": 1798533041.1627274
-    },
     {
       "source_title": "“Hatto xatolarigacha bir xil”. Frank nashri Qozog‘iston matbuotining O‘zbekistonga qaratilgan maqolalarini jurnalistlik standartlarga rioya qilmaslik deb baholadi",
       "headline": "Frank nashri Qozog'iston matbuotini tanqid qildi 🗞️❗",
@@ -240,11 +234,17 @@
       "headline": "Andijon aeroportida samolyotlar uchishi cheklangan",
       "image": "https://storage.kun.uz/source/1/4c8APZ8ABKSu0jcDehs_JvOTmMegXUAF.jpg",
       "ts": 1798691439.8090858
+    },
+    {
+      "source_title": "Oʻzbekiston banklarida muammoli kreditlar 27 trln soʻmga yaqinlashdi",
+      "headline": "O'zbekiston banklarida muammoli kreditlar 27 trln so'mga yaqinlashdi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/4f3c08598b01b02c664cdda9a40e0b4253bfe67b422c2c0024eee213ef2c3b7b.webp",
+      "ts": 1798695039.1159842
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798693238.0199869,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 4
+    "count": 5
   }
 }

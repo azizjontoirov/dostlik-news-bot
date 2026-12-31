@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798729248.173311,
+  "last_post_ts": 1798731033.6423435,
   "recent_posts": [
     {
       "source_title": "Ilmiy işlarga oid loyihaga savollar bor: Olimlar ilm bilan şuğullanadimi yoki ball töplaş bilan?",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798725636.8759506,
+    "last_ad_ts": 1798731033.6397517,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 228,
@@ -270,14 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 33,
+      "ad_home_3": 34,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2026-12-31",
     "today": {
       "ad_water": 2,
-      "ad_home_3": 5,
+      "ad_home_3": 6,
       "ad_flour": 2
     },
     "last_shown": {
@@ -302,7 +302,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798725636.875948,
+      "ad_home_3": 1798731033.6397493,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2026-12-31"

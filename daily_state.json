@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798716641.282482,
+  "last_post_ts": 1798718458.3099601,
   "recent_posts": [
-    {
-      "source_title": "Urush bo‘lsa qayerga qochish kerak? Eng xavfsiz davlatlar ro‘yxati e’lon qilindi",
-      "headline": "Eng xavfsiz davlatlar ro'yxati e'lon qilindi 🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/fc16f89d1c946ffc684d94d656d93c7163bc12db594d6c8e623470d1379f3f4d.webp",
-      "ts": 1798549247.7864766
-    },
     {
       "source_title": "O‘zbekistonda yuridik shaxslarning to‘lovga qobiliyatsizlik jarayonlari raqamlashtiriladi",
       "headline": "Yuridik shaxslar to'lovga qobiliyatsizlik jarayonlari raqamlashtirildi 📊",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 45 gektarlik avtomotosport majmuasi quriladi",
       "image": "https://www.gazeta.uz/media/img/2023/05/SxnEaV16851921658862_b.jpg",
       "ts": 1798716639.2792337
+    },
+    {
+      "source_title": "Dunyoning eng yaxshi bokschilari reytingida o‘zbekistonlik sportchi peshqadam",
+      "headline": "O'zbekistonlik bokschi dunyo reytingida peshqadam! 🥊",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/8748546a2abe070eeaf22118e2e34b050b5d0d571a5757ef82dc874a0d52810d.webp",
+      "ts": 1798718456.3067596
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798714832.3649256,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 13
+    "count": 14
   }
 }

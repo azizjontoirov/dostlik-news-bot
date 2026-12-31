@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798720235.3903651,
+  "last_post_ts": 1798722040.7749522,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda yuridik shaxslarning to‘lovga qobiliyatsizlik jarayonlari raqamlashtiriladi",
-      "headline": "Yuridik shaxslar to'lovga qobiliyatsizlik jarayonlari raqamlashtirildi 📊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/d16e6967037861ec2300154506f9921580c631682cd86fb2e10e9f500182688c.webp",
-      "ts": 1798551043.3846273
-    },
     {
       "source_title": "Ўзбекистон олтин экспортини тиклади — ноябрда етказиб бериш ҳажми 1,24 млрд долларни ташкил этди",
       "headline": "Oltin eksporti yana o'sdi – noyabrda 1,24 mlrd dollar!",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonlik bokschi dunyo reytingida peshqadam! 🥊",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/8748546a2abe070eeaf22118e2e34b050b5d0d571a5757ef82dc874a0d52810d.webp",
       "ts": 1798718456.3067596
+    },
+    {
+      "source_title": "Ўзбекистонда муҳим озиқ-овқатлар учун ноллаштирилган божлар муддати яна 1 йилга узайтирилди",
+      "headline": "O'zbekistonda oziq-ovqat bojlari noldan 1 yilga uzaytirildi!",
+      "image": "https://www.gazeta.uz/media/img/2025/04/WDmpcM17435795456574_214467_og.webp?r=1798721813",
+      "ts": 1798722038.7655034
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798720235.3866785,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 14
+    "count": 15
   }
 }

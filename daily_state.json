@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798722040.7749522,
+  "last_post_ts": 1798723841.317732,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистон олтин экспортини тиклади — ноябрда етказиб бериш ҳажми 1,24 млрд долларни ташкил этди",
-      "headline": "Oltin eksporti yana o'sdi – noyabrda 1,24 mlrd dollar!",
-      "image": "https://www.gazeta.uz/media/img/2025/06/CORMXC17504259984207_214342_og.webp?r=1798552393",
-      "ts": 1798552846.696769
-    },
     {
       "source_title": "Endi bank aksiyalarini sotib oluvchilardan faqat nazorat paketini olmoqchi bo‘lganlar biznes-reja topshiradi",
       "headline": "Bank aksiyalarini sotib oluvchilardan nazorat paketini olish uchun biznes‑reja topshirish talab qilinadi 📈",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda oziq-ovqat bojlari noldan 1 yilga uzaytirildi!",
       "image": "https://www.gazeta.uz/media/img/2025/04/WDmpcM17435795456574_214467_og.webp?r=1798721813",
       "ts": 1798722038.7655034
+    },
+    {
+      "source_title": "O‘zbekistonda ayrim oziq-ovqat va iste’mol tovarlari uchun nol bojxona boji muddati 2028-yilgacha uzaytirildi",
+      "headline": "Nol bojxona bo'yi uzaytirildi – 2028-yilgacha!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/f4d58158d9c54591fbd761ef72d5cd5b7d2730e7d47087444f481c40b65751a2.webp",
+      "ts": 1798723839.3137062
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798720235.3866785,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 15
+    "count": 16
   }
 }

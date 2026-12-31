@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798687834.459701,
+  "last_post_ts": 1798689649.7686896,
   "recent_posts": [
-    {
-      "source_title": "Xususiy bandlik agentliklariga xorijga ishga yuborgan har bir o‘zbekistonlik uchun pul mukofoti beriladi",
-      "headline": "Xususiy bandlik agentliklariga xorijga ishga yuborish uchun mukofot! 💰🌍",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/8716817c95a141141426c9758e0e04dd6c5e5c26755caad285fd1085dee453c3.webp",
-      "ts": 1798529441.4830105
-    },
     {
       "source_title": "Хорижга ишга жойлаштириш хусусий агентликларга ўтказилади, фуқароларнинг ўқиш харажатлари қопланади — президент фармони",
       "headline": "Xorijga ishga joylashtirish maxsus agentliklarga o'tkaziladi 🇺🇿✈️",
@@ -240,11 +234,17 @@
       "headline": "Yangi yilda muzeyga 50% chegirma! 🎉🏛️",
       "image": "https://gocdn.daryo.uz/large/2026/12/30/3383f61ed8bdb9e416557992e7c4060d436d7c7b2a35711bda23bd77aa328992.webp",
       "ts": 1798686041.5330215
+    },
+    {
+      "source_title": "Rossiya va Ukraina oʻrtasida Yangi yil sulhi boshlandi",
+      "headline": "Yangi yil sulhi boshlandi – Rossiya‑Ukraina o'rtasida",
+      "image": "https://gocdn.daryo.uz/large/uploads/14/14276d2467cbbb6f8e48fdf902962e6653a2d44b1299590159f51caebee69abf.webp",
+      "ts": 1798689647.7643
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798687834.45716,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 2
+    "count": 3
   }
 }

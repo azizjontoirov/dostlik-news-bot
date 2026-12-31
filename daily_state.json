@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798700445.6137424,
+  "last_post_ts": 1798702242.8344722,
   "recent_posts": [
-    {
-      "source_title": "ISHONCH YouTube platformasining kumush mukofotiga sazovor bo‘ldi!",
-      "headline": "IS​HONCH YouTube'da kumush mukofotga erishdi! 🎉📹",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/0af98910ca4297ffd398899fb237e0f7b186213d9d10b2db45c8e974741959e3.webp",
-      "ts": 1798538443.5772254
-    },
     {
       "source_title": "Samarqandda hammom tabiiy gazdan noqonuniy foydalanib, 20 mlrd so‘mdan ortiq zarar yetkazdi",
       "headline": "Samarqandda hammomda tabiiy gazdan noqonuniy foydalanish – 20 mlrd so'm zarar",
@@ -240,11 +234,17 @@
       "headline": "2026‑yil O'zbek futboli tarixida: eng muhim 10 voqea",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/7f4dc9e2d8fcbc20cf8a0c3a073cda44f7cce22810caa07a72447ec156869a97.webp",
       "ts": 1798700443.5902498
+    },
+    {
+      "source_title": "O‘zbekiston davlat organlarida shtat birliklari soni qisqartiriladi",
+      "headline": "Davlat organlarida shtat birliklari qisqartiriladi",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/b2a47e48a9dac3dd22409cd8ce5487635cb360ab190d91d6d6a52ab70534273a.webp",
+      "ts": 1798702240.8300748
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798698633.9082842,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 7
+    "count": 8
   }
 }

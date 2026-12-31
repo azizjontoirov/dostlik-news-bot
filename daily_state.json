@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798714832.366821,
+  "last_post_ts": 1798716641.282482,
   "recent_posts": [
-    {
-      "source_title": "Uch yoshgacha bo‘lgan bolalarning burni va tomog‘ini yuvish taqiqlangani haqida xabar tarqaldi. LOR shifokori izoh berdi",
-      "headline": "Uch yoshgacha bolalarning burni va tomog'ini yuvish taqiqlanadimi? 🤔🩺",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/fc471628495f8a419f6b4cb90432dc17b719aa445d8a9d8db4bfcfe7a02dcab0.webp",
-      "ts": 1798547441.9133008
-    },
     {
       "source_title": "Urush bo‘lsa qayerga qochish kerak? Eng xavfsiz davlatlar ro‘yxati e’lon qilindi",
       "headline": "Eng xavfsiz davlatlar ro'yxati e'lon qilindi 🌍",
@@ -240,11 +234,17 @@
       "headline": "Yangi Toshkent yo'llari “Formula‑1”ga moslashtiriladi 🏎️",
       "image": "https://www.gazeta.uz/media/img/2026/11/r96fmk9nser38d1Zlce17938805381714_214459_og.webp?r=1798711383",
       "ts": 1798713040.9146144
+    },
+    {
+      "source_title": "Тошкентда 45 гектарлик автомотоспорт мажмуаси қурилади, пойга техникаси божхона божи ва утилизация йиғимидан озод этилади",
+      "headline": "Toshkentda 45 gektarlik avtomotosport majmuasi quriladi",
+      "image": "https://www.gazeta.uz/media/img/2023/05/SxnEaV16851921658862_b.jpg",
+      "ts": 1798716639.2792337
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798714832.3649256,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 12
+    "count": 13
   }
 }

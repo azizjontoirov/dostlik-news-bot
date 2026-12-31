@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798725636.878353,
+  "last_post_ts": 1798727440.6890066,
   "recent_posts": [
-    {
-      "source_title": "Endi bank aksiyalarini sotib oluvchilardan faqat nazorat paketini olmoqchi bo‘lganlar biznes-reja topshiradi",
-      "headline": "Bank aksiyalarini sotib oluvchilardan nazorat paketini olish uchun biznes‑reja topshirish talab qilinadi 📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/29/a53492f3e492810dd1eb8ab6017f5b94b60397404589199bf2c66bde9b2ba23c.webp",
-      "ts": 1798556449.5714796
-    },
     {
       "source_title": "O‘zbekistonda 2027-yildan ilmiy daraja olishning yangi tartibi joriy etiladi",
       "headline": "O'zbekistonda 2027‑yildan ilmiy daraja olishning yangi tartibi joriy etiladi 📚✨",
@@ -240,11 +234,17 @@
       "headline": "Nol bojxona bo'yi uzaytirildi – 2028-yilgacha!",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/f4d58158d9c54591fbd761ef72d5cd5b7d2730e7d47087444f481c40b65751a2.webp",
       "ts": 1798723839.3137062
+    },
+    {
+      "source_title": "O‘zbekistonda 2026-yilda temiryo‘l orqali qancha yo‘lovchi tashilgani ma’lum qilindi",
+      "headline": "2026‑yilda temiryo'lda 12 million yo'lovchi!",
+      "image": "https://gocdn.daryo.uz/large/2026/12/31/514a119de74c03fa7318ae27701e9a8b993b7fe0dc5eb5a9bac4fa59e112af01.webp",
+      "ts": 1798727438.6697001
     }
   ],
   "morning_sent_date": "2026-12-31",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798725636.8759506,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2026-12-31",
-    "count": 16
+    "count": 17
   }
 }

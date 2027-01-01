@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798785032.7802105,
+  "last_post_ts": 1798786842.036285,
   "recent_posts": [
-    {
-      "source_title": "Derazalarga naqsh chizishdan fizika qonunlarini buzishgacha: nega Qorboboni hamma yaxshi koʻradi?",
-      "headline": "Derazalarga naqsh, fizika qonunlari va Qorboboni – nega hamma uni yaxshi ko'radi? 🎄✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/46827b0dbd398dcc5bb70ce5bc2b54f4a080b7dfb4df3cfe11df643978a9ee0f.webp",
-      "ts": 1798614045.019989
-    },
     {
       "source_title": "“O‘zgidromet” 31-dekabrda qanday ob-havo bo‘lishini ma’lum qildi",
       "headline": "O'zgidromet” 31-dekabr ob‑havo prognozi ❄️☀️",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda Yangi yil archalari va shou‑dasturlar jadvali 🎄✨",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/0edb0750a44e3aaae8afab49b130931f2eedb10c491b9bbeb938dd77869271ba.webp",
       "ts": 1798783258.469252
+    },
+    {
+      "source_title": "O‘zbekistonda 20 mingdan ortiq oila foizsiz kredit oldi",
+      "headline": "O'zbekistonda 20 mingdan ortiq oila foizsiz kredit oldi 💳",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/2c4377406281bee5d7300ab5a94910dcbde0a09f4c4f44c20def21cbf90b0a73.webp",
+      "ts": 1798786840.0331252
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798785032.7778084,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 6
+    "count": 7
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798781437.3023586,
+  "last_post_ts": 1798783260.4722686,
   "recent_posts": [
-    {
-      "source_title": "Matbuotga bosim: qamoq, taqiq va senzura. Qozogʻistonda axborotni kim cheklayapti?",
-      "headline": "Matbuotga bosim: qamoq, taqiq va senzura 📢🗞️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/8ebed38b4de9e72e4cd32d959e526d610b9fcac4003a94814b735c958990ab34.webp",
-      "ts": 1798610443.4744172
-    },
     {
       "source_title": "Derazalarga naqsh chizishdan fizika qonunlarini buzishgacha: nega Qorboboni hamma yaxshi koʻradi?",
       "headline": "Derazalarga naqsh, fizika qonunlari va Qorboboni – nega hamma uni yaxshi ko'radi? 🎄✨",
@@ -240,11 +234,17 @@
       "headline": "Kasbiy ta'limda yangi talablar! 📚",
       "image": "https://storage.kun.uz/source/1/0wVEykYj-721zHnsJl8mimA0f-y2yIAK.jpg",
       "ts": 1798781435.2991698
+    },
+    {
+      "source_title": "Bayram kunlari qayerga borish mumkin? Toshkentdagi Yangi yil archalari va shou-dasturlar jadvali",
+      "headline": "Toshkentda Yangi yil archalari va shou‑dasturlar jadvali 🎄✨",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/0edb0750a44e3aaae8afab49b130931f2eedb10c491b9bbeb938dd77869271ba.webp",
+      "ts": 1798783258.469252
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798779634.4899569,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 5
+    "count": 6
   }
 }

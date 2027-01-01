@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798821038.8853242,
+  "last_post_ts": 1798822832.5079675,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda Germaniya uchun haydovchilar tayyorlanadi, o‘qish xarajatlariga foizsiz ssuda ajratiladi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798817432.62998,
+    "last_ad_ts": 1798822832.5060866,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 230,
@@ -270,14 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 41,
+      "ad_home_3": 42,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2027-01-01",
     "today": {
       "ad_water": 2,
-      "ad_home_3": 6,
+      "ad_home_3": 7,
       "ad_flour": 2
     },
     "last_shown": {
@@ -302,7 +302,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798817432.6299787,
+      "ad_home_3": 1798822832.5060847,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2027-01-01"

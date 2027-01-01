@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798819242.5579383,
+  "last_post_ts": 1798821038.8853242,
   "recent_posts": [
-    {
-      "source_title": "Nursulton Ro‘ziboyev UFC’dagi navbatdagi jangini qachon o‘tkazishi ma’lum bo‘ldi",
-      "headline": "Nursulton Ro'ziboyevning navbatdagi UFC jangi – 2027‑yil mart oyida! 🥊🇺🇿",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/94564ae7552572107d60f63021a8a9705dfed6b2a1e9a0c7d891aa79daf08b1c.webp",
-      "ts": 1798648241.6269457
-    },
     {
       "source_title": "O‘zbekistonda Germaniya uchun haydovchilar tayyorlanadi, o‘qish xarajatlariga foizsiz ssuda ajratiladi",
       "headline": "Germaniya uchun haydovchilar tayyorlanadi, o'qish xarajatlari ssuda!",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda 10 mln dollarlik avtomotosport majmuasi quriladi",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/eb931abd755b41bc6cc369ca8eb55869147d04b132f4d3d7dd004c068d644b0d.webp",
       "ts": 1798819240.5529697
+    },
+    {
+      "source_title": "Shahardan uzoqda mashina buzilib qolsa, nima qilish kerak?",
+      "headline": "Qishki yo'lda mashina buzilib qolsa – nima qilish kerak?",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/db7b6bfdd0c0f4063689bdcb910a177c0212a09fe11b591b10a39370f7c6f832.webp",
+      "ts": 1798821036.8785098
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798817432.62998,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 19
+    "count": 20
   }
 }

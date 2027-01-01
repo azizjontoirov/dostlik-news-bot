@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798795827.3419929,
+  "last_post_ts": 1798797640.3953853,
   "recent_posts": [
-    {
-      "source_title": "Rixsi Ibrohimova 89 yoshda: Chernobil fojiasini ko‘rgan, mashhur boshlovchini kelin qilgan va deputatlikka saylangan aktrisa haqida (foto, video)",
-      "headline": "Rixsi Ibrohimova 89 yoshda – “Hayot sahnasida bir ertak» 🎭✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/3b6d30fd9f061b73677d7acd6abf2f1ca6dc8042ac1f44841047f195217f0ba0.webp",
-      "ts": 1798624845.170239
-    },
     {
       "source_title": "Hokimlarning migratsiya masalalari bo‘yicha maslahatchisi lavozimi joriy etiladi",
       "headline": "Hokimlarning migratsiya masalalari bo'yicha maslahatchisi lavozimi joriy etildi",
@@ -240,11 +234,17 @@
       "headline": "AQSHda sun'iy intellekt yordamida logistika jarayonlarini soddalashtirayotgan o'zbekistonlik mutaxassis 🚀🤖",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/7074bc6485f8b471ab056d704c51e239c39f521911af86f270c1e867f6594e06.webp",
       "ts": 1798794038.3473692
+    },
+    {
+      "source_title": "O‘zbekiston 2027-yilda to‘rtta xalqaro tuzilmaga raislik qiladi",
+      "headline": "O'zbekistonda 2027‑yil: to'rtta xalqaro tuzilmaga raislik! 🌍🤝",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/a7f93c7249f2412b00ccb858f434e14ed74f803399a320707aa7f016944f48eb.webp",
+      "ts": 1798797638.3922932
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798795827.338963,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 10
+    "count": 11
   }
 }

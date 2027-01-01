@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798790434.4501772,
+  "last_post_ts": 1798792236.6096087,
   "recent_posts": [
-    {
-      "source_title": "Gidroenergetika sohasida barqaror oʻsish: yangi quvvatlar, yuqori natijalar va tarixiy rekord",
-      "headline": "Gidroenergetika sohasida barqaror o'sish: yangi quvvatlar, yuqori natijalar ⚡",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/7ac1f6bee5bf8c103b42be26b15250c7ced49ee5e6e8e384b8cace2199c34b1d.webp",
-      "ts": 1798619444.4054766
-    },
     {
       "source_title": "Ўзбекистонда ҳокимликлар ва бошқа давлат органларини мукофотлаш ва жиҳозлашга қарийб 1 трлн сўм йўналтирилди",
       "headline": "1 trln so'm hukumat organlariga yo'naltirildi",
@@ -240,11 +234,17 @@
       "headline": "Har yili mingdan ortiq o'zbekistonlik haydovchi Germaniyada doimiy ishga joylashadi 🚗🇩🇪",
       "image": "https://storage.kun.uz/source/1/J5Zu8MR-S8qV-ewO1cM7zo1T9m9CEZhZ.jpg",
       "ts": 1798788654.5442939
+    },
+    {
+      "source_title": "Ўзбекистонда 1 апрелдан ўзини ўзи банд қилганларга ижтимоий солиқ тўлаш мажбурий бўлади",
+      "headline": "O'zini o'zi band qilganlarga ijtimoiy soliq majburiyati",
+      "image": "https://www.gazeta.uz/media/img/2021/02/Q6g9k316140780809929_b.jpg",
+      "ts": 1798792234.6062078
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798790434.4482307,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 8
+    "count": 9
   }
 }

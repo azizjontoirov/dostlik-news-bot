@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798777835.260029,
+  "last_post_ts": 1798779634.493731,
   "recent_posts": [
     {
       "source_title": "Özbekistonda bank oçiş uçun endi «salbiy ssenariy» ham talab qilinadi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798774252.9014912,
+    "last_ad_ts": 1798779634.4899569,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 228,
+      "ad_flour": 229,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 227,
@@ -277,10 +277,11 @@
     "day": "2027-01-01",
     "today": {
       "ad_water": 1,
-      "ad_home_3": 1
+      "ad_home_3": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798709450.9492614,
+      "ad_flour": 1798779634.4899547,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798768833.4831004,

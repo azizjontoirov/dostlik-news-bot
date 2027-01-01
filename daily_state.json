@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798813844.0845222,
+  "last_post_ts": 1798815639.507435,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda benzin ishlab chiqarish hajmi 11 oyda 5,4 foizga oshdi",
-      "headline": "O'zbekistonda benzin ishlab chiqarish 5,4% oshdi! 📈",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/30eb574a2f6fbed70ccc66b08f227839e8f81b800fd5b1ba524faa0848b4ca70.webp",
-      "ts": 1798642849.164241
-    },
     {
       "source_title": "O‘zbekistonda banklarning mobil ilovalaridagi ayrim funksiyalar vaqtincha cheklanishi mumkin",
       "headline": "Bank mobil ilovalarida vaqtincha cheklovlar joriy etildi",
@@ -240,11 +234,17 @@
       "headline": "Shavkat Mirziyoyev 2026‑yilda 16 davlatga tashrif buyurdi 🌍✈️",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/28539c7fc5c664356710d1224716e5abb5ad71aeb6e2676cb402dca02fd34baf.webp",
       "ts": 1798813842.0815334
+    },
+    {
+      "source_title": "1 январь 17:00 ҳолатига кўра, Ўзбекистонда 902 нафар чақалоқ туғилди",
+      "headline": "2027-yil 1-yanvar soat 17:00 da O'zbekistonda 902 nafar chaqaloq tug'ildi",
+      "image": "https://www.gazeta.uz/media/img/2026/03/6npp9o3s5p2e6iuTXIe17733822963245_214485_og.webp?r=1798814546",
+      "ts": 1798815637.5028386
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798812031.9764771,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 17
+    "count": 18
   }
 }

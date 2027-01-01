@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798792236.6096087,
+  "last_post_ts": 1798794040.3504999,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда ҳокимликлар ва бошқа давлат органларини мукофотлаш ва жиҳозлашга қарийб 1 трлн сўм йўналтирилди",
-      "headline": "1 trln so'm hukumat organlariga yo'naltirildi",
-      "image": "https://www.gazeta.uz/media/img/2026/09/14sthjkqudof2iJsuQG17885991336082_214388_og.webp?r=1798620806",
-      "ts": 1798621244.8484201
-    },
     {
       "source_title": "Rixsi Ibrohimova 89 yoshda: Chernobil fojiasini ko‘rgan, mashhur boshlovchini kelin qilgan va deputatlikka saylangan aktrisa haqida (foto, video)",
       "headline": "Rixsi Ibrohimova 89 yoshda – “Hayot sahnasida bir ertak» 🎭✨",
@@ -240,11 +234,17 @@
       "headline": "O'zini o'zi band qilganlarga ijtimoiy soliq majburiyati",
       "image": "https://www.gazeta.uz/media/img/2021/02/Q6g9k316140780809929_b.jpg",
       "ts": 1798792234.6062078
+    },
+    {
+      "source_title": "AQSHda sun’iy intellekt yordamida “trakchi”lar og‘irini yengil qilayotgan o‘zbekistonlik mutaxassis — Komron Olimov",
+      "headline": "AQSHda sun'iy intellekt yordamida logistika jarayonlarini soddalashtirayotgan o'zbekistonlik mutaxassis 🚀🤖",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/7074bc6485f8b471ab056d704c51e239c39f521911af86f270c1e867f6594e06.webp",
+      "ts": 1798794038.3473692
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798790434.4482307,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 9
+    "count": 10
   }
 }

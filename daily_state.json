@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798776053.184222,
+  "last_post_ts": 1798777835.260029,
   "recent_posts": [
-    {
-      "source_title": "Президент администрацияси Коммуникациялар департаменти бошлиғига янги ўринбосарлар тайинланди",
-      "headline": "Prezident administratsiyasi Komunikatsiyalar bo'limi boshlig'iga yangi o'rinbosarlar tayinlandi 🏛️📢",
-      "image": "https://www.gazeta.uz/media/img/2026/12/h39pf03h8ndlfNQDIiZ17986046626173_214364_og.webp?r=1798605030",
-      "ts": 1798605037.9791193
-    },
     {
       "source_title": "Özbekistonda bank oçiş uçun endi «salbiy ssenariy» ham talab qilinadi",
       "headline": "Bank ochish uchun “salbiy ssenariy” ham talab qilinadi 🏦⚠️",
@@ -240,11 +234,17 @@
       "headline": "Tez yordam yetib borish vaqti 10‑15 daqiqagacha qisqardi!",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/e76dce668604b73614413a4e85779dda97b74cc1115f1225ce8783a31d735bf5.webp",
       "ts": 1798776051.1811035
+    },
+    {
+      "source_title": "2026-yilda YouTube’da eng ko‘p tomosha qilingan o‘zbek kliplari reytingi (video)",
+      "headline": "2026‑yilda YouTube'da eng ko'p tomosha qilingan o'zbek kliplari 🎬",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/9da9415bc14f1a5a278a48912ab813bc6e8575ea03c217029240902a13dc21b0.webp",
+      "ts": 1798777833.2552414
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798774252.9014912,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 3
+    "count": 4
   }
 }

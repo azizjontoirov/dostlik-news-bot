@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798779634.493731,
+  "last_post_ts": 1798781437.3023586,
   "recent_posts": [
-    {
-      "source_title": "Özbekistonda bank oçiş uçun endi «salbiy ssenariy» ham talab qilinadi",
-      "headline": "Bank ochish uchun “salbiy ssenariy” ham talab qilinadi 🏦⚠️",
-      "image": "https://storage.kun.uz/source/1/iZzZwGYtZ29797pncEEWlevRt3rkRnJb.jpg",
-      "ts": 1798608647.5330236
-    },
     {
       "source_title": "Matbuotga bosim: qamoq, taqiq va senzura. Qozogʻistonda axborotni kim cheklayapti?",
       "headline": "Matbuotga bosim: qamoq, taqiq va senzura 📢🗞️",
@@ -240,11 +234,17 @@
       "headline": "2026‑yilda YouTube'da eng ko'p tomosha qilingan o'zbek kliplari 🎬",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/9da9415bc14f1a5a278a48912ab813bc6e8575ea03c217029240902a13dc21b0.webp",
       "ts": 1798777833.2552414
+    },
+    {
+      "source_title": "Kasbiy taʼlim öquvçilari 4 holatda kursda qoldiriladi",
+      "headline": "Kasbiy ta'limda yangi talablar! 📚",
+      "image": "https://storage.kun.uz/source/1/0wVEykYj-721zHnsJl8mimA0f-y2yIAK.jpg",
+      "ts": 1798781435.2991698
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798779634.4899569,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 4
+    "count": 5
   }
 }

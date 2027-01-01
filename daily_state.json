@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798736436.273629,
+  "last_post_ts": 1798770637.824181,
   "recent_posts": [
-    {
-      "source_title": "«Кимдир лагерни чойхонага, кимдир дачага айлантирган». Ўзбекистондаги болалар оромгоҳларининг қарийб 60 фоизи 2022 йилга келиб фаолиятини тўхтатган",
-      "headline": "Bolalar oromgohlari holati – 60% faoliyat to'xtadi",
-      "image": "https://www.gazeta.uz/media/img/2018/05/DVsMOs15271475197613_b.jpg",
-      "ts": 1798597839.012999
-    },
     {
       "source_title": "Prezident Toşkent şahrini rivojlantiriş böyiça vazifalarni belgiladi",
       "headline": "Prezident Toshkent shahrini rivojlantirish bo'yicha yangi vazifalarni belgiladi 🏙️🚀",
@@ -240,11 +234,17 @@
       "headline": "Yangi yil muborak! 🎉🤝",
       "image": "https://gocdn.daryo.uz/large/2026/12/31/57aab3a3a0874f323d2a0e0ced240e1dd5da67bf80df2460651f302f57c21cc0.webp",
       "ts": 1798734639.5125697
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev O‘zbekiston xalqini Yangi yil bilan tabrikladi",
+      "headline": "Yangi yil tabrigi – Shavkat Mirziyoyev 🎉🇺🇿",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/ba64e0ca8b64a8f2b467e30a340a63378a23387d993bfcf0989590796919df57.webp",
+      "ts": 1798770635.8169327
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798768833.4831033,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2026-12-31",
-    "count": 20
+    "day": "2027-01-01",
+    "count": 1
   }
 }

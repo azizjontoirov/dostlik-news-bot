@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798797640.3953853,
+  "last_post_ts": 1798799444.0428944,
   "recent_posts": [
-    {
-      "source_title": "Hokimlarning migratsiya masalalari bo‘yicha maslahatchisi lavozimi joriy etiladi",
-      "headline": "Hokimlarning migratsiya masalalari bo'yicha maslahatchisi lavozimi joriy etildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/ade995d89c1f661db219558f77fa5b2914c65850c63a1da2ba3a6581d9c4d327.webp",
-      "ts": 1798626638.5156617
-    },
     {
       "source_title": "Ruli o‘ng tomonda bo‘lgan avtomobillarni O‘zbekistonga olib kirishga ruxsat beriladi",
       "headline": "Ruli o'ng tomonda bo'lgan avtomobillar O'zbekistonga ruxsat etiladi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 2027‑yil: to'rtta xalqaro tuzilmaga raislik! 🌍🤝",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/a7f93c7249f2412b00ccb858f434e14ed74f803399a320707aa7f016944f48eb.webp",
       "ts": 1798797638.3922932
+    },
+    {
+      "source_title": "2026 йил ўзбекистонлик фотографлар нигоҳида. 31 ижодкорнинг «йил фотолари» — Gazeta жамланмаси",
+      "headline": "2026‑yil O'zbekistondagi fotografik yutuq 📸✨",
+      "image": "https://www.gazeta.uz/sp/492705003/img/tila3239-3165-4136-a138-303932373732__-__resize__504x__xolidaimg_7137_2.jpg",
+      "ts": 1798799442.0389483
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798795827.338963,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 11
+    "count": 12
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798812031.979355,
+  "last_post_ts": 1798813844.0845222,
   "recent_posts": [
-    {
-      "source_title": "UZEX – 2026-yilning top 10 muhim voqeasi",
-      "headline": "UZEX – 2026‑yilning top 10 muhim voqeasi 📈✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/17f2db3920b31694bd6e05009488744b2ecce7a441f5aca9005bd9c44af93f05.webp",
-      "ts": 1798641036.329329
-    },
     {
       "source_title": "O‘zbekistonda benzin ishlab chiqarish hajmi 11 oyda 5,4 foizga oshdi",
       "headline": "O'zbekistonda benzin ishlab chiqarish 5,4% oshdi! 📈",
@@ -240,11 +234,17 @@
       "headline": "Onasi Turkiyadan deportatsiya qilingan 16‑yoshli o'quvchi O'zbekistonga qaytarildi 🇺🇿",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/383238009bf59096fd8b67c32ef0028244a36f1370bf3c497db42ccc6a9675bd.webp",
       "ts": 1798810233.498654
+    },
+    {
+      "source_title": "Shavkat Mirziyoyev 2026-yilda qaysi davlatlarga tashrif buyurdi?",
+      "headline": "Shavkat Mirziyoyev 2026‑yilda 16 davlatga tashrif buyurdi 🌍✈️",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/28539c7fc5c664356710d1224716e5abb5ad71aeb6e2676cb402dca02fd34baf.webp",
+      "ts": 1798813842.0815334
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798812031.9764771,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 16
+    "count": 17
   }
 }

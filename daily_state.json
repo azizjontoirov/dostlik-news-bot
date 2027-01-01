@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798803044.9176567,
+  "last_post_ts": 1798804840.1995757,
   "recent_posts": [
-    {
-      "source_title": "2027 йил 1 январдан Ўзбекистонда нималар ўзгаради?",
-      "headline": "2027‑yil 1-yanvardan O'zbekistonda nimalar o'zgaradi? 📅✨",
-      "image": "https://www.gazeta.uz/media/img/2025/02/Ghs9Rl17407232818525_213968_og.webp?r=1798631847",
-      "ts": 1798632043.0568464
-    },
     {
       "source_title": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovgʻa qilmoqda",
       "headline": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovg'a qilmoqda 🐾",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 11 ta vazirlik va idorada rahbar o'rinbosarlari qisqartirildi 📉",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/03fd913c5812d8d55b7855c21dc21e3fdd75b683cfa806d8eb19f3ad7055dda4.webp",
       "ts": 1798803042.9134803
+    },
+    {
+      "source_title": "O‘zbekistonda endi ilmiy maqolalar asosida ham dissertatsiya tayyorlash mumkin",
+      "headline": "O'zbekistonda dissertatsiya tayyorlashda yangi qoidalar! 📚✨",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/6d341bc54b8cbc32d514032ee6cca3581bf4064d13ed628c16d2e095d7e72d2d.webp",
+      "ts": 1798804838.195244
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798801235.8241904,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 13
+    "count": 14
   }
 }

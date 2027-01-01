@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798806642.8479338,
+  "last_post_ts": 1798808440.4172935,
   "recent_posts": [
-    {
-      "source_title": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovgʻa qilmoqda",
-      "headline": "Qalblarni birlashtirgan iliqlik: Kapitalbank Toshkentga mushuk uychalarini sovg'a qilmoqda 🐾",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/8c6d7f53e645501d2df8ebb2a477e5036bb202802a938d03a7ba2519c8ea2d6b.webp",
-      "ts": 1798635650.1987052
-    },
     {
       "source_title": "Toshkentdagi Romanovlar saroyini muzeyga aylantirish uchun restavratsiya ishlari boshlandi",
       "headline": "Toshkentdagi Romanovlar saroyini muzeyga aylantirish uchun restavratsiya ishlari boshlandi",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda dissertatsiya tayyorlashda yangi qoidalar! 📚✨",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/6d341bc54b8cbc32d514032ee6cca3581bf4064d13ed628c16d2e095d7e72d2d.webp",
       "ts": 1798804838.195244
+    },
+    {
+      "source_title": "Yangi yilning ilk kunida O‘zbekistonda 902 nafar chaqaloq tug‘ildi. Bu so‘nggi yetti yildagi eng past ko‘rsatkich",
+      "headline": "Yangi yilning ilk kunida O'zbekistonda 902 nafar chaqaloq tug'ildi 🎉👶",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/c47c45a563fd1b8ee215d4989bedf569a6af500655f824464ef3c9fafadc8539.webp",
+      "ts": 1798808438.4102407
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798806642.846009,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 14
+    "count": 15
   }
 }

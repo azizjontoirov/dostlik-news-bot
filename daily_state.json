@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798817432.6337442,
+  "last_post_ts": 1798819242.5579383,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda banklarning mobil ilovalaridagi ayrim funksiyalar vaqtincha cheklanishi mumkin",
-      "headline": "Bank mobil ilovalarida vaqtincha cheklovlar joriy etildi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/0b25a8c26a5fd8978d7fabde61429c34f62bc2da21a1ab8bb689bbf87387901f.webp",
-      "ts": 1798646458.4146862
-    },
     {
       "source_title": "Nursulton Ro‘ziboyev UFC’dagi navbatdagi jangini qachon o‘tkazishi ma’lum bo‘ldi",
       "headline": "Nursulton Ro'ziboyevning navbatdagi UFC jangi – 2027‑yil mart oyida! 🥊🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "2027-yil 1-yanvar soat 17:00 da O'zbekistonda 902 nafar chaqaloq tug'ildi",
       "image": "https://www.gazeta.uz/media/img/2026/03/6npp9o3s5p2e6iuTXIe17733822963245_214485_og.webp?r=1798814546",
       "ts": 1798815637.5028386
+    },
+    {
+      "source_title": "Toshkentda 10 mln dollarlik avtomotosport majmuasi quriladi",
+      "headline": "Toshkentda 10 mln dollarlik avtomotosport majmuasi quriladi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/eb931abd755b41bc6cc369ca8eb55869147d04b132f4d3d7dd004c068d644b0d.webp",
+      "ts": 1798819240.5529697
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798817432.62998,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 18
+    "count": 19
   }
 }

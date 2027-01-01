@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798786842.036285,
+  "last_post_ts": 1798788656.5475454,
   "recent_posts": [
-    {
-      "source_title": "“O‘zgidromet” 31-dekabrda qanday ob-havo bo‘lishini ma’lum qildi",
-      "headline": "O'zgidromet” 31-dekabr ob‑havo prognozi ❄️☀️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/daedd934025bcc54f2e6c8c1703dca40dd72a3c7c100cc7f7c7bb375d48e764a.webp",
-      "ts": 1798615840.6468337
-    },
     {
       "source_title": "Gidroenergetika sohasida barqaror oʻsish: yangi quvvatlar, yuqori natijalar va tarixiy rekord",
       "headline": "Gidroenergetika sohasida barqaror o'sish: yangi quvvatlar, yuqori natijalar ⚡",
@@ -240,11 +234,17 @@
       "headline": "O'zbekistonda 20 mingdan ortiq oila foizsiz kredit oldi 💳",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/2c4377406281bee5d7300ab5a94910dcbde0a09f4c4f44c20def21cbf90b0a73.webp",
       "ts": 1798786840.0331252
+    },
+    {
+      "source_title": "Har yili kamida ming nafar özbekistonlik haydovçi Germaniyada doimiy işga joylaştiriladi",
+      "headline": "Har yili mingdan ortiq o'zbekistonlik haydovchi Germaniyada doimiy ishga joylashadi 🚗🇩🇪",
+      "image": "https://storage.kun.uz/source/1/J5Zu8MR-S8qV-ewO1cM7zo1T9m9CEZhZ.jpg",
+      "ts": 1798788654.5442939
     }
   ],
   "morning_sent_date": "2027-01-01",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798785032.7778084,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-01",
-    "count": 7
+    "count": 8
   }
 }

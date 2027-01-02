@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798875039.957741,
+  "last_post_ts": 1798876852.531913,
   "recent_posts": [
     {
       "source_title": "O‘zbekistonda nodavlat kasbiy ta’limda 25 ming dollarlik depozit talabi bekor qilinadi",
@@ -244,10 +244,10 @@
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798871431.0312304,
+    "last_ad_ts": 1798876852.5294485,
     "shown": {
       "logoped_gulshan": 15,
       "ad_flour": 231,
@@ -270,14 +270,14 @@
       "ad_kiyim_4": 2,
       "ad_kiyim_5": 2,
       "ad_house": 15,
-      "ad_home_3": 43,
+      "ad_home_3": 44,
       "ad_bino": 18
     },
     "permanent_index": 2,
     "day": "2027-01-02",
     "today": {
       "ad_water": 2,
-      "ad_home_3": 1,
+      "ad_home_3": 2,
       "ad_flour": 1
     },
     "last_shown": {
@@ -302,7 +302,7 @@
       "ad_kiyim_4": 1797256848.0930798,
       "ad_kiyim_5": 1797262243.9761844,
       "ad_house": 1797780633.7056034,
-      "ad_home_3": 1798860629.200173,
+      "ad_home_3": 1798876852.5294466,
       "ad_bino": 1798471834.202164
     },
     "morning_ad_date": "2027-01-02"

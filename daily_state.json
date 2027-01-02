@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798889452.0782726,
+  "last_post_ts": 1798891259.6189504,
   "recent_posts": [
-    {
-      "source_title": "Dunyoning eng yaxshi bokschilari reytingida o‘zbekistonlik sportchi peshqadam",
-      "headline": "O'zbekistonlik bokschi dunyo reytingida peshqadam! 🥊",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/8748546a2abe070eeaf22118e2e34b050b5d0d571a5757ef82dc874a0d52810d.webp",
-      "ts": 1798718456.3067596
-    },
     {
       "source_title": "Ўзбекистонда муҳим озиқ-овқатлар учун ноллаштирилган божлар муддати яна 1 йилга узайтирилди",
       "headline": "O'zbekistonda oziq-ovqat bojlari noldan 1 yilga uzaytirildi!",
@@ -240,11 +234,17 @@
       "headline": "2026‑yil vafot etgan taniqli o'zbek shaxslarini yodga olish",
       "image": "https://www.gazeta.uz/media/img/2027/01/5klikmnru4mc0z7sS0117988135850626_214483_og.webp?r=1798889426",
       "ts": 1798889450.0748456
+    },
+    {
+      "source_title": "“Quyoshli xonadon” subsidiyasining 60 foizi endi “Hududiy elektr tarmoqlari” hisobidan to‘lanadi",
+      "headline": "Quyoshli xonadon\" subsidiyasining yangi moliyalashtirish tartibi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/7a081f56b71acb8e5d6838a9d19e89ddc7b0f6a9ffe2cc0692ad0eebcc722c95.webp",
+      "ts": 1798891257.6151655
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798887634.7557719,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 13
+    "count": 14
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798900235.8566937,
+  "last_post_ts": 1798902046.5194027,
   "recent_posts": [
-    {
-      "source_title": "Eldor Shomurodovning JCHda urgan goli e’tirof etildi",
-      "headline": "Eldor Shomurodovning JCHda urgan goli The Guardian tomonidan e'tirof etildi ⚽🏆",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/92fc87f772529823c768c783404f4fcc0bbb3f6339f0b1c63f1028d80e21287e.webp",
-      "ts": 1798729246.152563
-    },
     {
       "source_title": "Özbekiston prezidenti va xalqiga xorijiy hamkorlardan qutlovlar kelmoqda",
       "headline": "Xorijiy hamkorlardan O'zbekiston prezidenti va xalqiga qutlovlar 🇺🇿🤝",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston va Eron tashqi ishlar vazirlari telefon orqali muloqot o'tkazdi",
       "image": "",
       "ts": 1798900233.8517807
+    },
+    {
+      "source_title": "Eron tashqi ishlar vaziri Mojtaba Xomanaiy halok bo‘lmaganini aytdi",
+      "headline": "Eron tashqi ishlar vaziri: Mojtaba Xomanaiy halok bo'lmagan 🇮🇷🕊️",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/bfc6cf1d68b41258f1a41d2f735824a2436a3ce13929fb167e5580436ad2e866.webp",
+      "ts": 1798902044.5159705
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798898437.8403027,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 17
+    "count": 18
   }
 }

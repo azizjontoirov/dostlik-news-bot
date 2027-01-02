@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798871431.033952,
+  "last_post_ts": 1798873243.562357,
   "recent_posts": [
-    {
-      "source_title": "2026-yil O‘zbek futboli tarixida: eng muhim 10 voqea",
-      "headline": "2026‑yil O'zbek futboli tarixida: eng muhim 10 voqea",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/7f4dc9e2d8fcbc20cf8a0c3a073cda44f7cce22810caa07a72447ec156869a97.webp",
-      "ts": 1798700443.5902498
-    },
     {
       "source_title": "O‘zbekiston davlat organlarida shtat birliklari soni qisqartiriladi",
       "headline": "Davlat organlarida shtat birliklari qisqartiriladi",
@@ -240,11 +234,17 @@
       "headline": "O'zgidromet: 3‑yanvarda qor yog'ishi ehtimoli bor hududlar",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/3ee252bfb945a9de680f0411fc19ea7afe55fdb19f84ad78b713827c59ab24f3.webp",
       "ts": 1798869640.4267347
+    },
+    {
+      "source_title": "Shomurodov va Fayzullayev to‘p tepayotgan “Bashakshehir” klubining nomi o‘zgardi",
+      "headline": "YKT Filo Bashakshehir” nomi ostida o'ynaydi!",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/d46083ba3d8abbd670f3aff94f5ab7c2f1022a8816d54a70960d570ada290ebe.webp",
+      "ts": 1798873241.558207
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798871431.0312304,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 6
+    "count": 7
   }
 }

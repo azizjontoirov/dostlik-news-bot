@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798905661.9333632,
+  "last_post_ts": 1798907437.227689,
   "recent_posts": [
-    {
-      "source_title": "Shavkat Mirziyoyevni bir necha davlat rahbarlari Yangi yil munosabati bilan tabrikladi",
-      "headline": "Yangi yil muborak! 🎉🤝",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/57aab3a3a0874f323d2a0e0ced240e1dd5da67bf80df2460651f302f57c21cc0.webp",
-      "ts": 1798734639.5125697
-    },
     {
       "source_title": "Shavkat Mirziyoyev O‘zbekiston xalqini Yangi yil bilan tabrikladi",
       "headline": "Yangi yil tabrigi – Shavkat Mirziyoyev 🎉🇺🇿",
@@ -240,11 +234,17 @@
       "headline": "Eron AQShning Kuvaytdagi Patriot va HIMARS tizimlariga zarba berdi 🚀⚔️",
       "image": "https://storage.kun.uz/source/1/IWSFq9NOlBcgts-ZSFZmTkZbtTjkWFfw.jpg",
       "ts": 1798905659.9296541
+    },
+    {
+      "source_title": "Farg‘ona issiqlik elektr markazida 100 MVt quvvatli yangi bug‘ turbinasi yagona energetika tizimiga ulandi",
+      "headline": "Farg'ona issiqlik markaziga 100 MW bug' turbinasi qo'shildi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/2bf32e74cc3b5f56fbd834c77af2b8a2185bd37a81d61293469592b69b70759d.webp",
+      "ts": 1798907435.2238026
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798903831.0835514,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 19
+    "count": 20
   }
 }

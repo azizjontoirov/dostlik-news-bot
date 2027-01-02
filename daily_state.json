@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798862447.7764766,
+  "last_post_ts": 1798864251.8380127,
   "recent_posts": [
-    {
-      "source_title": "Andijon aeroportida quyuq tuman sabab samolyotlarning uçişi va qönişi çeklandi",
-      "headline": "Andijon aeroportida samolyotlar uchishi cheklangan",
-      "image": "https://storage.kun.uz/source/1/4c8APZ8ABKSu0jcDehs_JvOTmMegXUAF.jpg",
-      "ts": 1798691439.8090858
-    },
     {
       "source_title": "Oʻzbekiston banklarida muammoli kreditlar 27 trln soʻmga yaqinlashdi",
       "headline": "O'zbekiston banklarida muammoli kreditlar 27 trln so'mga yaqinlashdi",
@@ -240,11 +234,17 @@
       "headline": "Isroilda o'zbek fuqarolari og'ohlikka chaqirildi 🇮🇱⚠️",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/d7e21cb4d7371504fc430f5d10280d81bc2aa5c4fa20e50974f7a685a9e7c3f5.webp",
       "ts": 1798862445.7712853
+    },
+    {
+      "source_title": "Erondagi o‘zbekistonliklardan xavfsizlik choralariga qatʼiy rioya qilish so‘raldi",
+      "headline": "Eron fuqarolariga xavfsizlik choralariga qat'iy rioya qilish tavsiya etildi 🇺🇿⚠️",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/1ea7648c72f193c29d3640f88bc432d8f4f889354175cfb0dacb4f4d47ef8138.webp",
+      "ts": 1798864249.835035
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798860629.2001748,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 3
+    "count": 4
   }
 }

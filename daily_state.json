@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798867837.5949602,
+  "last_post_ts": 1798869642.4308314,
   "recent_posts": [
-    {
-      "source_title": "Magnus Karlsen blits boʻyicha jahon chempioni bo‘ldi",
-      "headline": "Magnus Karlsen blits jahon chempioni bo'ldi 🏆♟️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/48291033206ed262983bcb129fb0e46acf3d7f0db121c33cc0c5676c36b15014.webp",
-      "ts": 1798696837.3754861
-    },
     {
       "source_title": "2026-yil O‘zbek futboli tarixida: eng muhim 10 voqea",
       "headline": "2026‑yil O'zbek futboli tarixida: eng muhim 10 voqea",
@@ -240,11 +234,17 @@
       "headline": "Andijon aeroportida tuman sabab samolyotlarni uchirish cheklangan ✈️🌫️",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/55dae7ec238afc2836877f82fc628fdddd35a0bb3cf9d8abde83d2a970ba2b3e.webp",
       "ts": 1798867835.5899174
+    },
+    {
+      "source_title": "“O‘zgidromet” 3-yanvarda qor yog‘ishi ehtimoli bor hududlarni ma’lum qildi",
+      "headline": "O'zgidromet: 3‑yanvarda qor yog'ishi ehtimoli bor hududlar",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/3ee252bfb945a9de680f0411fc19ea7afe55fdb19f84ad78b713827c59ab24f3.webp",
+      "ts": 1798869640.4267347
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798866033.6473444,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 5
+    "count": 6
   }
 }

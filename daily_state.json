@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798894840.8853488,
+  "last_post_ts": 1798896649.5670056,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda ayrim oziq-ovqat va iste’mol tovarlari uchun nol bojxona boji muddati 2028-yilgacha uzaytirildi",
-      "headline": "Nol bojxona bo'yi uzaytirildi – 2028-yilgacha!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/f4d58158d9c54591fbd761ef72d5cd5b7d2730e7d47087444f481c40b65751a2.webp",
-      "ts": 1798723839.3137062
-    },
     {
       "source_title": "O‘zbekistonda 2026-yilda temiryo‘l orqali qancha yo‘lovchi tashilgani ma’lum qilindi",
       "headline": "2026‑yilda temiryo'lda 12 million yo'lovchi!",
@@ -240,11 +234,17 @@
       "headline": "Ipoteka krediti foizlari qisman qoplanadi – 2027 yilda 20 000 nafarga!",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/db1485df33082f0e580d1be6d72a2a0b460bc4d9862d0e9a79506291d3a0d4cd.webp",
       "ts": 1798894838.8818486
+    },
+    {
+      "source_title": "Behruz Karimov eng yaxshi yosh himoyachilar reytingida 4-o‘rinni egalladi",
+      "headline": "Behruz Karimov 4‑o'rinda! 🏆⚽",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/7ad7364dac5440debc00bdc95fc8e0463c2dcf2bfb6c78e14ea9578416fdb3f2.webp",
+      "ts": 1798896647.5638227
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798893029.5456347,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 15
+    "count": 16
   }
 }

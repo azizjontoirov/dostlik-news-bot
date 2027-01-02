@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798860629.2039034,
+  "last_post_ts": 1798862447.7764766,
   "recent_posts": [
-    {
-      "source_title": "Rossiya va Ukraina oʻrtasida Yangi yil sulhi boshlandi",
-      "headline": "Yangi yil sulhi boshlandi – Rossiya‑Ukraina o'rtasida",
-      "image": "https://gocdn.daryo.uz/large/uploads/14/14276d2467cbbb6f8e48fdf902962e6653a2d44b1299590159f51caebee69abf.webp",
-      "ts": 1798689647.7643
-    },
     {
       "source_title": "Andijon aeroportida quyuq tuman sabab samolyotlarning uçişi va qönişi çeklandi",
       "headline": "Andijon aeroportida samolyotlar uchishi cheklangan",
@@ -240,11 +234,17 @@
       "headline": "Toshkentda va Andijonda avtomobilda yong'in chiqdi",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/6528196ef12bb2d7307c4a9c3f8ab9df5ef34f37375cc2b099ea5d801e6ada98.webp",
       "ts": 1798858835.3160713
+    },
+    {
+      "source_title": "Isroilda bo‘lib turgan o‘zbekistonliklar ogohlikka chaqirildi",
+      "headline": "Isroilda o'zbek fuqarolari og'ohlikka chaqirildi 🇮🇱⚠️",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/d7e21cb4d7371504fc430f5d10280d81bc2aa5c4fa20e50974f7a685a9e7c3f5.webp",
+      "ts": 1798862445.7712853
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798860629.2001748,
@@ -309,6 +309,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 2
+    "count": 3
   }
 }

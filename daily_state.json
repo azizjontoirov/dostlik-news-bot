@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798887634.7584038,
+  "last_post_ts": 1798889452.0782726,
   "recent_posts": [
-    {
-      "source_title": "Тошкентда 45 гектарлик автомотоспорт мажмуаси қурилади, пойга техникаси божхона божи ва утилизация йиғимидан озод этилади",
-      "headline": "Toshkentda 45 gektarlik avtomotosport majmuasi quriladi",
-      "image": "https://www.gazeta.uz/media/img/2023/05/SxnEaV16851921658862_b.jpg",
-      "ts": 1798716639.2792337
-    },
     {
       "source_title": "Dunyoning eng yaxshi bokschilari reytingida o‘zbekistonlik sportchi peshqadam",
       "headline": "O'zbekistonlik bokschi dunyo reytingida peshqadam! 🥊",
@@ -240,11 +234,17 @@
       "headline": "Prezident Xalq qabulxonasi tizimida 360 ta mansabdor lavozimdan loqaydlik olib tashlandi",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/24a174bece94f27124e1a7caf3e8461f37836f28f6aca5d00171c663bf2ccbf9.webp",
       "ts": 1798885831.428556
+    },
+    {
+      "source_title": "Хотира: 2026 йилда вафот этган таниқли ўзбекистонликлар",
+      "headline": "2026‑yil vafot etgan taniqli o'zbek shaxslarini yodga olish",
+      "image": "https://www.gazeta.uz/media/img/2027/01/5klikmnru4mc0z7sS0117988135850626_214483_og.webp?r=1798889426",
+      "ts": 1798889450.0748456
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798887634.7557719,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 12
+    "count": 13
   }
 }

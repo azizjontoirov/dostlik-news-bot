@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798866033.6495082,
+  "last_post_ts": 1798867837.5949602,
   "recent_posts": [
-    {
-      "source_title": "Oʻzbekiston banklarida muammoli kreditlar 27 trln soʻmga yaqinlashdi",
-      "headline": "O'zbekiston banklarida muammoli kreditlar 27 trln so'mga yaqinlashdi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/4f3c08598b01b02c664cdda9a40e0b4253bfe67b422c2c0024eee213ef2c3b7b.webp",
-      "ts": 1798695039.1159842
-    },
     {
       "source_title": "Magnus Karlsen blits boʻyicha jahon chempioni bo‘ldi",
       "headline": "Magnus Karlsen blits jahon chempioni bo'ldi 🏆♟️",
@@ -240,11 +234,17 @@
       "headline": "Eron fuqarolariga xavfsizlik choralariga qat'iy rioya qilish tavsiya etildi 🇺🇿⚠️",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/1ea7648c72f193c29d3640f88bc432d8f4f889354175cfb0dacb4f4d47ef8138.webp",
       "ts": 1798864249.835035
+    },
+    {
+      "source_title": "Andijon aeroporti faoliyati tuman sabab yana cheklandi",
+      "headline": "Andijon aeroportida tuman sabab samolyotlarni uchirish cheklangan ✈️🌫️",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/55dae7ec238afc2836877f82fc628fdddd35a0bb3cf9d8abde83d2a970ba2b3e.webp",
+      "ts": 1798867835.5899174
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798866033.6473444,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 4
+    "count": 5
   }
 }

@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798857064.7047005,
+  "last_post_ts": 1798858837.3218553,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda Yangi yil bayramida muzey va tarixiy obidalarga kirish chiptalariga 50 foizgacha chegirma beriladi",
-      "headline": "Yangi yilda muzeyga 50% chegirma! 🎉🏛️",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/3383f61ed8bdb9e416557992e7c4060d436d7c7b2a35711bda23bd77aa328992.webp",
-      "ts": 1798686041.5330215
-    },
     {
       "source_title": "Rossiya va Ukraina oʻrtasida Yangi yil sulhi boshlandi",
       "headline": "Yangi yil sulhi boshlandi – Rossiya‑Ukraina o'rtasida",
@@ -240,11 +234,17 @@
       "headline": "FIDE reytingi yangilandi – Abdusattorov beshlikka ko'tarildi! ♟️✨",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/69ef0ecf50f03e472d602ba924dddddc096f3801d0e07d5900e516ac5d242df7.webp",
       "ts": 1798857062.701461
+    },
+    {
+      "source_title": "Toshkentda va Andijonda avtomobilda yong‘in chiqdi",
+      "headline": "Toshkentda va Andijonda avtomobilda yong'in chiqdi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/6528196ef12bb2d7307c4a9c3f8ab9df5ef34f37375cc2b099ea5d801e6ada98.webp",
+      "ts": 1798858835.3160713
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798855233.800999,
@@ -308,6 +308,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 1
+    "count": 2
   }
 }

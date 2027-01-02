@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798876852.531913,
+  "last_post_ts": 1798878650.8453865,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda nodavlat kasbiy ta’limda 25 ming dollarlik depozit talabi bekor qilinadi",
-      "headline": "Nodavlat kasbiy ta'limda 25 000 $ depozit talabi bekor qilindi 💼✨",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/2b391069e493ff1cdf66f34d5ab335e702c1a3661d8879632f9b8fe66adaf03c.webp",
-      "ts": 1798705847.1547728
-    },
     {
       "source_title": "2027 йилдан давлат органларида 2347 та бошқарув штат бирлиги мақбуллаштирилади",
       "headline": "2027‑yildan davlat organlarida 2347 ta boshqaruv shtat birligi tasdiqlanadi 📊",
@@ -240,11 +234,17 @@
       "headline": "Markaziy Osiyo hamkorlik makoni bo'lishi kerak 🌍🤝",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/d05d29cc2e821bc15ab6374fdd50734e9cf0543fc06a74758097d2c3fedd3ec8.webp",
       "ts": 1798875037.9542687
+    },
+    {
+      "source_title": "O‘zbekistonda elektromobillar ko‘paymoqda. Bir necha yildan keyin eskirgan batareyalar nima bo‘ladi?",
+      "headline": "Elektromobillar soni ortmoqda – batareyalar qanday utilizatsiya qilinadi?",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/be7e725f7d7972d0b8500143070866fe9da88217f5f17ebe620a33588d65814e.webp",
+      "ts": 1798878648.8424084
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798876852.5294485,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 8
+    "count": 9
   }
 }

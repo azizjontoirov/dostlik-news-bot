@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798903831.334171,
+  "last_post_ts": 1798905661.9333632,
   "recent_posts": [
-    {
-      "source_title": "Özbekiston prezidenti va xalqiga xorijiy hamkorlardan qutlovlar kelmoqda",
-      "headline": "Xorijiy hamkorlardan O'zbekiston prezidenti va xalqiga qutlovlar 🇺🇿🤝",
-      "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
-      "ts": 1798732839.8582306
-    },
     {
       "source_title": "Shavkat Mirziyoyevni bir necha davlat rahbarlari Yangi yil munosabati bilan tabrikladi",
       "headline": "Yangi yil muborak! 🎉🤝",
@@ -240,11 +234,17 @@
       "headline": "Eron tashqi ishlar vaziri: Mojtaba Xomanaiy halok bo'lmagan 🇮🇷🕊️",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/bfc6cf1d68b41258f1a41d2f735824a2436a3ce13929fb167e5580436ad2e866.webp",
       "ts": 1798902044.5159705
+    },
+    {
+      "source_title": "Eron AQŞning Kuvaytdagi Patriot va HIMARS tizimlariga zarba berdi",
+      "headline": "Eron AQShning Kuvaytdagi Patriot va HIMARS tizimlariga zarba berdi 🚀⚔️",
+      "image": "https://storage.kun.uz/source/1/IWSFq9NOlBcgts-ZSFZmTkZbtTjkWFfw.jpg",
+      "ts": 1798905659.9296541
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798903831.0835514,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 18
+    "count": 19
   }
 }

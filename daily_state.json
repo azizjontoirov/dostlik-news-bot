@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798882228.59315,
+  "last_post_ts": 1798884044.643321,
   "recent_posts": [
-    {
-      "source_title": "2026-yilda turmush qurgan o‘zbek shou-biznesi vakillari (foto, video)",
-      "headline": "Toshkentda yulduzlar nikohi – Yulduz Rajabova va Emre Kiviljim 💫",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/835fe01a200fe1f103311f8e156a61b00a20e52a823c69dc6d2e613de54537e6.webp",
-      "ts": 1798711239.7906864
-    },
     {
       "source_title": "Янги Тошкент йўллари «Формула-1» мусобақаларига мослаштирилади",
       "headline": "Yangi Toshkent yo'llari “Formula‑1”ga moslashtiriladi 🏎️",
@@ -240,11 +234,17 @@
       "headline": "O'zbekiston TIV Yaqin Sharqdagi vaziyatga chuqur xavotir bildirdi",
       "image": "https://www.gazeta.uz/media/img/2024/05/aGCX0917167846199320_b.jpg",
       "ts": 1798880437.3364012
+    },
+    {
+      "source_title": "Oʻzbekistonda 2026-yilda 10 ta Ginness jahon rekordi oʻrnatildi",
+      "headline": "2026‑yilda O'zbekistonda 10 ta Ginness rekordlari o'rnatildi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/7bfc602d86448850ba83fa2d898cdf0029e617ef17f21ec72ce7492b5db66cd4.webp",
+      "ts": 1798884042.638912
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798882228.5885324,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 10
+    "count": 11
   }
 }

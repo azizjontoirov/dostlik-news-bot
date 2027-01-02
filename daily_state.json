@@ -1,5 +1,5 @@
 {
-  "last_post_ts": 1798864251.8380127,
+  "last_post_ts": 1798866033.6495082,
   "recent_posts": [
     {
       "source_title": "Oʻzbekiston banklarida muammoli kreditlar 27 trln soʻmga yaqinlashdi",
@@ -244,13 +244,13 @@
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 2,
+    "posts_since_ad": 0,
     "paid_index": 2,
     "slot_no": 4,
-    "last_ad_ts": 1798860629.2001748,
+    "last_ad_ts": 1798866033.6473444,
     "shown": {
       "logoped_gulshan": 15,
-      "ad_flour": 230,
+      "ad_flour": 231,
       "gilam_eag": 14,
       "ad_job": 50,
       "ad_water": 229,
@@ -277,10 +277,11 @@
     "day": "2027-01-02",
     "today": {
       "ad_water": 1,
-      "ad_home_3": 1
+      "ad_home_3": 1,
+      "ad_flour": 1
     },
     "last_shown": {
-      "ad_flour": 1798795827.3389606,
+      "ad_flour": 1798866033.6473427,
       "ad_job": 1793811647.7072773,
       "logoped_gulshan": 1792769439.4865992,
       "ad_water": 1798855233.8009963,

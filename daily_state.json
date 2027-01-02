@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798884044.643321,
+  "last_post_ts": 1798885833.4323282,
   "recent_posts": [
-    {
-      "source_title": "Янги Тошкент йўллари «Формула-1» мусобақаларига мослаштирилади",
-      "headline": "Yangi Toshkent yo'llari “Formula‑1”ga moslashtiriladi 🏎️",
-      "image": "https://www.gazeta.uz/media/img/2026/11/r96fmk9nser38d1Zlce17938805381714_214459_og.webp?r=1798711383",
-      "ts": 1798713040.9146144
-    },
     {
       "source_title": "Тошкентда 45 гектарлик автомотоспорт мажмуаси қурилади, пойга техникаси божхона божи ва утилизация йиғимидан озод этилади",
       "headline": "Toshkentda 45 gektarlik avtomotosport majmuasi quriladi",
@@ -240,11 +234,17 @@
       "headline": "2026‑yilda O'zbekistonda 10 ta Ginness rekordlari o'rnatildi",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/7bfc602d86448850ba83fa2d898cdf0029e617ef17f21ec72ce7492b5db66cd4.webp",
       "ts": 1798884042.638912
+    },
+    {
+      "source_title": "O‘zbekistonda aholi murojaatlariga loqaydlik qilgan 360 nafar mansabdor lavozimidan olindi",
+      "headline": "Prezident Xalq qabulxonasi tizimida 360 ta mansabdor lavozimdan loqaydlik olib tashlandi",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/24a174bece94f27124e1a7caf3e8461f37836f28f6aca5d00171c663bf2ccbf9.webp",
+      "ts": 1798885831.428556
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798882228.5885324,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 11
+    "count": 12
   }
 }

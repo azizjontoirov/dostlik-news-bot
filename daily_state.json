@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798873243.562357,
+  "last_post_ts": 1798875039.957741,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekiston davlat organlarida shtat birliklari soni qisqartiriladi",
-      "headline": "Davlat organlarida shtat birliklari qisqartiriladi",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/b2a47e48a9dac3dd22409cd8ce5487635cb360ab190d91d6d6a52ab70534273a.webp",
-      "ts": 1798702240.8300748
-    },
     {
       "source_title": "O‘zbekistonda nodavlat kasbiy ta’limda 25 ming dollarlik depozit talabi bekor qilinadi",
       "headline": "Nodavlat kasbiy ta'limda 25 000 $ depozit talabi bekor qilindi 💼✨",
@@ -240,11 +234,17 @@
       "headline": "YKT Filo Bashakshehir” nomi ostida o'ynaydi!",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/d46083ba3d8abbd670f3aff94f5ab7c2f1022a8816d54a70960d570ada290ebe.webp",
       "ts": 1798873241.558207
+    },
+    {
+      "source_title": "“Markaziy Osiyo raqobat emas, hamkorlik makoni boʻlib qolishi kerak” — Abdulaziz Komilov",
+      "headline": "Markaziy Osiyo hamkorlik makoni bo'lishi kerak 🌍🤝",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/d05d29cc2e821bc15ab6374fdd50734e9cf0543fc06a74758097d2c3fedd3ec8.webp",
+      "ts": 1798875037.9542687
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798871431.0312304,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 7
+    "count": 8
   }
 }

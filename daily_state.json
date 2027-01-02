@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798878650.8453865,
+  "last_post_ts": 1798880439.3399954,
   "recent_posts": [
-    {
-      "source_title": "2027 йилдан давлат органларида 2347 та бошқарув штат бирлиги мақбуллаштирилади",
-      "headline": "2027‑yildan davlat organlarida 2347 ta boshqaruv shtat birligi tasdiqlanadi 📊",
-      "image": "https://www.gazeta.uz/media/img/2024/06/k3W7RA17173284212890_b.jpg",
-      "ts": 1798707645.4719784
-    },
     {
       "source_title": "2026-yilda turmush qurgan o‘zbek shou-biznesi vakillari (foto, video)",
       "headline": "Toshkentda yulduzlar nikohi – Yulduz Rajabova va Emre Kiviljim 💫",
@@ -240,11 +234,17 @@
       "headline": "Elektromobillar soni ortmoqda – batareyalar qanday utilizatsiya qilinadi?",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/be7e725f7d7972d0b8500143070866fe9da88217f5f17ebe620a33588d65814e.webp",
       "ts": 1798878648.8424084
+    },
+    {
+      "source_title": "Ўзбекистон ТИВ Яқин Шарқдаги янги кескинлашув юзасидан чуқур хавотир билдирди",
+      "headline": "O'zbekiston TIV Yaqin Sharqdagi vaziyatga chuqur xavotir bildirdi",
+      "image": "https://www.gazeta.uz/media/img/2024/05/aGCX0917167846199320_b.jpg",
+      "ts": 1798880437.3364012
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 1,
+    "posts_since_ad": 2,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798876852.5294485,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 9
+    "count": 10
   }
 }

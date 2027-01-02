@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798893029.548234,
+  "last_post_ts": 1798894840.8853488,
   "recent_posts": [
-    {
-      "source_title": "Ўзбекистонда муҳим озиқ-овқатлар учун ноллаштирилган божлар муддати яна 1 йилга узайтирилди",
-      "headline": "O'zbekistonda oziq-ovqat bojlari noldan 1 yilga uzaytirildi!",
-      "image": "https://www.gazeta.uz/media/img/2025/04/WDmpcM17435795456574_214467_og.webp?r=1798721813",
-      "ts": 1798722038.7655034
-    },
     {
       "source_title": "O‘zbekistonda ayrim oziq-ovqat va iste’mol tovarlari uchun nol bojxona boji muddati 2028-yilgacha uzaytirildi",
       "headline": "Nol bojxona bo'yi uzaytirildi – 2028-yilgacha!",
@@ -240,11 +234,17 @@
       "headline": "Quyoshli xonadon\" subsidiyasining yangi moliyalashtirish tartibi",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/7a081f56b71acb8e5d6838a9d19e89ddc7b0f6a9ffe2cc0692ad0eebcc722c95.webp",
       "ts": 1798891257.6151655
+    },
+    {
+      "source_title": "O‘zbekistonda 2027-yilda 20 ming nafargacha fuqaroning ipoteka krediti foizlari qisman qoplab beriladi",
+      "headline": "Ipoteka krediti foizlari qisman qoplanadi – 2027 yilda 20 000 nafarga!",
+      "image": "https://gocdn.daryo.uz/large/2027/01/02/db1485df33082f0e580d1be6d72a2a0b460bc4d9862d0e9a79506291d3a0d4cd.webp",
+      "ts": 1798894838.8818486
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798893029.5456347,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 14
+    "count": 15
   }
 }

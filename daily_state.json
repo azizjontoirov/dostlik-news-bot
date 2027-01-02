@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798898437.8442616,
+  "last_post_ts": 1798900235.8566937,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda 2026-yilda temiryo‘l orqali qancha yo‘lovchi tashilgani ma’lum qilindi",
-      "headline": "2026‑yilda temiryo'lda 12 million yo'lovchi!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/31/514a119de74c03fa7318ae27701e9a8b993b7fe0dc5eb5a9bac4fa59e112af01.webp",
-      "ts": 1798727438.6697001
-    },
     {
       "source_title": "Eldor Shomurodovning JCHda urgan goli e’tirof etildi",
       "headline": "Eldor Shomurodovning JCHda urgan goli The Guardian tomonidan e'tirof etildi ⚽🏆",
@@ -240,11 +234,17 @@
       "headline": "Behruz Karimov 4‑o'rinda! 🏆⚽",
       "image": "https://gocdn.daryo.uz/large/2027/01/02/7ad7364dac5440debc00bdc95fc8e0463c2dcf2bfb6c78e14ea9578416fdb3f2.webp",
       "ts": 1798896647.5638227
+    },
+    {
+      "source_title": "Özbekiston va Eron taşqi işlar vazirlari telefon orqali muloqot ötkazdi",
+      "headline": "O'zbekiston va Eron tashqi ishlar vazirlari telefon orqali muloqot o'tkazdi",
+      "image": "",
+      "ts": 1798900233.8517807
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798898437.8403027,
@@ -310,6 +310,6 @@
   "tg_update_offset": 652091514,
   "news_stats": {
     "day": "2027-01-02",
-    "count": 16
+    "count": 17
   }
 }

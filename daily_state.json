@@ -1,12 +1,6 @@
 {
-  "last_post_ts": 1798822832.5079675,
+  "last_post_ts": 1798857064.7047005,
   "recent_posts": [
-    {
-      "source_title": "O‘zbekistonda Germaniya uchun haydovchilar tayyorlanadi, o‘qish xarajatlariga foizsiz ssuda ajratiladi",
-      "headline": "Germaniya uchun haydovchilar tayyorlanadi, o'qish xarajatlari ssuda!",
-      "image": "https://gocdn.daryo.uz/large/2026/12/30/c21246f67b873268f97751f702cd070054d293a49e24be6171988d5227dd2fed.webp",
-      "ts": 1798684239.2612672
-    },
     {
       "source_title": "O‘zbekistonda Yangi yil bayramida muzey va tarixiy obidalarga kirish chiptalariga 50 foizgacha chegirma beriladi",
       "headline": "Yangi yilda muzeyga 50% chegirma! 🎉🏛️",
@@ -240,11 +234,17 @@
       "headline": "Qishki yo'lda mashina buzilib qolsa – nima qilish kerak?",
       "image": "https://gocdn.daryo.uz/large/2027/01/01/db7b6bfdd0c0f4063689bdcb910a177c0212a09fe11b591b10a39370f7c6f832.webp",
       "ts": 1798821036.8785098
+    },
+    {
+      "source_title": "FIDE reytingi yangilandi. Abdusattorov kuchli beshlikka qaytdi, Sindorov o‘z o‘rnini saqlab qoldi",
+      "headline": "FIDE reytingi yangilandi – Abdusattorov beshlikka ko'tarildi! ♟️✨",
+      "image": "https://gocdn.daryo.uz/large/2027/01/01/69ef0ecf50f03e472d602ba924dddddc096f3801d0e07d5900e516ac5d242df7.webp",
+      "ts": 1798857062.701461
     }
   ],
   "morning_sent_date": "2027-01-02",
   "ads_state": {
-    "posts_since_ad": 0,
+    "posts_since_ad": 1,
     "paid_index": 2,
     "slot_no": 4,
     "last_ad_ts": 1798855233.800999,
@@ -307,7 +307,7 @@
   },
   "tg_update_offset": 652091514,
   "news_stats": {
-    "day": "2027-01-01",
-    "count": 20
+    "day": "2027-01-02",
+    "count": 1
   }
 }
